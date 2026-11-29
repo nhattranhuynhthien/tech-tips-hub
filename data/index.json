@@ -1096,6 +1096,44 @@
       "vi": "machine"
     }
   },
+  "98a49a17b31dff0d": {
+    "id": "98a49a17b31dff0d",
+    "slug": "phien-ban-ps5-cua-ban-cap-nhat-gta-6-bi-lat-nguoc-nguoi-choi-98a49a",
+    "url": "https://www.ithome.com/1/034/052.htm",
+    "source": {
+      "id": "ithome-cn",
+      "name": "IT之家",
+      "site_url": "https://www.ithome.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-11-29T01:09:24+00:00",
+    "fetched_at": "2026-11-29T02:14:56.827029+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "PS5 版《GTA 6》更新翻车？玩家吐槽画质缩水",
+      "vi": "Phiên bản PS5 của bản cập nhật \"GTA 6\" bị lật ngược? Người chơi phàn nàn về chất lượng hình ảnh bị giảm",
+      "en": "PS5 version of \"GTA 6\" update overturned? Players complained about the shrinking picture quality"
+    },
+    "summary": {
+      "zh-CN": "IT之家 11 月 29 日消息，《GTA 6》发售几天后就有传言，Xbox Series X 版本的表现优于 PS5 版本。依托可变刷新率技术，Xbox 版掉帧更少，流畅度更高，而 PS5 并不支持这项功能。R 星在发售数日后推送补丁，本意修复各类漏洞、闪退和小问题，但不少玩家发现 PS5 端的画面表现反而变差了。 有玩家认为，这次更新为了提升 PS5 的运行性能，牺牲了画质。不过这一说法目前还没有官方证实，需要谨慎看待。 即便如此，不少玩家十分肯定画面存在缩水。Reddit 上一名使用 PS5 Pro…",
+      "vi": "IT House hôm 29/11 đưa tin rằng vài ngày sau khi \"GTA 6\" ra mắt, đã có tin đồn rằng phiên bản Xbox Series X hoạt động tốt hơn phiên bản PS5. Dựa vào công nghệ tốc độ làm mới thay đổi, phiên bản Xbox có ít hiện tượng rớt khung hình hơn và độ mượt mà cao hơn, nhưng PS5 không hỗ trợ tính năng này. Rockstar đã phát hành…",
+      "en": "IT House reported on November 29 that a few days after the release of \"GTA 6\", there were rumors that the Xbox Series X version performed better than the PS5 version. Relying on variable refresh rate technology, the Xbox version has fewer frame drops and higher fluidity, but the PS5 does not support this feature.…"
+    },
+    "categories": [
+      "security"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
   "77e32da8e58573a6": {
     "id": "77e32da8e58573a6",
     "slug": "sap-xep-va-truyen-dat-thong-tin-phuc-tap-bang-danh-sach-duoc-77e32d",
@@ -2257,11 +2295,11 @@
     "original_lang": "en",
     "title": {
       "en": "Apple @ Work: Apple quietly fixes the Rosetta problem it created in Golden Gate",
-      "vi": "Apple @ Work: Apple quietly fixes the Rosetta problem it created in Golden Gate"
+      "vi": "Apple @ Work: Apple âm thầm khắc phục sự cố Rosetta mà hãng tạo ra ở Golden Gate"
     },
     "summary": {
       "en": "Apple @ Work is exclusively brought to you by Mosyle , the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional grade platform all the solutions necessary to seamlessly and automatically deploy, manage, and protect Apple devices at…",
-      "vi": "Apple @ Work is exclusively brought to you by Mosyle , the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional grade platform all the solutions necessary to seamlessly and automatically deploy, manage, and protect Apple devices at…"
+      "vi": "Apple @ Work được Mosyle, Nền tảng hợp nhất duy nhất của Apple mang đến cho bạn độc quyền. Mosyle là giải pháp duy nhất tích hợp trong một nền tảng cấp chuyên nghiệp duy nhất tất cả các giải pháp cần thiết để triển khai, quản lý và bảo vệ các thiết bị Apple một cách liền mạch và tự động tại…"
     },
     "categories": [
       "macos"
@@ -2272,10 +2310,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 1
+      "vi": "machine"
     }
   },
   "009d89703dd91abd": {
@@ -3150,11 +3185,11 @@
     "original_lang": "en",
     "title": {
       "en": "Telegram issues security warning to iPhone users running older iOS versions",
-      "vi": "Telegram issues security warning to iPhone users running older iOS versions"
+      "vi": "Telegram đưa ra cảnh báo bảo mật cho người dùng iPhone chạy phiên bản iOS cũ hơn"
     },
     "summary": {
       "en": "Messaging platform Telegram is sending out alerts to users running outdated versions of iOS, urging them to install the latest available software update. Here are the details.",
-      "vi": "Messaging platform Telegram is sending out alerts to users running outdated versions of iOS, urging them to install the latest available software update. Here are the details."
+      "vi": "Nền tảng nhắn tin Telegram đang gửi cảnh báo tới người dùng đang chạy các phiên bản iOS lỗi thời, kêu gọi họ cài đặt bản cập nhật phần mềm mới nhất hiện có. Dưới đây là chi tiết."
     },
     "categories": [
       "ios"
@@ -3165,10 +3200,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 1
+      "vi": "machine"
     }
   },
   "73d60418285cd4ad": {
@@ -6609,6 +6641,44 @@
     },
     "hidden": false
   },
+  "4cc442bbc3cbe6f2": {
+    "id": "4cc442bbc3cbe6f2",
+    "slug": "tron-4-nam-chatgpt-ra-doi-co-12-ti-nguoi-dung-nhung-dang-bi-4cc442",
+    "url": "https://thanhnien.vn/tron-4-nam-chatgpt-ra-doi-co-12-ti-nguoi-dung-nhung-dang-bi-claude-vuot-mat-185261129074720162.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-11-29T01:25:00+00:00",
+    "fetched_at": "2026-11-29T02:14:56.827029+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Tròn 4 năm ChatGPT ra đời: Có 1,2 tỉ người dùng nhưng đang bị Claude vượt mặt",
+      "en": "4 years since ChatGPT was born: There are 1.2 billion users but are being surpassed by Claude"
+    },
+    "summary": {
+      "vi": "ChatGPT từng gây cú sốc cách đây 4 năm, mỗi tuần ứng dụng vẫn có 1,2 tỉ người dùng nhưng vị thế dẫn đầu đang bị đe dọa bởi AI Claude.",
+      "en": "ChatGPT caused a shock 4 years ago, the application still has 1.2 billion users every week but its leading position is being threatened by AI Claude."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [
+      "chatgpt",
+      "claude"
+    ],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
+    }
+  },
   "a7a4443eb612c81a": {
     "id": "a7a4443eb612c81a",
     "slug": "hate-chromium-well-theres-a-linux-desktop-based-on-it-now-a7a444",
@@ -9332,11 +9402,11 @@
     "original_lang": "en",
     "title": {
       "en": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "vi": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims"
+      "vi": "Mô hình GGUF LLM có phần mềm độc hại ẩn trên mặt ôm đã tiếp cận 2400 nạn nhân"
     },
     "summary": {
       "en": "Discussion on Hacker News (215 points, 61 comments).",
-      "vi": "Discussion on Hacker News (215 points, 61 comments)."
+      "vi": "Thảo luận về Hacker News (215 điểm, 61 bình luận)."
     },
     "categories": [
       "security",
@@ -9348,12 +9418,9 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
+      "vi": "machine"
     },
-    "hn_points": 215,
-    "translate_attempts": {
-      "vi": 1
-    }
+    "hn_points": 215
   },
   "494dec1bba8b15b8": {
     "id": "494dec1bba8b15b8",
@@ -15679,11 +15746,11 @@
     "original_lang": "en",
     "title": {
       "en": "Give me 5 minutes per test and I'll show you if it can fail",
-      "vi": "Give me 5 minutes per test and I'll show you if it can fail"
+      "vi": "Hãy cho tôi 5 phút cho mỗi bài kiểm tra và tôi sẽ cho bạn biết liệu nó có thể thất bại hay không"
     },
     "summary": {
       "en": "My AI once wrote a safety check for me. The check was green. It had been green since the day it was",
-      "vi": "My AI once wrote a safety check for me. The check was green. It had been green since the day it was"
+      "vi": "AI của tôi đã từng viết một bản kiểm tra an toàn cho tôi. Tấm séc có màu xanh lá cây. Nó đã xanh từ ngày đó"
     },
     "categories": [
       "ai"
@@ -15694,10 +15761,7 @@
     "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 1
+      "vi": "machine"
     }
   },
   "3bc1509c6bdcff93": {
