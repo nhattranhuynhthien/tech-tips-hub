@@ -9822,5 +9822,60 @@
     "translated": {
       "en": "machine"
     }
+  },
+  "af99404ba2adb0dd": {
+    "title": {
+      "zh-CN": "《GTA6》各大主机画质详情曝光：PS5 Pro 独占两项光追，XSS NPC 密度最低",
+      "vi": "Lộ chi tiết chất lượng hình ảnh \"GTA6\" của các bảng điều khiển chính: Theo dõi hai ánh sáng độc quyền của PS5 Pro, mật độ XSS NPC thấp nhất",
+      "en": "\"GTA6\" image quality details of major consoles exposed: PS5 Pro exclusive two light tracking, XSS NPC density is the lowest"
+    },
+    "summary": {
+      "zh-CN": "IT之家 11 月 29 日消息，据科技媒体 ComputerBase 今天报道，数据挖掘者 Tex2 近日从《GTA6》的配置文件中提取出信息，揭示 Rockstar 如何为 PS5、PS5 Pro、XSX、XSS 四台主机调整游戏画面设置，以及 PS5 Pro 额外的图形性能究竟用在哪些地方。 据报道，PS5 Pro 版《GTA6》的纹理、植被和水体模拟画质等级，均与普通版 PS5 和 Xbox Series X 版相同。 R 星主要将 PS5 Pro 多出来的 GPU 性能用于光线追踪…",
+      "vi": "IT House News ngày 29/11, theo hãng truyền thông công nghệ ComputerBase đưa tin hôm nay, công cụ khai thác dữ liệu Tex2 mới đây đã trích xuất thông tin từ file cấu hình của \"GTA6\", tiết lộ cách Rockstar điều chỉnh cài đặt màn hình trò chơi cho bốn hệ máy console PS5, PS5 Pro, XSX và XSS cũng như nơi sử dụng hiệu năng…",
+      "en": "IT House News on November 29, according to technology media ComputerBase reported today, data miner Tex2 recently extracted information from the configuration file of \"GTA6\", revealing how Rockstar adjusts the game screen settings for the four consoles PS5, PS5 Pro, XSX, and XSS, and where the extra graphics…"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "8140284aa7afd386": {
+    "title": {
+      "en": "Iran reportedly used Starlink to attack U.S. forces with drones in the Middle East",
+      "vi": "Iran được cho là đã sử dụng Starlink để tấn công lực lượng Mỹ bằng máy bay không người lái ở Trung Đông"
+    },
+    "summary": {
+      "en": "A drone strike on a Kuwaiti port that killed six U.S. military service members reportedly used Starlink to enable the attack.",
+      "vi": "Một cuộc tấn công bằng máy bay không người lái vào cảng Kuwaiti khiến sáu quân nhân Hoa Kỳ thiệt mạng được cho là đã sử dụng Starlink để thực hiện cuộc tấn công."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "b623cc77a11d86ec": {
+    "title": {
+      "en": "20 Classic and Retro-Themed Games You Can Play on Linux",
+      "vi": "20 trò chơi cổ điển và theo chủ đề cổ điển bạn có thể chơi trên Linux"
+    },
+    "summary": {
+      "en": "Most of them can be found on Steam, and three of them are open source.",
+      "vi": "Hầu hết chúng có thể được tìm thấy trên Steam và ba trong số đó là nguồn mở."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "2f6e336f666102d8": {
+    "title": {
+      "vi": "One UI 9.5 có tính năng mới cho người dùng hay quên sạc pin",
+      "en": "One UI 9.5 has a new feature for users who often forget to charge their batteries"
+    },
+    "summary": {
+      "vi": "Thay vì cảnh báo cố định ở mức pin thấp hoặc buộc người dùng tự cài đặt thủ công, Samsung đang thử nghiệm hệ thống nhắc sạc chủ động trên One UI 9.5.",
+      "en": "Instead of a fixed warning at low battery level or forcing users to set it manually, Samsung is testing a proactive charging reminder system on One UI 9.5."
+    },
+    "translated": {
+      "en": "machine"
+    }
   }
 }

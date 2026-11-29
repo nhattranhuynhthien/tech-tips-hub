@@ -1208,6 +1208,44 @@
     },
     "hidden": false
   },
+  "af99404ba2adb0dd": {
+    "id": "af99404ba2adb0dd",
+    "slug": "lo-chi-tiet-chat-luong-hinh-anh-gta6-cua-cac-bang-dieu-khien-af9940",
+    "url": "https://www.ithome.com/1/034/242.htm",
+    "source": {
+      "id": "ithome-cn",
+      "name": "IT之家",
+      "site_url": "https://www.ithome.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-11-29T14:54:28+00:00",
+    "fetched_at": "2026-11-29T19:24:29.068713+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "《GTA6》各大主机画质详情曝光：PS5 Pro 独占两项光追，XSS NPC 密度最低",
+      "vi": "Lộ chi tiết chất lượng hình ảnh \"GTA6\" của các bảng điều khiển chính: Theo dõi hai ánh sáng độc quyền của PS5 Pro, mật độ XSS NPC thấp nhất",
+      "en": "\"GTA6\" image quality details of major consoles exposed: PS5 Pro exclusive two light tracking, XSS NPC density is the lowest"
+    },
+    "summary": {
+      "zh-CN": "IT之家 11 月 29 日消息，据科技媒体 ComputerBase 今天报道，数据挖掘者 Tex2 近日从《GTA6》的配置文件中提取出信息，揭示 Rockstar 如何为 PS5、PS5 Pro、XSX、XSS 四台主机调整游戏画面设置，以及 PS5 Pro 额外的图形性能究竟用在哪些地方。 据报道，PS5 Pro 版《GTA6》的纹理、植被和水体模拟画质等级，均与普通版 PS5 和 Xbox Series X 版相同。 R 星主要将 PS5 Pro 多出来的 GPU 性能用于光线追踪…",
+      "vi": "IT House News ngày 29/11, theo hãng truyền thông công nghệ ComputerBase đưa tin hôm nay, công cụ khai thác dữ liệu Tex2 mới đây đã trích xuất thông tin từ file cấu hình của \"GTA6\", tiết lộ cách Rockstar điều chỉnh cài đặt màn hình trò chơi cho bốn hệ máy console PS5, PS5 Pro, XSX và XSS cũng như nơi sử dụng hiệu năng…",
+      "en": "IT House News on November 29, according to technology media ComputerBase reported today, data miner Tex2 recently extracted information from the configuration file of \"GTA6\", revealing how Rockstar adjusts the game screen settings for the four consoles PS5, PS5 Pro, XSX, and XSS, and where the extra graphics…"
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
   "7b79f8be4c63a7e9": {
     "id": "7b79f8be4c63a7e9",
     "slug": "schedule-meetings-with-a-default-5-minute-buffer-in-google-c-7b79f8",
@@ -4920,6 +4958,41 @@
       "en": "machine"
     }
   },
+  "b623cc77a11d86ec": {
+    "id": "b623cc77a11d86ec",
+    "slug": "20-classic-and-retro-themed-games-you-can-play-on-linux-b623cc",
+    "url": "https://feed.itsfoss.com/link/24361/17543091/retro-games-linux",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Sourav Rudra",
+    "published_at": "2026-11-29T13:20:00+00:00",
+    "fetched_at": "2026-11-29T19:24:29.068713+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "20 Classic and Retro-Themed Games You Can Play on Linux",
+      "vi": "20 trò chơi cổ điển và theo chủ đề cổ điển bạn có thể chơi trên Linux"
+    },
+    "summary": {
+      "en": "Most of them can be found on Steam, and three of them are open source.",
+      "vi": "Hầu hết chúng có thể được tìm thấy trên Steam và ba trong số đó là nguồn mở."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "c80c5fcac2e3fe98": {
     "id": "c80c5fcac2e3fe98",
     "slug": "euro-office-the-onlyoffice-fork-now-has-a-desktop-app-c80c5f",
@@ -6802,6 +6875,42 @@
     ],
     "tags": [],
     "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "2f6e336f666102d8": {
+    "id": "2f6e336f666102d8",
+    "slug": "one-ui-95-co-tinh-nang-moi-cho-nguoi-dung-hay-quen-sac-pin-2f6e33",
+    "url": "https://thanhnien.vn/one-ui-95-co-tinh-nang-moi-cho-nguoi-dung-hay-quen-sac-pin-18526112914265023.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-11-29T11:00:00+00:00",
+    "fetched_at": "2026-11-29T19:24:29.068713+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "One UI 9.5 có tính năng mới cho người dùng hay quên sạc pin",
+      "en": "One UI 9.5 has a new feature for users who often forget to charge their batteries"
+    },
+    "summary": {
+      "vi": "Thay vì cảnh báo cố định ở mức pin thấp hoặc buộc người dùng tự cài đặt thủ công, Samsung đang thử nghiệm hệ thống nhắc sạc chủ động trên One UI 9.5.",
+      "en": "Instead of a fixed warning at low battery level or forcing users to set it manually, Samsung is testing a proactive charging reminder system on One UI 9.5."
+    },
+    "categories": [
+      "android",
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "easy",
     "score": 1.09,
     "howto": true,
     "reading_time_min": 1,
@@ -9005,6 +9114,41 @@
     },
     "hidden": false,
     "slug": "chuong-3-khoa-tien-to-tmux-va-cac-phim-tat-can-thiet-d9c394"
+  },
+  "8140284aa7afd386": {
+    "id": "8140284aa7afd386",
+    "slug": "iran-reportedly-used-starlink-to-attack-us-forces-with-drone-814028",
+    "url": "https://www.tomshardware.com/service-providers/network-providers/iran-reportedly-used-starlink-to-attack-u-s-forces-with-drones-in-the-middle-east-analysts-say-washington-hesitant-on-geo-blocking-country-due-to-dissident-use",
+    "source": {
+      "id": "tomshardware",
+      "name": "Tom's Hardware",
+      "site_url": "https://www.tomshardware.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Jowi Morales",
+    "published_at": "2026-11-29T13:40:00+00:00",
+    "fetched_at": "2026-11-29T19:24:29.068713+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Iran reportedly used Starlink to attack U.S. forces with drones in the Middle East",
+      "vi": "Iran được cho là đã sử dụng Starlink để tấn công lực lượng Mỹ bằng máy bay không người lái ở Trung Đông"
+    },
+    "summary": {
+      "en": "A drone strike on a Kuwaiti port that killed six U.S. military service members reportedly used Starlink to enable the attack.",
+      "vi": "Một cuộc tấn công bằng máy bay không người lái vào cảng Kuwaiti khiến sáu quân nhân Hoa Kỳ thiệt mạng được cho là đã sử dụng Starlink để thực hiện cuộc tấn công."
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
   },
   "513f9c14c838474f": {
     "id": "513f9c14c838474f",
