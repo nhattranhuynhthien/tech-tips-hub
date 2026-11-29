@@ -1134,6 +1134,44 @@
       "en": "machine"
     }
   },
+  "cf4d9332ddb467ee": {
+    "id": "cf4d9332ddb467ee",
+    "slug": "cap-nhat-tro-choi-shadow-blade-zero-giam-muc-su-dung-bo-nho-cf4d93",
+    "url": "https://www.ithome.com/1/034/170.htm",
+    "source": {
+      "id": "ithome-cn",
+      "name": "IT之家",
+      "site_url": "https://www.ithome.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-11-29T09:20:21+00:00",
+    "fetched_at": "2026-11-29T10:38:10.036066+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "《影之刃零》游戏更新：降低内存占用、优化战斗自动锁定逻辑，修复大量错误",
+      "vi": "Cập nhật trò chơi \"Shadow Blade Zero\": giảm mức sử dụng bộ nhớ, tối ưu hóa logic khóa tự động chiến đấu và sửa một số lượng lớn lỗi",
+      "en": "\"Shadow Blade Zero\" game update: reduce memory usage, optimize combat automatic locking logic, and fix a large number of bugs"
+    },
+    "summary": {
+      "zh-CN": "IT之家 11 月 29 日消息，灵游坊昨日为《影之刃零》游戏推送 1.0304629 补丁更新。本次更新在设置中新增了「战斗辅助」分组及「自动强视角辅助」选项。并为 PC 版新增「鼠标切换锁定目标灵敏度」选项，可用于调整使用鼠标切换锁定目标时的灵敏度。 官方表示， 本次更新可能导致部分第三方 Mod 不兼容 ，建议已安装 Mod 的玩家在更新前先将其移除。若 Steam 显示的下载量明显高于预期，或更新后遇到游戏异常，请检查是否仍有残留的第三方 Mod；移除后可重试更新或重启游戏。 此外如果更新后出现闪退或卡顿，可尝试清除着色器缓存。在 Steam…",
+      "vi": "IT House đưa tin vào ngày 29 tháng 11 rằng Lingyoufang đã tung ra bản cập nhật bản vá 1.0304629 cho trò chơi \"Shadow Blade Zero\" vào ngày hôm qua. Bản cập nhật này bổ sung nhóm \"Hỗ trợ chiến đấu\" và tùy chọn \"Hỗ trợ chế độ xem mạnh tự động\" trong cài đặt. Và tùy chọn \"Độ nhạy mục tiêu khóa chuyển đổi chuột\" mới đã…",
+      "en": "IT House reported on November 29 that Lingyoufang pushed the 1.0304629 patch update for the \"Shadow Blade Zero\" game yesterday. This update adds the \"Combat Assistance\" group and the \"Automatic Strong View Assistance\" option in the settings. And a new \"Mouse Switch Lock Target Sensitivity\" option has been added to the…"
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
   "77e32da8e58573a6": {
     "id": "77e32da8e58573a6",
     "slug": "sap-xep-va-truyen-dat-thong-tin-phuc-tap-bang-danh-sach-duoc-77e32d",
@@ -2148,11 +2186,11 @@
     "original_lang": "en",
     "title": {
       "en": "Here’s how to get app lock on your Android phone right now",
-      "vi": "Here’s how to get app lock on your Android phone right now"
+      "vi": "Dưới đây là cách lấy khóa ứng dụng trên điện thoại Android của bạn ngay bây giờ"
     },
     "summary": {
       "en": "You don't need to upgrade your phone to get the latest Samsung security feature.",
-      "vi": "You don't need to upgrade your phone to get the latest Samsung security feature."
+      "vi": "Bạn không cần phải nâng cấp điện thoại của mình để có được tính năng bảo mật mới nhất của Samsung."
     },
     "categories": [
       "android"
@@ -2163,13 +2201,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 4
-    },
-    "translate_next_retry": {
-      "vi": "2026-11-29T03:59:56+00:00"
+      "vi": "machine"
     }
   },
   "c4f4c770d4bbe9e6": {
@@ -3064,11 +3096,11 @@
     "original_lang": "en",
     "title": {
       "en": "Motorola Signature 27 hands-on: A $1,600 flagship that Samsung and Google can’t match",
-      "vi": "Motorola Signature 27 hands-on: A $1,600 flagship that Samsung and Google can’t match"
+      "vi": "Trên tay Motorola Signature 27: Flagship 1.600 USD mà Samsung và Google không thể sánh bằng"
     },
     "summary": {
       "en": "The Motorola Signature 27 is a worthy flagship, but it takes more than top-tier specs to create a winning device.",
-      "vi": "The Motorola Signature 27 is a worthy flagship, but it takes more than top-tier specs to create a winning device."
+      "vi": "Motorola Signature 27 là một chiếc điện thoại hàng đầu xứng đáng, nhưng cần nhiều hơn những thông số kỹ thuật hàng đầu để tạo ra một thiết bị chiến thắng."
     },
     "categories": [
       "android"
@@ -3079,13 +3111,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 4
-    },
-    "translate_next_retry": {
-      "vi": "2026-11-29T03:59:56+00:00"
+      "vi": "machine"
     }
   },
   "6a02e36133622d88": {
@@ -3105,11 +3131,11 @@
     "original_lang": "en",
     "title": {
       "en": "Android 17 is getting a new setting to prevent unwanted Bluetooth audio switching",
-      "vi": "Android 17 is getting a new setting to prevent unwanted Bluetooth audio switching"
+      "vi": "Android 17 sắp có cài đặt mới để ngăn chặn việc chuyển đổi âm thanh Bluetooth không mong muốn"
     },
     "summary": {
       "en": "Google looks set to borrow a handy feature from Apple's iOS 26 playbook.",
-      "vi": "Google looks set to borrow a handy feature from Apple's iOS 26 playbook."
+      "vi": "Google có vẻ sẽ mượn một tính năng tiện dụng từ Playbook iOS 26 của Apple."
     },
     "categories": [
       "android",
@@ -3121,13 +3147,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 4
-    },
-    "translate_next_retry": {
-      "vi": "2026-11-29T03:59:56+00:00"
+      "vi": "machine"
     }
   },
   "df62691ea8c084b9": {
@@ -4391,7 +4411,7 @@
   },
   "ec18c15544985141": {
     "id": "ec18c15544985141",
-    "slug": "app1agora-android-llm-ec18c1",
+    "slug": "app1agora-ma-nguon-mo-de-su-dung-de-su-dung-cong-cu-tro-chuy-ec18c1",
     "url": "https://sspai.com/post/116773",
     "source": {
       "id": "sspai-cn",
@@ -4406,13 +4426,13 @@
     "original_lang": "zh-CN",
     "title": {
       "zh-CN": "App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具",
-      "vi": "App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具",
-      "en": "App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具"
+      "vi": "App+1｜Agora: mã nguồn mở, dễ sử dụng, dễ sử dụng, công cụ trò chuyện LLM dành cho người dùng Android",
+      "en": "App+1｜Agora: open source, easy to use, easy to use, LLM chat tool for Android users"
     },
     "summary": {
       "zh-CN": "如果你在通过 API 调用你喜欢的大模型，希望它们能像 Kimi 等商业 AI 客户端那样用着顺手，那 Agora 就是为你而来的。相信我，Agora 不会让你失望。 查看全文",
-      "vi": "如果你在通过 API 调用你喜欢的大模型，希望它们能像 Kimi 等商业 AI 客户端那样用着顺手，那 Agora 就是为你而来的。相信我，Agora 不会让你失望。 查看全文",
-      "en": "如果你在通过 API 调用你喜欢的大模型，希望它们能像 Kimi 等商业 AI 客户端那样用着顺手，那 Agora 就是为你而来的。相信我，Agora 不会让你失望。 查看全文"
+      "vi": "Nếu bạn đang gọi các mô hình lớn yêu thích của mình thông qua API và muốn chúng dễ sử dụng như các ứng dụng khách AI thương mại như Kimi, thì Agora là dành cho bạn. Tin tôi đi, Agora sẽ không làm bạn thất vọng. Xem toàn văn",
+      "en": "If you are calling your favorite large models through APIs and want them to be as easy to use as commercial AI clients such as Kimi, then Agora is for you. Trust me, Agora will not let you down. View full text"
     },
     "categories": [
       "ai",
@@ -4424,16 +4444,8 @@
     "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": false,
-      "en": false
-    },
-    "translate_attempts": {
-      "vi": 4,
-      "en": 4
-    },
-    "translate_next_retry": {
-      "vi": "2026-11-29T03:59:48+00:00",
-      "en": "2026-11-29T03:59:51+00:00"
+      "vi": "machine",
+      "en": "machine"
     }
   },
   "f01842307932cb5c": {
@@ -4474,7 +4486,7 @@
   },
   "b67cfcb4e211dd43": {
     "id": "b67cfcb4e211dd43",
-    "slug": "chatgpt-keynote-b67cfc",
+    "slug": "dung-nho-ai-ve-giay-su-dung-chatgpt-va-keynote-de-tao-so-do-b67cfc",
     "url": "https://sspai.com/post/119563",
     "source": {
       "id": "sspai-cn",
@@ -4489,13 +4501,13 @@
     "original_lang": "zh-CN",
     "title": {
       "zh-CN": "论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图",
-      "vi": "论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图",
-      "en": "论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图"
+      "vi": "Đừng nhờ ai vẽ giấy. Sử dụng ChatGPT và Keynote để tạo sơ đồ cơ chế miễn phí.",
+      "en": "Don’t ask anyone to draw the paper. Use ChatGPT and Keynote to create the mechanism diagram for free."
     },
     "summary": {
       "zh-CN": "在 AI 工具玲琅满目的今天，用各种方法「写」出一篇论文已经不算难事。但有一个环节依然很让人头疼——论文里的机理图。 查看全文",
-      "vi": "在 AI 工具玲琅满目的今天，用各种方法「写」出一篇论文已经不算难事。但有一个环节依然很让人头疼——论文里的机理图。 查看全文",
-      "en": "在 AI 工具玲琅满目的今天，用各种方法「写」出一篇论文已经不算难事。但有一个环节依然很让人头疼——论文里的机理图。 查看全文"
+      "vi": "Trong thế giới tràn ngập các công cụ AI rực rỡ ngày nay, việc “viết” một bài báo bằng nhiều phương pháp khác nhau không còn khó khăn nữa. Nhưng có một mắt xích vẫn còn rất rắc rối - sơ đồ cơ chế trong bài báo. Xem toàn văn",
+      "en": "In today's world of dazzling AI tools, it is no longer difficult to \"write\" a paper using various methods. But there is one link that is still very troublesome - the mechanism diagram in the paper. View full text"
     },
     "categories": [
       "ai"
@@ -4508,16 +4520,8 @@
     "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": false,
-      "en": false
-    },
-    "translate_attempts": {
-      "vi": 4,
-      "en": 4
-    },
-    "translate_next_retry": {
-      "vi": "2026-11-29T03:59:48+00:00",
-      "en": "2026-11-29T03:59:51+00:00"
+      "vi": "machine",
+      "en": "machine"
     }
   },
   "983343b891fc524d": {
@@ -4537,11 +4541,11 @@
     "original_lang": "en",
     "title": {
       "en": "Linus Torvalds is Angry Again, This Time With ext4 Dev",
-      "vi": "Linus Torvalds is Angry Again, This Time With ext4 Dev"
+      "vi": "Linus Torvalds lại tức giận, lần này là với ext4 Dev"
     },
     "summary": {
       "en": "\"You are full of crap\". Linux creator Linus Torvalds gets angry at ext4 maintainer.",
-      "vi": "\"You are full of crap\". Linux creator Linus Torvalds gets angry at ext4 maintainer."
+      "vi": "\"Anh toàn thứ vớ vẩn\". Người sáng tạo Linux Linus Torvalds tức giận với người bảo trì ext4."
     },
     "categories": [
       "linux"
@@ -4552,13 +4556,7 @@
     "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 4
-    },
-    "translate_next_retry": {
-      "vi": "2026-11-29T03:59:59+00:00"
+      "vi": "machine"
     }
   },
   "1dc558d1ede55d2c": {
@@ -4578,11 +4576,11 @@
     "original_lang": "en",
     "title": {
       "en": "XNULinux lets you run macOS on Linux without a VM",
-      "vi": "XNULinux lets you run macOS on Linux without a VM"
+      "vi": "XNULinux cho phép bạn chạy macOS trên Linux mà không cần VM"
     },
     "summary": {
       "en": "A new open-source project loads Apple’s XNU kernel as a module inside the Linux kernel, allowing the macOS desktop to run natively – no virtual machine required. The XNULinux project is open source, highly experimental and likely not-something Apple bods will be thrilled to see.…",
-      "vi": "A new open-source project loads Apple’s XNU kernel as a module inside the Linux kernel, allowing the macOS desktop to run natively – no virtual machine required. The XNULinux project is open source, highly experimental and likely not-something Apple bods will be thrilled to see.…"
+      "vi": "Một dự án nguồn mở mới tải nhân XNU của Apple dưới dạng một mô-đun bên trong nhân Linux, cho phép máy tính để bàn macOS chạy nguyên bản – không cần máy ảo. Dự án XNULinux là mã nguồn mở, có tính thử nghiệm cao và có lẽ không phải thứ gì đó mà Apple sẽ vui mừng khi thấy.…"
     },
     "categories": [
       "linux",
@@ -4594,13 +4592,7 @@
     "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 4
-    },
-    "translate_next_retry": {
-      "vi": "2026-11-29T03:59:59+00:00"
+      "vi": "machine"
     }
   },
   "1ac1f703ca091bce": {
@@ -4890,6 +4882,44 @@
       "vi": "machine"
     }
   },
+  "92ecd4c53b19b9fb": {
+    "id": "92ecd4c53b19b9fb",
+    "slug": "arczip-cong-cu-giai-nen-quan-tam-nhieu-hon-den-buoc-tiep-the-92ecd4",
+    "url": "https://sspai.com/post/119133",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Mac张",
+    "published_at": "2026-11-29T07:54:33+00:00",
+    "fetched_at": "2026-11-29T10:38:10.036066+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "ArcZip：更关心「下一步」的解压工具",
+      "vi": "ArcZip: Công cụ giải nén quan tâm nhiều hơn đến “bước tiếp theo”",
+      "en": "ArcZip: A decompression tool that cares more about the “next step”"
+    },
+    "summary": {
+      "zh-CN": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+      "vi": "Được đề xuất trên trang chủ Matrix Matrix là một cộng đồng viết lách thiểu số. Chúng tôi chủ trương chia sẻ trải nghiệm thực tế về sản phẩm, kinh nghiệm và suy nghĩ thực tế. Thỉnh thoảng, chúng tôi sẽ chọn những bài viết chất lượng cao nhất của Matrix để giới thiệu những trải nghiệm và ý kiến ​​xác thực nhất từ…",
+      "en": "Recommended on Matrix home page Matrix is ​​a minority writing community. We advocate sharing real product experiences, practical experiences and thoughts. We will occasionally select Matrix's highest-quality articles to showcase the most authentic experiences and opinions from users. The article represents the…"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
   "c80c5fcac2e3fe98": {
     "id": "c80c5fcac2e3fe98",
     "slug": "euro-office-the-onlyoffice-fork-now-has-a-desktop-app-c80c5f",
@@ -5099,6 +5129,41 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "e7157962d3ba3fad": {
+    "id": "e7157962d3ba3fad",
+    "slug": "macbook-het-dung-luong-don-tung-buoc-theo-huong-dan-cua-appl-e71579",
+    "url": "https://tinhte.vn/thread/macbook-het-dung-luong-don-tung-buoc-theo-huong-dan-cua-apple.4196363",
+    "source": {
+      "id": "tinhte",
+      "name": "Tinh tế",
+      "site_url": "https://tinhte.vn",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "osx",
+    "published_at": "2026-11-29T08:56:54+00:00",
+    "fetched_at": "2026-11-29T10:38:10.036066+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "MacBook hết dung lượng: dọn từng bước theo hướng dẫn của Apple",
+      "en": "MacBook running out of space: clean up step by step according to Apple's instructions"
+    },
+    "summary": {
+      "vi": "Áp dụng cho: MacBook và các máy Mac chạy macOS Ventura 13 trở lên, gồm macOS 27. Máy chạy macOS cũ hơn thì mở màn hình Dung lượng bằng cách chọn Giới thiệu về máy Mac này từ menu Apple, rồi bấm",
+      "en": "Applies to: MacBooks and Macs running macOS Ventura 13 or later, including macOS 27. Machines running earlier macOS open the Storage screen by choosing About this Mac from the Apple menu, then click"
+    },
+    "categories": [
+      "macos"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.19,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
     }
   },
   "8304ef5f4f46473a": {
@@ -6063,6 +6128,44 @@
       "vi": "machine"
     }
   },
+  "66a394c1c22b52bc": {
+    "id": "66a394c1c22b52bc",
+    "slug": "point-claude-code-at-a-local-model-with-ollama-in-its-own-wo-66a394",
+    "url": "https://dev.to/gabrielanhaia/point-claude-code-at-a-local-model-with-ollama-in-its-own-worktree-with-no-api-bill-3nf0",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "Gabriel Anhaia",
+    "published_at": "2026-11-28T13:08:40+00:00",
+    "fetched_at": "2026-11-29T10:38:10.036066+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Point Claude Code at a Local Model With Ollama, in Its Own Worktree, With No API Bill",
+      "vi": "Hướng mã Claude vào mô hình cục bộ với Ollama, trong cây làm việc riêng của nó, không có hóa đơn API"
+    },
+    "summary": {
+      "en": "Ollama speaks Anthropic's Messages API since v0.14. Pull a coding model, map every model tier, fix the context window, test it in a throwaway worktree.",
+      "vi": "Ollama sử dụng API Tin nhắn của Anthropic kể từ phiên bản 0.14. Kéo một mô hình mã hóa, ánh xạ mọi tầng mô hình, sửa cửa sổ ngữ cảnh, kiểm tra nó trong một cây công việc dùng một lần."
+    },
+    "categories": [
+      "ai",
+      "dev"
+    ],
+    "tags": [
+      "claude"
+    ],
+    "difficulty": "medium",
+    "score": 1.1,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "da854c7971235a7a": {
     "id": "da854c7971235a7a",
     "slug": "thousands-of-vulnerable-fridges-patched-against-cyberattacks-da854c",
@@ -6505,11 +6608,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "Bambu Lab P3C: máy in 3D 7 đầu in đổi tự động, giá 1.149 USD (khoảng 29,9 triệu đồng)",
-      "en": "Bambu Lab P3C: máy in 3D 7 đầu in đổi tự động, giá 1.149 USD (khoảng 29,9 triệu đồng)"
+      "en": "Bambu Lab P3C: 3D printer with 7 automatically changing print heads, priced at 1,149 USD (about 29.9 million VND)"
     },
     "summary": {
       "vi": "In 3D nhiều màu trước giờ có hai cách quen thuộc: một đầu in đổi nhựa liên tục, vừa chậm vừa xả nhựa thừa, hoặc máy hai đầu in giá cao hơn. Bambu Lab vừa đưa ra P3C, máy in thế hệ thứ ba của hãng",
-      "en": "In 3D nhiều màu trước giờ có hai cách quen thuộc: một đầu in đổi nhựa liên tục, vừa chậm vừa xả nhựa thừa, hoặc máy hai đầu in giá cao hơn. Bambu Lab vừa đưa ra P3C, máy in thế hệ thứ ba của hãng"
+      "en": "There are two familiar ways to 3D print multi-color printing: a print head that continuously changes resin, which is both slow and discharges excess resin, or a higher-priced two-head machine. Bambu Lab has just launched the P3C, its third generation printer"
     },
     "categories": [
       "ios"
@@ -6520,13 +6623,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": false
-    },
-    "translate_attempts": {
-      "en": 4
-    },
-    "translate_next_retry": {
-      "en": "2026-11-29T04:00:02+00:00"
+      "en": "machine"
     }
   },
   "8c89982bb4982b2b": {
@@ -6604,42 +6701,40 @@
       "en": "machine"
     }
   },
-  "db85abacb121d037": {
-    "id": "db85abacb121d037",
-    "slug": "sanket-cho-phep-ban-thiet-ke-lai-menu-ngay-va-cai-dat-nhanh-db85ab",
-    "url": "https://www.omgubuntu.co.uk/2026/10/sanket-rearrange-gnome-calendar-menus",
+  "49a0e596d0cc2a67": {
+    "id": "49a0e596d0cc2a67",
+    "slug": "james-t-russell-qua-doi-o-tuoi-95-nguoi-nghi-ra-cach-doc-nha-49a0e5",
+    "url": "https://tinhte.vn/thread/james-t-russell-qua-doi-o-tuoi-95-nguoi-nghi-ra-cach-doc-nhac-bang-anh-sang-dat-nen-cho-dia-cd.4196831",
     "source": {
-      "id": "omgubuntu",
-      "name": "OMG! Ubuntu!",
-      "site_url": "https://www.omgubuntu.co.uk",
-      "kind": "tips",
+      "id": "tinhte",
+      "name": "Tinh tế",
+      "site_url": "https://tinhte.vn",
+      "kind": "news",
       "content_type": "article"
     },
-    "author": "Joey Sneddon",
-    "published_at": "2026-10-31T20:51:16+00:00",
-    "fetched_at": "2026-11-01T07:38:37.124686+00:00",
-    "original_lang": "en",
+    "author": "osx",
+    "published_at": "2026-11-29T10:31:44+00:00",
+    "fetched_at": "2026-11-29T10:38:10.036066+00:00",
+    "original_lang": "vi",
     "title": {
-      "en": "Sanket lets you redesign GNOME’s date menu and Quick Settings",
-      "vi": "Sanket cho phép bạn thiết kế lại menu ngày và Cài đặt nhanh của Gnome"
+      "vi": "James T. Russell qua đời ở tuổi 95: người nghĩ ra cách đọc nhạc bằng ánh sáng, đặt nền cho đĩa CD",
+      "en": "James T. Russell dies at age 95: the man who invented a way to read music with light, laid the foundation for CDs"
     },
     "summary": {
-      "en": "Sanket is a GNOME Shell extension that lets you rejig how the desktop’s date menu, calendar, notifications and Quick Settings look and behave – and then some. It can put notifications beneath the Quick Settings menu in a floating island, or embedded inside of it. Quick Settings…",
-      "vi": "Sanket là một tiện ích mở rộng của Gnome Shell cho phép bạn điều chỉnh lại giao diện và hoạt động của menu ngày, lịch, thông báo và Cài đặt nhanh trên máy tính để bàn – và sau đó là một số. Nó có thể đặt thông báo bên dưới menu Cài đặt nhanh trên một hòn đảo nổi hoặc được nhúng bên trong nó. Cài đặt nhanh…"
+      "vi": "James Torrance Russell, nhà vật lý người Mỹ từng nghĩ ra cách ghi dữ liệu số rồi đọc lại bằng ánh sáng từ những năm 1960, vừa qua đời ở tuổi 95. Phát minh ấy không phải chiếc đĩa CD mà người ta",
+      "en": "James Torrance Russell, the American physicist who invented a way to record digital data and read it back using light in the 1960s, has just passed away at the age of 95. That invention is not the CD that people"
     },
     "categories": [
-      "linux",
-      "browser"
+      "ios"
     ],
     "tags": [],
-    "difficulty": "easy",
-    "score": 1.07,
+    "difficulty": "medium",
+    "score": 1.09,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": "machine"
-    },
-    "hidden": false
+      "en": "machine"
+    }
   },
   "4cc442bbc3cbe6f2": {
     "id": "4cc442bbc3cbe6f2",
@@ -6678,6 +6773,78 @@
     "translated": {
       "en": "machine"
     }
+  },
+  "137aaabe77c299cb": {
+    "id": "137aaabe77c299cb",
+    "slug": "dien-bao-hoat-dong-the-nao-ma-morse-gui-tin-nhan-qua-day-die-137aaa",
+    "url": "https://tinhte.vn/thread/dien-bao-hoat-dong-the-nao-ma-morse-gui-tin-nhan-qua-day-dien-noi-cac-chau-luc.4196761",
+    "source": {
+      "id": "tinhte",
+      "name": "Tinh tế",
+      "site_url": "https://tinhte.vn",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "sonradio",
+    "published_at": "2026-11-29T10:12:56+00:00",
+    "fetched_at": "2026-11-29T10:38:10.036066+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Điện báo hoạt động thế nào: mã Morse gửi tin nhắn qua dây điện, nối các châu lục",
+      "en": "How the telegraph works: Morse code sends messages over wires, connecting continents"
+    },
+    "summary": {
+      "vi": "Điện báo gửi tin nhắn bằng cách đóng và ngắt dòng điện trong một sợi dây dài: ở đầu gửi, người điều khiển nhấn phím để tạo các xung điện ngắn hoặc dài, ở đầu nhận, một nam châm điện biến các xung",
+      "en": "The telegraph sends messages by switching on and off electric current in a long wire: at the sending end, the operator presses a key to create short or long electrical pulses, at the receiving end, an electromagnet turns the pulses"
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "db85abacb121d037": {
+    "id": "db85abacb121d037",
+    "slug": "sanket-cho-phep-ban-thiet-ke-lai-menu-ngay-va-cai-dat-nhanh-db85ab",
+    "url": "https://www.omgubuntu.co.uk/2026/10/sanket-rearrange-gnome-calendar-menus",
+    "source": {
+      "id": "omgubuntu",
+      "name": "OMG! Ubuntu!",
+      "site_url": "https://www.omgubuntu.co.uk",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Joey Sneddon",
+    "published_at": "2026-10-31T20:51:16+00:00",
+    "fetched_at": "2026-11-01T07:38:37.124686+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Sanket lets you redesign GNOME’s date menu and Quick Settings",
+      "vi": "Sanket cho phép bạn thiết kế lại menu ngày và Cài đặt nhanh của Gnome"
+    },
+    "summary": {
+      "en": "Sanket is a GNOME Shell extension that lets you rejig how the desktop’s date menu, calendar, notifications and Quick Settings look and behave – and then some. It can put notifications beneath the Quick Settings menu in a floating island, or embedded inside of it. Quick Settings…",
+      "vi": "Sanket là một tiện ích mở rộng của Gnome Shell cho phép bạn điều chỉnh lại giao diện và hoạt động của menu ngày, lịch, thông báo và Cài đặt nhanh trên máy tính để bàn – và sau đó là một số. Nó có thể đặt thông báo bên dưới menu Cài đặt nhanh trên một hòn đảo nổi hoặc được nhúng bên trong nó. Cài đặt nhanh…"
+    },
+    "categories": [
+      "linux",
+      "browser"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.07,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false
   },
   "a7a4443eb612c81a": {
     "id": "a7a4443eb612c81a",
@@ -7203,7 +7370,7 @@
   },
   "f973f65a01de8d9f": {
     "id": "f973f65a01de8d9f",
-    "slug": "ai-f973f6",
+    "slug": "toi-dung-ai-de-lam-ban-do-lich-su-trung-quoc-2000-nam-tuoi-f973f6",
     "url": "https://sspai.com/post/117510",
     "source": {
       "id": "sspai-cn",
@@ -7218,13 +7385,13 @@
     "original_lang": "zh-CN",
     "title": {
       "zh-CN": "我用AI做了一张两千年的中国历史地图",
-      "vi": "我用AI做了一张两千年的中国历史地图",
-      "en": "我用AI做了一张两千年的中国历史地图"
+      "vi": "Tôi dùng AI để làm bản đồ lịch sử Trung Quốc 2.000 năm tuổi",
+      "en": "I used AI to make a two-thousand-year-old map of China’s history"
     },
     "summary": {
       "zh-CN": "希望这张地图，能陪更多人走一遍故纸堆里的万里江山。 查看全文",
-      "vi": "希望这张地图，能陪更多人走一遍故纸堆里的万里江山。 查看全文",
-      "en": "希望这张地图，能陪更多人走一遍故纸堆里的万里江山。 查看全文"
+      "vi": "Tôi hy vọng tấm bản đồ này có thể cùng nhiều người đi qua vạn dặm núi sông ẩn chứa trong giấy tờ cũ. Xem toàn văn",
+      "en": "I hope this map can accompany more people to travel through the thousands of miles of mountains and rivers hidden in old papers. View full text"
     },
     "categories": [
       "dev"
@@ -7235,16 +7402,8 @@
     "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": false,
-      "en": false
-    },
-    "translate_attempts": {
-      "vi": 4,
-      "en": 4
-    },
-    "translate_next_retry": {
-      "vi": "2026-11-29T03:59:48+00:00",
-      "en": "2026-11-29T03:59:51+00:00"
+      "vi": "machine",
+      "en": "machine"
     }
   },
   "86f92144e20a5795": {
@@ -7488,11 +7647,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "Tiện ích Adobe bị người dùng phát hiện âm thầm “bào” SSD, liên tục ghi dữ liệu dù máy để không",
-      "en": "Tiện ích Adobe bị người dùng phát hiện âm thầm “bào” SSD, liên tục ghi dữ liệu dù máy để không"
+      "en": "Adobe utility was discovered by users to silently \"scrape\" the SSD, continuously writing data even though the device was left idle"
     },
     "summary": {
       "vi": "Một người dùng Windows 11 phát hiện hoạt động ghi dữ liệu bất thường liên quan đến tiện ích Adobe trên Chrome.",
-      "en": "Một người dùng Windows 11 phát hiện hoạt động ghi dữ liệu bất thường liên quan đến tiện ích Adobe trên Chrome."
+      "en": "A Windows 11 user discovered unusual data writing activity related to Adobe extensions on Chrome."
     },
     "categories": [
       "hardware",
@@ -7506,13 +7665,7 @@
     "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "en": false
-    },
-    "translate_attempts": {
-      "en": 4
-    },
-    "translate_next_retry": {
-      "en": "2026-11-29T04:00:02+00:00"
+      "en": "machine"
     }
   },
   "2300a891d5e063b3": {
@@ -8727,11 +8880,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "GTA 6 lập kỷ lục 39 triệu người chơi sau 3 ngày",
-      "en": "GTA 6 lập kỷ lục 39 triệu người chơi sau 3 ngày"
+      "en": "GTA 6 set a record of 39 million players after 3 days"
     },
     "summary": {
       "vi": "Tựa game bom tấn GTA 6 đạt doanh thu bán lẻ ngày đầu ước tính 3,79 tỉ USD và thiết lập hàng loạt kỷ lục về lượng người chơi lẫn thời gian trải nghiệm.",
-      "en": "Tựa game bom tấn GTA 6 đạt doanh thu bán lẻ ngày đầu ước tính 3,79 tỉ USD và thiết lập hàng loạt kỷ lục về lượng người chơi lẫn thời gian trải nghiệm."
+      "en": "The blockbuster game GTA 6 achieved an estimated first-day retail revenue of 3.79 billion USD and set a series of records for the number of players and experience time."
     },
     "categories": [
       "ios"
@@ -8742,13 +8895,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": false
-    },
-    "translate_attempts": {
-      "en": 4
-    },
-    "translate_next_retry": {
-      "en": "2026-11-29T04:00:02+00:00"
+      "en": "machine"
     }
   },
   "6ffd309fca6a7159": {
