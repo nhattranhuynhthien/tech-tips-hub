@@ -1172,41 +1172,43 @@
       "en": "machine"
     }
   },
-  "77e32da8e58573a6": {
-    "id": "77e32da8e58573a6",
-    "slug": "sap-xep-va-truyen-dat-thong-tin-phuc-tap-bang-danh-sach-duoc-77e32d",
-    "url": "http://workspaceupdates.googleblog.com/2026/11/organize-and-communicate-complex-information-with-numbered-and-nested-lists-in-Google-Chat.html",
+  "3d6e39e4cc596457": {
+    "id": "3d6e39e4cc596457",
+    "slug": "tu-luu-den-chay-lam-cach-nao-de-su-dung-ban-lam-viec-the-ai-3d6e39",
+    "url": "https://sspai.com/post/119669",
     "source": {
-      "id": "workspace-updates",
-      "name": "Google Workspace Updates",
-      "site_url": "https://workspaceupdates.googleblog.com",
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
       "kind": "news",
-      "content_type": "vendor"
+      "content_type": "article"
     },
-    "author": "Paul Jiménez Vela (noreply@blogger.com)",
-    "published_at": "2026-11-11T21:18:23+00:00",
-    "fetched_at": "2026-11-11T22:47:17.796215+00:00",
-    "original_lang": "en",
+    "author": "玉树芝兰",
+    "published_at": "2026-11-30T06:57:52+00:00",
+    "fetched_at": "2026-11-30T11:51:51.703675+00:00",
+    "original_lang": "zh-CN",
     "title": {
-      "en": "Organize and communicate complex information with numbered and nested lists in Google Chat",
-      "vi": "Sắp xếp và truyền đạt thông tin phức tạp bằng danh sách được đánh số và lồng nhau trong Google Chat"
+      "zh-CN": "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？",
+      "vi": "Từ \"Lưu\" đến \"Chạy\": Làm cách nào để sử dụng bàn làm việc thẻ AI để khôi phục các ghi chú cũ của bạn?",
+      "en": "From \"Save\" to \"Run\": How to use AI card workbench to revitalize your old notes?"
     },
     "summary": {
-      "en": "You can now use numbered lists and nested lists in your Google Chat messages. Numbered lists work well for step-by-step instructions, rankings, and agendas. Nested lists let you break a main point into smaller details, which helps for meeting notes, project plans, and status…",
-      "vi": "Giờ đây, bạn có thể sử dụng danh sách được đánh số và danh sách lồng nhau trong tin nhắn trên Google Chat. Danh sách được đánh số hoạt động tốt cho hướng dẫn từng bước, xếp hạng và chương trình làm việc. Danh sách lồng nhau cho phép bạn chia ý chính thành các chi tiết nhỏ hơn, giúp ghi chú cuộc họp, kế hoạch dự án và…"
+      "zh-CN": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+      "vi": "Được đề xuất trên trang chủ Matrix Matrix là một cộng đồng viết lách thiểu số. Chúng tôi chủ trương chia sẻ trải nghiệm thực tế về sản phẩm, kinh nghiệm và suy nghĩ thực tế. Thỉnh thoảng chúng tôi sẽ chọn những bài viết chất lượng cao nhất của Matrix để hiển thị những trải nghiệm và ý kiến ​​xác thực nhất từ ​​​​người…",
+      "en": "Recommended on Matrix home page Matrix is ​​a minority writing community. We advocate sharing real product experiences, practical experiences and thoughts. We will occasionally select Matrix's highest-quality articles to display the most authentic experiences and opinions from users. The article represents the…"
     },
     "categories": [
-      "office"
+      "ai"
     ],
     "tags": [],
     "difficulty": "medium",
-    "score": 1.49,
+    "score": 1.5,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": "machine"
-    },
-    "hidden": false
+      "vi": "machine",
+      "en": "machine"
+    }
   },
   "af99404ba2adb0dd": {
     "id": "af99404ba2adb0dd",
@@ -1245,6 +1247,42 @@
       "vi": "machine",
       "en": "machine"
     }
+  },
+  "77e32da8e58573a6": {
+    "id": "77e32da8e58573a6",
+    "slug": "sap-xep-va-truyen-dat-thong-tin-phuc-tap-bang-danh-sach-duoc-77e32d",
+    "url": "http://workspaceupdates.googleblog.com/2026/11/organize-and-communicate-complex-information-with-numbered-and-nested-lists-in-Google-Chat.html",
+    "source": {
+      "id": "workspace-updates",
+      "name": "Google Workspace Updates",
+      "site_url": "https://workspaceupdates.googleblog.com",
+      "kind": "news",
+      "content_type": "vendor"
+    },
+    "author": "Paul Jiménez Vela (noreply@blogger.com)",
+    "published_at": "2026-11-11T21:18:23+00:00",
+    "fetched_at": "2026-11-11T22:47:17.796215+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Organize and communicate complex information with numbered and nested lists in Google Chat",
+      "vi": "Sắp xếp và truyền đạt thông tin phức tạp bằng danh sách được đánh số và lồng nhau trong Google Chat"
+    },
+    "summary": {
+      "en": "You can now use numbered lists and nested lists in your Google Chat messages. Numbered lists work well for step-by-step instructions, rankings, and agendas. Nested lists let you break a main point into smaller details, which helps for meeting notes, project plans, and status…",
+      "vi": "Giờ đây, bạn có thể sử dụng danh sách được đánh số và danh sách lồng nhau trong tin nhắn trên Google Chat. Danh sách được đánh số hoạt động tốt cho hướng dẫn từng bước, xếp hạng và chương trình làm việc. Danh sách lồng nhau cho phép bạn chia ý chính thành các chi tiết nhỏ hơn, giúp ghi chú cuộc họp, kế hoạch dự án và…"
+    },
+    "categories": [
+      "office"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.49,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false
   },
   "7b79f8be4c63a7e9": {
     "id": "7b79f8be4c63a7e9",
@@ -2375,6 +2413,44 @@
       "macos"
     ],
     "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "4e3fadc312e7301a": {
+    "id": "4e3fadc312e7301a",
+    "slug": "how-to-use-pixel-vips-to-track-someones-location-and-battery-4e3fad",
+    "url": "https://www.androidauthority.com/how-to-share-location-pixel-vips-3739293",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Sanuj Bhatia",
+    "published_at": "2026-11-30T11:00:09+00:00",
+    "fetched_at": "2026-11-30T11:51:51.703675+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "How to use Pixel VIPs to track someone’s location and battery status",
+      "vi": "Cách sử dụng Pixel VIP để theo dõi vị trí và trạng thái pin của ai đó"
+    },
+    "summary": {
+      "en": "Keep track of your loved ones right from your Pixel's home screen.",
+      "vi": "Theo dõi những người thân yêu của bạn ngay từ màn hình chính của Pixel."
+    },
+    "categories": [
+      "android",
+      "hardware"
+    ],
+    "tags": [
+      "battery"
+    ],
     "difficulty": "medium",
     "score": 1.41,
     "howto": true,
@@ -4993,6 +5069,118 @@
       "vi": "machine"
     }
   },
+  "b409e4a7b1ad7734": {
+    "id": "b409e4a7b1ad7734",
+    "slug": "ngot-va-nep-mua-thu-dong-13-cong-thuc-nau-bi-ngo-va-hat-de-b409e4",
+    "url": "https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "潘誉晗",
+    "published_at": "2026-11-30T09:30:26+00:00",
+    "fetched_at": "2026-11-30T11:51:51.703675+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "秋冬的甜与糯：南瓜和栗子的 13 道食谱",
+      "vi": "Ngọt và nếp mùa thu đông: 13 công thức nấu bí ngô và hạt dẻ",
+      "en": "Sweet and glutinous in autumn and winter: 13 recipes for pumpkin and chestnuts"
+    },
+    "summary": {
+      "zh-CN": "又是一年秋冬季，又到了吃南瓜和栗子的好时候。南瓜的营养价值很高，因为食材富含β-胡萝卜素、果胶和膳食纤维，所以对眼睛、血糖和胃肠道都有好处。栗子虽然属于坚果但是更像主食，因为富含碳水化合物，吃起来饱腹 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
+      "vi": "Lại là mùa thu đông, là thời điểm thích hợp để ăn bí ngô và hạt dẻ. Bí ngô có giá trị dinh dưỡng cao vì giàu beta-carotene, pectin và chất xơ nên tốt cho mắt, lượng đường trong máu và đường tiêu hóa. Mặc dù hạt dẻ là loại hạt nhưng chúng giống thực phẩm chủ yếu hơn vì chúng giàu carbohydrate và tạo cảm giác no... Xem…",
+      "en": "It's autumn and winter again, and it's a good time to eat pumpkins and chestnuts. Pumpkin has high nutritional value because it is rich in beta-carotene, pectin and dietary fiber, so it is good for eyes, blood sugar and gastrointestinal tract. Although chestnuts are nuts, they are more like staple foods because they…"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "46d7e8be27c347e1": {
+    "id": "46d7e8be27c347e1",
+    "slug": "so-do-tu-duy-hay-tu-ve-dung-doc-cua-nguoi-khac-46d7e8",
+    "url": "https://sspai.com/post/119533",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Binich",
+    "published_at": "2026-11-30T03:13:36+00:00",
+    "fetched_at": "2026-11-30T11:51:51.703675+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "思维导图：要自己「画」，不要「读」别人的",
+      "vi": "Sơ đồ tư duy: Hãy tự vẽ, đừng “đọc” của người khác",
+      "en": "Mind mapping: \"Draw\" yourself, don't \"read\" other people's"
+    },
+    "summary": {
+      "zh-CN": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+      "vi": "Được đề xuất trên trang chủ Matrix Matrix là một cộng đồng viết lách thiểu số. Chúng tôi chủ trương chia sẻ trải nghiệm thực tế về sản phẩm, kinh nghiệm và suy nghĩ thực tế. Thỉnh thoảng chúng tôi sẽ chọn những bài viết chất lượng cao nhất của Matrix để hiển thị những trải nghiệm và ý kiến ​​xác thực nhất từ ​​​​người…",
+      "en": "Recommended on Matrix home page Matrix is ​​a minority writing community. We advocate sharing real product experiences, practical experiences and thoughts. We will occasionally select Matrix's highest-quality articles to display the most authentic experiences and opinions from users. The article represents the…"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "39397149c74cb4e5": {
+    "id": "39397149c74cb4e5",
+    "slug": "jetbrains-ides-now-use-gpu-rendering-by-default-on-wayland-393971",
+    "url": "https://www.omgubuntu.co.uk/2026/11/jetbrains-gpu-rendering-on-wayland",
+    "source": {
+      "id": "omgubuntu",
+      "name": "OMG! Ubuntu!",
+      "site_url": "https://www.omgubuntu.co.uk",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Joey Sneddon",
+    "published_at": "2026-11-30T04:28:00+00:00",
+    "fetched_at": "2026-11-30T11:51:51.703675+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "JetBrains IDEs now use GPU rendering by default on Wayland",
+      "vi": "IDE JetBrains hiện sử dụng kết xuất GPU theo mặc định trên Wayland"
+    },
+    "summary": {
+      "en": "JetBrains has enabled GPU-accelerated rendering by default for its IDEs, including IntelliJ IDEA and PyCharm, when running natively on Wayland. Version 2026.3 uses Vulkan to move more drawing work to your GPU, rather than your CPU, which has handled it by default since…",
+      "vi": "JetBrains đã bật hiển thị được tăng tốc GPU theo mặc định cho các IDE của nó, bao gồm IntelliJ IDEA và PyCharm, khi chạy nguyên bản trên Wayland. Phiên bản 2026.3 sử dụng Vulkan để chuyển nhiều công việc vẽ hơn sang GPU của bạn thay vì CPU, vốn đã xử lý nó theo mặc định kể từ…"
+    },
+    "categories": [
+      "hardware",
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "c80c5fcac2e3fe98": {
     "id": "c80c5fcac2e3fe98",
     "slug": "euro-office-the-onlyoffice-fork-now-has-a-desktop-app-c80c5f",
@@ -5231,6 +5419,43 @@
       "macos"
     ],
     "tags": [],
+    "difficulty": "medium",
+    "score": 1.19,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "9874275a2e378dea": {
+    "id": "9874275a2e378dea",
+    "slug": "openai-thay-doi-cach-tinh-han-muc-su-dung-gpt-62-tren-chatgp-987427",
+    "url": "https://thanhnien.vn/openai-thay-doi-cach-tinh-han-muc-su-dung-gpt-62-tren-chatgpt-185261130132949608.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-11-30T06:57:00+00:00",
+    "fetched_at": "2026-11-30T11:51:51.703675+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "OpenAI thay đổi cách tính hạn mức sử dụng GPT-6.2 trên ChatGPT",
+      "en": "OpenAI changes the way GPT-6.2 usage limits are calculated on ChatGPT"
+    },
+    "summary": {
+      "vi": "Người dùng ChatGPT sẽ tiêu hao hạn mức sử dụng GPT-6.2 nhanh hơn tới 40% sau khi OpenAI khắc phục một lỗi kỹ thuật.",
+      "en": "ChatGPT users will consume GPT-6.2 usage quota up to 40% faster after OpenAI fixes a technical error."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [
+      "chatgpt"
+    ],
     "difficulty": "medium",
     "score": 1.19,
     "howto": true,
@@ -6918,6 +7143,77 @@
       "en": "machine"
     }
   },
+  "684464a96abe50b5": {
+    "id": "684464a96abe50b5",
+    "slug": "tram-vu-tru-quoc-te-iss-duoc-lap-rap-the-nao-hon-40-chuyen-b-684464",
+    "url": "https://tinhte.vn/thread/tram-vu-tru-quoc-te-iss-duoc-lap-rap-the-nao-hon-40-chuyen-bay-ghep-tung-khoi-tren-quy-dao.4196454",
+    "source": {
+      "id": "tinhte",
+      "name": "Tinh tế",
+      "site_url": "https://tinhte.vn",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "sonradio",
+    "published_at": "2026-11-30T10:58:10+00:00",
+    "fetched_at": "2026-11-30T11:51:51.703675+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Trạm vũ trụ quốc tế ISS được lắp ráp thế nào: hơn 40 chuyến bay ghép từng khối trên quỹ đạo",
+      "en": "How the ISS is assembled: more than 40 flights connecting each block in orbit"
+    },
+    "summary": {
+      "vi": "Trạm vũ trụ quốc tế ISS không được phóng lên một lần mà được ghép dần ngay trên quỹ đạo, cách mặt đất khoảng 400 km. Từ module đầu tiên năm 1998, hơn 40 chuyến bay lắp ráp bằng tàu con thoi Mỹ và",
+      "en": "The international space station ISS is not launched at once but is gradually assembled in orbit, about 400 km above the ground. From the first module in 1998, more than 40 flights were assembled by the US and space shuttles"
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "d3681fa4740ac62d": {
+    "id": "d3681fa4740ac62d",
+    "slug": "man-hinh-iphone-duo-nut-se-thay-apple-khong-doi-may-moi-nua-d3681f",
+    "url": "https://tinhte.vn/thread/man-hinh-iphone-duo-nut-se-thay-apple-khong-doi-may-moi-nua.4196871",
+    "source": {
+      "id": "tinhte",
+      "name": "Tinh tế",
+      "site_url": "https://tinhte.vn",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Quocxi",
+    "published_at": "2026-11-30T10:03:11+00:00",
+    "fetched_at": "2026-11-30T11:51:51.703675+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Màn hình iPhone Duo nứt sẽ thay, Apple không đổi máy mới nữa?",
+      "en": "Cracked iPhone Duo screen will be replaced, Apple won't replace new devices anymore?"
+    },
+    "summary": {
+      "vi": "Apple được cho là đã thay đổi cách xử lý đối với các trường hợp iPhone Duo gặp lỗi nứt màn hình bên trong. Thay vì đổi nguyên máy như giai đoạn đầu, hãng hiện ưu tiên sửa chữa thiết bị bằng linh",
+      "en": "Apple is said to have changed the way it handles cases where the iPhone Duo has an internal screen crack. Instead of replacing the entire machine like in the first phase, the company now prioritizes repairing equipment with parts"
+    },
+    "categories": [
+      "ios",
+      "macos"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
+    }
+  },
   "db85abacb121d037": {
     "id": "db85abacb121d037",
     "slug": "sanket-cho-phep-ban-thiet-ke-lai-menu-ngay-va-cai-dat-nhanh-db85ab",
@@ -7360,7 +7656,13 @@
     "translated": {
       "vi": "machine",
       "en": "machine"
-    }
+    },
+    "alsoFrom": [
+      {
+        "sourceName": "少数派",
+        "url": "https://sspai.com/post/119811"
+      }
+    ]
   },
   "2761aac0eda27d0b": {
     "id": "2761aac0eda27d0b",
@@ -8400,42 +8702,41 @@
       "vi": "machine"
     }
   },
-  "2e79680d684bd68d": {
-    "id": "2e79680d684bd68d",
-    "slug": "how-to-build-an-invoice-app-with-nextjs-and-firebase-using-c-2e7968",
-    "url": "https://dev.to/python_and_beyond/how-to-build-an-invoice-app-with-nextjs-and-firebase-using-claude-with-prompts-included-31ko",
+  "1755576524d8b3a4": {
+    "id": "1755576524d8b3a4",
+    "slug": "sudokus-hidden-rule-175557",
+    "url": "https://cyrusjavan.com/posts/solving-with-uniqueness",
     "source": {
-      "id": "devto_tips",
-      "name": "Dev.to Tutorials",
-      "site_url": "https://dev.to",
-      "kind": "tips",
+      "id": "hackernews",
+      "name": "Hacker News",
+      "site_url": "https://news.ycombinator.com",
+      "kind": "news",
       "content_type": "community"
     },
-    "author": "David Asaolu",
-    "published_at": "2026-11-18T10:35:28+00:00",
-    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
+    "author": "multifasciatus",
+    "published_at": "2026-11-30T03:49:48+00:00",
+    "fetched_at": "2026-11-30T11:51:51.703675+00:00",
     "original_lang": "en",
     "title": {
-      "en": "How to Build an Invoice App with Next.js and Firebase Using Claude (With Prompts Included)",
-      "vi": "Cách xây dựng ứng dụng hóa đơn với Next.js và Firebase bằng Claude (Có kèm theo lời nhắc)"
+      "en": "Sudoku's Hidden Rule",
+      "vi": "Quy tắc ẩn của Sudoku"
     },
     "summary": {
-      "en": "AI agents and AI coding assistants have changed how we approach software development, making it",
-      "vi": "Các tác nhân AI và trợ lý mã hóa AI đã thay đổi cách chúng ta tiếp cận việc phát triển phần mềm, khiến nó trở nên"
+      "en": "Discussion on Hacker News (280 points, 127 comments).",
+      "vi": "Thảo luận về Hacker News (280 điểm, 127 bình luận)."
     },
     "categories": [
-      "ai"
+      "security"
     ],
-    "tags": [
-      "claude"
-    ],
+    "tags": [],
     "difficulty": "medium",
-    "score": 1.01,
+    "score": 1.02,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    }
+    },
+    "hn_points": 280
   },
   "6c57f7675e0c1ccb": {
     "id": "6c57f7675e0c1ccb",
@@ -8505,6 +8806,43 @@
     "difficulty": null,
     "score": 1.02,
     "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "2e79680d684bd68d": {
+    "id": "2e79680d684bd68d",
+    "slug": "how-to-build-an-invoice-app-with-nextjs-and-firebase-using-c-2e7968",
+    "url": "https://dev.to/python_and_beyond/how-to-build-an-invoice-app-with-nextjs-and-firebase-using-claude-with-prompts-included-31ko",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "David Asaolu",
+    "published_at": "2026-11-18T10:35:28+00:00",
+    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "How to Build an Invoice App with Next.js and Firebase Using Claude (With Prompts Included)",
+      "vi": "Cách xây dựng ứng dụng hóa đơn với Next.js và Firebase bằng Claude (Có kèm theo lời nhắc)"
+    },
+    "summary": {
+      "en": "AI agents and AI coding assistants have changed how we approach software development, making it",
+      "vi": "Các tác nhân AI và trợ lý mã hóa AI đã thay đổi cách chúng ta tiếp cận việc phát triển phần mềm, khiến nó trở nên"
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [
+      "claude"
+    ],
+    "difficulty": "medium",
+    "score": 1.01,
+    "howto": true,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
@@ -9077,6 +9415,76 @@
       "vi": "machine"
     }
   },
+  "9b1ec66f28fab9f6": {
+    "id": "9b1ec66f28fab9f6",
+    "slug": "ro-ri-hinh-anh-thiet-ke-cua-may-anh-fujifilm-x-t6-9b1ec6",
+    "url": "https://thanhnien.vn/ro-ri-hinh-anh-thiet-ke-cua-may-anh-fujifilm-x-t6-185261130135343876.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-11-30T10:53:00+00:00",
+    "fetched_at": "2026-11-30T11:51:51.703675+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Rò rỉ hình ảnh thiết kế của máy ảnh Fujifilm X-T6",
+      "en": "Leaked design image of Fujifilm X-T6 camera"
+    },
+    "summary": {
+      "vi": "Những hình ảnh rò rỉ đầu tiên của Fujifilm X-T6 cho thấy hãng máy ảnh Nhật Bản đang điều chỉnh thiết kế hệ thống điều khiển trên thế hệ mới.",
+      "en": "The first leaked images of the Fujifilm X-T6 show that the Japanese camera company is adjusting the design of the control system on the new generation."
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "8140284aa7afd386": {
+    "id": "8140284aa7afd386",
+    "slug": "iran-reportedly-used-starlink-to-attack-us-forces-with-drone-814028",
+    "url": "https://www.tomshardware.com/service-providers/network-providers/iran-reportedly-used-starlink-to-attack-u-s-forces-with-drones-in-the-middle-east-analysts-say-washington-hesitant-on-geo-blocking-country-due-to-dissident-use",
+    "source": {
+      "id": "tomshardware",
+      "name": "Tom's Hardware",
+      "site_url": "https://www.tomshardware.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Jowi Morales",
+    "published_at": "2026-11-29T13:40:00+00:00",
+    "fetched_at": "2026-11-29T19:24:29.068713+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Iran reportedly used Starlink to attack U.S. forces with drones in the Middle East",
+      "vi": "Iran được cho là đã sử dụng Starlink để tấn công lực lượng Mỹ bằng máy bay không người lái ở Trung Đông"
+    },
+    "summary": {
+      "en": "A drone strike on a Kuwaiti port that killed six U.S. military service members reportedly used Starlink to enable the attack.",
+      "vi": "Một cuộc tấn công bằng máy bay không người lái vào cảng Kuwaiti khiến sáu quân nhân Hoa Kỳ thiệt mạng được cho là đã sử dụng Starlink để thực hiện cuộc tấn công."
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "d9c39429d489eec5": {
     "id": "d9c39429d489eec5",
     "url": "https://linuxhandbook.com/courses/tmux/tmux-essential-shortcuts",
@@ -9114,41 +9522,6 @@
     },
     "hidden": false,
     "slug": "chuong-3-khoa-tien-to-tmux-va-cac-phim-tat-can-thiet-d9c394"
-  },
-  "8140284aa7afd386": {
-    "id": "8140284aa7afd386",
-    "slug": "iran-reportedly-used-starlink-to-attack-us-forces-with-drone-814028",
-    "url": "https://www.tomshardware.com/service-providers/network-providers/iran-reportedly-used-starlink-to-attack-u-s-forces-with-drones-in-the-middle-east-analysts-say-washington-hesitant-on-geo-blocking-country-due-to-dissident-use",
-    "source": {
-      "id": "tomshardware",
-      "name": "Tom's Hardware",
-      "site_url": "https://www.tomshardware.com",
-      "kind": "news",
-      "content_type": "article"
-    },
-    "author": "Jowi Morales",
-    "published_at": "2026-11-29T13:40:00+00:00",
-    "fetched_at": "2026-11-29T19:24:29.068713+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Iran reportedly used Starlink to attack U.S. forces with drones in the Middle East",
-      "vi": "Iran được cho là đã sử dụng Starlink để tấn công lực lượng Mỹ bằng máy bay không người lái ở Trung Đông"
-    },
-    "summary": {
-      "en": "A drone strike on a Kuwaiti port that killed six U.S. military service members reportedly used Starlink to enable the attack.",
-      "vi": "Một cuộc tấn công bằng máy bay không người lái vào cảng Kuwaiti khiến sáu quân nhân Hoa Kỳ thiệt mạng được cho là đã sử dụng Starlink để thực hiện cuộc tấn công."
-    },
-    "categories": [
-      "hardware"
-    ],
-    "tags": [],
-    "difficulty": "easy",
-    "score": 1.0,
-    "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    }
   },
   "513f9c14c838474f": {
     "id": "513f9c14c838474f",
