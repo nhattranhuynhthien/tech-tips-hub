@@ -2459,6 +2459,90 @@
       "vi": "machine"
     }
   },
+  "f8e7c553637b5785": {
+    "id": "f8e7c553637b5785",
+    "slug": "10-privacy-hacks-every-chrome-user-should-know-f8e7c5",
+    "url": "https://lifehacker.com/tech/10-privacy-hacks-every-chrome-user-should-know",
+    "source": {
+      "id": "lifehacker",
+      "name": "Lifehacker",
+      "site_url": "https://lifehacker.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Emily Long",
+    "published_at": "2026-11-30T23:00:00+00:00",
+    "fetched_at": "2026-12-01T02:34:37.821219+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "10 Privacy Hacks Every Chrome User Should Know",
+      "vi": "10 Privacy Hacks Every Chrome User Should Know"
+    },
+    "summary": {
+      "en": "Google Chrome is not known for privacy, but you can tweak settings to make it better.",
+      "vi": "Google Chrome is not known for privacy, but you can tweak settings to make it better."
+    },
+    "categories": [
+      "browser",
+      "security"
+    ],
+    "tags": [
+      "chrome",
+      "privacy"
+    ],
+    "difficulty": "easy",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "4260152468c9c865": {
+    "id": "4260152468c9c865",
+    "slug": "10-privacy-hacks-every-firefox-user-should-know-426015",
+    "url": "https://lifehacker.com/tech/10-privacy-hacks-every-firefox-user-should-know",
+    "source": {
+      "id": "lifehacker",
+      "name": "Lifehacker",
+      "site_url": "https://lifehacker.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Emily Long",
+    "published_at": "2026-11-30T22:30:00+00:00",
+    "fetched_at": "2026-12-01T02:34:37.821219+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "10 Privacy Hacks Every Firefox User Should Know",
+      "vi": "10 Privacy Hacks Every Firefox User Should Know"
+    },
+    "summary": {
+      "en": "Firefox is a top browser when it comes to privacy, but there are still settings and features you can tweak to make it better.",
+      "vi": "Firefox is a top browser when it comes to privacy, but there are still settings and features you can tweak to make it better."
+    },
+    "categories": [
+      "browser",
+      "security"
+    ],
+    "tags": [
+      "firefox",
+      "privacy"
+    ],
+    "difficulty": "easy",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
   "009d89703dd91abd": {
     "id": "009d89703dd91abd",
     "slug": "chinh-sua-toan-bo-ban-trinh-bay-voi-gemini-trong-google-tran-009d89",
@@ -3335,6 +3419,47 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "557911c79998889c": {
+    "id": "557911c79998889c",
+    "slug": "spacex-gives-cursor-a-new-name-and-faster-interface-557911",
+    "url": "https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Zac Hall",
+    "published_at": "2026-11-30T18:56:06+00:00",
+    "fetched_at": "2026-12-01T02:34:37.821219+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "SpaceX gives Cursor a new name and faster interface",
+      "vi": "SpaceX gives Cursor a new name and faster interface"
+    },
+    "summary": {
+      "en": "SpaceX is renaming Cursor to Grok Build as it brings its AI coding tools under one brand. The change also comes with a faster desktop interface and an updated terminal app.",
+      "vi": "SpaceX is renaming Cursor to Grok Build as it brings its AI coding tools under one brand. The change also comes with a faster desktop interface and an updated terminal app."
+    },
+    "categories": [
+      "ai",
+      "dev"
+    ],
+    "tags": [
+      "terminal"
+    ],
+    "difficulty": "advanced",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "73d60418285cd4ad": {
@@ -5179,6 +5304,83 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "d4a99782dddcf8a6": {
+    "id": "d4a99782dddcf8a6",
+    "slug": "we-tested-this-lightweight-self-hosted-team-messenger-with-v-d4a997",
+    "url": "https://feed.itsfoss.com/link/24361/17543588/virola-review",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Abhishek Prakash",
+    "published_at": "2026-11-30T13:26:00+00:00",
+    "fetched_at": "2026-12-01T02:34:37.821219+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "We Tested This Lightweight, Self-Hosted Team Messenger With Video Calls",
+      "vi": "We Tested This Lightweight, Self-Hosted Team Messenger With Video Calls"
+    },
+    "summary": {
+      "en": "We ran Virola Server on the smallest DigitalOcean droplet and tested chat, task boards, user management and group video calls. Here's how it performed.",
+      "vi": "We ran Virola Server on the smallest DigitalOcean droplet and tested chat, task boards, user management and group video calls. Here's how it performed."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "e9e4acec9cb49da7": {
+    "id": "e9e4acec9cb49da7",
+    "slug": "gkh-deleted-a-driver-from-linux-kernel-because-ai-kept-on-fi-e9e4ac",
+    "url": "https://feed.itsfoss.com/link/24361/17543502/linux-vme-user-driver-removal",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Sourav Rudra",
+    "published_at": "2026-11-30T11:09:33+00:00",
+    "fetched_at": "2026-12-01T02:34:37.821219+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "GKH Deleted a Driver from Linux Kernel Because AI Kept on Finding \"Bugs\" in it",
+      "vi": "GKH Deleted a Driver from Linux Kernel Because AI Kept on Finding \"Bugs\" in it"
+    },
+    "summary": {
+      "en": "Greg Kroah-Hartman says nobody uses vme_user, as he deleted it from Linux 7.4-rc5 because AI will not stop sending useless bug reports.",
+      "vi": "Greg Kroah-Hartman says nobody uses vme_user, as he deleted it from Linux 7.4-rc5 because AI will not stop sending useless bug reports."
+    },
+    "categories": [
+      "linux",
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "c80c5fcac2e3fe98": {
@@ -7469,6 +7671,46 @@
     "hidden": false,
     "slug": "chrome-156-cho-googlebook-ra-mat-voi-14-ban-cap-nhat-tren-ca-1d22dd"
   },
+  "dbcf1a1dfa6bfaac": {
+    "id": "dbcf1a1dfa6bfaac",
+    "slug": "uncovering-hidden-tcp-throttling-in-the-linux-kernel-dbcf1a",
+    "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+    "source": {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "site_url": "https://news.ycombinator.com",
+      "kind": "news",
+      "content_type": "community"
+    },
+    "author": "josefinaspidlen",
+    "published_at": "2026-11-30T13:15:32+00:00",
+    "fetched_at": "2026-12-01T02:34:37.821219+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+      "vi": "Uncovering Hidden TCP Throttling in the Linux Kernel"
+    },
+    "summary": {
+      "en": "Discussion on Hacker News (320 points, 36 comments).",
+      "vi": "Discussion on Hacker News (320 points, 36 comments)."
+    },
+    "categories": [
+      "linux",
+      "security"
+    ],
+    "tags": [],
+    "difficulty": "advanced",
+    "score": 1.06,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "hn_points": 320,
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
   "dbac878aa56a6dda": {
     "id": "dbac878aa56a6dda",
     "slug": "lhb-linux-digest-2617-cau-hinh-ssh-ghi-de-soan-thao-docker-t-dbac87",
@@ -8987,6 +9229,44 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "a548b1e6b086d588": {
+    "id": "a548b1e6b086d588",
+    "slug": "10-menu-bar-hacks-every-mac-user-should-know-a548b1",
+    "url": "https://lifehacker.com/tech/10-menu-bar-hacks-every-mac-user-should-know",
+    "source": {
+      "id": "lifehacker",
+      "name": "Lifehacker",
+      "site_url": "https://lifehacker.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Pranay Parab",
+    "published_at": "2026-11-30T18:30:00+00:00",
+    "fetched_at": "2026-12-01T02:34:37.821219+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "10 Menu Bar Hacks Every Mac User Should Know",
+      "vi": "10 Menu Bar Hacks Every Mac User Should Know"
+    },
+    "summary": {
+      "en": "Use these hacks to declutter and organize your menu bar.",
+      "vi": "Use these hacks to declutter and organize your menu bar."
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.01,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "dfa52e89374f249c": {
@@ -11445,6 +11725,45 @@
     "translated": {
       "vi": "machine",
       "en": "machine"
+    }
+  },
+  "1ce9d49b2793cc51": {
+    "id": "1ce9d49b2793cc51",
+    "slug": "a-visual-guide-to-agent-harnesses-1ce9d4",
+    "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+    "source": {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "site_url": "https://news.ycombinator.com",
+      "kind": "news",
+      "content_type": "community"
+    },
+    "author": "mariuz",
+    "published_at": "2026-11-30T16:45:17+00:00",
+    "fetched_at": "2026-12-01T02:34:37.821219+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "A Visual Guide to Agent Harnesses",
+      "vi": "A Visual Guide to Agent Harnesses"
+    },
+    "summary": {
+      "en": "Discussion on Hacker News (181 points, 25 comments).",
+      "vi": "Discussion on Hacker News (181 points, 25 comments)."
+    },
+    "categories": [
+      "security"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 0.94,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "hn_points": 181,
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "0db107b8ed055fe9": {
