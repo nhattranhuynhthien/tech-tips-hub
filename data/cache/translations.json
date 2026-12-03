@@ -10016,5 +10016,549 @@
     "translated": {
       "en": "machine"
     }
+  },
+  "5f031099180d41b0": {
+    "title": {
+      "zh-CN": "OpenSSL 4.1.1 发布，修复 16 个安全漏洞",
+      "vi": "OpenSSL 4.1.1 ra mắt, sửa 16 lỗ hổng bảo mật",
+      "en": "OpenSSL 4.1.1 released, fixing 16 security vulnerabilities"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 1 日消息，据科技媒体 Linuxiac 今天报道，OpenSSL 4.1.1 现已发布，共计修复 16 项安全漏洞，其中 3 项为中危漏洞，另外 13 项为低危漏洞， 建议所有用户尽快更新 。 据介绍，其中一项比较严重的漏洞（IT之家注：CVE-2026-120665）影响了启用加密客户端问候（ECH）时的服务器名称验证机制，攻击者可能利用该漏洞冒充服务器。 另一项漏洞（CVE-2026-120667）涉及在对超大 ASN.1 对象重新编码时发生的堆缓冲区溢出，可能导致拒绝服务攻击…",
+      "vi": "IT House ngày 1/12 đưa tin, theo phương tiện truyền thông công nghệ Linuxiac đưa tin hôm nay, OpenSSL 4.1.1 đã được phát hành và đã khắc phục tổng cộng 16 lỗ hổng bảo mật, trong đó 3 lỗ hổng có mức độ rủi ro trung bình và 13 lỗ hổng còn lại là lỗ hổng có mức độ rủi ro thấp. Chúng tôi khuyên tất cả người dùng nên cập…",
+      "en": "IT House reported on December 1 that according to technology media Linuxiac reported today, OpenSSL 4.1.1 has been released and has fixed a total of 16 security vulnerabilities, of which 3 are medium-risk vulnerabilities and the other 13 are low-risk vulnerabilities. It is recommended that all users update as soon as…"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "d7d18fb5e60b4c6f": {
+    "title": {
+      "zh-CN": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
+      "vi": "Một năm nữa Giải thưởng App Store Ứng dụng của năm được công bố, chúng tôi đã trò chuyện với các nhà phát triển chiến thắng",
+      "en": "Another year of App Store Awards App of the Year announced, we chatted with the winning developers"
+    },
+    "summary": {
+      "zh-CN": "又到年末，一年一度的2026年AppStoreAwards年度应用大奖如期而至。今年，中国大陆地区的AppStore编辑从19款入围作品中选出了五款，四个app奖项分属iPhone、iPad、Mac和 ... 查看全文",
+      "vi": "Lại là cuối năm và giải thưởng ứng dụng thường niên 2026 AppStoreAwards đã diễn ra như dự kiến. Năm nay, các biên tập viên AppStore ở Trung Quốc đại lục đã chọn ra 5 trong số 19 tác phẩm lọt vào danh sách rút gọn. Bốn giải thưởng ứng dụng dành cho iPhone, iPad, Mac và... Xem toàn văn",
+      "en": "It’s the end of the year again, and the annual 2026 AppStoreAwards annual application awards are here as scheduled. This year, AppStore editors in mainland China selected five out of 19 shortlisted works. The four app awards are for iPhone, iPad, Mac and... View full text"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "b92a38c649495cd5": {
+    "title": {
+      "zh-CN": "久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验",
+      "vi": "Thân kim loại lâu ngày trở lại trải nghiệm di động 6 inch: Trải nghiệm Kindle 2026",
+      "en": "The long-lost metal body returns to the 6-inch portable experience: Kindle 2026 experience"
+    },
+    "summary": {
+      "zh-CN": "2026年，亚马逊对Kindle产品线进行了新一轮更新，包括Kindle、KindlePaperwhite和KindleColorsoft。其中最吸引我的，是Kindle基础产品线新增的32GB铝金属 ... 查看全文",
+      "vi": "Năm 2026, Amazon sẽ tung ra đợt cập nhật mới cho dòng sản phẩm Kindle, bao gồm Kindle, Kindle Paperwhite và Kindle Colorsoft. Điều thu hút tôi nhất là sự bổ sung kim loại nhôm 32GB mới cho dòng sản phẩm cơ bản Kindle... Xem toàn văn",
+      "en": "In 2026, Amazon will launch a new round of updates to the Kindle product line, including Kindle, Kindle Paperwhite and Kindle Colorsoft. What attracts me the most is the new 32GB aluminum metal addition to the Kindle basic product line... View full text"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "c323ba25325f6d93": {
+    "title": {
+      "zh-CN": "Oura Ring 5 体验：一枚替代不了手表的戒指",
+      "vi": "Trải nghiệm Oura Ring 5: chiếc nhẫn không thể thay thế đồng hồ",
+      "en": "Oura Ring 5 experience: a ring that cannot replace a watch"
+    },
+    "summary": {
+      "zh-CN": "设备换了一代又一代，真正决定生活走向的，始终还是屏幕之外的我自己。 查看全文",
+      "vi": "Khi các thiết bị thay đổi từ thế hệ này sang thế hệ khác, điều thực sự quyết định hướng đi của cuộc đời tôi luôn là chính tôi ở bên ngoài màn hình. Xem toàn văn",
+      "en": "As devices change from generation to generation, what really determines the direction of my life is always myself outside the screen. View full text"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "768ea9759e44a337": {
+    "title": {
+      "zh-CN": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
+      "vi": "Một kỹ năng mỗi ngày | Kích hoạt thủ công hộp thoại tìm kiếm và chạy mới trên Windows 11",
+      "en": "One skill a day | Manually enable the new search and run dialog boxes on Windows 11"
+    },
+    "summary": {
+      "zh-CN": "告新版运行对话框和新版搜索即将推送，但如果你不打算等…… 查看全文",
+      "vi": "Lưu ý rằng phiên bản mới của hộp thoại chạy và phiên bản tìm kiếm mới sẽ sớm được tung ra, nhưng nếu bạn không định đợi... Xem toàn văn",
+      "en": "Notice that the new version of the run dialog box and the new version of search will be pushed soon, but if you don’t plan to wait... View full text"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "83abb7c0d8e25fed": {
+    "title": {
+      "zh-CN": "入门到精通：从今天开始成为感冒专家",
+      "vi": "Người mới bắt đầu thành thạo: Trở thành chuyên gia lạnh lùng ngay hôm nay",
+      "en": "Beginner to master: Become a cold expert today"
+    },
+    "summary": {
+      "zh-CN": "感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。 查看全文",
+      "vi": "Cái lạnh, căn bệnh tưởng chừng như tầm thường này, dường như đã trở thành hình ảnh thu nhỏ của cuộc đấu tranh với bệnh tật của con người. Xem toàn văn",
+      "en": "The cold, this seemingly trivial illness, seems to have become the epitome of human beings' struggle with diseases. View full text"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "862c155ef9773e93": {
+    "title": {
+      "zh-CN": "往返日本数次，这是我的东京购物地图",
+      "vi": "Đã đi du lịch đến và đi từ Nhật Bản nhiều lần, đây là bản đồ mua sắm ở Tokyo của tôi",
+      "en": "Having traveled to and from Japan several times, this is my Tokyo shopping map"
+    },
+    "summary": {
+      "zh-CN": "Hello Tokyo，下次我再带着空行李与你相见。 查看全文",
+      "vi": "Xin chào Tokyo, hẹn gặp lại lần sau với hành lý trống rỗng. Xem toàn văn",
+      "en": "Hello Tokyo, I will see you next time with empty luggage. View full text"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "5e87c68cc0697ad2": {
+    "title": {
+      "zh-CN": "怀旧手记｜联想天玑 1000：一台试图「与世界同步」的国产 PDA",
+      "vi": "Ghi Chú Hoài Niệm | Lenovo Dimensity 1000: PDA nội nỗ lực “đồng bộ với thế giới”",
+      "en": "Nostalgic Notes | Lenovo Dimensity 1000: A domestic PDA trying to “synchronize with the world”"
+    },
+    "summary": {
+      "zh-CN": "你可能没见过的联想掌上电脑。 查看全文",
+      "vi": "Một chiếc máy tính cầm tay của Lenovo có thể bạn chưa từng thấy trước đây. Xem toàn văn",
+      "en": "A Lenovo handheld computer you may not have seen before. View full text"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "b43c7a7f9ad42223": {
+    "title": {
+      "en": "Build Your Own Website or App in Minutes With Puter's AI Builder",
+      "vi": "Xây dựng trang web hoặc ứng dụng của riêng bạn trong vài phút với AI Builder của Puter"
+    },
+    "summary": {
+      "en": "Puter's Builder is an open source tool that gives you the harness for building websites and apps while taking care of the infrastructure needs.",
+      "vi": "Puter's Builder là một công cụ nguồn mở cung cấp cho bạn khả năng khai thác để xây dựng các trang web và ứng dụng trong khi vẫn đáp ứng được các nhu cầu về cơ sở hạ tầng."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "f5a1df83d41d0b10": {
+    "title": {
+      "en": "Ignore Linux Kernel Maintainers for 7 Days and Your Security Report Will Be Dropped",
+      "vi": "Bỏ qua các nhà bảo trì hạt nhân Linux trong 7 ngày và báo cáo bảo mật của bạn sẽ bị hủy"
+    },
+    "summary": {
+      "en": "AI is finding the same bugs so fast that keeping them secret just delays the fix for everyone. So Linux Kernel rewrites security bug reporting rules. AI-found bugs now go through public process. No embargo.",
+      "vi": "AI đang tìm ra các lỗi tương tự nhanh đến mức việc giữ bí mật chúng chỉ làm trì hoãn việc sửa lỗi cho mọi người. Vì vậy Linux Kernel viết lại các quy tắc báo cáo lỗi bảo mật. Các lỗi do AI tìm thấy hiện đang được xử lý công khai. Không có lệnh cấm vận."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "757118ad6f027d44": {
+    "title": {
+      "en": "NVIDIA RTX Spark laptops can now run Ubuntu (experimentally, mind)",
+      "vi": "Máy tính xách tay NVIDIA RTX Spark hiện có thể chạy Ubuntu (thử nghiệm)"
+    },
+    "summary": {
+      "en": "Ubuntu is now available for NVIDIA RTX Spark laptops, albeit as an experimental ‘concept image’ Canonical says this Ubuntu 26.04-based build isn’t production ready. Those interesting in testing should check the known issues, ensure their RTX Spark firmware is up to date in the…",
+      "vi": "Ubuntu hiện đã có sẵn cho máy tính xách tay NVIDIA RTX Spark, mặc dù dưới dạng 'hình ảnh khái niệm' thử nghiệm, Canonical cho biết bản dựng dựa trên Ubuntu 26.04 này chưa sẵn sàng để sản xuất. Những người quan tâm đến việc thử nghiệm nên kiểm tra các sự cố đã biết, đảm bảo chương trình cơ sở RTX Spark của họ được cập…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "2b0c2cd110027394": {
+    "title": {
+      "en": "Google rolls out Wear OS 7.1 update for Pixel Watch 3 and above",
+      "vi": "Google tung ra bản cập nhật Wear OS 7.1 cho Pixel Watch 3 trở lên"
+    },
+    "summary": {
+      "en": "The update brings some new tricks to the Pixel Watch 4 and 5.",
+      "vi": "Bản cập nhật mang đến một số thủ thuật mới cho Pixel Watch 4 và 5."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "6ae8a11f2d80e998": {
+    "title": {
+      "en": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+      "vi": "Cách những kẻ tấn công thích ứng ClickFix thành chuỗi tấn công dài hơn"
+    },
+    "summary": {
+      "en": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain.",
+      "vi": "ClickFix không còn chỉ là tải xuống tập lệnh nữa. Xem cách những kẻ tấn công sử dụng nó để thu hút quảng cáo độc hại, chuyển động ngang và RATS cũng như cách phá vỡ chuỗi."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "df389a00d8c39928": {
+    "title": {
+      "en": "Create and import scatter charts with straight and smooth lines in Google Sheets",
+      "vi": "Tạo và nhập biểu đồ phân tán với các đường thẳng và mượt trong Google Trang tính"
+    },
+    "summary": {
+      "en": "Google Sheets now supports the creation of a wider variety of scatter charts, giving you more granular control over how you present your data. In addition to marker-only scatter charts, the chart editor adds per-series line and point styling (dash type, color, opacity…",
+      "vi": "Google Trang tính hiện hỗ trợ tạo nhiều biểu đồ phân tán hơn, giúp bạn kiểm soát chi tiết hơn cách trình bày dữ liệu của mình. Ngoài các biểu đồ phân tán chỉ có điểm đánh dấu, trình chỉnh sửa biểu đồ còn thêm kiểu dáng điểm và đường theo từng chuỗi (loại dấu gạch ngang, màu sắc, độ mờ"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "f8e7c553637b5785": {
+    "title": {
+      "en": "10 Privacy Hacks Every Chrome User Should Know",
+      "vi": "10 thủ thuật bảo mật mà mọi người dùng Chrome nên biết"
+    },
+    "summary": {
+      "en": "Google Chrome is not known for privacy, but you can tweak settings to make it better.",
+      "vi": "Google Chrome không được biết đến về quyền riêng tư nhưng bạn có thể điều chỉnh cài đặt để làm cho nó tốt hơn."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "4260152468c9c865": {
+    "title": {
+      "en": "10 Privacy Hacks Every Firefox User Should Know",
+      "vi": "10 thủ thuật bảo mật mà mọi người dùng Firefox nên biết"
+    },
+    "summary": {
+      "en": "Firefox is a top browser when it comes to privacy, but there are still settings and features you can tweak to make it better.",
+      "vi": "Firefox là trình duyệt hàng đầu khi nói đến quyền riêng tư, nhưng vẫn có những cài đặt và tính năng mà bạn có thể điều chỉnh để làm cho nó tốt hơn."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "2fa9f4bbac96d6f0": {
+    "title": {
+      "en": "How to hide the new macOS 27.3 menu bar indicator [U]",
+      "vi": "Cách ẩn chỉ báo thanh menu macOS 27.3 mới [U]"
+    },
+    "summary": {
+      "en": "Updated for macOS 27.3 beta 3 below. macOS 27.3 beta adds a blue menu bar indicator for apps using System & App Protection Override. Apple describes it as a transparency indicator that appears when one app is controlling another. If you regularly use trusted automation tools and…",
+      "vi": "Đã cập nhật cho macOS 27.3 beta 3 bên dưới. macOS 27.3 beta thêm chỉ báo thanh menu màu xanh lam cho các ứng dụng sử dụng Ghi đè bảo vệ hệ thống & ứng dụng. Apple mô tả nó như một chỉ báo minh bạch xuất hiện khi một ứng dụng đang kiểm soát ứng dụng khác. Nếu bạn thường xuyên sử dụng các công cụ tự động hóa đáng tin…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "86d5a917b9cfe680": {
+    "title": {
+      "en": "Samsung’s second One UI 9.5 beta is rolling out with these fixes",
+      "vi": "Bản One UI 9.5 beta thứ hai của Samsung sắp ra mắt với những bản sửa lỗi này"
+    },
+    "summary": {
+      "en": "While the stable release is still a good ways out, Samsung is rolling out its second One UI 9.5 beta with a host of fixes for Galaxy S26 users.",
+      "vi": "Mặc dù bản phát hành ổn định vẫn là một giải pháp tốt nhưng Samsung đang tung ra phiên bản One UI 9.5 beta thứ hai với một loạt bản sửa lỗi cho người dùng Galaxy S26."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "2b0a3dab51318ba3": {
+    "title": {
+      "en": "Spotify Wrapped 2026 rolls out with your ‘Audio Twin,’ more – here’s how to access it [Gallery]",
+      "vi": "Spotify Wrapped 2026 ra mắt thêm 'Audio Twin' của bạn và hơn thế nữa – đây là cách truy cập nó [Thư viện]"
+    },
+    "summary": {
+      "en": "Spotify Wrapped 2026 is here, with the latest iteration of the year-end recap including your “Audio Twin” from somewhere else in the world along with your top artists and more.",
+      "vi": "Spotify Wrapped 2026 đã có mặt, với bản tóm tắt cuối năm mới nhất, bao gồm cả “Audio Twin” của bạn từ một nơi khác trên thế giới cùng với các nghệ sĩ hàng đầu của bạn và hơn thế nữa."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "441bd0d7f9d792a1": {
+    "title": {
+      "en": "Home Assistant just made a big integration change, and it could mean faster fixes",
+      "vi": "Home Assistant vừa thực hiện một thay đổi lớn về tích hợp và điều đó có thể giúp khắc phục nhanh hơn"
+    },
+    "summary": {
+      "en": "Home Assistant Core is now \"invite-only\" for new integrations.",
+      "vi": "Home Assistant Core hiện \"chỉ dành cho người được mời\" đối với các tiện ích tích hợp mới."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "3f8c37f583c7cbb0": {
+    "title": {
+      "en": "Lego will soon let you buy a single Smart Brick for $30",
+      "vi": "Lego sẽ sớm cho phép bạn mua một viên gạch thông minh duy nhất với giá 30 đô la"
+    },
+    "summary": {
+      "en": "Lego is fixing a longstanding complaint about its Smart Play sets by announcing it will soon be possible to buy a single Smart Brick by itself. It's also announced a new All-in-One Activator set, the first in the range that isn't part of its Star Wars and Pokémon partnerships.…",
+      "vi": "Lego đang giải quyết khiếu nại lâu nay về các bộ Smart Play của mình bằng cách thông báo rằng họ sẽ sớm có thể tự mình mua một viên gạch thông minh. Nó cũng đã công bố bộ Kích hoạt tất cả trong một mới, bộ đầu tiên trong dòng sản phẩm này không nằm trong quan hệ đối tác giữa Star Wars và Pokémon.…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "fbc24ee8aedfcab4": {
+    "title": {
+      "en": "Googlebook December update rolling out 48 new features & fixes: Better fingerprint unlock",
+      "vi": "Bản cập nhật Googlebook tháng 12 tung ra 48 tính năng mới & sửa lỗi: Mở khóa bằng vân tay tốt hơn"
+    },
+    "summary": {
+      "en": "Google is rolling out the Googlebook December update today, and it’s another big release that follows last month’s OTA .",
+      "vi": "Hôm nay, Google sẽ tung ra bản cập nhật Googlebook tháng 12 và đây là một bản phát hành lớn khác nối tiếp bản OTA của tháng trước."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "f0bb00e28db6fb07": {
+    "title": {
+      "en": "Xbox’s next Halo game is being built by Fortnite and Call of Duty veterans",
+      "vi": "Trò chơi Halo tiếp theo của Xbox đang được xây dựng bởi các cựu binh Fortnite và Call of Duty"
+    },
+    "summary": {
+      "en": "Activision is revealing the new studio that will create the next flagship installment in the Halo franchise. Methodical Games is now joining Activision as a dedicated Halo studio, after originally being founded in 2022 to build multiplayer action-adventure games. \"From the…",
+      "vi": "Activision đang tiết lộ studio mới sẽ tạo ra phần hàng đầu tiếp theo trong loạt phim Halo. Methodical Games hiện đang tham gia Activision với tư cách là một studio Halo chuyên dụng, sau khi được thành lập ban đầu vào năm 2022 để xây dựng các trò chơi phiêu lưu hành động nhiều người chơi. \"Từ…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "5a5f79f842c245ec": {
+    "title": {
+      "en": "Android 17 December update rolling out with eight Pixel fixes",
+      "vi": "Bản cập nhật Android ngày 17 tháng 12 ra mắt với 8 bản sửa lỗi Pixel"
+    },
+    "summary": {
+      "en": "Following last month’s big QPR2 release , Google is rolling out the December 2026 security patch for Android 17 on the Pixel 6a, 7, 7 Pro, 7a, Tablet, Fold, 8, 8 Pro, 8a, 9, 9 Pro, 9 Pro XL, 9 Pro Fold, 9a, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10 Pro Fold, Pixel 10a…",
+      "vi": "Sau bản phát hành QPR2 lớn vào tháng trước, Google sẽ tung ra bản vá bảo mật tháng 12 năm 2026 cho Android 17 trên Pixel 6a, 7, 7 Pro, 7a, Tablet, Fold, 8, 8 Pro, 8a, 9, 9 Pro, 9 Pro XL, 9 Pro Fold, 9a, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10 Pro Fold, Pixel 10a…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "557911c79998889c": {
+    "title": {
+      "en": "SpaceX gives Cursor a new name and faster interface",
+      "vi": "SpaceX đặt tên mới cho Cursor và giao diện nhanh hơn"
+    },
+    "summary": {
+      "en": "SpaceX is renaming Cursor to Grok Build as it brings its AI coding tools under one brand. The change also comes with a faster desktop interface and an updated terminal app.",
+      "vi": "SpaceX đang đổi tên Cursor thành Grok Build vì hãng này mang các công cụ mã hóa AI của mình dưới một thương hiệu. Thay đổi này cũng đi kèm với giao diện máy tính để bàn nhanh hơn và ứng dụng đầu cuối được cập nhật."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "c7e50ee59213f373": {
+    "title": {
+      "en": "Google lets users opt out of AI training on Search activity without disabling Search history",
+      "vi": "Google cho phép người dùng chọn không tham gia đào tạo AI về hoạt động Tìm kiếm mà không tắt lịch sử Tìm kiếm"
+    },
+    "summary": {
+      "en": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely.",
+      "vi": "Google đang triển khai cài đặt bảo mật mới cho phép bạn ngừng sử dụng hoạt động Tìm kiếm của mình để đào tạo các mô hình AI tổng quát mà không cần phải tắt hoàn toàn lịch sử Tìm kiếm."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "f98f68df6d348d61": {
+    "title": {
+      "en": "Google Messages settings getting complete redesign",
+      "vi": "Cài đặt Google Messages được thiết kế lại hoàn toàn"
+    },
+    "summary": {
+      "en": "As testing on the homepage and pinned chats redesign continues, Google Messages is also overhauling its in-app Settings page.",
+      "vi": "Khi việc thử nghiệm trên trang chủ và thiết kế lại các cuộc trò chuyện được ghim vẫn tiếp tục, Google Messages cũng đang đại tu trang Cài đặt trong ứng dụng."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "c679efcb32fcf6a0": {
+    "title": {
+      "en": "Google Messages starts testing its roomier settings page in beta",
+      "vi": "Google Messages bắt đầu thử nghiệm trang cài đặt rộng rãi hơn ở phiên bản beta"
+    },
+    "summary": {
+      "en": "The redesign also includes new pages with visuals describing how some features work.",
+      "vi": "Thiết kế lại cũng bao gồm các trang mới có hình ảnh mô tả cách hoạt động của một số tính năng."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "e11523de4eae9f02": {
+    "title": {
+      "en": "You can now build apps with AI coding agents in FileMaker Pro",
+      "vi": "Giờ đây, bạn có thể xây dựng ứng dụng bằng tác nhân mã hóa AI trong FileMaker Pro"
+    },
+    "summary": {
+      "en": "Apple-owned Claris today rolled out early access to its Agentic Development Kit for FileMaker, which lets users connect AI coding tools to FileMaker Pro to build and modify custom business apps. Here are the details.",
+      "vi": "Claris thuộc sở hữu của Apple hôm nay đã triển khai quyền truy cập sớm vào Bộ công cụ phát triển tác nhân dành cho FileMaker, cho phép người dùng kết nối các công cụ mã hóa AI với FileMaker Pro để xây dựng và sửa đổi các ứng dụng kinh doanh tùy chỉnh. Dưới đây là chi tiết."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "0fda882fa90fb55b": {
+    "title": {
+      "en": "The Beats Pill Is My Go-To Portable Speaker, and It's $95 Right Now",
+      "vi": "Beats Pill là chiếc loa di động ưa thích của tôi và hiện có giá 95 USD"
+    },
+    "summary": {
+      "en": "The Beats Pill offers incredible value with long battery life, a speakerphone, and a waterproof and dustproof build.",
+      "vi": "Beats Pill mang lại giá trị đáng kinh ngạc với thời lượng pin dài, loa ngoài và thiết kế chống nước và chống bụi."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "b632b13a1d88ec7a": {
+    "title": {
+      "en": "OpenAI confirms ChatGPT service disruption. Here’s what’s happening (Updated)",
+      "vi": "OpenAI xác nhận sự gián đoạn dịch vụ ChatGPT. Đây là những gì đang xảy ra (Đã cập nhật)"
+    },
+    "summary": {
+      "en": "The company has already attempted a possible fix.",
+      "vi": "Công ty đã cố gắng khắc phục vấn đề này."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "b938027862a8d25c": {
+    "title": {
+      "en": "Claude is now on Apple Watch, but it’s still missing from Wear OS",
+      "vi": "Claude hiện có trên Apple Watch nhưng nó vẫn bị thiếu trên Wear OS"
+    },
+    "summary": {
+      "en": "The app works over Wi-Fi or cellular after setup.",
+      "vi": "Ứng dụng hoạt động qua Wi-Fi hoặc di động sau khi thiết lập."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "2c7a4a749f171c6d": {
+    "title": {
+      "en": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
+      "vi": "Jensen Huang: \"Tôi không tin mình từng cung cấp\" thông tin bí mật cho Alice Huang"
+    },
+    "summary": {
+      "en": "CEO faces lawmakers in closed-door meeting after controversial return to Nvidia.",
+      "vi": "CEO phải đối mặt với các nhà lập pháp trong cuộc họp kín sau khi trở lại Nvidia gây tranh cãi"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "6c240a90ec3ebfb0": {
+    "title": {
+      "en": "Do adults need a measles booster vaccine? It's complicated.",
+      "vi": "Người lớn có cần tiêm vắc xin tăng cường sởi không? Nó phức tạp."
+    },
+    "summary": {
+      "en": "The quick guide for protecting yourself against measles now that it's back",
+      "vi": "Hướng dẫn nhanh để bảo vệ bạn khỏi bệnh sởi khi bệnh quay trở lại"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "6a115b3ec3dc4ada": {
+    "title": {
+      "en": "Nvidia made a secret agreement with the Chinese Communist Party, House Select claims",
+      "vi": "Nvidia đã thực hiện một thỏa thuận bí mật với Đảng Cộng sản Trung Quốc, House Select tuyên bố"
+    },
+    "summary": {
+      "en": "The House Select Committee on China accuses Nvidia of systematic negligence of U.S. national security concerns.",
+      "vi": "Ủy ban Lựa chọn Hạ viện về Trung Quốc cáo buộc Nvidia sơ suất có hệ thống đối với những lo ngại về an ninh quốc gia của Hoa Kỳ."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "62d19472651ce354": {
+    "title": {
+      "en": "New open-source Linux Nvidia GPU driver unlocks hidden performance and features",
+      "vi": "Trình điều khiển GPU Nvidia Linux nguồn mở mới mở khóa các tính năng và hiệu suất ẩn"
+    },
+    "summary": {
+      "en": "New open-source Linux Nvidia driver unlocks hidden performance and features, including a 26% VRAM bandwidth boost on Tesla V100 cards, inter-card comms, and full telemetry",
+      "vi": "Trình điều khiển Nvidia Linux mã nguồn mở mới mở khóa các tính năng và hiệu suất ẩn, bao gồm tăng băng thông VRAM 26% trên thẻ Tesla V100, liên lạc giữa các thẻ và đo từ xa đầy đủ"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "0f0c93c341b63b6e": {
+    "title": {
+      "vi": "Mình lấy Fujifilm X half chụp iPhone Duo",
+      "en": "I used the Fujifilm X half to take photos of the iPhone Duo"
+    },
+    "summary": {
+      "vi": "Mình lấy con Fujifilm X half đi chụp iPhone Duo. X half là máy compact nửa khung của Fujifilm, cảm biến 1 inch 17,74MP, ống fix 32mm f/2.8, chụp dọc khổ 3:4, 13 giả lập phim, có cả chế độ máy phim",
+      "en": "I took the Fujifilm X half to shoot iPhone Duo. The"
+    },
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "eaf5407cc4928dc1": {
+    "title": {
+      "vi": "Hướng dẫn tham gia chơi Tinh Tế Bình Chọn 2026",
+      "en": "Instructions for participating in playing Delicate Vote 2026"
+    },
+    "summary": {
+      "vi": "Năm nay TTBC26 có tổng giá trị quà hơn 370 triệu, 11 hạng mục và 12 giải thưởng. Nói chung đơn giản lắm anh em cứ bình chọn hết 11 hạng mục là anh em có cơ hội nhận tới 11 bộ quà, rồi còn có cơ",
+      "en": "This year TTBC26 has a total gift value of more than 370 million, 11 categories and 12 awards. In general, it's very simple, just vote for all 11 categories and you will have a chance to receive up to 11 gift sets, and then have a chance to"
+    },
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "11a608941d9432ac": {
+    "title": {
+      "vi": "Telegram ra tab News với 2 mục For You và Added, tin nhắn dịch được hơn 100 ngôn ngữ",
+      "en": "Telegram has a News tab with 2 sections For You and Added, messages can be translated into more than 100 languages"
+    },
+    "summary": {
+      "vi": "Nếu danh sách chat của bạn đầy kênh tin tức đến mức phải lướt qua hàng chục kênh mới tới tin nhắn của người thân, Telegram vừa thêm một cách tách chúng ra. Ngày 2/12, nhà sáng lập Pavel Durov công",
+      "en": "If your chat list is so full of news channels that you have to scroll through dozens of channels to get to your loved one's messages, Telegram has just added a way to separate them. On December 2, founder Pavel Durov announced"
+    },
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "092fcebdeff80a05": {
+    "title": {
+      "vi": "iPhone Duo sắp 'vượt mặt' Galaxy Z Fold8?",
+      "en": "iPhone Duo is about to 'surpass' the Galaxy Z Fold8?"
+    },
+    "summary": {
+      "vi": "Sau hai tuần khởi đầu chậm hơn, iPhone Duo của Apple bất ngờ vượt dòng Samsung Galaxy Z Fold8 về doanh số tuần thứ ba, thu hẹp khoảng cách đáng kể.",
+      "en": "After a slower start of two weeks, Apple's iPhone Duo suddenly surpassed the Samsung Galaxy Z Fold8 series in sales for the third week, narrowing the gap significantly."
+    },
+    "translated": {
+      "en": "machine"
+    }
   }
 }
