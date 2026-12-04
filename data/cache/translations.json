@@ -10560,5 +10560,482 @@
     "translated": {
       "en": "machine"
     }
+  },
+  "a4fcacca586a46de": {
+    "title": {
+      "zh-CN": "台积电将于 IEDM 2026 首次公开 A14 工艺细节：相比 N2 性能提升 15% 或功耗降低 30%",
+      "vi": "TSMC sẽ lần đầu tiết lộ chi tiết tiến trình A14 tại IEDM 2026: Cải thiện hiệu suất 15% hoặc giảm 30% điện năng tiêu thụ so với N2",
+      "en": "TSMC will disclose A14 process details for the first time at IEDM 2026: 15% performance improvement or 30% reduction in power consumption compared to N2"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 4 日消息，台积电计划于 12 月 12 日在旧金山举行的 IEEE 国际电子器件会议（IEDM 2026）上，首次公开展示其 A14 CMOS NanoFlex Pro 平台的详细技术成果，包括芯片面积缩减、性能提升和功耗优化。 根据台积电公布的规划，该“1.4nm 级工艺”计划于 2028 年实现量产，此次公布详细技术规格的时间早于此前外界预期。 台积电在 IEDM 2026 会议论文中表示，A14 平台通过尺寸微缩和标准单元架构创新，相较 N2 工艺实现全节点性能、功耗和面积（PPA）提升。 在性能与能效指标上，A14…",
+      "vi": "IT House đã báo cáo vào ngày 4 tháng 12 rằng TSMC có kế hoạch trình diễn công khai các kết quả kỹ thuật chi tiết của nền tảng A14 CMOS NanoFlex Pro lần đầu tiên tại Hội nghị Thiết bị Điện tử Quốc tế IEEE (IEDM 2026) ở San Francisco vào ngày 12 tháng 12, bao gồm giảm diện tích chip, cải thiện hiệu suất và tối ưu hóa…",
+      "en": "IT House reported on December 4 that TSMC plans to publicly demonstrate the detailed technical results of its A14 CMOS NanoFlex Pro platform for the first time at the IEEE International Electronic Devices Conference (IEDM 2026) in San Francisco on December 12, including chip area reduction, performance improvement and…"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "8414524e90ad60a9": {
+    "title": {
+      "zh-CN": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器",
+      "vi": "Để không mất hứng thú đọc những video ngắn, tôi đã tạo ra một máy đọc sách \"chỉ đọc 100 từ một lần\"",
+      "en": "In order not to lose reading to short videos, I made a reader that \"only reads 100 words at a time\""
+    },
+    "summary": {
+      "zh-CN": "为什么阅读总是输给短视频我曾经多次在刷短视频刷到疲倦时问自己，如果今天拿一本书来读，哪怕只读一页，会怎么样。我也不止一次在社交媒体上刷到这样的帖子：一边沉迷短视频，一边又反思自己为什么不能少刷一点。短 ... 查看全文",
+      "vi": "Tại sao việc đọc luôn thua video ngắn Tôi đã nhiều lần tự hỏi bản thân khi xem video ngắn thấy mệt mỏi, điều gì sẽ xảy ra nếu hôm nay tôi đọc một cuốn sách, dù chỉ đọc một trang. Tôi đã hơn một lần nhìn thấy những bài đăng như thế này trên mạng xã hội: tuy nghiện những video ngắn nhưng tôi cũng suy ngẫm tại sao mình…",
+      "en": "Why Reading Always Loses to Short Videos I have asked myself many times when I was tired from watching short videos, what would happen if I read a book today, even if I only read one page. I have seen posts like this on social media more than once: while being addicted to short videos, I also reflect on why I can’t…"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "a48e947060601756": {
+    "title": {
+      "zh-CN": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本",
+      "vi": "Ghi chú hoài niệm｜HP OmniBook 900B: Notebook mỏng nhẹ của Mỹ năm 1999",
+      "en": "Nostalgic Notes｜HP OmniBook 900B: American thin and light notebook in 1999"
+    },
+    "summary": {
+      "zh-CN": "为什么绝大部分人，包括我对于惠普早期的笔记本印象几乎都是 Evo、NX、NC 呢？惠普自家的 OmniBook 系列在「千禧年」之后哪去了？ 查看全文",
+      "vi": "Tại sao hầu hết mọi người, kể cả tôi, đều có ấn tượng về những chiếc notebook đời đầu của HP như Evo, NX và NC? Dòng OmniBook của riêng HP đi về đâu sau “thiên niên kỷ”? Xem toàn văn",
+      "en": "Why do most people, including me, have impressions of HP’s early notebooks such as Evo, NX, and NC? Where did HP's own OmniBook series go after the \"millennium\"? View full text"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "41db420f73c20082": {
+    "title": {
+      "en": "Apple Calendar’s tentpole iOS 27 feature isn’t for everyone, here’s how to disable it",
+      "vi": "Tính năng iOS 27 của Apple Calendar không dành cho tất cả mọi người, đây là cách tắt tính năng này"
+    },
+    "summary": {
+      "en": "Apple Calendar added a new feature in iOS 27 that I’ve long wanted: natural language detection when creating events. But as with any fundamental change to a core feature, this AI feature might not be for everyone. Here’s how to turn it off.",
+      "vi": "Lịch Apple đã thêm một tính năng mới trong iOS 27 mà tôi đã mong muốn từ lâu: phát hiện ngôn ngữ tự nhiên khi tạo sự kiện. Nhưng cũng như bất kỳ thay đổi cơ bản nào đối với tính năng cốt lõi, tính năng AI này có thể không dành cho tất cả mọi người. Đây là cách để tắt nó."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "da15d5d9cd8082e9": {
+    "title": {
+      "en": "Google Maps has an AI road trip planner — here’s how to use it",
+      "vi": "Google Maps có công cụ lập kế hoạch chuyến đi bằng AI – đây là cách sử dụng nó"
+    },
+    "summary": {
+      "en": "Ask Maps is proving to be a worthy companion to bring along on road trips.",
+      "vi": "Ask Maps đang chứng tỏ là người bạn đồng hành xứng đáng mang theo trong những chuyến đi phượt."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "d56368e88ff8b019": {
+    "title": {
+      "en": "Google Phone could soon let you create personalized Calling Cards with Nano Banana",
+      "vi": "Google Phone có thể sớm cho phép bạn tạo Thẻ gọi điện được cá nhân hóa bằng Nano Banana"
+    },
+    "summary": {
+      "en": "Google could soon let you edit Calling Cards with Nano Banana.",
+      "vi": "Google có thể sớm cho phép bạn chỉnh sửa Thẻ gọi điện bằng Nano Banana"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "77b94fe0eb7825ed": {
+    "title": {
+      "en": "15 Secret Santa Gifts People Will Actually Like",
+      "vi": "15 món quà bí mật của ông già Noel mà mọi người thực sự sẽ thích"
+    },
+    "summary": {
+      "en": "Time to shop for that coworker you've only met over Zoom.",
+      "vi": "Đã đến lúc mua sắm cho đồng nghiệp mà bạn mới gặp qua Zoom."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "dbcf1a1dfa6bfaac": {
+    "title": {
+      "en": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+      "vi": "Khám phá điều chỉnh TCP ẩn trong hạt nhân Linux"
+    },
+    "summary": {
+      "en": "Discussion on Hacker News (320 points, 36 comments).",
+      "vi": "Thảo luận về Hacker News (320 điểm, 36 bình luận)."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "6adc200fb4c45f2a": {
+    "title": {
+      "en": "I quit big tech to build with AI",
+      "vi": "Tôi từ bỏ công nghệ lớn để xây dựng với AI"
+    },
+    "summary": {
+      "en": "Discussion on Hacker News (590 points, 292 comments).",
+      "vi": "Thảo luận về Hacker News (590 điểm, 292 bình luận)."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "a548b1e6b086d588": {
+    "title": {
+      "en": "10 Menu Bar Hacks Every Mac User Should Know",
+      "vi": "10 thủ thuật trên thanh menu mà người dùng Mac nên biết"
+    },
+    "summary": {
+      "en": "Use these hacks to declutter and organize your menu bar.",
+      "vi": "Hãy sử dụng những thủ thuật này để dọn dẹp và sắp xếp thanh menu của bạn."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "bd7a1bda4ec1f487": {
+    "title": {
+      "en": "Google is making Android’s parental controls easier to use with Gemini-powered ‘Ask Family Link’",
+      "vi": "Google đang làm cho tính năng kiểm soát của phụ huynh trên Android trở nên dễ sử dụng hơn với 'Hỏi liên kết gia đình' do Gemini cung cấp"
+    },
+    "summary": {
+      "en": "It's also rolling out Family Hub in Android settings.",
+      "vi": "Nó cũng đang triển khai Family Hub trong cài đặt Android."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "adcf93dc2e2fc206": {
+    "title": {
+      "en": "You can now hail a robotaxi through Uber in Las Vegas",
+      "vi": "Bây giờ bạn có thể gọi robotaxi thông qua Uber ở Las Vegas"
+    },
+    "summary": {
+      "en": "The robotaxis join those from Zoox and Waymo on the streets of Sin City.",
+      "vi": "Các robotaxis tham gia cùng những người từ Zoox và Waymo trên đường phố Sin City."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "1ce9d49b2793cc51": {
+    "title": {
+      "en": "A Visual Guide to Agent Harnesses",
+      "vi": "Hướng dẫn trực quan về khai thác tác nhân"
+    },
+    "summary": {
+      "en": "Discussion on Hacker News (181 points, 25 comments).",
+      "vi": "Thảo luận về Hacker News (181 điểm, 25 bình luận)."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "236ba297209e57f4": {
+    "title": {
+      "en": "How to hard-fork to save most funds in a quantum emergency (2024)",
+      "vi": "Cách phân nhánh cứng để tiết kiệm hầu hết tiền trong trường hợp khẩn cấp lượng tử (2024)"
+    },
+    "summary": {
+      "en": "Discussion on Hacker News (167 points, 65 comments).",
+      "vi": "Thảo luận về Hacker News (167 điểm, 65 bình luận)."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "0bc637d93d756fdf": {
+    "title": {
+      "en": "How do you build securely when AI is writing more of the code?",
+      "vi": "Làm cách nào để bạn xây dựng một cách an toàn khi AI viết nhiều mã hơn?"
+    },
+    "summary": {
+      "en": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.",
+      "vi": "AI viết nhiều mã hơn, nhanh hơn nhưng vấn đề bảo mật vẫn cần sự phán xét của bạn. Xem cách GitHub kết hợp phân tích bảo mật tĩnh và được hỗ trợ bởi AI, ngay tại nơi bạn làm việc."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "a83c430b84a2e2a0": {
+    "title": {
+      "en": "Ubuntu is Coming to RTX Spark Laptops With a Dedicated, Optimized Image",
+      "vi": "Ubuntu sắp có mặt trên máy tính xách tay RTX Spark với hình ảnh chuyên dụng, được tối ưu hóa"
+    },
+    "summary": {
+      "en": "The concept image is compatible with eight laptops from ASUS, Dell, HP, Lenovo, and MSI.",
+      "vi": "Hình ảnh khái niệm này tương thích với tám máy tính xách tay của ASUS, Dell, HP, Lenovo và MSI."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "d4a99782dddcf8a6": {
+    "title": {
+      "en": "We Tested This Lightweight, Self-Hosted Team Messenger With Video Calls",
+      "vi": "Chúng tôi đã thử nghiệm Messenger nhóm nhẹ, tự lưu trữ này với các cuộc gọi điện video"
+    },
+    "summary": {
+      "en": "We ran Virola Server on the smallest DigitalOcean droplet and tested chat, task boards, user management and group video calls. Here's how it performed.",
+      "vi": "Chúng tôi đã chạy Máy chủ Virola trên DigitalOcean nhỏ nhất và thử nghiệm tính năng trò chuyện, bảng tác vụ, quản lý người dùng và cuộc gọi điện video nhóm. Đây là cách nó thực hiện."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "e9e4acec9cb49da7": {
+    "title": {
+      "en": "GKH Deleted a Driver from Linux Kernel Because AI Kept on Finding \"Bugs\" in it",
+      "vi": "GKH đã xóa trình điều khiển khỏi hạt nhân Linux vì AI liên tục tìm thấy \"lỗi\" trong đó"
+    },
+    "summary": {
+      "en": "Greg Kroah-Hartman says nobody uses vme_user, as he deleted it from Linux 7.4-rc5 because AI will not stop sending useless bug reports.",
+      "vi": "Greg Kroah-Hartman cho biết không ai sử dụng vme_user vì ông đã xóa nó khỏi Linux 7.4-rc5 vì AI sẽ không ngừng gửi các báo cáo lỗi vô ích."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "eb10e90bac204d0c": {
+    "title": {
+      "en": "Miracle-wm 0.12 now supports Compiz-style wobbly windows",
+      "vi": "Miracle-wm 0.12 hiện hỗ trợ các cửa sổ lung lay kiểu Compiz"
+    },
+    "summary": {
+      "en": "A wobbly windows plugin has arrived in the latest update to miracle-wm, the Wayland compositor built on Mir offering tiling window management. Miracle-wm creator, Canonical developer Matthew Kosarek, who works on the project in his free time, said Miracle-wm v0.12.0 supports the…",
+      "vi": "Một plugin windows lung lay đã xuất hiện trong bản cập nhật mới nhất cho Miracle-wm, bộ tổng hợp Wayland được xây dựng trên Mir cung cấp tính năng quản lý cửa sổ xếp lớp. Người tạo ra Miracle-wm, nhà phát triển Canonical Matthew Kosarek, người làm việc trong dự án trong thời gian rảnh, cho biết Miracle-wm v0.12.0 hỗ…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "9b57f56d130369d6": {
+    "title": {
+      "en": "To Keep Users Safe, Raspberry Pi OS Drops Preinstalled Browsers, Moves to Daily Builds",
+      "vi": "Để giữ an toàn cho người dùng, Raspberry Pi OS loại bỏ các trình duyệt được cài đặt sẵn, chuyển sang bản dựng hàng ngày"
+    },
+    "summary": {
+      "en": "Chromium and Firefox are gone from the new standard images, while the Full and Legacy ones still ship a browser. Download images are rebuilt every day now.",
+      "vi": "Chrome và Firefox đã không còn xuất hiện trong hình ảnh tiêu chuẩn mới, trong khi hình ảnh Full và Legacy vẫn có trình duyệt. Hình ảnh tải xuống được xây dựng lại mỗi ngày."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "d8ae190efba56eee": {
+    "title": {
+      "en": "AI-Powered Screenshot Tool With Built-in OCR for Complex Mathematical Formulas",
+      "vi": "Công cụ chụp ảnh màn hình được hỗ trợ bởi AI với OCR tích hợp cho các công thức toán học phức tạp"
+    },
+    "summary": {
+      "en": "Here is a screenshot tool that is also an AI tool. It lets you take screenshots of formulas and extract them in LaTeX format. Also works for text extraction from images. And yes, it offers local AI integration.",
+      "vi": "Đây là một công cụ chụp màn hình cũng là một công cụ AI. Nó cho phép bạn chụp ảnh màn hình các công thức và trích xuất chúng ở định dạng LaTeX. Cũng hoạt động để trích xuất văn bản từ hình ảnh. Và vâng, nó cung cấp tích hợp AI cục bộ."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "768ff0d8165a08c4": {
+    "title": {
+      "en": "Doc on Linux Mint? Well, Why Not?",
+      "vi": "Tài liệu về Linux Mint? Vâng, tại sao không?"
+    },
+    "summary": {
+      "en": "You can add a GNOME style dock to your Linux Mint Cinnamon desktop as well, if you want to. Would you want to do that?",
+      "vi": "Bạn cũng có thể thêm dock kiểu Gnome vào máy tính để bàn Linux Mint Cinnamon của mình nếu muốn. Bạn có muốn làm điều đó không?"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "73f8d59f1165496e": {
+    "title": {
+      "en": "Fortnite is finally playable on Linux (in beta)",
+      "vi": "Fortnite cuối cùng có thể chơi được trên Linux (ở phiên bản beta)"
+    },
+    "summary": {
+      "en": "Epic Game has announced that Fortnite is now in beta on Linux. We knew that Linux support for the popular online game was coming. Back in October, Epic announced on a new version of its Easy Anti-Cheat (EAC) implementation for Linux, which adds the relevant security checks…",
+      "vi": "Epic Game đã thông báo rằng Fortnite hiện đang ở giai đoạn thử nghiệm trên Linux. Chúng tôi biết rằng Linux sắp hỗ trợ trò chơi trực tuyến phổ biến này. Trở lại vào tháng 10, Epic đã công bố về phiên bản triển khai Easy Anti-Cheat (EAC) mới dành cho Linux, phiên bản này bổ sung các tính năng kiểm tra bảo mật có liên…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "0d67e02b56bf0125": {
+    "title": {
+      "en": "Linux Mint Already Has KDE and GNOME Editions, But You Won't Get Them Just Yet",
+      "vi": "Linux Mint đã có phiên bản KDE và Gnome, nhưng bạn vẫn chưa có được chúng"
+    },
+    "summary": {
+      "en": "Linux Mint dropped KDE years ago. But it seems that the GNOME-KDE edition of Mint could be a possibility (not certainity).",
+      "vi": "Linux Mint đã bỏ KDE nhiều năm trước. Nhưng có vẻ như phiên bản Gnome-KDE của Mint có thể là một khả năng (không chắc chắn lắm)."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "1ce66c045475ced9": {
+    "title": {
+      "en": "Proton is Giving Small Teams a Free Password Manager With Shared Vaults",
+      "vi": "Proton đang cung cấp cho các nhóm nhỏ một trình quản lý mật khẩu miễn phí với các kho tiền chung"
+    },
+    "summary": {
+      "en": "No more passwords in spreadsheets and Slack DMs. Google's private alternative Proton has a new Pass Basic plan that gives teams of up to 30 a free, end-to-end encrypted shared vault. No credit card needed.",
+      "vi": "Không còn mật khẩu trong bảng tính và Slack DM. Giải pháp thay thế riêng tư của Google, Proton có gói Pass Basic mới cung cấp cho các nhóm lên tới 30 người một kho tiền chung được mã hóa hai đầu, miễn phí. Không cần thẻ tín dụng."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "84c2cc4f82035b60": {
+    "title": {
+      "en": "SlashVibe Raised $196K on Kickstarter for a Tiny Screen That Babysits Your AI Agents",
+      "vi": "SlashVibe đã huy động được 196 nghìn đô la trên Kickstarter cho một màn hình nhỏ có chức năng trông trẻ cho các đại lý AI của bạn"
+    },
+    "summary": {
+      "en": "Here is a small desk display with a detachable controller. It shows your Claude Code, Codex and other AI agent sessions at a glance, alerts you when one needs approval, and turns your voice into clean prompts. The software and firmware will be open source before the device ships.",
+      "vi": "Đây là một màn hình bàn nhỏ với bộ điều khiển có thể tháo rời. Nó hiển thị nhanh Mã Claude, Codex và các phiên tác nhân AI khác, thông báo cho bạn khi cần phê duyệt và biến giọng nói của bạn thành những lời nhắc rõ ràng. Phần mềm và chương trình cơ sở sẽ là nguồn mở trước khi thiết bị xuất xưởng."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "dc4a2d9bba958418": {
+    "title": {
+      "en": "Snap store’s slop uploader returns under 8 new publisher names",
+      "vi": "Trình tải lên ngẫu nhiên của cửa hàng Snap trở lại dưới 8 tên nhà xuất bản mới"
+    },
+    "summary": {
+      "en": "Hundreds of apps flooded the Snap store last month, before being pulled. Now they’re creeping back under a bunch of generic-sounding publisher names. Over 100 new apps have re-appeared in recent days. The share the same template UI and name-dropping store descriptions, and most…",
+      "vi": "Hàng trăm ứng dụng tràn ngập cửa hàng Snap vào tháng trước trước khi bị gỡ bỏ. Bây giờ họ đang quay trở lại dưới một loạt tên nhà xuất bản nghe có vẻ chung chung. Hơn 100 ứng dụng mới đã xuất hiện trở lại trong những ngày gần đây. Việc chia sẻ cùng một mẫu giao diện người dùng và mô tả cửa hàng có tên, và hầu hết…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "befcdf45717af00c": {
+    "title": {
+      "en": "AI Agents Need an Operating System Designed Around Them",
+      "vi": "Đại lý AI cần một hệ điều hành được thiết kế xung quanh họ"
+    },
+    "summary": {
+      "en": "openEuler is positioning itself as an 'agentic OS', an OS built around how agents execute, reuse context, and recover from mistakes, rather than around how traditional applications run.",
+      "vi": "openEuler đang tự định vị mình là một 'hệ điều hành tác nhân', một hệ điều hành được xây dựng xoay quanh cách các tác nhân thực thi, tái sử dụng bối cảnh và phục hồi sau các lỗi, thay vì xoay quanh cách các ứng dụng truyền thống chạy."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "631ce813943e5869": {
+    "title": {
+      "en": "Hacker Mode: Turn Your Terminal Into a Live Network War Room in 15 Minutes",
+      "vi": "Chế độ hacker: Biến thiết bị đầu cuối của bạn thành phòng chiến tranh mạng trực tiếp sau 15 phút"
+    },
+    "summary": {
+      "en": "Six panes, two tiny scripts, and the first time your screen actually looks like the movies. Movie",
+      "vi": "Sáu khung, hai đoạn script nhỏ và lần đầu tiên màn hình của bạn thực sự trông giống như những bộ phim. Bộ phim"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "f9c031d2f1da6f02": {
+    "title": {
+      "en": "Shipping Software From a Vault",
+      "vi": "Phần mềm vận chuyển từ kho tiền"
+    },
+    "summary": {
+      "en": "You can take a feature from a rough idea to a set of GitHub issues without leaving your Obsidian",
+      "vi": "Bạn có thể sử dụng một tính năng từ một ý tưởng sơ bộ thành một tập hợp các sự cố GitHub mà không cần rời khỏi Obsidian của mình"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "c479731272c71ba4": {
+    "title": {
+      "vi": "Đọc + số dư App ngân hàng free với Shortcut trên iPhone",
+      "en": "Read + balance Free banking app with Shortcut on iPhone"
+    },
+    "summary": {
+      "vi": "Anh em bán hàng thanh toán chuyển khoản chắc đã quen cảnh đang đóng gói hay chạy ra giao hàng thì phải ngoái lại nghe tiếng \"ting ting\" để biết khách đã chuyển khoản chưa. Nhiều người sắm riêng",
+      "en": "Those who sell goods by bank transfer are probably familiar with the situation when they are packing or running to deliver goods and have to look back and hear the \"ting ting\" sound to know if the customer has transferred money yet. Many people buy their own"
+    },
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "8f5d497f2b0c1002": {
+    "title": {
+      "vi": "4 tính năng camera hữu ích trên iPhone nên thử ngay",
+      "en": "4 useful camera features on iPhone you should try now"
+    },
+    "summary": {
+      "vi": "Camera iPhone sở hữu nhiều công cụ hữu ích, nhưng không phải người dùng nào cũng biết cách tận dụng để cải thiện chất lượng hình ảnh.",
+      "en": "The iPhone camera possesses many useful tools, but not all users know how to take advantage of them to improve image quality."
+    },
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "4a00fd0f8139e912": {
+    "title": {
+      "vi": "Một thiết lập Windows có thể khiến laptop hao pin ngay cả khi tắt",
+      "en": "A Windows setting can cause your laptop to drain battery even when it's turned off"
+    },
+    "summary": {
+      "vi": "Laptop vẫn có thể hao pin sau khi tắt nguồn do thiết lập Windows, cổng USB cấp điện hoặc pin tự xả tự nhiên.",
+      "en": "Laptops can still drain battery after being turned off due to Windows settings, USB power supply ports, or the battery naturally discharging itself."
+    },
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "4cbbc56b66d3801f": {
+    "title": {
+      "vi": "Tự kiểm tra phần cứng Mac bằng Apple Diagnostics: cách chạy và đọc mã tham chiếu",
+      "en": "Test your Mac hardware yourself with Apple Diagnostics: how to run and read reference codes"
+    },
+    "summary": {
+      "vi": "Áp dụng cho: máy Mac dùng chip Apple silicon (M1 trở lên) và máy Mac dùng bộ xử lý Intel. Cách mở Apple Diagnostics khác nhau giữa hai loại máy này. Nếu máy Mac của bạn hay tự tắt, pin hiện",
+      "en": "Applies to: Macs with Apple silicon chips (M1 or later) and Macs with Intel processors. How to open Apple Diagnostics is different between these two types of devices. If your Mac often shuts down on its own, the battery is showing"
+    },
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "4bed3a13c461ed27": {
+    "title": {
+      "vi": "Khách hàng iPhone Duo nứt màn hình 'khổ' vì thiếu linh kiện sửa chữa",
+      "en": "iPhone Duo customers have 'suffering' cracked screens due to lack of repair parts"
+    },
+    "summary": {
+      "vi": "Apple phải điều chỉnh chính sách hậu mãi với iPhone Duo khi tình trạng thiếu linh kiện sửa chữa khiến khách hàng tiếp tục chờ đợi.",
+      "en": "Apple must adjust its after-sales policy with iPhone Duo when the lack of repair components causes customers to continue waiting."
+    },
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "c227c632e7cc673f": {
+    "title": {
+      "vi": "Tài khoản bị mất tiền do lỗi hệ thống ngân hàng, khách hàng cần làm gì?",
+      "en": "Account lost money due to banking system error, what should customers do?"
+    },
+    "summary": {
+      "vi": "Bạn đọc Thu Hà (Phú Thọ) hỏi: Khi kiểm tra tài khoản ngân hàng, tôi phát hiện số dư bị giảm dù không thực hiện giao dịch. Nếu nguyên nhân được xác định là do lỗi hệ thống ngân hàng, tôi cần làm gì để được hoàn trả số tiền đã mất?",
+      "en": "Reader Thu Ha (Phu Tho) asked: When checking my bank account, I discovered that the balance was reduced even though I did not make any transactions. If the cause is determined to be a banking system error, what do I need to do to get my lost money refunded?"
+    },
+    "translated": {
+      "en": "machine"
+    }
   }
 }
