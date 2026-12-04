@@ -11037,5 +11037,187 @@
     "translated": {
       "en": "machine"
     }
+  },
+  "0ae5061edfcb444c": {
+    "title": {
+      "en": "Copilot Code (Preview) now available to Windows Insiders: build the tool you’ve been wishing for",
+      "vi": "Mã Copilot (Bản xem trước) hiện có sẵn cho Người dùng nội bộ Windows: xây dựng công cụ mà bạn mong muốn"
+    },
+    "summary": {
+      "en": "Hello Windows Insiders, Most of us have a tool we wish existed: a tracker for a side business, a dashboard for the household budget, a study app built fr",
+      "vi": "Xin chào Người dùng nội bộ Windows, Hầu hết chúng ta đều có một công cụ mà chúng ta mong muốn tồn tại: công cụ theo dõi cho hoạt động kinh doanh phụ, bảng điều khiển cho ngân sách hộ gia đình, ứng dụng nghiên cứu được xây dựng từ"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "0baa335b8a09d433": {
+    "title": {
+      "en": "iOS 27.3 adds new setting that lots of iPhone Duo users will want to turn on",
+      "vi": "iOS 27.3 thêm cài đặt mới mà nhiều người dùng iPhone Duo sẽ muốn bật"
+    },
+    "summary": {
+      "en": "iOS 27.3 is coming soon , and it’s a big update for all iPhone users, but especially iPhone Duo owners. Here’s a new setting coming in iOS 27.3 that lots of iPhone Duo users will want to turn on.",
+      "vi": "iOS 27.3 sắp ra mắt và đây là một bản cập nhật lớn cho tất cả người dùng iPhone, đặc biệt là những người sở hữu iPhone Duo. Đây là một cài đặt mới có trong iOS 27.3 mà nhiều người dùng iPhone Duo sẽ muốn bật."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "03c152446d1be531": {
+    "title": {
+      "en": "AirPods 5 with ANC just dropped to under $100 for the first time",
+      "vi": "AirPods 5 với ANC lần đầu tiên giảm xuống dưới 100 USD"
+    },
+    "summary": {
+      "en": "You can now score the current-generation set of AirPods 5 with ANC at under $100 . I seriously love AirPods Pro 3 , and they are clearly the best AirPods (earbuds) you can buy, but the new AirPods 5 feature ANC this time around to deliver some serious value, and are now…",
+      "vi": "Giờ đây, bạn có thể chấm điểm bộ AirPods 5 thế hệ hiện tại với ANC với giá dưới 100 USD. Tôi thực sự yêu thích AirPods Pro 3 và chúng rõ ràng là AirPods (tai nghe) tốt nhất mà bạn có thể mua, nhưng AirPods 5 mới có tính năng ANC lần này sẽ mang lại một số giá trị thực sự và hiện…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "816f3c2f9304bf81": {
+    "title": {
+      "en": "10 'Find My' Hacks Every iPhone User Should Know",
+      "vi": "10 thủ thuật 'Tìm của tôi' mà mọi người dùng iPhone nên biết"
+    },
+    "summary": {
+      "en": "You don't have to lose something to get the most out of Apple's Find My app.",
+      "vi": "Bạn không cần phải mất thứ gì đó để tận dụng tối đa ứng dụng Find My của Apple."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "00f3262e545e4404": {
+    "title": {
+      "en": "Run Any PyTorch LLM Natively on Google TPUs: A Zero-to-Hero Guide to TorchTPU (Part 1)",
+      "vi": "Chạy bất kỳ PyTorch LLM nào nguyên bản trên Google TPU: Hướng dẫn Zero-to-Hero về TorchTPU (Phần 1)"
+    },
+    "summary": {
+      "en": "Run standard PyTorch and HuggingFace LLMs directly on Google Cloud TPUs using TorchTPU (torch.device('tpu')) with zero JAX wrappers. Includes execution mode benchmarks, MXU precision parity, bounded dynamism, and 36x faster StaticCache decoding on Colab TPU.",
+      "vi": "Chạy LLM PyTorch và HuggingFace tiêu chuẩn trực tiếp trên Google Cloud TPU bằng cách sử dụng TorchTPU (torch.device('tpu')) không có trình bao bọc JAX. Bao gồm các điểm chuẩn của chế độ thực thi, tính chẵn lẻ của độ chính xác MXU, tính năng động giới hạn và khả năng giải mã StaticCache nhanh hơn 36 lần trên Colab TPU."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "2785fb43f3bcde20": {
+    "title": {
+      "en": "Android 17 breaks Ray-Ban Meta calls on some phones",
+      "vi": "Android 17 phá vỡ cuộc gọi Ray-Ban Meta trên một số điện thoại"
+    },
+    "summary": {
+      "en": "One phone maker already has a fix lined up for December.",
+      "vi": "Một nhà sản xuất điện thoại đã chuẩn bị sẵn bản sửa lỗi cho tháng 12."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "e1822b03d8a3d8a1": {
+    "title": {
+      "en": "Android 17-based LineageOS PC port adds hardware video decoding, desktop Chromium, and more",
+      "vi": "Cổng PC LineageOS dựa trên Android 17 bổ sung tính năng giải mã video phần cứng, Chrome cho máy tính để bàn, v.v."
+    },
+    "summary": {
+      "en": "Some older MacBooks and HP laptops are getting fixes, too.",
+      "vi": "Một số MacBook và máy tính xách tay HP cũ hơn cũng đang được sửa lỗi."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "6bf769eb996b435b": {
+    "title": {
+      "en": "Google’s new Pillowfort tool lets you build 3D games with AI",
+      "vi": "Công cụ Pillowfort mới của Google cho phép bạn xây dựng trò chơi 3D bằng AI"
+    },
+    "summary": {
+      "en": "Time to finally bring your game ideas to life.",
+      "vi": "Đã đến lúc biến ý tưởng trò chơi của bạn thành hiện thực."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "9478993a4b63ffe8": {
+    "title": {
+      "en": "Logitech Won’t Bring G HUB to Linux, So I Chose This Open Source Alternative",
+      "vi": "Logitech sẽ không đưa G HUB lên Linux nên tôi đã chọn giải pháp thay thế nguồn mở này"
+    },
+    "summary": {
+      "en": "This free, open source tool got my Logitech G502 Hero configureable on Fedora. All it took was a web browser and a helper app. OpenMouse rocks!",
+      "vi": "Công cụ mã nguồn mở miễn phí này giúp Logitech G502 Hero của tôi có thể cấu hình được trên Fedora. Tất cả những gì bạn cần là một trình duyệt web và một ứng dụng trợ giúp. Đá OpenMouse!"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "7a0e6fb983e04c30": {
+    "title": {
+      "en": "Collabora Office for Web 26.04.6.3 Ships With Signed SBOM and Self-Hostable Machine Translation",
+      "vi": "Văn phòng Collabora dành cho Web 26.04.6.3 xuất xưởng với SBOM đã ký và bản dịch máy tự lưu trữ"
+    },
+    "summary": {
+      "en": "Similarly, Impress gets Slide Sync as a preview, and Writer picks up a Review Mode that enables tracked changes.",
+      "vi": "Tương tự, Impress lấy Đồng bộ hóa slide làm bản xem trước và Writer chọn Chế độ xem lại cho phép các thay đổi được theo dõi."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "a86cd5d3104163ff": {
+    "title": {
+      "en": "TideMail is a terminal email client that doesn’t feel like one",
+      "vi": "TideMail là một ứng dụng email đầu cuối không giống như một ứng dụng này"
+    },
+    "summary": {
+      "en": "Most of us wouldn’t choose to read our email in a terminal but TideMail, a new open source mail client, makes a solid case for doing it. And no: you won’t waste a weekend editing config files to get it up and running either. TideMail has a clear, split-pane TUI that puts…",
+      "vi": "Hầu hết chúng ta sẽ không chọn đọc email của mình trong một thiết bị đầu cuối nhưng TideMail, một ứng dụng thư khách nguồn mở mới, là một trường hợp chắc chắn để làm điều đó. Và không: bạn sẽ không lãng phí thời gian chỉnh sửa các tập tin cấu hình vào cuối tuần để thiết lập và chạy nó. TideMail có TUI phân chia rõ…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "2bbfb33122a6eefc": {
+    "title": {
+      "en": "LHB Linux Digest #26.21: Permission Denied Decoded, Container UIDs and Kubernetes Certifications",
+      "vi": "LHB Linux Digest #26.21: Giải mã quyền bị từ chối, UID vùng chứa và chứng chỉ Kubernetes"
+    },
+    "summary": {
+      "en": "The file looks fine. Something else says no.",
+      "vi": "Tập tin có vẻ ổn. Một cái gì đó khác nói không."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "24276bc070884eb5": {
+    "title": {
+      "en": "FlashAttention on TPUs (splash_sdpa), Custom Verified Pallas Kernels & XProf in TorchTPU (Part 4)",
+      "vi": "FlashAttention trên TPU (splash_sdpa), Hạt nhân Pallas đã được xác minh tùy chỉnh & XProf trong TorchTPU (Phần 4)"
+    },
+    "summary": {
+      "en": "Eliminate O(S^2) attention HBM bottlenecks on Google TPUs with torch.tpu.ops.splash_sdpa (6.39x faster at 4K, 1.2 GiB vs OOM at 8K), author custom differentiable Pallas kernels verified with pallas.verifier.verify, control 6-pass MXU float32 precision, and capture XProf hardware…",
+      "vi": "Loại bỏ tắc nghẽn HBM chú ý O(S^2) trên Google TPU bằng torch.tpu.ops.splash_sdpa (nhanh hơn 6,39 lần ở 4K, 1,2 GiB so với OOM ở 8K), hạt nhân Pallas có thể phân biệt tùy chỉnh của tác giả đã được xác minh bằng pallas.verifier.verify, kiểm soát độ chính xác MXU float32 6 lượt và nắm bắt phần cứng XProf…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "c29ba2218c0a34de": {
+    "title": {
+      "en": "Post-Training Alignment (DPO) & Live Online GRPO Reinforcement Learning on TPUs with TorchTPU (Part 3)",
+      "vi": "Điều chỉnh sau đào tạo (DPO) & Học tăng cường GRPO trực tuyến trực tiếp trên TPU với TorchTPU (Phần 3)"
+    },
+    "summary": {
+      "en": "Run static-shape compiled Direct Preference Optimization (DPO) and live online Group Relative Policy Optimization (GRPO) RL on a single 16 GiB Colab TPU (0.0% -> 96.9% math accuracy, 0 recompiles), plus Disaggregated TPU Pod RL with VeRL + vllm-torchtpu + TorchTitan.",
+      "vi": "Chạy Tối ưu hóa tùy chọn trực tiếp (DPO) được biên dịch dạng tĩnh và Tối ưu hóa chính sách tương đối nhóm (GRPO) RL trực tuyến trực tuyến trên một TPU Colab 16 GiB duy nhất (độ chính xác toán học 0,0% -> 96,9%, 0 lần biên dịch lại), cộng với TPU Pod RL phân tách với VeRL + vllm-torchtpu + TorchTitan."
+    },
+    "translated": {
+      "vi": "machine"
+    }
   }
 }
