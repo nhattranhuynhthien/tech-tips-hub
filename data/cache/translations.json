@@ -11433,5 +11433,70 @@
     "translated": {
       "en": "machine"
     }
+  },
+  "84099a80f39a3bf6": {
+    "title": {
+      "en": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "vi": "Cách huấn luyện robot của bạn, với Giám đốc điều hành Odyssey Oliver Cameron"
+    },
+    "summary": {
+      "en": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent…",
+      "vi": "Hôm nay, chúng ta có một tập thú vị về Bộ giải mã — một đoạn ghi hình trực tiếp mà chúng tôi đã thực hiện tại hội nghị AWS re:Invent với Oliver Cameron. Anh ấy là Giám đốc điều hành của Odyssey, một công ty AI xây dựng cái được gọi là mô hình thế giới có thể điều khiển robot và các thiết bị cơ khí khác trong thế giới…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "bc4948da7c358e66": {
+    "title": {
+      "en": "A great new app for saving almost anything",
+      "vi": "Một ứng dụng mới tuyệt vời để lưu hầu hết mọi thứ"
+    },
+    "summary": {
+      "en": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Warren Buffett and…",
+      "vi": "Xin chào các bạn! Chào mừng bạn đến với Trình cài đặt số 154, hướng dẫn của bạn về những thứ tốt nhất và hấp dẫn nhất trên thế giới. (Nếu bạn là người mới ở đây, xin chào mừng bạn, chúc Tuần lễ Wrapped vui vẻ và bạn cũng có thể đọc tất cả các ấn bản cũ tại trang chủ Trình cài đặt.) Tuần này, tôi đã đọc về Warren…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "004ccc8f83bd8686": {
+    "title": {
+      "en": "Russian overclocker pushes Ryzen CPU to 5.4 GHz on a PC inside an inflatable kiddie pool on a balcony in -8.5C weather",
+      "vi": "Chuyên gia ép xung người Nga đẩy CPU Ryzen lên 5,4 GHz trên PC bên trong bể bơi trẻ em bơm hơi trên ban công trong thời tiết -8,5C"
+    },
+    "summary": {
+      "en": "Russian overclocker ilyakuz33 pushed their Ryzen 5 5600 to 5.3 GHz by setting the machine inside a kiddie pool sitting on a balcony in -8.5C weather.",
+      "vi": "Chuyên gia ép xung người Nga ilyakuz33 đã đẩy chiếc Ryzen 5 5600 của họ lên 5,3 GHz bằng cách đặt máy bên trong một bể bơi dành cho trẻ em ngồi trên ban công trong thời tiết -8,5C."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "951a6154b6c674ab": {
+    "title": {
+      "vi": "WhatsApp bắt đầu yêu cầu người dùng iPhone chạy iOS cũ cập nhật, cảnh báo chỉ cần mở một website",
+      "en": "WhatsApp started asking iPhone users running old iOS to update, warning just to open a website"
+    },
+    "summary": {
+      "vi": "độc là có thể bị hack WhatsApp đang hiện cảnh báo cho người dùng iPhone chạy iOS cũ, kèm nút \"Cập",
+      "en": "Unfortunately, it's possible to be hacked. WhatsApp is showing a warning to iPhone users running older iOS, with an \"Update"
+    },
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "ec7a75aea81a31aa": {
+    "title": {
+      "vi": "100 người ảnh hưởng nhất lịch sử #19: Copernicus, người dời Trái Đất ra khỏi trung tâm vũ trụ",
+      "en": "100 most influential people in history #19: Copernicus, who moved the Earth from the center of the universe"
+    },
+    "summary": {
+      "vi": "Ngày nay học sinh nào cũng biết Trái Đất quay quanh Mặt Trời. Nhưng cách đây hơn 500 năm, người châu Âu học rằng Trái Đất đứng yên ở giữa vũ trụ, còn Mặt Trời và các hành tinh quay quanh nó. Người",
+      "en": "Today every student knows that the Earth revolves around the Sun. But more than 500 years ago, Europeans learned that the Earth stood still in the middle of the universe, and the Sun and planets revolved around it. People"
+    },
+    "translated": {
+      "en": "machine"
+    }
   }
 }
