@@ -1610,6 +1610,85 @@
       "vi": "machine"
     }
   },
+  "0ba1eb536abb8975": {
+    "id": "0ba1eb536abb8975",
+    "slug": "android-18-preps-upgrades-for-pixel-lock-screen-shortcuts-no-0ba1eb",
+    "url": "https://9to5google.com/2026/12/04/android-18-pixel-lock-screen-shortcut-notification-badge-prep",
+    "source": {
+      "id": "9to5google",
+      "name": "9to5Google",
+      "site_url": "https://9to5google.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Ben Schoon",
+    "published_at": "2026-12-04T22:55:00+00:00",
+    "fetched_at": "2026-12-05T01:54:20.419055+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Android 18 preps upgrades for Pixel lock screen shortcuts, notification badges, not live yet [Gallery]",
+      "vi": "Android 18 preps upgrades for Pixel lock screen shortcuts, notification badges, not live yet [Gallery]"
+    },
+    "summary": {
+      "en": "Google’s first Android 18 Beta is here for Pixel phones and, while there’s very little new by default, there are some features in the pipeline.",
+      "vi": "Google’s first Android 18 Beta is here for Pixel phones and, while there’s very little new by default, there are some features in the pipeline."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "983acf62ebd0600b": {
+    "id": "983acf62ebd0600b",
+    "slug": "the-first-beta-of-android-18-983acf",
+    "url": "https://developer.android.com/blog/posts/the-first-beta-of-android-18",
+    "source": {
+      "id": "android-dev",
+      "name": "Android Developers Blog",
+      "site_url": "https://android-developers.googleblog.com",
+      "kind": "news",
+      "content_type": "vendor"
+    },
+    "author": "Matthew McCullough",
+    "published_at": "2026-12-04T00:00:00+00:00",
+    "fetched_at": "2026-12-05T01:54:20.419055+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "The first beta of Android 18",
+      "vi": "The first beta of Android 18"
+    },
+    "summary": {
+      "en": "Today we're releasing the first beta of Android 18, continuing our work to build a platform that prioritizes privacy, security, and refined performance. This build kicks off our biweekly Android 18 Beta release cycle, running in parallel with the conclusion of the Android 17…",
+      "vi": "Today we're releasing the first beta of Android 18, continuing our work to build a platform that prioritizes privacy, security, and refined performance. This build kicks off our biweekly Android 18 Beta release cycle, running in parallel with the conclusion of the Android 17…"
+    },
+    "categories": [
+      "android",
+      "security"
+    ],
+    "tags": [
+      "privacy"
+    ],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
   "77e32da8e58573a6": {
     "id": "77e32da8e58573a6",
     "slug": "sap-xep-va-truyen-dat-thong-tin-phuc-tap-bang-danh-sach-duoc-77e32d",
@@ -3250,6 +3329,121 @@
       "vi": "machine"
     }
   },
+  "cb934d66bd449ae6": {
+    "id": "cb934d66bd449ae6",
+    "slug": "watchos-272-adds-new-apple-watch-trick-thats-very-convenient-cb934d",
+    "url": "https://9to5mac.com/2026/12/04/watchos-27-2-adds-new-apple-watch-trick-thats-very-convenient",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Ryan Christoffel",
+    "published_at": "2026-12-04T19:36:24+00:00",
+    "fetched_at": "2026-12-05T01:54:20.419055+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "watchOS 27.2 adds new Apple Watch trick that’s very convenient",
+      "vi": "watchOS 27.2 adds new Apple Watch trick that’s very convenient"
+    },
+    "summary": {
+      "en": "watchOS 27.2 debuted earlier this fall with a variety of Siri AI upgrades for Apple Watch, but it also introduced a convenient new trick for switching quickly between apps.",
+      "vi": "watchOS 27.2 debuted earlier this fall with a variety of Siri AI upgrades for Apple Watch, but it also introduced a convenient new trick for switching quickly between apps."
+    },
+    "categories": [
+      "macos",
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "aa98cc0564bea4c3": {
+    "id": "aa98cc0564bea4c3",
+    "slug": "how-to-install-the-android-18-beta-on-google-pixel-aa98cc",
+    "url": "https://9to5google.com/2026/12/04/how-to-install-android-18-beta-google-pixel",
+    "source": {
+      "id": "9to5google",
+      "name": "9to5Google",
+      "site_url": "https://9to5google.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Ben Schoon",
+    "published_at": "2026-12-04T21:50:00+00:00",
+    "fetched_at": "2026-12-05T01:54:20.419055+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "How to install the Android 18 Beta on Google Pixel",
+      "vi": "How to install the Android 18 Beta on Google Pixel"
+    },
+    "summary": {
+      "en": "Android 18’s first beta is here for Google Pixel devices! Here’s how to install the first Android 18 build and what devices are compatible.",
+      "vi": "Android 18’s first beta is here for Google Pixel devices! Here’s how to install the first Android 18 build and what devices are compatible."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "49e577e7d94a16fd": {
+    "id": "49e577e7d94a16fd",
+    "slug": "how-to-play-gta-6-in-dad-mode-so-your-kids-dont-see-anything-49e577",
+    "url": "https://lifehacker.com/entertainment/how-to-play-gta-6-in-parent-mode",
+    "source": {
+      "id": "lifehacker",
+      "name": "Lifehacker",
+      "site_url": "https://lifehacker.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Stephen Johnson",
+    "published_at": "2026-12-04T21:38:20+00:00",
+    "fetched_at": "2026-12-05T01:54:20.419055+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "How to Play GTA 6 in 'Dad Mode' (so Your Kids Don't See Anything M-Rated)",
+      "vi": "How to Play GTA 6 in 'Dad Mode' (so Your Kids Don't See Anything M-Rated)"
+    },
+    "summary": {
+      "en": "Vice City can be surprisingly wholesome if you know where to go and what to do.",
+      "vi": "Vice City can be surprisingly wholesome if you know where to go and what to do."
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
   "009d89703dd91abd": {
     "id": "009d89703dd91abd",
     "slug": "chinh-sua-toan-bo-ban-trinh-bay-voi-gemini-trong-google-tran-009d89",
@@ -4521,6 +4715,82 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "c7770b2bb58d409f": {
+    "id": "c7770b2bb58d409f",
+    "slug": "critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-a-c7770b",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents",
+    "source": {
+      "id": "bleepingcomputer",
+      "name": "BleepingComputer",
+      "site_url": "https://www.bleepingcomputer.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Bill Toulas",
+    "published_at": "2026-12-04T19:18:19+00:00",
+    "fetched_at": "2026-12-05T01:54:20.419055+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "vi": "Critical JetBrains TeamCity flaw exploited to hijack build agents"
+    },
+    "summary": {
+      "en": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents.",
+      "vi": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents."
+    },
+    "categories": [
+      "security"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "be6aa4972b2fa5dd": {
+    "id": "be6aa4972b2fa5dd",
+    "slug": "change-these-10-controller-settings-to-up-your-game-in-gta-6-be6aa4",
+    "url": "https://lifehacker.com/entertainment/best-controller-settings-to-change-in-gta-6",
+    "source": {
+      "id": "lifehacker",
+      "name": "Lifehacker",
+      "site_url": "https://lifehacker.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Eric Ravenscraft",
+    "published_at": "2026-12-04T21:43:02+00:00",
+    "fetched_at": "2026-12-05T01:54:20.419055+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Change These 10 Controller Settings to up Your Game in GTA 6",
+      "vi": "Change These 10 Controller Settings to up Your Game in GTA 6"
+    },
+    "summary": {
+      "en": "There are a lot of tools to make the controls in Grand Theft Auto VI easier for your preferences.",
+      "vi": "There are a lot of tools to make the controls in Grand Theft Auto VI easier for your preferences."
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "73d60418285cd4ad": {
@@ -9625,6 +9895,44 @@
     "reading_time_min": 1,
     "translated": {
       "en": "machine"
+    }
+  },
+  "8a585589d4ec323b": {
+    "id": "8a585589d4ec323b",
+    "slug": "ars-live-how-to-make-sure-ai-benefits-society-8a5855",
+    "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society",
+    "source": {
+      "id": "arstechnica",
+      "name": "Ars Technica",
+      "site_url": "https://arstechnica.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "John Timmer",
+    "published_at": "2026-12-04T19:48:39+00:00",
+    "fetched_at": "2026-12-05T01:54:20.419055+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Ars Live: How to make sure AI benefits society",
+      "vi": "Ars Live: How to make sure AI benefits society"
+    },
+    "summary": {
+      "en": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "vi": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "db85abacb121d037": {
@@ -15851,6 +16159,45 @@
       "vi": "machine"
     },
     "hidden": false
+  },
+  "7d5f5749e8da202c": {
+    "id": "7d5f5749e8da202c",
+    "slug": "how-to-find-and-upgrade-ssh-and-pgp-keys-using-p256-ed25519-7d5f57",
+    "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+    "source": {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "site_url": "https://news.ycombinator.com",
+      "kind": "news",
+      "content_type": "community"
+    },
+    "author": "lumpa",
+    "published_at": "2026-12-04T22:28:51+00:00",
+    "fetched_at": "2026-12-05T01:54:20.419055+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "vi": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519"
+    },
+    "summary": {
+      "en": "Discussion on Hacker News (104 points, 43 comments).",
+      "vi": "Discussion on Hacker News (104 points, 43 comments)."
+    },
+    "categories": [
+      "security"
+    ],
+    "tags": [],
+    "difficulty": "advanced",
+    "score": 0.87,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "hn_points": 104,
+    "translate_attempts": {
+      "vi": 1
+    }
   },
   "9af257b1b79dfc6b": {
     "id": "9af257b1b79dfc6b",
@@ -25087,41 +25434,43 @@
     "hidden": false,
     "slug": "vi-sao-wifi-trong-nha-o-rat-gan-nhung-tin-hieu-lai-yeu-hon-c-7bc142"
   },
-  "e21a1751fff0a4bf": {
-    "id": "e21a1751fff0a4bf",
-    "slug": "build-your-own-amp-modeler-78-diy-pedal-kit-from-tone3000-e21a17",
-    "url": "https://www.guitarworld.com/gear/guitar-pedals/tone3000-daisy-audio-diy-pedal-kit",
+  "63e336f5f5613547": {
+    "id": "63e336f5f5613547",
+    "slug": "rate-limiting-and-queuing-long-ai-jobs-in-nextjs-with-upstas-63e336",
+    "url": "https://dev.to/dumebii/rate-limiting-and-queuing-long-ai-jobs-in-nextjs-with-upstash-redis-and-qstash-4a8a",
     "source": {
-      "id": "hackernews",
-      "name": "Hacker News",
-      "site_url": "https://news.ycombinator.com",
-      "kind": "news",
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
       "content_type": "community"
     },
-    "author": "gregsadetsky",
-    "published_at": "2026-11-24T17:55:27+00:00",
-    "fetched_at": "2026-11-28T13:14:37.474322+00:00",
+    "author": "Dumebi Okolo",
+    "published_at": "2026-12-01T13:32:20+00:00",
+    "fetched_at": "2026-12-05T01:54:20.419055+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Build your own amp modeler: $78 DIY pedal kit from TONE3000",
-      "vi": "Xây dựng mô hình amp của riêng bạn: Bộ bàn đạp tự làm trị giá $78 từ TONE3000"
+      "en": "Rate Limiting and Queuing Long AI Jobs in Next.js with Upstash Redis and QStash",
+      "vi": "Rate Limiting and Queuing Long AI Jobs in Next.js with Upstash Redis and QStash"
     },
     "summary": {
-      "en": "Discussion on Hacker News (100 points, 25 comments).",
-      "vi": "Thảo luận về Hacker News (100 điểm, 25 bình luận)."
+      "en": "While building Ozigi, an AI content tool, we ran into two problems along the way. Its main",
+      "vi": "While building Ozigi, an AI content tool, we ran into two problems along the way. Its main"
     },
     "categories": [
-      "security"
+      "ai"
     ],
     "tags": [],
-    "difficulty": "medium",
-    "score": 0.64,
-    "howto": true,
+    "difficulty": null,
+    "score": 0.65,
+    "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": "machine"
+      "vi": false
     },
-    "hn_points": 100
+    "translate_attempts": {
+      "vi": 1
+    }
   },
   "da96698ef028a283": {
     "id": "da96698ef028a283",
@@ -25197,10 +25546,10 @@
     "hidden": false,
     "slug": "dat-wifi-xuong-san-nha-co-lam-sao-khong-hoa-ra-day-la-loi-nh-5e6652"
   },
-  "01ee4bd34dad4014": {
-    "id": "01ee4bd34dad4014",
-    "slug": "cac-mach-don-gian-co-the-tao-ra-cac-hanh-vi-phuc-tap-01ee4b",
-    "url": "https://aatishb.com/myriad/lets-build-a-brain",
+  "e21a1751fff0a4bf": {
+    "id": "e21a1751fff0a4bf",
+    "slug": "build-your-own-amp-modeler-78-diy-pedal-kit-from-tone3000-e21a17",
+    "url": "https://www.guitarworld.com/gear/guitar-pedals/tone3000-daisy-audio-diy-pedal-kit",
     "source": {
       "id": "hackernews",
       "name": "Hacker News",
@@ -25208,31 +25557,30 @@
       "kind": "news",
       "content_type": "community"
     },
-    "author": "aatish",
-    "published_at": "2026-10-27T16:01:06+00:00",
-    "fetched_at": "2026-11-01T07:38:37.124686+00:00",
+    "author": "gregsadetsky",
+    "published_at": "2026-11-24T17:55:27+00:00",
+    "fetched_at": "2026-11-28T13:14:37.474322+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Simple circuits can create complex behaviors",
-      "vi": "Các mạch đơn giản có thể tạo ra các hành vi phức tạp"
+      "en": "Build your own amp modeler: $78 DIY pedal kit from TONE3000",
+      "vi": "Xây dựng mô hình amp của riêng bạn: Bộ bàn đạp tự làm trị giá $78 từ TONE3000"
     },
     "summary": {
-      "en": "Discussion on Hacker News (239 points, 77 comments).",
-      "vi": "Thảo luận trên Hacker News (239 điểm, 77 bình luận)."
+      "en": "Discussion on Hacker News (100 points, 25 comments).",
+      "vi": "Thảo luận về Hacker News (100 điểm, 25 bình luận)."
     },
     "categories": [
       "security"
     ],
     "tags": [],
     "difficulty": "medium",
-    "score": 0.61,
+    "score": 0.64,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
     },
-    "hn_points": 239,
-    "hidden": false
+    "hn_points": 100
   },
   "789154b52a9575e1": {
     "id": "789154b52a9575e1",
@@ -25305,6 +25653,43 @@
     },
     "hidden": false,
     "slug": "loi-khuyen-cho-nhung-nguoi-dang-dung-android-677923"
+  },
+  "01ee4bd34dad4014": {
+    "id": "01ee4bd34dad4014",
+    "slug": "cac-mach-don-gian-co-the-tao-ra-cac-hanh-vi-phuc-tap-01ee4b",
+    "url": "https://aatishb.com/myriad/lets-build-a-brain",
+    "source": {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "site_url": "https://news.ycombinator.com",
+      "kind": "news",
+      "content_type": "community"
+    },
+    "author": "aatish",
+    "published_at": "2026-10-27T16:01:06+00:00",
+    "fetched_at": "2026-11-01T07:38:37.124686+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Simple circuits can create complex behaviors",
+      "vi": "Các mạch đơn giản có thể tạo ra các hành vi phức tạp"
+    },
+    "summary": {
+      "en": "Discussion on Hacker News (239 points, 77 comments).",
+      "vi": "Thảo luận trên Hacker News (239 điểm, 77 bình luận)."
+    },
+    "categories": [
+      "security"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 0.61,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hn_points": 239,
+    "hidden": false
   },
   "3cbe5eb393bebabf": {
     "id": "3cbe5eb393bebabf",

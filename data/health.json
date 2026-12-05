@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-04T19:15:28+00:00",
+  "updated_at": "2026-12-05T01:55:23+00:00",
   "sources": {
     "sspai-cn": {
       "status": "ok",
       "failure_count": 0,
-      "last_success": "2026-12-04T19:14:29.100595+00:00",
+      "last_success": "2026-12-05T01:54:21.530387+00:00",
       "last_failure": null,
       "paused_until": null,
       "last_error": null
@@ -12,7 +12,7 @@
     "ithome-cn": {
       "status": "ok",
       "failure_count": 0,
-      "last_success": "2026-12-04T19:14:29.930147+00:00",
+      "last_success": "2026-12-05T01:54:22.371621+00:00",
       "last_failure": null,
       "paused_until": null,
       "last_error": null
@@ -20,7 +20,7 @@
     "itsfoss": {
       "status": "ok",
       "failure_count": 0,
-      "last_success": "2026-12-04T19:14:31.126568+00:00",
+      "last_success": "2026-12-05T01:54:23.938127+00:00",
       "last_failure": null,
       "paused_until": null,
       "last_error": null
@@ -28,7 +28,7 @@
     "linuxhandbook": {
       "status": "ok",
       "failure_count": 0,
-      "last_success": "2026-12-04T19:14:32.485762+00:00",
+      "last_success": "2026-12-05T01:54:25.459639+00:00",
       "last_failure": null,
       "paused_until": null,
       "last_error": null
@@ -36,7 +36,7 @@
     "omgubuntu": {
       "status": "ok",
       "failure_count": 0,
-      "last_success": "2026-12-04T19:14:32.867787+00:00",
+      "last_success": "2026-12-05T01:54:25.948269+00:00",
       "last_failure": null,
       "paused_until": null,
       "last_error": null
@@ -44,7 +44,7 @@
     "hackernews": {
       "status": "ok",
       "failure_count": 0,
-      "last_success": "2026-12-04T19:14:33.262555+00:00",
+      "last_success": "2026-12-05T01:54:30.583516+00:00",
       "last_failure": null,
       "paused_until": null,
       "last_error": null
@@ -52,7 +52,7 @@
     "devto_tips": {
       "status": "ok",
       "failure_count": 0,
-      "last_success": "2026-12-04T19:14:33.657112+00:00",
+      "last_success": "2026-12-05T01:54:31.044809+00:00",
       "last_failure": null,
       "paused_until": null,
       "last_error": null
@@ -60,7 +60,7 @@
     "bleepingcomputer": {
       "status": "ok",
       "failure_count": 0,
-      "last_success": "2026-12-04T19:14:34.086523+00:00",
+      "last_success": "2026-12-05T01:54:31.452476+00:00",
       "last_failure": null,
       "paused_until": null,
       "last_error": null
@@ -68,7 +68,7 @@
     "9to5mac": {
       "status": "ok",
       "failure_count": 0,
-      "last_success": "2026-12-04T19:14:34.565962+00:00",
+      "last_success": "2026-12-05T01:54:31.981077+00:00",
       "last_failure": null,
       "paused_until": null,
       "last_error": null
@@ -76,7 +76,7 @@
     "9to5google": {
       "status": "ok",
       "failure_count": 0,
-      "last_success": "2026-12-04T19:14:35.073100+00:00",
+      "last_success": "2026-12-05T01:54:32.531715+00:00",
       "last_failure": null,
       "paused_until": null,
       "last_error": null
@@ -84,7 +84,7 @@
     "arstechnica": {
       "status": "ok",
       "failure_count": 0,
-      "last_success": "2026-12-04T19:14:35.487619+00:00",
+      "last_success": "2026-12-05T01:54:33.049495+00:00",
       "last_failure": null,
       "paused_until": null,
       "last_error": null
@@ -92,7 +92,7 @@
     "androidauthority": {
       "status": "ok",
       "failure_count": 0,
-      "last_success": "2026-12-04T19:14:36.002441+00:00",
+      "last_success": "2026-12-05T01:54:33.580460+00:00",
       "last_failure": null,
       "paused_until": null,
       "last_error": null
@@ -100,7 +100,7 @@
     "githubblog": {
       "status": "ok",
       "failure_count": 0,
-      "last_success": "2026-12-04T19:14:36.518977+00:00",
+      "last_success": "2026-12-05T01:54:34.177961+00:00",
       "last_failure": null,
       "paused_until": null,
       "last_error": null
@@ -108,7 +108,7 @@
     "krebsonsecurity": {
       "status": "ok",
       "failure_count": 0,
-      "last_success": "2026-12-04T19:14:36.958714+00:00",
+      "last_success": "2026-12-05T01:54:34.648402+00:00",
       "last_failure": null,
       "paused_until": null,
       "last_error": null
@@ -116,7 +116,7 @@
     "tomshardware": {
       "status": "ok",
       "failure_count": 0,
-      "last_success": "2026-12-04T19:14:37.644276+00:00",
+      "last_success": "2026-12-05T01:54:35.477770+00:00",
       "last_failure": null,
       "paused_until": null,
       "last_error": null
@@ -124,7 +124,7 @@
     "genk": {
       "status": "ok",
       "failure_count": 0,
-      "last_success": "2026-12-04T19:14:40.529147+00:00",
+      "last_success": "2026-12-05T01:54:38.194097+00:00",
       "last_failure": null,
       "paused_until": null,
       "last_error": null
@@ -132,7 +132,7 @@
     "tinhte": {
       "status": "ok",
       "failure_count": 0,
-      "last_success": "2026-12-04T19:14:43.353190+00:00",
+      "last_success": "2026-12-05T01:54:40.732649+00:00",
       "last_failure": null,
       "paused_until": null,
       "last_error": null
@@ -140,7 +140,7 @@
     "thanhnien_tech": {
       "status": "ok",
       "failure_count": 0,
-      "last_success": "2026-12-04T19:14:45.078299+00:00",
+      "last_success": "2026-12-05T01:54:42.137191+00:00",
       "last_failure": null,
       "paused_until": null,
       "last_error": null
@@ -148,87 +148,87 @@
     "vietnamnet_tech": {
       "status": "ok",
       "failure_count": 0,
-      "last_success": "2026-12-04T19:14:48.047227+00:00",
+      "last_success": "2026-12-05T01:54:44.970469+00:00",
       "last_failure": null,
       "paused_until": null,
       "last_error": null
     },
     "reddit-lpt": {
       "status": "paused",
-      "failure_count": 16,
+      "failure_count": 17,
       "last_success": "2026-11-10T17:57:40.117825+00:00",
-      "last_failure": "2026-12-03T19:40:14.131712+00:00",
-      "paused_until": "2026-12-04T19:40:14.131727+00:00",
+      "last_failure": "2026-12-05T01:54:45.411033+00:00",
+      "paused_until": "2026-12-06T01:54:45.411048+00:00",
       "last_error": "HTTP 404"
     },
     "reddit-androidtips": {
       "status": "paused",
-      "failure_count": 19,
+      "failure_count": 20,
       "last_success": "2026-11-01T07:39:00.911927+00:00",
-      "last_failure": "2026-12-03T19:40:16.546314+00:00",
-      "paused_until": "2026-12-04T19:40:16.546331+00:00",
+      "last_failure": "2026-12-05T01:54:47.896278+00:00",
+      "paused_until": "2026-12-06T01:54:47.896294+00:00",
       "last_error": "HTTP 429"
     },
     "reddit-iostips": {
       "status": "paused",
-      "failure_count": 19,
+      "failure_count": 20,
       "last_success": null,
-      "last_failure": "2026-12-03T19:40:18.650695+00:00",
-      "paused_until": "2026-12-04T19:40:18.650710+00:00",
+      "last_failure": "2026-12-05T01:54:50.397576+00:00",
+      "paused_until": "2026-12-06T01:54:50.397590+00:00",
       "last_error": "HTTP 429"
     },
     "reddit-win11": {
       "status": "paused",
-      "failure_count": 19,
+      "failure_count": 20,
       "last_success": null,
-      "last_failure": "2026-12-03T19:40:20.863078+00:00",
-      "paused_until": "2026-12-04T19:40:20.863093+00:00",
+      "last_failure": "2026-12-05T01:54:52.538483+00:00",
+      "paused_until": "2026-12-06T01:54:52.538499+00:00",
       "last_error": "HTTP 429"
     },
     "reddit-excel": {
       "status": "paused",
-      "failure_count": 19,
+      "failure_count": 20,
       "last_success": null,
-      "last_failure": "2026-12-03T19:40:23.030056+00:00",
-      "paused_until": "2026-12-04T19:40:23.030073+00:00",
+      "last_failure": "2026-12-05T01:54:54.775474+00:00",
+      "paused_until": "2026-12-06T01:54:54.775489+00:00",
       "last_error": "HTTP 429"
     },
     "reddit-selfhosted": {
       "status": "paused",
-      "failure_count": 19,
+      "failure_count": 20,
       "last_success": null,
-      "last_failure": "2026-12-03T19:40:25.581464+00:00",
-      "paused_until": "2026-12-04T19:40:25.581480+00:00",
+      "last_failure": "2026-12-05T01:54:56.702052+00:00",
+      "paused_until": "2026-12-06T01:54:56.702067+00:00",
       "last_error": "HTTP 429"
     },
     "reddit-linux4noobs": {
       "status": "paused",
-      "failure_count": 19,
+      "failure_count": 20,
       "last_success": null,
-      "last_failure": "2026-12-03T19:40:27.919953+00:00",
-      "paused_until": "2026-12-04T19:40:27.919968+00:00",
+      "last_failure": "2026-12-05T01:54:58.733444+00:00",
+      "paused_until": "2026-12-06T01:54:58.733460+00:00",
       "last_error": "HTTP 429"
     },
     "reddit-technology": {
       "status": "paused",
-      "failure_count": 19,
+      "failure_count": 20,
       "last_success": null,
-      "last_failure": "2026-12-03T19:40:30.402832+00:00",
-      "paused_until": "2026-12-04T19:40:30.402848+00:00",
-      "last_error": "HTTP 429"
+      "last_failure": "2026-12-05T01:55:00.048499+00:00",
+      "paused_until": "2026-12-06T01:55:00.048514+00:00",
+      "last_error": "HTTP 404"
     },
     "reddit-gadgets": {
       "status": "paused",
-      "failure_count": 19,
+      "failure_count": 20,
       "last_success": null,
-      "last_failure": "2026-12-03T19:40:32.755620+00:00",
-      "paused_until": "2026-12-04T19:40:32.755634+00:00",
+      "last_failure": "2026-12-05T01:55:02.416753+00:00",
+      "paused_until": "2026-12-06T01:55:02.416768+00:00",
       "last_error": "HTTP 429"
     },
     "hn-algolia": {
       "status": "ok",
       "failure_count": 0,
-      "last_success": "2026-12-04T19:14:48.603881+00:00",
+      "last_success": "2026-12-05T01:55:02.913832+00:00",
       "last_failure": null,
       "paused_until": null,
       "last_error": null
@@ -236,7 +236,7 @@
     "lifehacker": {
       "status": "ok",
       "failure_count": 0,
-      "last_success": "2026-12-04T19:14:50.022309+00:00",
+      "last_success": "2026-12-05T01:55:04.178683+00:00",
       "last_failure": null,
       "paused_until": null,
       "last_error": null
@@ -244,7 +244,7 @@
     "theverge": {
       "status": "ok",
       "failure_count": 0,
-      "last_success": "2026-12-04T19:14:50.467128+00:00",
+      "last_success": "2026-12-05T01:55:04.663916+00:00",
       "last_failure": null,
       "paused_until": null,
       "last_error": null
@@ -252,7 +252,7 @@
     "workspace-updates": {
       "status": "ok",
       "failure_count": 0,
-      "last_success": "2026-12-04T19:14:51.274163+00:00",
+      "last_success": "2026-12-05T01:55:05.492248+00:00",
       "last_failure": null,
       "paused_until": null,
       "last_error": null
@@ -260,7 +260,7 @@
     "android-dev": {
       "status": "ok",
       "failure_count": 0,
-      "last_success": "2026-12-04T19:14:51.947908+00:00",
+      "last_success": "2026-12-05T01:55:06.253861+00:00",
       "last_failure": null,
       "paused_until": null,
       "last_error": null
@@ -268,7 +268,7 @@
     "windows-blog": {
       "status": "ok",
       "failure_count": 0,
-      "last_success": "2026-12-04T19:14:52.387388+00:00",
+      "last_success": "2026-12-05T01:55:06.724745+00:00",
       "last_failure": null,
       "paused_until": null,
       "last_error": null
@@ -276,31 +276,31 @@
     "mozilla": {
       "status": "ok",
       "failure_count": 0,
-      "last_success": "2026-12-04T19:14:52.842499+00:00",
+      "last_success": "2026-12-05T01:55:07.186197+00:00",
       "last_failure": null,
       "paused_until": null,
       "last_error": null
     },
     "vnexpress-sohoa-news": {
       "status": "paused",
-      "failure_count": 19,
+      "failure_count": 20,
       "last_success": null,
-      "last_failure": "2026-12-03T19:40:39.236851+00:00",
-      "paused_until": "2026-12-04T19:40:39.236868+00:00",
+      "last_failure": "2026-12-05T01:55:09.003756+00:00",
+      "paused_until": "2026-12-06T01:55:09.003771+00:00",
       "last_error": "HTTP 404"
     },
     "dantri-smd": {
       "status": "paused",
-      "failure_count": 15,
+      "failure_count": 16,
       "last_success": "2026-11-11T22:48:04.421007+00:00",
-      "last_failure": "2026-12-03T19:40:40.301666+00:00",
-      "paused_until": "2026-12-04T19:40:40.301681+00:00",
+      "last_failure": "2026-12-05T01:55:10.165587+00:00",
+      "paused_until": "2026-12-06T01:55:10.165604+00:00",
       "last_error": "HTTP 404"
     },
     "tuoitre-nsso": {
       "status": "ok",
       "failure_count": 0,
-      "last_success": "2026-12-04T19:14:54.260971+00:00",
+      "last_success": "2026-12-05T01:55:11.147724+00:00",
       "last_failure": null,
       "paused_until": null,
       "last_error": null
@@ -308,7 +308,7 @@
     "obsidian-release": {
       "status": "ok",
       "failure_count": 0,
-      "last_success": "2026-12-04T19:14:54.723333+00:00",
+      "last_success": "2026-12-05T01:55:11.697399+00:00",
       "last_failure": null,
       "paused_until": null,
       "last_error": null
@@ -316,7 +316,7 @@
     "powertoys-release": {
       "status": "ok",
       "failure_count": 0,
-      "last_success": "2026-12-04T19:14:56.172737+00:00",
+      "last_success": "2026-12-05T01:55:13.088056+00:00",
       "last_failure": null,
       "paused_until": null,
       "last_error": null

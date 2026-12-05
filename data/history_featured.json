@@ -1,11 +1,5 @@
 [
   {
-    "id": "c1605ed0d66185da",
-    "title": "Bây giờ Nginx có lỗ hổng nghiêm trọng",
-    "featured_at": "2026-11-20T13:12:01.996596+00:00",
-    "date": "2026-11-20"
-  },
-  {
     "id": "c380359255265543",
     "title": "4 GB nhật ký mỗi phút: Một sự cố giám sát Kafka có 20 phút dự phòng",
     "featured_at": "2026-11-21T02:31:10.663863+00:00",
@@ -88,5 +82,11 @@
     "title": "Bỏ qua các nhà bảo trì hạt nhân Linux trong 7 ngày và báo cáo bảo mật của bạn sẽ bị hủy",
     "featured_at": "2026-12-04T10:21:40.487259+00:00",
     "date": "2026-12-04"
+  },
+  {
+    "id": "00f3262e545e4404",
+    "title": "Chạy bất kỳ PyTorch LLM nào nguyên bản trên Google TPU: Hướng dẫn Zero-to-Hero về TorchTPU (Phần 1)",
+    "featured_at": "2026-12-05T01:55:23.548781+00:00",
+    "date": "2026-12-05"
   }
 ]
