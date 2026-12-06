@@ -1719,6 +1719,48 @@
       "vi": "machine"
     }
   },
+  "56d491ee42677a02": {
+    "id": "56d491ee42677a02",
+    "slug": "12-8-0-3d-36texture-8k-56d491",
+    "url": "https://www.ithome.com/1/037/707.htm",
+    "source": {
+      "id": "ithome-cn",
+      "name": "IT之家",
+      "site_url": "https://www.ithome.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-06T08:27:35+00:00",
+    "fetched_at": "2026-12-06T08:57:48.975338+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "腾讯云：12 月 8 日 0 点对混元 3D 3.6&Texture 积分档位调整，标准、高清、8K 超清三档计费",
+      "vi": "腾讯云：12 月 8 日 0 点对混元 3D 3.6&Texture 积分档位调整，标准、高清、8K 超清三档计费",
+      "en": "腾讯云：12 月 8 日 0 点对混元 3D 3.6&Texture 积分档位调整，标准、高清、8K 超清三档计费"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 6 日消息，12 月 6 日，腾讯云宣布，将在 2026 年 12 月 8 日 0 点对混元 3D 3.6（Hy3D 3.6）及混元 3D Texture（Hy3D Texture 3.6）相关接口的积分计费方式进行了梳理与优化。 IT之家从公告获悉，优化后，接口将支持按 标准、高清、8K 超清 三档分辨率分别计费，用户可根据业务场景按需选择。计费按用户所选档位执行，用量与档位一一对应。同时，腾讯云对各档位的积分档位做了动态的调整，标准与高清档位所需积分相应优化，整体更贴合实际用量…",
+      "vi": "IT之家 12 月 6 日消息，12 月 6 日，腾讯云宣布，将在 2026 年 12 月 8 日 0 点对混元 3D 3.6（Hy3D 3.6）及混元 3D Texture（Hy3D Texture 3.6）相关接口的积分计费方式进行了梳理与优化。 IT之家从公告获悉，优化后，接口将支持按 标准、高清、8K 超清 三档分辨率分别计费，用户可根据业务场景按需选择。计费按用户所选档位执行，用量与档位一一对应。同时，腾讯云对各档位的积分档位做了动态的调整，标准与高清档位所需积分相应优化，整体更贴合实际用量…",
+      "en": "IT之家 12 月 6 日消息，12 月 6 日，腾讯云宣布，将在 2026 年 12 月 8 日 0 点对混元 3D 3.6（Hy3D 3.6）及混元 3D Texture（Hy3D Texture 3.6）相关接口的积分计费方式进行了梳理与优化。 IT之家从公告获悉，优化后，接口将支持按 标准、高清、8K 超清 三档分辨率分别计费，用户可根据业务场景按需选择。计费按用户所选档位执行，用量与档位一一对应。同时，腾讯云对各档位的积分档位做了动态的调整，标准与高清档位所需积分相应优化，整体更贴合实际用量…"
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
+    }
+  },
   "77e32da8e58573a6": {
     "id": "77e32da8e58573a6",
     "slug": "sap-xep-va-truyen-dat-thong-tin-phuc-tap-bang-danh-sach-duoc-77e32d",
@@ -7374,6 +7416,48 @@
       "vi": "machine"
     }
   },
+  "d81407d48b2cc185": {
+    "id": "d81407d48b2cc185",
+    "slug": "ohmyshot-cleanshot-x-d81407",
+    "url": "https://sspai.com/post/119330",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Morax",
+    "published_at": "2026-12-06T07:16:26+00:00",
+    "fetched_at": "2026-12-06T08:57:48.975338+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
+      "vi": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
+      "en": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求"
+    },
+    "summary": {
+      "zh-CN": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+      "vi": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+      "en": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文"
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
+    }
+  },
   "c80c5fcac2e3fe98": {
     "id": "c80c5fcac2e3fe98",
     "slug": "euro-office-the-onlyoffice-fork-now-has-a-desktop-app-c80c5f",
@@ -10086,6 +10170,82 @@
     "reading_time_min": 1,
     "translated": {
       "en": "machine"
+    }
+  },
+  "98fea822ad9e3a2b": {
+    "id": "98fea822ad9e3a2b",
+    "slug": "mot-cai-dat-wi-fi-khien-tv-thong-minh-tai-cham-va-giat-hinh-98fea8",
+    "url": "https://thanhnien.vn/mot-cai-dat-wi-fi-khien-tv-thong-minh-tai-cham-va-giat-hinh-185261205140746514.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-06T08:12:00+00:00",
+    "fetched_at": "2026-12-06T08:57:48.975338+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Một cài đặt Wi-Fi khiến TV thông minh tải chậm và giật hình",
+      "en": "Một cài đặt Wi-Fi khiến TV thông minh tải chậm và giật hình"
+    },
+    "summary": {
+      "vi": "Một thiết lập mặc định trên router có thể là nguyên nhân khiến TV thông minh thường xuyên giật hình dù mạng Wi-Fi vẫn ổn định.",
+      "en": "Một thiết lập mặc định trên router có thể là nguyên nhân khiến TV thông minh thường xuyên giật hình dù mạng Wi-Fi vẫn ổn định."
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": false
+    },
+    "translate_attempts": {
+      "en": 1
+    }
+  },
+  "07306fcaadcd9031": {
+    "id": "07306fcaadcd9031",
+    "slug": "dung-ai-tao-600-trieu-ho-so-ca-nhan-gia-de-gai-bay-tin-tac-07306f",
+    "url": "https://thanhnien.vn/dung-ai-tao-600-trieu-ho-so-ca-nhan-gia-de-gai-bay-tin-tac-185261206082548515.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-06T07:00:00+00:00",
+    "fetched_at": "2026-12-06T08:57:48.975338+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Dùng AI tạo 600 triệu hồ sơ cá nhân giả để gài bẫy tin tặc",
+      "en": "Dùng AI tạo 600 triệu hồ sơ cá nhân giả để gài bẫy tin tặc"
+    },
+    "summary": {
+      "vi": "Thay vì ngăn chặn tin tặc đánh cắp thông tin, một dự án tại Nhật Bản tìm cách khiến những dữ liệu này trở nên vô giá trị.",
+      "en": "Thay vì ngăn chặn tin tặc đánh cắp thông tin, một dự án tại Nhật Bản tìm cách khiến những dữ liệu này trở nên vô giá trị."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": false
+    },
+    "translate_attempts": {
+      "en": 1
     }
   },
   "db85abacb121d037": {
