@@ -1,17 +1,5 @@
 [
   {
-    "id": "c380359255265543",
-    "title": "4 GB nhật ký mỗi phút: Một sự cố giám sát Kafka có 20 phút dự phòng",
-    "featured_at": "2026-11-21T02:31:10.663863+00:00",
-    "date": "2026-11-21"
-  },
-  {
-    "id": "014fbd7525a9667d",
-    "title": "Chương 4: Xây dựng Tác nhân AI cá nhân với n8n",
-    "featured_at": "2026-11-22T00:27:14.155691+00:00",
-    "date": "2026-11-22"
-  },
-  {
     "id": "ae6c3ff4fe1c414b",
     "title": "Chương 3: Xây dựng quy trình làm việc đầu tiên của bạn trong n8n",
     "featured_at": "2026-11-23T03:48:09.347068+00:00",
@@ -88,5 +76,11 @@
     "title": "Chạy bất kỳ PyTorch LLM nào nguyên bản trên Google TPU: Hướng dẫn Zero-to-Hero về TorchTPU (Phần 1)",
     "featured_at": "2026-12-05T01:55:23.548781+00:00",
     "date": "2026-12-05"
+  },
+  {
+    "id": "338a7ba8690a2ee3",
+    "title": "Công ty có trụ sở tại Vương quốc Anh này đang mang lại cho chúng tôi hy vọng về Đồng hồ GPS nguồn mở dành cho các nhà xây dựng",
+    "featured_at": "2026-12-06T01:04:16.976568+00:00",
+    "date": "2026-12-06"
   }
 ]
