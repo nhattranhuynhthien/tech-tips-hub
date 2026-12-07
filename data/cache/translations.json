@@ -11498,5 +11498,206 @@
     "translated": {
       "en": "machine"
     }
+  },
+  "56d491ee42677a02": {
+    "title": {
+      "zh-CN": "腾讯云：12 月 8 日 0 点对混元 3D 3.6&Texture 积分档位调整，标准、高清、8K 超清三档计费",
+      "vi": "Tencent Cloud: Hunyuan 3D 3.6&Các điểm kết cấu sẽ được điều chỉnh vào lúc 0:00 ngày 8 tháng 12, với ba mức thanh toán: tiêu chuẩn, độ phân giải cao và độ phân giải siêu cao 8K.",
+      "en": "Tencent Cloud: Hunyuan 3D 3.6&Texture points will be adjusted at 0:00 on December 8, with three levels of billing: standard, high-definition, and 8K ultra-definition."
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 6 日消息，12 月 6 日，腾讯云宣布，将在 2026 年 12 月 8 日 0 点对混元 3D 3.6（Hy3D 3.6）及混元 3D Texture（Hy3D Texture 3.6）相关接口的积分计费方式进行了梳理与优化。 IT之家从公告获悉，优化后，接口将支持按 标准、高清、8K 超清 三档分辨率分别计费，用户可根据业务场景按需选择。计费按用户所选档位执行，用量与档位一一对应。同时，腾讯云对各档位的积分档位做了动态的调整，标准与高清档位所需积分相应优化，整体更贴合实际用量…",
+      "vi": "IT House News vào ngày 6 tháng 12. Vào ngày 6 tháng 12, Tencent Cloud đã thông báo rằng họ sẽ sắp xếp và tối ưu hóa các phương thức thanh toán điểm của các giao diện liên quan đến Hunyuan 3D 3.6 (Hy3D 3.6) và Hunyuan 3D Họa tiết (Hy3D Họa tiết 3.6) vào lúc 0:00 ngày 8 tháng 12 năm 2026. IT House được biết từ thông báo…",
+      "en": "IT House News on December 6. On December 6, Tencent Cloud announced that it will sort out and optimize the point billing methods of Hunyuan 3D 3.6 (Hy3D 3.6) and Hunyuan 3D Texture (Hy3D Texture 3.6) related interfaces at 0:00 on December 8, 2026. IT House learned from the announcement that after optimization, the…"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "d81407d48b2cc185": {
+    "title": {
+      "zh-CN": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
+      "vi": "OhMyShot: Giải pháp thay thế CleanShot X mã nguồn mở, toàn diện cho các nhu cầu chung",
+      "en": "OhMyShot: Open source CleanShot X alternative, one-stop solution for common needs"
+    },
+    "summary": {
+      "zh-CN": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+      "vi": "Được đề xuất trên trang chủ Matrix Matrix là một cộng đồng viết lách thiểu số. Chúng tôi chủ trương chia sẻ trải nghiệm thực tế về sản phẩm, kinh nghiệm và suy nghĩ thực tế. Đôi khi, chúng tôi sẽ chọn những bài viết chất lượng cao nhất của Matrix để giới thiệu những trải nghiệm và ý kiến ​​xác thực nhất từ ​​người…",
+      "en": "Recommended on Matrix home page Matrix is ​​a minority writing community. We advocate sharing real product experiences, practical experiences and thoughts. We will occasionally select Matrix's highest-quality articles to showcase the most authentic experiences and opinions from users. The article represents the…"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "c4f7c51ab02503e4": {
+    "title": {
+      "en": "Elecrow PiTower Gen 2 Gives Your Raspberry Pi 5 a Mini PC Makeover",
+      "vi": "Elecrow PiTower Gen 2 mang đến cho Raspberry Pi 5 của bạn một diện mạo mới cho PC mini"
+    },
+    "summary": {
+      "en": "A bigger screen, dual SSD slots and an easier build make Elecrow PiTower Gen 2 a nicer case for your Raspberry Pi 5.",
+      "vi": "Màn hình lớn hơn, khe cắm SSD kép và cấu trúc dễ dàng hơn giúp Elecrow PiTower Gen 2 trở thành một chiếc vỏ đẹp hơn cho Raspberry Pi 5 của bạn."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "dabedca5e861aedf": {
+    "title": {
+      "en": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "vi": "Honeypot ArtexPot khai thác lỗ hổng ARTEX AI để hack lại kẻ tấn công"
+    },
+    "summary": {
+      "en": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment.",
+      "vi": "Honeypot mã nguồn mở có tên ArtexPot sẽ lật ngược tình thế trên khung pentesting ARTEX AI bằng cách khai thác lỗ hổng trong nền tảng để \"hack back\" và xâm phạm môi trường của kẻ tấn công."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "de9e873ad9967df9": {
+    "title": {
+      "en": "Apple could build an App Store for AI agents",
+      "vi": "Apple có thể xây dựng App Store cho các đại lý AI"
+    },
+    "summary": {
+      "en": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman…",
+      "vi": "Chúng tôi biết Apple đang chạy đua để biến Siri thành một chatbot AI hoàn toàn tự động và đang nỗ lực tích hợp nó với các dịch vụ của bên thứ ba. Đã có suy đoán rằng các tiện ích mở rộng của bên thứ ba đó có thể có phần riêng của chúng trên App Store. Nhưng thông tin mới nhất từ ​​Mark Gurman của Bloomberg…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "ee15c5b8f713bdb5": {
+    "title": {
+      "en": "LLM UI Smells and How to Avoid Them",
+      "vi": "Mùi UI LLM và cách tránh chúng"
+    },
+    "summary": {
+      "en": "Discussion on Hacker News (302 points, 140 comments).",
+      "vi": "Thảo luận về Hacker News (302 điểm, 140 bình luận)."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "734b88411afed96d": {
+    "title": {
+      "en": "Steam game lets you build your own GPU from scratch",
+      "vi": "Trò chơi Steam cho phép bạn xây dựng GPU của riêng mình từ đầu"
+    },
+    "summary": {
+      "en": "It's an engineering game, a puzzle game, a logic game, a systems optimization game, and a factory simulation game, all in one.",
+      "vi": "Đó là một trò chơi kỹ thuật, một trò chơi giải đố, một trò chơi logic, một trò chơi tối ưu hóa hệ thống và một trò chơi mô phỏng nhà máy, tất cả trong một."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "f40b528329589c5c": {
+    "title": {
+      "en": "Making It Easier to Build and Ship Games on Xbox",
+      "vi": "Giúp việc xây dựng và vận chuyển trò chơi trên Xbox dễ dàng hơn"
+    },
+    "summary": {
+      "en": "Discussion on Hacker News (147 points, 66 comments).",
+      "vi": "Thảo luận về Hacker News (147 điểm, 66 bình luận)."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "676d08f6c8bbfb0f": {
+    "title": {
+      "en": "Ashy Terminal: SSH, SFTP and a File Manager in One Terminal",
+      "vi": "Ashy Terminal: SSH, SFTP và Trình quản lý tệp trong một thiết bị đầu cuối"
+    },
+    "summary": {
+      "en": "If you remember or use MobaXterm, here is a free and open source alternative terminal for Linux users.",
+      "vi": "Nếu bạn nhớ hoặc sử dụng MobaXterm thì đây là một thiết bị đầu cuối thay thế mã nguồn mở và miễn phí dành cho người dùng Linux."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "0a0b2ce67c38e3fc": {
+    "title": {
+      "en": "Purism’s next Linux phone gets a major CPU upgrade",
+      "vi": "Điện thoại Linux tiếp theo của Purism được nâng cấp CPU lớn"
+    },
+    "summary": {
+      "en": "Purism has announced a major hardware change for its upcoming Librem 5 v2 Linux smartphone. The crowdfunding campaign for the Librem 5 v2 launched in November with a spec sheet built around a SpacemiT K1 RISC-V processor. That’s changed. Purism now say the Librem 5 V2 will be…",
+      "vi": "Purism đã công bố một thay đổi lớn về phần cứng cho điện thoại thông minh Librem 5 v2 Linux sắp ra mắt của mình. Chiến dịch gây quỹ cộng đồng cho Librem 5 v2 đã ra mắt vào tháng 11 với bảng thông số kỹ thuật được xây dựng xung quanh bộ xử lý SpacemiT K1 RISC-V. Điều đó đã thay đổi. Chủ nghĩa thuần túy bây giờ nói rằng…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "4f40585c39365bf6": {
+    "title": {
+      "en": "DeaDBeef 1.10.4 adds easy layout undo, cover art editing",
+      "vi": "DeaDBeef 1.10.4 bổ sung khả năng hoàn tác bố cục dễ dàng, chỉnh sửa ảnh bìa"
+    },
+    "summary": {
+      "en": "A new version of DeaDBeef, the open source audio player, is out with support for playing network streams and HLS via ffmpeg. DeaDBeeF 1.10.4 bolsters handling, re-enabling its MusicBrainz cover art fetcher and adding an option to hide the inline album art in the media library…",
+      "vi": "Một phiên bản mới của DeaDBeef, trình phát âm thanh nguồn mở, đã ra mắt với sự hỗ trợ phát các luồng mạng và HLS qua ffmpeg. DeaDBeeF 1.10.4 tăng cường khả năng xử lý, kích hoạt lại trình tìm nạp ảnh bìa MusicBrainz và thêm tùy chọn ẩn ảnh bìa album nội tuyến trong thư viện phương tiện…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "abb001f316896335": {
+    "title": {
+      "en": "Dónde quedan tus console.log en AWS Lambda (CloudWatch Logs)",
+      "vi": "Bạn có thể sử dụng console.log trên AWS Lambda (CloudWatch Logs)"
+    },
+    "summary": {
+      "en": "Si tu función de AWS Lambda corre pero no sabes dónde están sus logs, están en Amazon CloudWatch",
+      "vi": "Bạn có thể sử dụng chức năng AWS Lambda của mình để không bị mất nhật ký trên nhật ký của mình, trên Amazon CloudWatch"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "98fea822ad9e3a2b": {
+    "title": {
+      "vi": "Một cài đặt Wi-Fi khiến TV thông minh tải chậm và giật hình",
+      "en": "A Wi-Fi setting causes smart TVs to load slowly and stutter"
+    },
+    "summary": {
+      "vi": "Một thiết lập mặc định trên router có thể là nguyên nhân khiến TV thông minh thường xuyên giật hình dù mạng Wi-Fi vẫn ổn định.",
+      "en": "A default setting on the router can cause smart TVs to stutter frequently even though the Wi-Fi network is stable."
+    },
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "07306fcaadcd9031": {
+    "title": {
+      "vi": "Dùng AI tạo 600 triệu hồ sơ cá nhân giả để gài bẫy tin tặc",
+      "en": "Using AI to create 600 million fake personal profiles to trap hackers"
+    },
+    "summary": {
+      "vi": "Thay vì ngăn chặn tin tặc đánh cắp thông tin, một dự án tại Nhật Bản tìm cách khiến những dữ liệu này trở nên vô giá trị.",
+      "en": "Instead of preventing hackers from stealing information, a project in Japan seeks to make this data worthless."
+    },
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "ef7585aae39143f2": {
+    "title": {
+      "vi": "Trải nghiệm ghế Hbada E3 Ultra AI: lưng dưới tự đỡ theo người, ngồi không bị đứng im",
+      "en": "Experience the Hbada E3 Ultra AI chair: the lower back supports itself, so you don't have to sit still"
+    },
+    "summary": {
+      "vi": "Ngồi ghế công thái học lâu năm thì anh em sẽ thấy cái phần mình muốn chỉnh nhiều nhất là phần đỡ lưng dưới. Mà nó lại khó chỉnh nhất, thường mình phải luồn tay ra sau lưng mò mò, và hầu hết chỉ",
+      "en": "If you sit in an ergonomic chair for a long time, you will find that the part you want to adjust the most is the lower back support. But it's the most difficult to adjust, often I have to reach behind my back to fumble with it, and most of the time it's just"
+    },
+    "translated": {
+      "en": "machine"
+    }
   }
 }
