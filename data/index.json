@@ -1833,6 +1833,49 @@
       "en": false
     },
     "translate_attempts": {
+      "vi": 2,
+      "en": 2
+    }
+  },
+  "b6bd3128af7cc03d": {
+    "id": "b6bd3128af7cc03d",
+    "slug": "watchos-273-rc-b6bd31",
+    "url": "https://www.ithome.com/1/038/312.htm",
+    "source": {
+      "id": "ithome-cn",
+      "name": "IT之家",
+      "site_url": "https://www.ithome.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-07T18:25:24+00:00",
+    "fetched_at": "2026-12-07T23:00:43.805734+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "苹果 watchOS 27.3 RC 发布",
+      "vi": "苹果 watchOS 27.3 RC 发布",
+      "en": "苹果 watchOS 27.3 RC 发布"
+    },
+    "summary": {
+      "zh-CN": "【 点此直达升级教程 】 IT之家 12 月 8 日消息，苹果今日向 Apple Watch 用户推送了 watchOS 27.3 RC 更新（内部版本号：24S309），本次更新距离上次发布 Beta/RC 间隔 7 天。 如何升级 iOS / iPadOS / watchOS / macOS 开发版和公测版？ • 公开测试版 ：需注册 Apple Beta 版软件计划 ，之后通过【设置】【通用】【软件更新】【Beta 版更新】来升级； • 开发预览版 ：需登录注册 苹果开发者计划 ，之后通过【设置】【通用】【软件更新】来升级。 附苹果 iOS…",
+      "vi": "【 点此直达升级教程 】 IT之家 12 月 8 日消息，苹果今日向 Apple Watch 用户推送了 watchOS 27.3 RC 更新（内部版本号：24S309），本次更新距离上次发布 Beta/RC 间隔 7 天。 如何升级 iOS / iPadOS / watchOS / macOS 开发版和公测版？ • 公开测试版 ：需注册 Apple Beta 版软件计划 ，之后通过【设置】【通用】【软件更新】【Beta 版更新】来升级； • 开发预览版 ：需登录注册 苹果开发者计划 ，之后通过【设置】【通用】【软件更新】来升级。 附苹果 iOS…",
+      "en": "【 点此直达升级教程 】 IT之家 12 月 8 日消息，苹果今日向 Apple Watch 用户推送了 watchOS 27.3 RC 更新（内部版本号：24S309），本次更新距离上次发布 Beta/RC 间隔 7 天。 如何升级 iOS / iPadOS / watchOS / macOS 开发版和公测版？ • 公开测试版 ：需注册 Apple Beta 版软件计划 ，之后通过【设置】【通用】【软件更新】【Beta 版更新】来升级； • 开发预览版 ：需登录注册 苹果开发者计划 ，之后通过【设置】【通用】【软件更新】来升级。 附苹果 iOS…"
+    },
+    "categories": [
+      "macos",
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
       "vi": 1,
       "en": 1
     }
@@ -1873,6 +1916,92 @@
     },
     "hidden": false
   },
+  "0b9c41ecea584a86": {
+    "id": "0b9c41ecea584a86",
+    "slug": "macos-273-rc-0b9c41",
+    "url": "https://www.ithome.com/1/038/310.htm",
+    "source": {
+      "id": "ithome-cn",
+      "name": "IT之家",
+      "site_url": "https://www.ithome.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-07T18:25:23+00:00",
+    "fetched_at": "2026-12-07T23:00:43.805734+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "苹果 macOS 27.3 RC 发布",
+      "vi": "苹果 macOS 27.3 RC 发布",
+      "en": "苹果 macOS 27.3 RC 发布"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 8 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.3 RC 更新（内部版本号：26C60），本次更新距离上次发布 Beta/RC 间隔 7 天。 如何升级 iOS / iPadOS / watchOS / macOS 开发版和公测版？ • 公开测试版 ：需注册 Apple Beta 版软件计划 ，之后通过【设置】【通用】【软件更新】【Beta 版更新】来升级； • 开发预览版 ：需登录注册 苹果开发者计划 ，之后通过【设置】【通用】【软件更新】来升级。 附苹果 iOS 历史固件下载大全： 《 苹果 iOS /…",
+      "vi": "IT之家 12 月 8 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.3 RC 更新（内部版本号：26C60），本次更新距离上次发布 Beta/RC 间隔 7 天。 如何升级 iOS / iPadOS / watchOS / macOS 开发版和公测版？ • 公开测试版 ：需注册 Apple Beta 版软件计划 ，之后通过【设置】【通用】【软件更新】【Beta 版更新】来升级； • 开发预览版 ：需登录注册 苹果开发者计划 ，之后通过【设置】【通用】【软件更新】来升级。 附苹果 iOS 历史固件下载大全： 《 苹果 iOS /…",
+      "en": "IT之家 12 月 8 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.3 RC 更新（内部版本号：26C60），本次更新距离上次发布 Beta/RC 间隔 7 天。 如何升级 iOS / iPadOS / watchOS / macOS 开发版和公测版？ • 公开测试版 ：需注册 Apple Beta 版软件计划 ，之后通过【设置】【通用】【软件更新】【Beta 版更新】来升级； • 开发预览版 ：需登录注册 苹果开发者计划 ，之后通过【设置】【通用】【软件更新】来升级。 附苹果 iOS 历史固件下载大全： 《 苹果 iOS /…"
+    },
+    "categories": [
+      "macos",
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
+    }
+  },
+  "db25684f15884c44": {
+    "id": "db25684f15884c44",
+    "slug": "iosipados-273-rc-db2568",
+    "url": "https://www.ithome.com/1/038/309.htm",
+    "source": {
+      "id": "ithome-cn",
+      "name": "IT之家",
+      "site_url": "https://www.ithome.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-07T18:25:23+00:00",
+    "fetched_at": "2026-12-07T23:00:43.805734+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "苹果 iOS/iPadOS 27.3 RC 发布",
+      "vi": "苹果 iOS/iPadOS 27.3 RC 发布",
+      "en": "苹果 iOS/iPadOS 27.3 RC 发布"
+    },
+    "summary": {
+      "zh-CN": "【 点此直达升级教程 】 IT之家 12 月 8 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS/iPadOS 27.3 RC 更新（内部版本号：24C65），本次更新距离上次发布 Beta/RC 间隔 7 天。 如何升级 iOS / iPadOS / watchOS / macOS 开发版和公测版？ • 公开测试版 ：需注册 Apple Beta 版软件计划 ，之后通过【设置】【通用】【软件更新】【Beta 版更新】来升级； • 开发预览版 ：需登录注册 苹果开发者计划 ，之后通过【设置】【通用】【软件更新】来升级。 附苹果…",
+      "vi": "【 点此直达升级教程 】 IT之家 12 月 8 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS/iPadOS 27.3 RC 更新（内部版本号：24C65），本次更新距离上次发布 Beta/RC 间隔 7 天。 如何升级 iOS / iPadOS / watchOS / macOS 开发版和公测版？ • 公开测试版 ：需注册 Apple Beta 版软件计划 ，之后通过【设置】【通用】【软件更新】【Beta 版更新】来升级； • 开发预览版 ：需登录注册 苹果开发者计划 ，之后通过【设置】【通用】【软件更新】来升级。 附苹果…",
+      "en": "【 点此直达升级教程 】 IT之家 12 月 8 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS/iPadOS 27.3 RC 更新（内部版本号：24C65），本次更新距离上次发布 Beta/RC 间隔 7 天。 如何升级 iOS / iPadOS / watchOS / macOS 开发版和公测版？ • 公开测试版 ：需注册 Apple Beta 版软件计划 ，之后通过【设置】【通用】【软件更新】【Beta 版更新】来升级； • 开发预览版 ：需登录注册 苹果开发者计划 ，之后通过【设置】【通用】【软件更新】来升级。 附苹果…"
+    },
+    "categories": [
+      "macos",
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
+    }
+  },
   "7b79f8be4c63a7e9": {
     "id": "7b79f8be4c63a7e9",
     "slug": "schedule-meetings-with-a-default-5-minute-buffer-in-google-c-7b79f8",
@@ -1906,6 +2035,49 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "b547b503d282d751": {
+    "id": "b547b503d282d751",
+    "slug": "apple-watch-id-iphone-b547b5",
+    "url": "https://www.ithome.com/1/038/305.htm",
+    "source": {
+      "id": "ithome-cn",
+      "name": "IT之家",
+      "site_url": "https://www.ithome.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-07T15:24:36+00:00",
+    "fetched_at": "2026-12-07T23:00:43.805734+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "Apple Watch 解锁有望提速，消息称苹果为配备面容 ID 的 iPhone 测试免等待解锁",
+      "vi": "Apple Watch 解锁有望提速，消息称苹果为配备面容 ID 的 iPhone 测试免等待解锁",
+      "en": "Apple Watch 解锁有望提速，消息称苹果为配备面容 ID 的 iPhone 测试免等待解锁"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 7 日消息，据代码发掘者 pdfu 今日爆料，苹果正在为配备面容 ID 的 iPhone 优化 Apple Watch 解锁逻辑， 让手机能够立刻启动 Apple Watch 解锁 。 据IT之家了解，苹果最早在 2021 年的 iOS 14.5 中，为 iPhone 加入 Apple Watch 解锁功能。当时这项功能的设计初衷，是应对用户经常佩戴口罩的场景。当面容 ID 检测到用户面部被口罩遮挡时，就会启动 Apple Watch 解锁。 如今这项功能的逻辑，在配备面容 ID 的 iPhone…",
+      "vi": "IT之家 12 月 7 日消息，据代码发掘者 pdfu 今日爆料，苹果正在为配备面容 ID 的 iPhone 优化 Apple Watch 解锁逻辑， 让手机能够立刻启动 Apple Watch 解锁 。 据IT之家了解，苹果最早在 2021 年的 iOS 14.5 中，为 iPhone 加入 Apple Watch 解锁功能。当时这项功能的设计初衷，是应对用户经常佩戴口罩的场景。当面容 ID 检测到用户面部被口罩遮挡时，就会启动 Apple Watch 解锁。 如今这项功能的逻辑，在配备面容 ID 的 iPhone…",
+      "en": "IT之家 12 月 7 日消息，据代码发掘者 pdfu 今日爆料，苹果正在为配备面容 ID 的 iPhone 优化 Apple Watch 解锁逻辑， 让手机能够立刻启动 Apple Watch 解锁 。 据IT之家了解，苹果最早在 2021 年的 iOS 14.5 中，为 iPhone 加入 Apple Watch 解锁功能。当时这项功能的设计初衷，是应对用户经常佩戴口罩的场景。当面容 ID 检测到用户面部被口罩遮挡时，就会启动 Apple Watch 解锁。 如今这项功能的逻辑，在配备面容 ID 的 iPhone…"
+    },
+    "categories": [
+      "macos",
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
     }
   },
   "673a0004d679b424": {
@@ -3688,6 +3860,121 @@
       "vi": false
     },
     "translate_attempts": {
+      "vi": 2
+    }
+  },
+  "385107f3bc6cae71": {
+    "id": "385107f3bc6cae71",
+    "slug": "ios-273-adds-brand-new-app-icon-in-rc-for-unreleased-apple-a-385107",
+    "url": "https://9to5mac.com/2026/12/07/ios-27-3-adds-brand-new-app-icon-in-rc-for-unreleased-apple-app",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Ryan Christoffel",
+    "published_at": "2026-12-07T19:38:49+00:00",
+    "fetched_at": "2026-12-07T23:00:43.805734+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "iOS 27.3 adds brand new app icon in RC for unreleased Apple app",
+      "vi": "iOS 27.3 adds brand new app icon in RC for unreleased Apple app"
+    },
+    "summary": {
+      "en": "iOS 27.3’s RC (release candidate) debuted today , and Andreas Storm discovered it includes a hidden new app icon for an unreleased ‘Soundscapes’ app. Here’s what we know so far.",
+      "vi": "iOS 27.3’s RC (release candidate) debuted today , and Andreas Storm discovered it includes a hidden new app icon for an unreleased ‘Soundscapes’ app. Here’s what we know so far."
+    },
+    "categories": [
+      "ios",
+      "macos"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "7b5831ff59912a7d": {
+    "id": "7b5831ff59912a7d",
+    "slug": "holiday-gift-guide-the-best-voice-translators-of-2026-for-fa-7b5831",
+    "url": "https://www.androidauthority.com/best-voice-translators-2026-3743264",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Ankit Banerjee",
+    "published_at": "2026-12-07T19:10:37+00:00",
+    "fetched_at": "2026-12-07T23:00:43.805734+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Holiday gift guide: The best voice translators of 2026 for family, travel, and work",
+      "vi": "Holiday gift guide: The best voice translators of 2026 for family, travel, and work"
+    },
+    "summary": {
+      "en": "From live conversations to calls, videos, lectures, and more, these voice translators cover everything.",
+      "vi": "From live conversations to calls, videos, lectures, and more, these voice translators cover everything."
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "2882dcf775b541e4": {
+    "id": "2882dcf775b541e4",
+    "slug": "the-verges-2026-fitness-and-wellness-gift-guide-2882dc",
+    "url": "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026",
+    "source": {
+      "id": "theverge",
+      "name": "The Verge",
+      "site_url": "https://www.theverge.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Ryan Waniata",
+    "published_at": "2026-12-07T22:04:32+00:00",
+    "fetched_at": "2026-12-07T23:00:43.805734+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "The Verge’s 2026 fitness and wellness gift guide",
+      "vi": "The Verge’s 2026 fitness and wellness gift guide"
+    },
+    "summary": {
+      "en": "We could all use a hand when it comes to being more mindful about our health and fitness. The holidays provide plenty of reasons to focus on wellness in body and mind, and a good gift can be just the thing to spur a new hobby or support healthy habits. With that in mind, we're",
+      "vi": "We could all use a hand when it comes to being more mindful about our health and fitness. The holidays provide plenty of reasons to focus on wellness in body and mind, and a good gift can be just the thing to spur a new hobby or support healthy habits. With that in mind, we're"
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
       "vi": 1
     }
   },
@@ -5141,7 +5428,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "fe72a5f6bbde8267": {
@@ -5169,6 +5456,160 @@
     },
     "categories": [
       "android"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 2
+    }
+  },
+  "c1f1a6b5426601e0": {
+    "id": "c1f1a6b5426601e0",
+    "slug": "doordash-hack-allegedly-exposed-274-million-email-addresses-c1f1a6",
+    "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses",
+    "source": {
+      "id": "bleepingcomputer",
+      "name": "BleepingComputer",
+      "site_url": "https://www.bleepingcomputer.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Bill Toulas",
+    "published_at": "2026-12-07T14:51:42+00:00",
+    "fetched_at": "2026-12-07T23:00:43.805734+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "DoorDash hack allegedly exposed 274 million email addresses",
+      "vi": "DoorDash hack allegedly exposed 274 million email addresses"
+    },
+    "summary": {
+      "en": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week.",
+      "vi": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week."
+    },
+    "categories": [
+      "security"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "a127fcc0f7cff187": {
+    "id": "a127fcc0f7cff187",
+    "slug": "google-voice-continues-to-build-out-rcs-support-in-latest-up-a127fc",
+    "url": "https://9to5google.com/2026/12/07/google-voice-continues-to-build-out-rcs-support-in-latest-updates",
+    "source": {
+      "id": "9to5google",
+      "name": "9to5Google",
+      "site_url": "https://9to5google.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Ben Schoon",
+    "published_at": "2026-12-07T19:36:00+00:00",
+    "fetched_at": "2026-12-07T23:00:43.805734+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Google Voice continues to build out RCS support in latest updates",
+      "vi": "Google Voice continues to build out RCS support in latest updates"
+    },
+    "summary": {
+      "en": "Google Voice is gearing up for a long-overdue update, with the service picking up support for RCS based on recent code findings, and the latest updates only continue to build on that.",
+      "vi": "Google Voice is gearing up for a long-overdue update, with the service picking up support for RCS based on recent code findings, and the latest updates only continue to build on that."
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "4e27e0026c774188": {
+    "id": "4e27e0026c774188",
+    "slug": "microsoft-teams-outlook-and-other-intune-managed-apps-are-cr-4e27e0",
+    "url": "https://www.androidauthority.com/android-18-beta-1-microsoft-intune-app-crashes-3743607",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Karandeep Singh Oberoi",
+    "published_at": "2026-12-07T19:07:43+00:00",
+    "fetched_at": "2026-12-07T23:00:43.805734+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Microsoft Teams, Outlook, and other Intune-managed apps are crashing on Android 18 Beta 1",
+      "vi": "Microsoft Teams, Outlook, and other Intune-managed apps are crashing on Android 18 Beta 1"
+    },
+    "summary": {
+      "en": "This isn't the first time Microsoft's apps have stopped working after a new Android build.",
+      "vi": "This isn't the first time Microsoft's apps have stopped working after a new Android build."
+    },
+    "categories": [
+      "android",
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "3bef621bfb577b39": {
+    "id": "3bef621bfb577b39",
+    "slug": "xbox-now-lets-you-sign-in-with-a-google-or-apple-account-3bef62",
+    "url": "https://www.theverge.com/news/1051349/xbox-account-google-apple-support-sign-in",
+    "source": {
+      "id": "theverge",
+      "name": "The Verge",
+      "site_url": "https://www.theverge.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Tom Warren",
+    "published_at": "2026-12-07T17:57:56+00:00",
+    "fetched_at": "2026-12-07T23:00:43.805734+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Xbox now lets you sign in with a Google or Apple account",
+      "vi": "Xbox now lets you sign in with a Google or Apple account"
+    },
+    "summary": {
+      "en": "Xbox is making it easier to create a profile without having to register and use a Microsoft account. Starting this week, a new option to use an existing Apple or Google account is being enabled, letting you create and sign in to an Xbox profile without having to create or use a…",
+      "vi": "Xbox is making it easier to create a profile without having to register and use a Microsoft account. Starting this week, a new option to use an existing Apple or Google account is being enabled, letting you create and sign in to an Xbox profile without having to create or use a…"
+    },
+    "categories": [
+      "macos",
+      "windows"
     ],
     "tags": [],
     "difficulty": "medium",
@@ -7863,8 +8304,86 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 1,
-      "en": 1
+      "vi": 2,
+      "en": 2
+    }
+  },
+  "042d1bba6fd9fcc5": {
+    "id": "042d1bba6fd9fcc5",
+    "slug": "mozilla-is-fast-tracking-post-quantum-encryption-in-firefox-042d1b",
+    "url": "https://feed.itsfoss.com/link/24361/17559683/firefox-post-quantum-nsa-advisory",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Sourav Rudra",
+    "published_at": "2026-12-07T13:46:17+00:00",
+    "fetched_at": "2026-12-07T23:00:43.805734+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Mozilla Is Fast-Tracking Post-Quantum Encryption in Firefox to Keep You Protected",
+      "vi": "Mozilla Is Fast-Tracking Post-Quantum Encryption in Firefox to Keep You Protected"
+    },
+    "summary": {
+      "en": "Mozilla hasn't been told what is behind the advisory, and 52% of Firefox's secure connections already use post-quantum protection.",
+      "vi": "Mozilla hasn't been told what is behind the advisory, and 52% of Firefox's secure connections already use post-quantum protection."
+    },
+    "categories": [
+      "browser"
+    ],
+    "tags": [
+      "firefox"
+    ],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "00766a140d563b94": {
+    "id": "00766a140d563b94",
+    "slug": "he-built-an-open-source-displaylink-driver-synaptics-wants-i-00766a",
+    "url": "https://feed.itsfoss.com/link/24361/17559560/vino-is-back-exclsuive",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Abhishek Prakash",
+    "published_at": "2026-12-07T07:01:00+00:00",
+    "fetched_at": "2026-12-07T23:00:43.805734+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "He Built an Open Source DisplayLink Driver. Synaptics Wants It Gone. He Says He's Done Nothing Wrong",
+      "vi": "He Built an Open Source DisplayLink Driver. Synaptics Wants It Gone. He Says He's Done Nothing Wrong"
+    },
+    "summary": {
+      "en": "Synaptics forced Mike Lothian to take down Vino, his open source DisplayLink driver. Now it's back, and he's ready to challenge their patents. He told us why he started it, who's backing him and how he'll pay for the fight.",
+      "vi": "Synaptics forced Mike Lothian to take down Vino, his open source DisplayLink driver. Now it's back, and he's ready to challenge their patents. He told us why he started it, who's backing him and how he'll pay for the fight."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "c80c5fcac2e3fe98": {
@@ -8148,6 +8667,44 @@
     "reading_time_min": 1,
     "translated": {
       "en": "machine"
+    }
+  },
+  "6d8140e96802b945": {
+    "id": "6d8140e96802b945",
+    "slug": "5-dieu-nen-tranh-khi-lam-sach-dong-ho-thong-minh-6d8140",
+    "url": "https://thanhnien.vn/5-dieu-nen-tranh-khi-lam-sach-dong-ho-thong-minh-18526120710544049.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-07T10:59:00+00:00",
+    "fetched_at": "2026-12-07T23:00:43.805734+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "5 điều nên tránh khi làm sạch đồng hồ thông minh",
+      "en": "5 điều nên tránh khi làm sạch đồng hồ thông minh"
+    },
+    "summary": {
+      "vi": "Dù có khả năng chống chịu mồ hôi và bụi bẩn, đồng hồ thông minh vẫn có thể hư hại nặng nếu làm sạch sai cách.",
+      "en": "Dù có khả năng chống chịu mồ hôi và bụi bẩn, đồng hồ thông minh vẫn có thể hư hại nặng nếu làm sạch sai cách."
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.19,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": false
+    },
+    "translate_attempts": {
+      "en": 1
     }
   },
   "8304ef5f4f46473a": {
@@ -10651,6 +11208,158 @@
       "en": "machine"
     }
   },
+  "a51cace636fd41bc": {
+    "id": "a51cace636fd41bc",
+    "slug": "california-orders-wireless-carriers-to-publish-accurate-sign-a51cac",
+    "url": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps",
+    "source": {
+      "id": "arstechnica",
+      "name": "Ars Technica",
+      "site_url": "https://arstechnica.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Jon Brodkin",
+    "published_at": "2026-12-07T21:41:12+00:00",
+    "fetched_at": "2026-12-07T23:00:43.805734+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "California orders wireless carriers to publish accurate signal strength maps",
+      "vi": "California orders wireless carriers to publish accurate signal strength maps"
+    },
+    "summary": {
+      "en": "AT&T, Verizon, and T-Mobile want to keep their internal coverage data secret.",
+      "vi": "AT&T, Verizon, and T-Mobile want to keep their internal coverage data secret."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "8e94a9781c5f7821": {
+    "id": "8e94a9781c5f7821",
+    "slug": "8-thu-doan-lua-dao-mang-pho-bien-va-cach-phong-ngua-8e94a9",
+    "url": "https://thanhnien.vn/8-thu-doan-lua-dao-mang-pho-bien-va-cach-phong-ngua-185261206214844692.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-07T04:09:00+00:00",
+    "fetched_at": "2026-12-07T08:39:05.345831+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "8 thủ đoạn lừa đảo mạng phổ biến và cách phòng ngừa",
+      "en": "8 thủ đoạn lừa đảo mạng phổ biến và cách phòng ngừa"
+    },
+    "summary": {
+      "vi": "Theo đại diện Cục An ninh mạng, Bộ Công an, lừa đảo trực tuyến ngày càng tinh vi. Để tránh bị thiệt hại, người dân nên chậm lại một nhịp, kiểm chứng thông tin và tham khảo người thứ ba trước khi chuyển tiền hoặc làm theo bất kỳ yêu cầu nào.",
+      "en": "Theo đại diện Cục An ninh mạng, Bộ Công an, lừa đảo trực tuyến ngày càng tinh vi. Để tránh bị thiệt hại, người dân nên chậm lại một nhịp, kiểm chứng thông tin và tham khảo người thứ ba trước khi chuyển tiền hoặc làm theo bất kỳ yêu cầu nào."
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": false
+    },
+    "translate_attempts": {
+      "en": 2
+    }
+  },
+  "c6c237164d0fc2e9": {
+    "id": "c6c237164d0fc2e9",
+    "slug": "synology-nas-unit-gets-hacked-via-an-exploit-whose-fix-was-o-c6c237",
+    "url": "https://www.tomshardware.com/tech-industry/cyber-security/synology-nas-unit-gets-hacked-via-an-exploit-whose-fix-was-only-one-day-old-owner-forced-to-yank-out-network-cables-a-few-minutes-after-intrusion",
+    "source": {
+      "id": "tomshardware",
+      "name": "Tom's Hardware",
+      "site_url": "https://www.tomshardware.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Bruno Ferreira",
+    "published_at": "2026-12-07T22:30:00+00:00",
+    "fetched_at": "2026-12-07T23:00:43.805734+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Synology NAS unit gets hacked via an exploit whose fix was only one day old — owner forced to yank out network cables a few minutes after intrusion",
+      "vi": "Synology NAS unit gets hacked via an exploit whose fix was only one day old — owner forced to yank out network cables a few minutes after intrusion"
+    },
+    "summary": {
+      "en": "Synology published a fix for the exploit just a day before one user's NAS was hacked and had a backdoor installed.",
+      "vi": "Synology published a fix for the exploit just a day before one user's NAS was hacked and had a backdoor installed."
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "71de21a5339f1f74": {
+    "id": "71de21a5339f1f74",
+    "slug": "intel-lists-hyper-threading-bug-as-no-fix-for-12th-13th-and-71de21",
+    "url": "https://www.tomshardware.com/pc-components/cpus/intel-lists-hyper-threading-bug-as-no-fix-for-12th-13th-and-14th-gen-core-cpus-an-abnormal-thread-delay-can-cause-unexpected-behavior-but-a-bios-update-may-mitigate-it",
+    "source": {
+      "id": "tomshardware",
+      "name": "Tom's Hardware",
+      "site_url": "https://www.tomshardware.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Shane Downing",
+    "published_at": "2026-12-07T12:50:00+00:00",
+    "fetched_at": "2026-12-07T23:00:43.805734+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Intel lists Hyper-Threading bug as 'No Fix' for 12th, 13th, and 14th Gen Core CPUs",
+      "vi": "Intel lists Hyper-Threading bug as 'No Fix' for 12th, 13th, and 14th Gen Core CPUs"
+    },
+    "summary": {
+      "en": "Intel marks a Hyper-Threading erratum on 12th, 13th and 14th Gen Core and some Core Ultra CPUs as “No Fix.”",
+      "vi": "Intel marks a Hyper-Threading erratum on 12th, 13th and 14th Gen Core and some Core Ultra CPUs as “No Fix.”"
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
   "db85abacb121d037": {
     "id": "db85abacb121d037",
     "slug": "sanket-cho-phep-ban-thiet-ke-lai-menu-ngay-va-cai-dat-nhanh-db85ab",
@@ -10688,42 +11397,44 @@
     },
     "hidden": false
   },
-  "8e94a9781c5f7821": {
-    "id": "8e94a9781c5f7821",
-    "slug": "8-thu-doan-lua-dao-mang-pho-bien-va-cach-phong-ngua-8e94a9",
-    "url": "https://thanhnien.vn/8-thu-doan-lua-dao-mang-pho-bien-va-cach-phong-ngua-185261206214844692.htm",
+  "be33a13ba9153395": {
+    "id": "be33a13ba9153395",
+    "slug": "dev-let-claude-fly-a-100-sensorless-drone-with-no-floor-plan-be33a1",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/dev-let-claude-fly-a-usd100-sensorless-drone-with-no-floor-plan-to-find-a-hidden-picture-5-6-second-ai-thinking-time-slows-each-step-to-9-seconds",
     "source": {
-      "id": "thanhnien_tech",
-      "name": "Thanh Niên Công Nghệ",
-      "site_url": "https://thanhnien.vn/cong-nghe",
+      "id": "tomshardware",
+      "name": "Tom's Hardware",
+      "site_url": "https://www.tomshardware.com",
       "kind": "news",
       "content_type": "article"
     },
-    "author": null,
-    "published_at": "2026-12-07T04:09:00+00:00",
-    "fetched_at": "2026-12-07T08:39:05.345831+00:00",
-    "original_lang": "vi",
+    "author": "Shane Downing",
+    "published_at": "2026-12-07T12:25:00+00:00",
+    "fetched_at": "2026-12-07T23:00:43.805734+00:00",
+    "original_lang": "en",
     "title": {
-      "vi": "8 thủ đoạn lừa đảo mạng phổ biến và cách phòng ngừa",
-      "en": "8 thủ đoạn lừa đảo mạng phổ biến và cách phòng ngừa"
+      "en": "Dev let Claude fly a $100 sensorless drone with no floor plan to find a hidden picture",
+      "vi": "Dev let Claude fly a $100 sensorless drone with no floor plan to find a hidden picture"
     },
     "summary": {
-      "vi": "Theo đại diện Cục An ninh mạng, Bộ Công an, lừa đảo trực tuyến ngày càng tinh vi. Để tránh bị thiệt hại, người dân nên chậm lại một nhịp, kiểm chứng thông tin và tham khảo người thứ ba trước khi chuyển tiền hoặc làm theo bất kỳ yêu cầu nào.",
-      "en": "Theo đại diện Cục An ninh mạng, Bộ Công an, lừa đảo trực tuyến ngày càng tinh vi. Để tránh bị thiệt hại, người dân nên chậm lại một nhịp, kiểm chứng thông tin và tham khảo người thứ ba trước khi chuyển tiền hoặc làm theo bất kỳ yêu cầu nào."
+      "en": "Developer Oleksandr Gorpynich had Anthropic’s Claude fly a Ryze Tello drone through a doorway to find a picture on a wall.",
+      "vi": "Developer Oleksandr Gorpynich had Anthropic’s Claude fly a Ryze Tello drone through a doorway to find a picture on a wall."
     },
     "categories": [
-      "ios"
+      "ai"
     ],
-    "tags": [],
+    "tags": [
+      "claude"
+    ],
     "difficulty": "medium",
     "score": 1.09,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": false
+      "vi": false
     },
     "translate_attempts": {
-      "en": 1
+      "vi": 1
     }
   },
   "a7a4443eb612c81a": {
@@ -11782,8 +12493,8 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 1,
-      "en": 1
+      "vi": 2,
+      "en": 2
     }
   },
   "493e91c50238a66c": {
@@ -11821,6 +12532,48 @@
       "vi": "machine"
     },
     "hidden": false
+  },
+  "727a34f2cac99f33": {
+    "id": "727a34f2cac99f33",
+    "slug": "app-727a34",
+    "url": "https://sspai.com/post/120157",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "少数派编辑部",
+    "published_at": "2026-12-07T10:13:44+00:00",
+    "fetched_at": "2026-12-07T23:00:43.805734+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "派评 | 近期值得关注的 App",
+      "vi": "派评 | 近期值得关注的 App",
+      "en": "派评 | 近期值得关注的 App"
+    },
+    "summary": {
+      "zh-CN": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
+      "vi": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
+      "en": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.05,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
+    }
   },
   "6f35d28347aacf68": {
     "id": "6f35d28347aacf68",
@@ -13139,7 +13892,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "ffbcd371e948ddd6": {
@@ -20381,7 +21134,7 @@
     },
     "hn_points": 140,
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "1ee03a3e671258f8": {
@@ -21850,7 +22603,7 @@
     },
     "hn_points": 124,
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "f335a5077f36cc12": {
