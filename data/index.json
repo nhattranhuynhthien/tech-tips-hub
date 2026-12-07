@@ -1792,6 +1792,51 @@
       "vi": "machine"
     }
   },
+  "b4bf8e7d6d00e4b3": {
+    "id": "b4bf8e7d6d00e4b3",
+    "slug": "ai-ios-b4bf8e",
+    "url": "https://www.ithome.com/1/038/084.htm",
+    "source": {
+      "id": "ithome-cn",
+      "name": "IT之家",
+      "site_url": "https://www.ithome.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-07T08:09:12+00:00",
+    "fetched_at": "2026-12-07T08:39:05.345831+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "AI 智能体兴起下，消息称苹果高管克雷格反对重构 iOS",
+      "vi": "AI 智能体兴起下，消息称苹果高管克雷格反对重构 iOS",
+      "en": "AI 智能体兴起下，消息称苹果高管克雷格反对重构 iOS"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 7 日消息，彭博社记者马克 · 古尔曼昨天在最新一期《Power On》通讯中透露，苹果从今年开始，讨论如何应对 AI 智能体兴起的新局面。 古尔曼表示，苹果软件工程高级副总裁克雷格 · 费德里吉（Craig Federighi）曾在内部表态，对“从根本上重构 iOS 系统”的想法提出反对意见。 IT之家注意到，古尔曼曾在此前透露，苹果看到 Meta Muse、ChatGPT Dots 等智能体出现后，计划最早于明年为 Siri 推出一系列新功能，让这款 AI 助手具备更强的智能体能力。 不过从目前的情况来看 ， 用户不必期待…",
+      "vi": "IT之家 12 月 7 日消息，彭博社记者马克 · 古尔曼昨天在最新一期《Power On》通讯中透露，苹果从今年开始，讨论如何应对 AI 智能体兴起的新局面。 古尔曼表示，苹果软件工程高级副总裁克雷格 · 费德里吉（Craig Federighi）曾在内部表态，对“从根本上重构 iOS 系统”的想法提出反对意见。 IT之家注意到，古尔曼曾在此前透露，苹果看到 Meta Muse、ChatGPT Dots 等智能体出现后，计划最早于明年为 Siri 推出一系列新功能，让这款 AI 助手具备更强的智能体能力。 不过从目前的情况来看 ， 用户不必期待…",
+      "en": "IT之家 12 月 7 日消息，彭博社记者马克 · 古尔曼昨天在最新一期《Power On》通讯中透露，苹果从今年开始，讨论如何应对 AI 智能体兴起的新局面。 古尔曼表示，苹果软件工程高级副总裁克雷格 · 费德里吉（Craig Federighi）曾在内部表态，对“从根本上重构 iOS 系统”的想法提出反对意见。 IT之家注意到，古尔曼曾在此前透露，苹果看到 Meta Muse、ChatGPT Dots 等智能体出现后，计划最早于明年为 Siri 推出一系列新功能，让这款 AI 助手具备更强的智能体能力。 不过从目前的情况来看 ， 用户不必期待…"
+    },
+    "categories": [
+      "ai",
+      "macos"
+    ],
+    "tags": [
+      "chatgpt"
+    ],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
+    }
+  },
   "77e32da8e58573a6": {
     "id": "77e32da8e58573a6",
     "slug": "sap-xep-va-truyen-dat-thong-tin-phuc-tap-bang-danh-sach-duoc-77e32d",
@@ -3608,6 +3653,44 @@
       "vi": "machine"
     }
   },
+  "92e41f88b0448e87": {
+    "id": "92e41f88b0448e87",
+    "slug": "exclusive-android-autos-long-awaited-widgets-are-almost-read-92e41f",
+    "url": "https://www.androidauthority.com/android-auto-car-widgets-hands-on-setup-3743284",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Adamya Sharma",
+    "published_at": "2026-12-07T04:42:08+00:00",
+    "fetched_at": "2026-12-07T08:39:05.345831+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Exclusive: Android Auto’s long-awaited widgets are almost ready, and here’s how they work",
+      "vi": "Exclusive: Android Auto’s long-awaited widgets are almost ready, and here’s how they work"
+    },
+    "summary": {
+      "en": "We activated Android Auto's upcoming car widgets and walked through the whole setup.",
+      "vi": "We activated Android Auto's upcoming car widgets and walked through the whole setup."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
   "009d89703dd91abd": {
     "id": "009d89703dd91abd",
     "slug": "chinh-sua-toan-bo-ban-trinh-bay-voi-gemini-trong-google-tran-009d89",
@@ -5021,6 +5104,82 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "f12c295574f754fd": {
+    "id": "f12c295574f754fd",
+    "slug": "from-oneplus-11-to-oneplus-12r-oneplus-reveals-coloros-17-ro-f12c29",
+    "url": "https://www.androidauthority.com/oneplus-coloros-17-december-rollout-schedule-3743371",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Akshay Gangwar",
+    "published_at": "2026-12-07T08:19:30+00:00",
+    "fetched_at": "2026-12-07T08:39:05.345831+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "From OnePlus 11 to OnePlus 12R: OnePlus reveals ColorOS 17 rollout for December",
+      "vi": "From OnePlus 11 to OnePlus 12R: OnePlus reveals ColorOS 17 rollout for December"
+    },
+    "summary": {
+      "en": "The update brings redesigned Quick Settings, smoother animations, and new AI features.",
+      "vi": "The update brings redesigned Quick Settings, smoother animations, and new AI features."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "fe72a5f6bbde8267": {
+    "id": "fe72a5f6bbde8267",
+    "slug": "grapheneos-delays-stable-android-17-qpr2-rollout-over-bootlo-fe72a5",
+    "url": "https://www.androidauthority.com/grapheneos-delays-stable-android-17-qpr2-update-3743354",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Hillary Keverenge",
+    "published_at": "2026-12-07T07:14:29+00:00",
+    "fetched_at": "2026-12-07T08:39:05.345831+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "GrapheneOS delays stable Android 17 QPR2 rollout over bootloop bug",
+      "vi": "GrapheneOS delays stable Android 17 QPR2 rollout over bootloop bug"
+    },
+    "summary": {
+      "en": "The project has already patched the bug in its latest Alpha build.",
+      "vi": "The project has already patched the bug in its latest Alpha build."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "73d60418285cd4ad": {
@@ -7666,39 +7825,46 @@
       "vi": "machine"
     }
   },
-  "6cbe051d67674bdd": {
-    "id": "6cbe051d67674bdd",
-    "slug": "tu-thang-42027-app-android-khong-toi-uu-cho-may-gap-se-khong-6cbe05",
-    "url": "https://tinhte.vn/thread/tu-thang-4-2027-app-android-khong-toi-uu-cho-may-gap-se-khong-duoc-cap-nhat-tren-google-play.4194421",
+  "a6231ca0de00846c": {
+    "id": "a6231ca0de00846c",
+    "slug": "launchos-a6231c",
+    "url": "https://sspai.com/post/103701",
     "source": {
-      "id": "tinhte",
-      "name": "Tinh tế",
-      "site_url": "https://tinhte.vn",
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
       "kind": "news",
       "content_type": "article"
     },
-    "author": "Anh Tú.",
-    "published_at": "2026-11-21T02:15:14+00:00",
-    "fetched_at": "2026-11-21T02:28:48.412864+00:00",
-    "original_lang": "vi",
+    "author": "章萧醇",
+    "published_at": "2026-12-07T02:32:45+00:00",
+    "fetched_at": "2026-12-07T08:39:05.345831+00:00",
+    "original_lang": "zh-CN",
     "title": {
-      "vi": "Từ tháng 4/2027, app Android không tối ưu cho máy gập sẽ không được cập nhật trên Google Play",
-      "en": "From April 2027, Android apps that are not optimized for folding devices will not be updated on Google Play"
+      "zh-CN": "LaunchOS：原生的启动台，给念旧的你",
+      "vi": "LaunchOS：原生的启动台，给念旧的你",
+      "en": "LaunchOS：原生的启动台，给念旧的你"
     },
     "summary": {
-      "vi": "Google vừa chốt: từ tháng 4/2027, app nào trên Google Play không đạt chuẩn tối ưu tối thiểu cho máy gập (Tier 3) sẽ không được phát hành hay cập nhật nữa, còn có thể bị giảm hiển thị trên cửa",
-      "en": "Google has just finalized: from April 2027, any app on Google Play that does not meet the minimum optimization standards for folding devices (Tier 3) will no longer be released or updated, and may also have its display on the store reduced."
+      "zh-CN": "LaunchOS 是一个专为 macOS 26 及以上研发的启动台替代产品，可以通过它找回近乎一模一样的原生旧版启动台的使用体验。 查看全文",
+      "vi": "LaunchOS 是一个专为 macOS 26 及以上研发的启动台替代产品，可以通过它找回近乎一模一样的原生旧版启动台的使用体验。 查看全文",
+      "en": "LaunchOS 是一个专为 macOS 26 及以上研发的启动台替代产品，可以通过它找回近乎一模一样的原生旧版启动台的使用体验。 查看全文"
     },
     "categories": [
-      "android"
+      "macos"
     ],
     "tags": [],
-    "difficulty": "medium",
-    "score": 1.19,
-    "howto": true,
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "en": "machine"
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
     }
   },
   "c80c5fcac2e3fe98": {
@@ -7734,6 +7900,41 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "6cbe051d67674bdd": {
+    "id": "6cbe051d67674bdd",
+    "slug": "tu-thang-42027-app-android-khong-toi-uu-cho-may-gap-se-khong-6cbe05",
+    "url": "https://tinhte.vn/thread/tu-thang-4-2027-app-android-khong-toi-uu-cho-may-gap-se-khong-duoc-cap-nhat-tren-google-play.4194421",
+    "source": {
+      "id": "tinhte",
+      "name": "Tinh tế",
+      "site_url": "https://tinhte.vn",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Anh Tú.",
+    "published_at": "2026-11-21T02:15:14+00:00",
+    "fetched_at": "2026-11-21T02:28:48.412864+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Từ tháng 4/2027, app Android không tối ưu cho máy gập sẽ không được cập nhật trên Google Play",
+      "en": "From April 2027, Android apps that are not optimized for folding devices will not be updated on Google Play"
+    },
+    "summary": {
+      "vi": "Google vừa chốt: từ tháng 4/2027, app nào trên Google Play không đạt chuẩn tối ưu tối thiểu cho máy gập (Tier 3) sẽ không được phát hành hay cập nhật nữa, còn có thể bị giảm hiển thị trên cửa",
+      "en": "Google has just finalized: from April 2027, any app on Google Play that does not meet the minimum optimization standards for folding devices (Tier 3) will no longer be released or updated, and may also have its display on the store reduced."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.19,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
     }
   },
   "47ca8ea2ff5adb9e": {
@@ -10487,6 +10688,44 @@
     },
     "hidden": false
   },
+  "8e94a9781c5f7821": {
+    "id": "8e94a9781c5f7821",
+    "slug": "8-thu-doan-lua-dao-mang-pho-bien-va-cach-phong-ngua-8e94a9",
+    "url": "https://thanhnien.vn/8-thu-doan-lua-dao-mang-pho-bien-va-cach-phong-ngua-185261206214844692.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-07T04:09:00+00:00",
+    "fetched_at": "2026-12-07T08:39:05.345831+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "8 thủ đoạn lừa đảo mạng phổ biến và cách phòng ngừa",
+      "en": "8 thủ đoạn lừa đảo mạng phổ biến và cách phòng ngừa"
+    },
+    "summary": {
+      "vi": "Theo đại diện Cục An ninh mạng, Bộ Công an, lừa đảo trực tuyến ngày càng tinh vi. Để tránh bị thiệt hại, người dân nên chậm lại một nhịp, kiểm chứng thông tin và tham khảo người thứ ba trước khi chuyển tiền hoặc làm theo bất kỳ yêu cầu nào.",
+      "en": "Theo đại diện Cục An ninh mạng, Bộ Công an, lừa đảo trực tuyến ngày càng tinh vi. Để tránh bị thiệt hại, người dân nên chậm lại một nhịp, kiểm chứng thông tin và tham khảo người thứ ba trước khi chuyển tiền hoặc làm theo bất kỳ yêu cầu nào."
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": false
+    },
+    "translate_attempts": {
+      "en": 1
+    }
+  },
   "a7a4443eb612c81a": {
     "id": "a7a4443eb612c81a",
     "slug": "hate-chromium-well-theres-a-linux-desktop-based-on-it-now-a7a444",
@@ -11503,6 +11742,48 @@
     "translated": {
       "vi": "machine",
       "en": "machine"
+    }
+  },
+  "68da3bcc441dd251": {
+    "id": "68da3bcc441dd251",
+    "slug": "tip-68da3b",
+    "url": "https://sspai.com/post/120120",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "gh445",
+    "published_at": "2026-12-07T07:00:15+00:00",
+    "fetched_at": "2026-12-07T08:39:05.345831+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "工作多年后，还有必要再读一个硕士吗？",
+      "vi": "工作多年后，还有必要再读一个硕士吗？",
+      "en": "工作多年后，还有必要再读一个硕士吗？"
+    },
+    "summary": {
+      "zh-CN": "我对学生身份的一些想象，背后的代价可能远比我能承受的更大。 查看全文",
+      "vi": "我对学生身份的一些想象，背后的代价可能远比我能承受的更大。 查看全文",
+      "en": "我对学生身份的一些想象，背后的代价可能远比我能承受的更大。 查看全文"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.05,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
     }
   },
   "493e91c50238a66c": {
@@ -12822,6 +13103,44 @@
         "url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes"
       }
     ]
+  },
+  "c298499b33f08c54": {
+    "id": "c298499b33f08c54",
+    "slug": "heres-your-first-look-at-the-new-android-auto-ui-with-a-ligh-c29849",
+    "url": "https://www.androidauthority.com/android-auto-redesign-ui-first-look-apk-teardown-3743306",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Akshay Gangwar",
+    "published_at": "2026-12-07T06:11:32+00:00",
+    "fetched_at": "2026-12-07T08:39:05.345831+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Here’s your first look at the new Android Auto UI with a light theme and Quick Settings",
+      "vi": "Here’s your first look at the new Android Auto UI with a light theme and Quick Settings"
+    },
+    "summary": {
+      "en": "Android Auto's new UI is almost here.",
+      "vi": "Android Auto's new UI is almost here."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.01,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
   },
   "ffbcd371e948ddd6": {
     "id": "ffbcd371e948ddd6",
@@ -20026,6 +20345,45 @@
       "vi": "machine"
     }
   },
+  "a51d4415ac45dac8": {
+    "id": "a51d4415ac45dac8",
+    "slug": "build-a-100-local-family-medical-companion-on-mac-with-googl-a51d44",
+    "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+    "source": {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "site_url": "https://news.ycombinator.com",
+      "kind": "news",
+      "content_type": "community"
+    },
+    "author": "robrain",
+    "published_at": "2026-12-06T21:26:22+00:00",
+    "fetched_at": "2026-12-07T08:39:05.345831+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+      "vi": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2"
+    },
+    "summary": {
+      "en": "Discussion on Hacker News (140 points, 35 comments).",
+      "vi": "Discussion on Hacker News (140 points, 35 comments)."
+    },
+    "categories": [
+      "security"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 0.83,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "hn_points": 140,
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
   "1ee03a3e671258f8": {
     "id": "1ee03a3e671258f8",
     "slug": "five-smartwatch-heart-rate-zone-hacks-every-runner-should-kn-1ee03a",
@@ -20138,42 +20496,6 @@
     },
     "hidden": false,
     "slug": "chuong-9-cau-hinh-tmux-dau-tien-cua-ban-170266"
-  },
-  "bcd077b20f26f0bb": {
-    "id": "bcd077b20f26f0bb",
-    "slug": "make-me-a-million-bench-a-benchmark-where-ais-build-companie-bcd077",
-    "url": "https://andonlabs.com/evals/mmm-bench",
-    "source": {
-      "id": "hackernews",
-      "name": "Hacker News",
-      "site_url": "https://news.ycombinator.com",
-      "kind": "news",
-      "content_type": "community"
-    },
-    "author": "lukaspetersson",
-    "published_at": "2026-12-05T01:02:50+00:00",
-    "fetched_at": "2026-12-05T10:53:35.334497+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-      "vi": "Make Me a Million-Bench: một chuẩn mực nơi AI xây dựng các công ty trong thế giới thực"
-    },
-    "summary": {
-      "en": "Discussion on Hacker News (132 points, 92 comments).",
-      "vi": "Thảo luận về Hacker News (132 điểm, 92 bình luận)."
-    },
-    "categories": [
-      "security"
-    ],
-    "tags": [],
-    "difficulty": "medium",
-    "score": 0.82,
-    "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    },
-    "hn_points": 132
   },
   "8f88aafaa21088c5": {
     "id": "8f88aafaa21088c5",
@@ -20582,41 +20904,41 @@
     "hidden": false,
     "slug": "di-nuoc-ngoai-duoc-mang-toi-da-bao-nhieu-usd-tien-mat-e0c4a2"
   },
-  "07935a3f8c21e28a": {
-    "id": "07935a3f8c21e28a",
-    "slug": "bao-mat-may-chu-eol-chong-lai-php2shell-07935a",
-    "url": "https://dev.to/besworks/securing-an-eol-host-against-php2shell-p8e",
+  "bcd077b20f26f0bb": {
+    "id": "bcd077b20f26f0bb",
+    "slug": "make-me-a-million-bench-a-benchmark-where-ais-build-companie-bcd077",
+    "url": "https://andonlabs.com/evals/mmm-bench",
     "source": {
-      "id": "devto_tips",
-      "name": "Dev.to Tutorials",
-      "site_url": "https://dev.to",
-      "kind": "tips",
+      "id": "hackernews",
+      "name": "Hacker News",
+      "site_url": "https://news.ycombinator.com",
+      "kind": "news",
       "content_type": "community"
     },
-    "author": "Besworks",
-    "published_at": "2026-11-08T01:28:15+00:00",
-    "fetched_at": "2026-11-11T22:47:17.796215+00:00",
+    "author": "lukaspetersson",
+    "published_at": "2026-12-05T01:02:50+00:00",
+    "fetched_at": "2026-12-05T10:53:35.334497+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Securing an EOL Host Against PHP2Shell",
-      "vi": "Bảo mật máy chủ EOL chống lại PHP2Shell"
+      "en": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "vi": "Make Me a Million-Bench: một chuẩn mực nơi AI xây dựng các công ty trong thế giới thực"
     },
     "summary": {
-      "en": "This guide details how to decouple the PHP runtime from your host operating system. By running an",
-      "vi": "Hướng dẫn này nêu chi tiết cách tách thời gian chạy PHP khỏi hệ điều hành máy chủ của bạn. Bằng cách chạy một"
+      "en": "Discussion on Hacker News (132 points, 92 comments).",
+      "vi": "Thảo luận về Hacker News (132 điểm, 92 bình luận)."
     },
     "categories": [
-      "dev"
+      "security"
     ],
     "tags": [],
     "difficulty": "medium",
-    "score": 0.81,
+    "score": 0.82,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
     },
-    "hidden": false
+    "hn_points": 132
   },
   "005c915a5440a714": {
     "id": "005c915a5440a714",
@@ -20690,10 +21012,10 @@
     },
     "hidden": false
   },
-  "631ce813943e5869": {
-    "id": "631ce813943e5869",
-    "slug": "hacker-mode-turn-your-terminal-into-a-live-network-war-room-631ce8",
-    "url": "https://dev.to/numbpill3d/hacker-mode-turn-your-terminal-into-a-live-network-war-room-in-15-minutes-1mlk",
+  "07935a3f8c21e28a": {
+    "id": "07935a3f8c21e28a",
+    "slug": "bao-mat-may-chu-eol-chong-lai-php2shell-07935a",
+    "url": "https://dev.to/besworks/securing-an-eol-host-against-php2shell-p8e",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -20701,32 +21023,30 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "v. Splicer",
-    "published_at": "2026-11-30T23:34:58+00:00",
-    "fetched_at": "2026-12-01T21:31:39.222291+00:00",
+    "author": "Besworks",
+    "published_at": "2026-11-08T01:28:15+00:00",
+    "fetched_at": "2026-11-11T22:47:17.796215+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Hacker Mode: Turn Your Terminal Into a Live Network War Room in 15 Minutes",
-      "vi": "Chế độ hacker: Biến thiết bị đầu cuối của bạn thành phòng chiến tranh mạng trực tiếp sau 15 phút"
+      "en": "Securing an EOL Host Against PHP2Shell",
+      "vi": "Bảo mật máy chủ EOL chống lại PHP2Shell"
     },
     "summary": {
-      "en": "Six panes, two tiny scripts, and the first time your screen actually looks like the movies. Movie",
-      "vi": "Sáu khung, hai đoạn script nhỏ và lần đầu tiên màn hình của bạn thực sự trông giống như những bộ phim. Bộ phim"
+      "en": "This guide details how to decouple the PHP runtime from your host operating system. By running an",
+      "vi": "Hướng dẫn này nêu chi tiết cách tách thời gian chạy PHP khỏi hệ điều hành máy chủ của bạn. Bằng cách chạy một"
     },
     "categories": [
-      "security",
       "dev"
     ],
-    "tags": [
-      "terminal"
-    ],
-    "difficulty": null,
+    "tags": [],
+    "difficulty": "medium",
     "score": 0.81,
-    "howto": false,
+    "howto": true,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    }
+    },
+    "hidden": false
   },
   "aa42eae91e38c303": {
     "id": "aa42eae91e38c303",
@@ -20766,6 +21086,44 @@
       "vi": "machine"
     },
     "hidden": false
+  },
+  "631ce813943e5869": {
+    "id": "631ce813943e5869",
+    "slug": "hacker-mode-turn-your-terminal-into-a-live-network-war-room-631ce8",
+    "url": "https://dev.to/numbpill3d/hacker-mode-turn-your-terminal-into-a-live-network-war-room-in-15-minutes-1mlk",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "v. Splicer",
+    "published_at": "2026-11-30T23:34:58+00:00",
+    "fetched_at": "2026-12-01T21:31:39.222291+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Hacker Mode: Turn Your Terminal Into a Live Network War Room in 15 Minutes",
+      "vi": "Chế độ hacker: Biến thiết bị đầu cuối của bạn thành phòng chiến tranh mạng trực tiếp sau 15 phút"
+    },
+    "summary": {
+      "en": "Six panes, two tiny scripts, and the first time your screen actually looks like the movies. Movie",
+      "vi": "Sáu khung, hai đoạn script nhỏ và lần đầu tiên màn hình của bạn thực sự trông giống như những bộ phim. Bộ phim"
+    },
+    "categories": [
+      "security",
+      "dev"
+    ],
+    "tags": [
+      "terminal"
+    ],
+    "difficulty": null,
+    "score": 0.81,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
   },
   "3930d00ef77468d3": {
     "id": "3930d00ef77468d3",
@@ -20875,40 +21233,41 @@
     },
     "hidden": false
   },
-  "24276bc070884eb5": {
-    "id": "24276bc070884eb5",
-    "slug": "flashattention-on-tpus-splashsdpa-custom-verified-pallas-ker-24276b",
-    "url": "https://dev.to/gde/flashattention-on-tpus-splashsdpa-custom-verified-pallas-kernels-xprof-in-torchtpu-part-4-44ki",
+  "3de8d5df6f454d1a": {
+    "id": "3de8d5df6f454d1a",
+    "slug": "stonehenge-nguoi-tien-su-di-chuyen-nhung-khoi-da-hang-chuc-t-3de8d5",
+    "url": "https://tinhte.vn/thread/stonehenge-nguoi-tien-su-di-chuyen-nhung-khoi-da-hang-chuc-tan-bang-cach-nao.4187005",
     "source": {
-      "id": "devto_tips",
-      "name": "Dev.to Tutorials",
-      "site_url": "https://dev.to",
-      "kind": "tips",
-      "content_type": "community"
+      "id": "tinhte",
+      "name": "Tinh tế",
+      "site_url": "https://tinhte.vn",
+      "kind": "news",
+      "content_type": "article"
     },
-    "author": "Ahmed Elnaggar",
-    "published_at": "2026-12-04T13:43:15+00:00",
-    "fetched_at": "2026-12-04T19:14:27.826801+00:00",
-    "original_lang": "en",
+    "author": "Quocxi",
+    "published_at": "2026-10-30T10:32:55+00:00",
+    "fetched_at": "2026-10-30T10:48:57.185065+00:00",
+    "original_lang": "vi",
     "title": {
-      "en": "FlashAttention on TPUs (splash_sdpa), Custom Verified Pallas Kernels & XProf in TorchTPU (Part 4)",
-      "vi": "FlashAttention trên TPU (splash_sdpa), Hạt nhân Pallas đã được xác minh tùy chỉnh & XProf trong TorchTPU (Phần 4)"
+      "vi": "Stonehenge: người tiền sử di chuyển những khối đá hàng chục tấn bằng cách nào",
+      "en": "Stonehenge: how prehistoric people moved tens of tons of stone blocks"
     },
     "summary": {
-      "en": "Eliminate O(S^2) attention HBM bottlenecks on Google TPUs with torch.tpu.ops.splash_sdpa (6.39x faster at 4K, 1.2 GiB vs OOM at 8K), author custom differentiable Pallas kernels verified with pallas.verifier.verify, control 6-pass MXU float32 precision, and capture XProf hardware…",
-      "vi": "Loại bỏ tắc nghẽn HBM chú ý O(S^2) trên Google TPU bằng torch.tpu.ops.splash_sdpa (nhanh hơn 6,39 lần ở 4K, 1,2 GiB so với OOM ở 8K), hạt nhân Pallas có thể phân biệt tùy chỉnh của tác giả đã được xác minh bằng pallas.verifier.verify, kiểm soát độ chính xác MXU float32 6 lượt và nắm bắt phần cứng XProf…"
+      "vi": "Trên đồng bằng Salisbury ở hạt Wiltshire, miền nam nước Anh, có một vòng đá khổng lồ đã đứng đó hơn 4.000 năm. Người dựng Stonehenge không để lại chữ viết, chưa dùng kim loại và chưa biết đến bánh",
+      "en": "On Salisbury Plain in Wiltshire, southern England, there is a giant ring of stones that has stood there for more than 4,000 years. The people who built Stonehenge left no writing, did not use metal and did not know about cake"
     },
     "categories": [
-      "dev"
+      "ios"
     ],
     "tags": [],
-    "difficulty": null,
-    "score": 0.81,
-    "howto": false,
+    "difficulty": "medium",
+    "score": 0.74,
+    "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": "machine"
-    }
+      "en": "machine"
+    },
+    "hidden": false
   },
   "7b15ec4f543529d7": {
     "id": "7b15ec4f543529d7",
@@ -20945,42 +21304,6 @@
     },
     "hidden": false,
     "slug": "oura-xac-nhan-loi-dong-bo-hoa-ring-4-nhung-cach-khac-phuc-ra-7b15ec"
-  },
-  "3de8d5df6f454d1a": {
-    "id": "3de8d5df6f454d1a",
-    "slug": "stonehenge-nguoi-tien-su-di-chuyen-nhung-khoi-da-hang-chuc-t-3de8d5",
-    "url": "https://tinhte.vn/thread/stonehenge-nguoi-tien-su-di-chuyen-nhung-khoi-da-hang-chuc-tan-bang-cach-nao.4187005",
-    "source": {
-      "id": "tinhte",
-      "name": "Tinh tế",
-      "site_url": "https://tinhte.vn",
-      "kind": "news",
-      "content_type": "article"
-    },
-    "author": "Quocxi",
-    "published_at": "2026-10-30T10:32:55+00:00",
-    "fetched_at": "2026-10-30T10:48:57.185065+00:00",
-    "original_lang": "vi",
-    "title": {
-      "vi": "Stonehenge: người tiền sử di chuyển những khối đá hàng chục tấn bằng cách nào",
-      "en": "Stonehenge: how prehistoric people moved tens of tons of stone blocks"
-    },
-    "summary": {
-      "vi": "Trên đồng bằng Salisbury ở hạt Wiltshire, miền nam nước Anh, có một vòng đá khổng lồ đã đứng đó hơn 4.000 năm. Người dựng Stonehenge không để lại chữ viết, chưa dùng kim loại và chưa biết đến bánh",
-      "en": "On Salisbury Plain in Wiltshire, southern England, there is a giant ring of stones that has stood there for more than 4,000 years. The people who built Stonehenge left no writing, did not use metal and did not know about cake"
-    },
-    "categories": [
-      "ios"
-    ],
-    "tags": [],
-    "difficulty": "medium",
-    "score": 0.74,
-    "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "en": "machine"
-    },
-    "hidden": false
   },
   "989f63e3510db413": {
     "id": "989f63e3510db413",
@@ -21312,10 +21635,10 @@
     },
     "hidden": false
   },
-  "c29ba2218c0a34de": {
-    "id": "c29ba2218c0a34de",
-    "slug": "post-training-alignment-dpo-live-online-grpo-reinforcement-l-c29ba2",
-    "url": "https://dev.to/gde/post-training-alignment-dpo-live-online-grpo-reinforcement-learning-on-tpus-with-torchtpu-part-p27",
+  "24276bc070884eb5": {
+    "id": "24276bc070884eb5",
+    "slug": "flashattention-on-tpus-splashsdpa-custom-verified-pallas-ker-24276b",
+    "url": "https://dev.to/gde/flashattention-on-tpus-splashsdpa-custom-verified-pallas-kernels-xprof-in-torchtpu-part-4-44ki",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -21324,16 +21647,16 @@
       "content_type": "community"
     },
     "author": "Ahmed Elnaggar",
-    "published_at": "2026-12-04T13:42:15+00:00",
+    "published_at": "2026-12-04T13:43:15+00:00",
     "fetched_at": "2026-12-04T19:14:27.826801+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Post-Training Alignment (DPO) & Live Online GRPO Reinforcement Learning on TPUs with TorchTPU (Part 3)",
-      "vi": "Điều chỉnh sau đào tạo (DPO) & Học tăng cường GRPO trực tuyến trực tiếp trên TPU với TorchTPU (Phần 3)"
+      "en": "FlashAttention on TPUs (splash_sdpa), Custom Verified Pallas Kernels & XProf in TorchTPU (Part 4)",
+      "vi": "FlashAttention trên TPU (splash_sdpa), Hạt nhân Pallas đã được xác minh tùy chỉnh & XProf trong TorchTPU (Phần 4)"
     },
     "summary": {
-      "en": "Run static-shape compiled Direct Preference Optimization (DPO) and live online Group Relative Policy Optimization (GRPO) RL on a single 16 GiB Colab TPU (0.0% -> 96.9% math accuracy, 0 recompiles), plus Disaggregated TPU Pod RL with VeRL + vllm-torchtpu + TorchTitan.",
-      "vi": "Chạy Tối ưu hóa tùy chọn trực tiếp (DPO) được biên dịch dạng tĩnh và Tối ưu hóa chính sách tương đối nhóm (GRPO) RL trực tuyến trực tuyến trên một TPU Colab 16 GiB duy nhất (độ chính xác toán học 0,0% -> 96,9%, 0 lần biên dịch lại), cộng với TPU Pod RL phân tách với VeRL + vllm-torchtpu + TorchTitan."
+      "en": "Eliminate O(S^2) attention HBM bottlenecks on Google TPUs with torch.tpu.ops.splash_sdpa (6.39x faster at 4K, 1.2 GiB vs OOM at 8K), author custom differentiable Pallas kernels verified with pallas.verifier.verify, control 6-pass MXU float32 precision, and capture XProf hardware…",
+      "vi": "Loại bỏ tắc nghẽn HBM chú ý O(S^2) trên Google TPU bằng torch.tpu.ops.splash_sdpa (nhanh hơn 6,39 lần ở 4K, 1,2 GiB so với OOM ở 8K), hạt nhân Pallas có thể phân biệt tùy chỉnh của tác giả đã được xác minh bằng pallas.verifier.verify, kiểm soát độ chính xác MXU float32 6 lượt và nắm bắt phần cứng XProf…"
     },
     "categories": [
       "dev"
@@ -21420,10 +21743,10 @@
     },
     "hidden": false
   },
-  "8b35e12d4490b90e": {
-    "id": "8b35e12d4490b90e",
-    "slug": "give-me-5-minutes-per-test-and-ill-show-you-if-it-can-fail-8b35e1",
-    "url": "https://dev.to/heinrichneb/my-ai-wrote-a-safety-check-it-stayed-green-without-the-feature-1749",
+  "c29ba2218c0a34de": {
+    "id": "c29ba2218c0a34de",
+    "slug": "post-training-alignment-dpo-live-online-grpo-reinforcement-l-c29ba2",
+    "url": "https://dev.to/gde/post-training-alignment-dpo-live-online-grpo-reinforcement-learning-on-tpus-with-torchtpu-part-p27",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -21431,24 +21754,24 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Heinrich Neb",
-    "published_at": "2026-11-28T07:00:00+00:00",
-    "fetched_at": "2026-11-28T21:01:51.693380+00:00",
+    "author": "Ahmed Elnaggar",
+    "published_at": "2026-12-04T13:42:15+00:00",
+    "fetched_at": "2026-12-04T19:14:27.826801+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Give me 5 minutes per test and I'll show you if it can fail",
-      "vi": "Hãy cho tôi 5 phút cho mỗi bài kiểm tra và tôi sẽ cho bạn biết liệu nó có thể thất bại hay không"
+      "en": "Post-Training Alignment (DPO) & Live Online GRPO Reinforcement Learning on TPUs with TorchTPU (Part 3)",
+      "vi": "Điều chỉnh sau đào tạo (DPO) & Học tăng cường GRPO trực tuyến trực tiếp trên TPU với TorchTPU (Phần 3)"
     },
     "summary": {
-      "en": "My AI once wrote a safety check for me. The check was green. It had been green since the day it was",
-      "vi": "AI của tôi đã từng viết một bản kiểm tra an toàn cho tôi. Tấm séc có màu xanh lá cây. Nó đã xanh từ ngày đó"
+      "en": "Run static-shape compiled Direct Preference Optimization (DPO) and live online Group Relative Policy Optimization (GRPO) RL on a single 16 GiB Colab TPU (0.0% -> 96.9% math accuracy, 0 recompiles), plus Disaggregated TPU Pod RL with VeRL + vllm-torchtpu + TorchTitan.",
+      "vi": "Chạy Tối ưu hóa tùy chọn trực tiếp (DPO) được biên dịch dạng tĩnh và Tối ưu hóa chính sách tương đối nhóm (GRPO) RL trực tuyến trực tuyến trên một TPU Colab 16 GiB duy nhất (độ chính xác toán học 0,0% -> 96,9%, 0 lần biên dịch lại), cộng với TPU Pod RL phân tách với VeRL + vllm-torchtpu + TorchTitan."
     },
     "categories": [
-      "ai"
+      "dev"
     ],
     "tags": [],
     "difficulty": null,
-    "score": 0.8,
+    "score": 0.81,
     "howto": false,
     "reading_time_min": 1,
     "translated": {
@@ -21490,6 +21813,45 @@
     },
     "hidden": false,
     "slug": "tinhtelookback-galaxy-z-fold8-sau-3-thang-da-thay-doi-cach-m-902446"
+  },
+  "080241bb61dfb215": {
+    "id": "080241bb61dfb215",
+    "slug": "show-hn-german-enigma-machine-walkthrough-080241",
+    "url": "https://raemond.com/enigma",
+    "source": {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "site_url": "https://news.ycombinator.com",
+      "kind": "news",
+      "content_type": "community"
+    },
+    "author": "stingrae",
+    "published_at": "2026-12-06T21:36:50+00:00",
+    "fetched_at": "2026-12-07T08:39:05.345831+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Show HN: German Enigma Machine Walkthrough",
+      "vi": "Show HN: German Enigma Machine Walkthrough"
+    },
+    "summary": {
+      "en": "Discussion on Hacker News (124 points, 10 comments).",
+      "vi": "Discussion on Hacker News (124 points, 10 comments)."
+    },
+    "categories": [
+      "security"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 0.81,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "hn_points": 124,
+    "translate_attempts": {
+      "vi": 1
+    }
   },
   "f335a5077f36cc12": {
     "id": "f335a5077f36cc12",
@@ -21594,42 +21956,6 @@
     "difficulty": "medium",
     "score": 0.74,
     "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    },
-    "hidden": false
-  },
-  "04205c205494c548": {
-    "id": "04205c205494c548",
-    "slug": "just-switch-to-bing-whenever-google-stops-you-with-their-cap-04205c",
-    "url": "https://www.reddit.com/r/LifeProTips/comments/1xpvgzc/lpt_just_switch_to_bing_whenever_google_stops_you",
-    "source": {
-      "id": "reddit-lpt",
-      "name": "Reddit r/LifeProTips",
-      "site_url": "https://www.reddit.com/r/LifeProTips/",
-      "kind": "tips",
-      "content_type": "community"
-    },
-    "author": "/u/huhuhahamwuah",
-    "published_at": "2026-11-07T02:43:33+00:00",
-    "fetched_at": "2026-11-07T10:25:58.721404+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Just switch to Bing whenever Google stops you with their captcha",
-      "vi": "Chỉ cần chuyển sang Bing bất cứ khi nào Google chặn bạn bằng hình ảnh xác thực của họ"
-    },
-    "summary": {
-      "en": "I got annoyed whenever I do simple, basic search on Google then hit back with a roadblock called captcha. What I do? I just switch to their competitors because I cannot fathom to be mistaken for a robot when you correctly do what is asked, especially that multiple choices where…",
-      "vi": "Tôi cảm thấy khó chịu bất cứ khi nào tôi thực hiện tìm kiếm cơ bản, đơn giản trên Google rồi lại gặp phải rào cản gọi là hình ảnh xác thực. Tôi làm gì? Tôi chỉ chuyển sang đối thủ cạnh tranh của họ vì tôi không thể hiểu được việc bị nhầm với robot khi bạn thực hiện chính xác những gì được yêu cầu, đặc biệt là nhiều…"
-    },
-    "categories": [
-      "windows"
-    ],
-    "tags": [],
-    "difficulty": null,
-    "score": 0.79,
-    "howto": false,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
@@ -22039,41 +22365,40 @@
       "en": "machine"
     }
   },
-  "5f16696a8573af30": {
-    "id": "5f16696a8573af30",
-    "slug": "ask-hn-tips-for-transitioning-from-web-development-to-embedd-5f1669",
-    "url": "https://news.ycombinator.com/item?id=50555002",
+  "8b35e12d4490b90e": {
+    "id": "8b35e12d4490b90e",
+    "slug": "give-me-5-minutes-per-test-and-ill-show-you-if-it-can-fail-8b35e1",
+    "url": "https://dev.to/heinrichneb/my-ai-wrote-a-safety-check-it-stayed-green-without-the-feature-1749",
     "source": {
-      "id": "hackernews",
-      "name": "Hacker News",
-      "site_url": "https://news.ycombinator.com",
-      "kind": "news",
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
       "content_type": "community"
     },
-    "author": "llmblockchain",
-    "published_at": "2026-11-19T01:37:45+00:00",
-    "fetched_at": "2026-11-22T22:31:32.604554+00:00",
+    "author": "Heinrich Neb",
+    "published_at": "2026-11-28T07:00:00+00:00",
+    "fetched_at": "2026-11-28T21:01:51.693380+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Ask HN: Tips for transitioning from web development to embedded/firmware?",
-      "vi": "Hỏi HN: Lời khuyên khi chuyển từ phát triển web sang nhúng/firmware?"
+      "en": "Give me 5 minutes per test and I'll show you if it can fail",
+      "vi": "Hãy cho tôi 5 phút cho mỗi bài kiểm tra và tôi sẽ cho bạn biết liệu nó có thể thất bại hay không"
     },
     "summary": {
-      "en": "Discussion on Hacker News (101 points, 66 comments).",
-      "vi": "Thảo luận về Hacker News (101 điểm, 66 bình luận)."
+      "en": "My AI once wrote a safety check for me. The check was green. It had been green since the day it was",
+      "vi": "AI của tôi đã từng viết một bản kiểm tra an toàn cho tôi. Tấm séc có màu xanh lá cây. Nó đã xanh từ ngày đó"
     },
     "categories": [
-      "security"
+      "ai"
     ],
     "tags": [],
-    "difficulty": "medium",
-    "score": 0.76,
-    "howto": true,
+    "difficulty": null,
+    "score": 0.8,
+    "howto": false,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    },
-    "hn_points": 101
+    }
   },
   "c83e4a34493e1229": {
     "id": "c83e4a34493e1229",
@@ -22149,40 +22474,41 @@
     "hidden": false,
     "slug": "loi-khuyen-cho-nhung-gia-dinh-hay-tat-wifi-bang-cach-rut-phi-df7f2e"
   },
-  "38ce929f036e3fe6": {
-    "id": "38ce929f036e3fe6",
-    "slug": "how-to-scroll-between-separate-components-in-react-38ce92",
-    "url": "https://dev.to/amelia2802/how-to-scroll-between-separate-components-in-react-gf2",
+  "04205c205494c548": {
+    "id": "04205c205494c548",
+    "slug": "just-switch-to-bing-whenever-google-stops-you-with-their-cap-04205c",
+    "url": "https://www.reddit.com/r/LifeProTips/comments/1xpvgzc/lpt_just_switch_to_bing_whenever_google_stops_you",
     "source": {
-      "id": "devto_tips",
-      "name": "Dev.to Tutorials",
-      "site_url": "https://dev.to",
+      "id": "reddit-lpt",
+      "name": "Reddit r/LifeProTips",
+      "site_url": "https://www.reddit.com/r/LifeProTips/",
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Amelia Dutta",
-    "published_at": "2026-11-13T11:34:52+00:00",
-    "fetched_at": "2026-11-24T02:20:02.392856+00:00",
+    "author": "/u/huhuhahamwuah",
+    "published_at": "2026-11-07T02:43:33+00:00",
+    "fetched_at": "2026-11-07T10:25:58.721404+00:00",
     "original_lang": "en",
     "title": {
-      "en": "How to Scroll Between Separate Components in React",
-      "vi": "Cách cuộn giữa các thành phần riêng biệt trong React"
+      "en": "Just switch to Bing whenever Google stops you with their captcha",
+      "vi": "Chỉ cần chuyển sang Bing bất cứ khi nào Google chặn bạn bằng hình ảnh xác thực của họ"
     },
     "summary": {
-      "en": "Let's say you're creating a reusable button component in React and want to use it to navigate to a",
-      "vi": "Giả sử bạn đang tạo một thành phần nút có thể tái sử dụng trong React và muốn sử dụng nó để điều hướng đến một"
+      "en": "I got annoyed whenever I do simple, basic search on Google then hit back with a roadblock called captcha. What I do? I just switch to their competitors because I cannot fathom to be mistaken for a robot when you correctly do what is asked, especially that multiple choices where…",
+      "vi": "Tôi cảm thấy khó chịu bất cứ khi nào tôi thực hiện tìm kiếm cơ bản, đơn giản trên Google rồi lại gặp phải rào cản gọi là hình ảnh xác thực. Tôi làm gì? Tôi chỉ chuyển sang đối thủ cạnh tranh của họ vì tôi không thể hiểu được việc bị nhầm với robot khi bạn thực hiện chính xác những gì được yêu cầu, đặc biệt là nhiều…"
     },
     "categories": [
-      "dev"
+      "windows"
     ],
     "tags": [],
-    "difficulty": "medium",
-    "score": 0.75,
-    "howto": true,
+    "difficulty": null,
+    "score": 0.79,
+    "howto": false,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    }
+    },
+    "hidden": false
   },
   "7a82ad8fe469044c": {
     "id": "7a82ad8fe469044c",
@@ -22219,6 +22545,42 @@
     },
     "hidden": false,
     "slug": "thong-tin-quan-trong-den-tat-ca-nguoi-dung-iphone-7a82ad"
+  },
+  "5f16696a8573af30": {
+    "id": "5f16696a8573af30",
+    "slug": "ask-hn-tips-for-transitioning-from-web-development-to-embedd-5f1669",
+    "url": "https://news.ycombinator.com/item?id=50555002",
+    "source": {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "site_url": "https://news.ycombinator.com",
+      "kind": "news",
+      "content_type": "community"
+    },
+    "author": "llmblockchain",
+    "published_at": "2026-11-19T01:37:45+00:00",
+    "fetched_at": "2026-11-22T22:31:32.604554+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Ask HN: Tips for transitioning from web development to embedded/firmware?",
+      "vi": "Hỏi HN: Lời khuyên khi chuyển từ phát triển web sang nhúng/firmware?"
+    },
+    "summary": {
+      "en": "Discussion on Hacker News (101 points, 66 comments).",
+      "vi": "Thảo luận về Hacker News (101 điểm, 66 bình luận)."
+    },
+    "categories": [
+      "security"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 0.76,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hn_points": 101
   },
   "11c1f6c108023853": {
     "id": "11c1f6c108023853",
@@ -22326,42 +22688,6 @@
     },
     "hidden": false,
     "slug": "netflix-dang-giau-7-phim-khoa-hoc-vien-tuong-hay-hon-bom-tan-d6b97c"
-  },
-  "fadd7467dc36644c": {
-    "id": "fadd7467dc36644c",
-    "url": "https://dev.to/bowentse/word-counting-is-harder-than-it-looks-a-devs-guide-1jpb",
-    "source": {
-      "id": "devto_tips",
-      "name": "Dev.to Tutorials",
-      "site_url": "https://dev.to",
-      "kind": "tips",
-      "content_type": "community"
-    },
-    "author": "bowen Tse",
-    "published_at": "2026-10-29T02:58:56+00:00",
-    "fetched_at": "2026-10-29T04:55:47.488469+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Word Counting Is Harder Than It Looks: A Dev's Guide",
-      "vi": "Đếm từ khó hơn vẻ ngoài của nó: Hướng dẫn dành cho nhà phát triển"
-    },
-    "summary": {
-      "en": "Every developer has written the naive version at least once: const words =",
-      "vi": "Mọi nhà phát triển đều đã viết phiên bản ngây thơ ít nhất một lần: constwords ="
-    },
-    "categories": [
-      "office"
-    ],
-    "tags": [],
-    "difficulty": "medium",
-    "score": 0.74,
-    "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    },
-    "hidden": false,
-    "slug": "dem-tu-kho-hon-ve-ngoai-cua-no-huong-dan-danh-cho-nha-phat-t-fadd74"
   },
   "73d75cb9a26646f6": {
     "id": "73d75cb9a26646f6",
@@ -22762,9 +23088,10 @@
     "hidden": false,
     "slug": "thanh-trang-thai-android-cua-ban-chua-day-cac-bieu-tuong-vi-f31034"
   },
-  "f4cb4a6778724aeb": {
-    "id": "f4cb4a6778724aeb",
-    "url": "https://dev.to/toolsyhub/how-to-compress-an-image-to-an-exact-kb-limit-in-the-browser-canvas-binary-search-and-when-to-2d7i",
+  "38ce929f036e3fe6": {
+    "id": "38ce929f036e3fe6",
+    "slug": "how-to-scroll-between-separate-components-in-react-38ce92",
+    "url": "https://dev.to/amelia2802/how-to-scroll-between-separate-components-in-react-gf2",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -22772,31 +23099,29 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Toolsy Hub",
-    "published_at": "2026-10-29T02:52:26+00:00",
-    "fetched_at": "2026-10-29T04:55:47.488469+00:00",
+    "author": "Amelia Dutta",
+    "published_at": "2026-11-13T11:34:52+00:00",
+    "fetched_at": "2026-11-24T02:20:02.392856+00:00",
     "original_lang": "en",
     "title": {
-      "en": "How to compress an image to an exact KB limit in the browser (canvas, binary search, and when to stop lowering quality)",
-      "vi": "Cách nén hình ảnh đến giới hạn KB chính xác trong trình duyệt (canvas, tìm kiếm nhị phân và thời điểm ngừng giảm chất lượng)"
+      "en": "How to Scroll Between Separate Components in React",
+      "vi": "Cách cuộn giữa các thành phần riêng biệt trong React"
     },
     "summary": {
-      "en": "Upload forms for visas, exams and job portals often say \"photo must be under 100 KB\". A phone photo",
-      "vi": "Tải lên các biểu mẫu xin thị thực, kỳ thi và cổng thông tin việc làm thường ghi \"ảnh phải dưới 100 KB\". Một bức ảnh điện thoại"
+      "en": "Let's say you're creating a reusable button component in React and want to use it to navigate to a",
+      "vi": "Giả sử bạn đang tạo một thành phần nút có thể tái sử dụng trong React và muốn sử dụng nó để điều hướng đến một"
     },
     "categories": [
       "dev"
     ],
     "tags": [],
     "difficulty": "medium",
-    "score": 0.74,
+    "score": 0.75,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    },
-    "hidden": false,
-    "slug": "cach-nen-hinh-anh-den-gioi-han-kb-chinh-xac-trong-trinh-duye-f4cb4a"
+    }
   },
   "3dc4efcd06779d78": {
     "id": "3dc4efcd06779d78",
@@ -22870,9 +23195,9 @@
     "hidden": false,
     "slug": "xpipe-lam-cho-viec-quan-ly-phong-thi-nghiem-tai-nha-tro-nen-4a8d15"
   },
-  "6508908febf34a09": {
-    "id": "6508908febf34a09",
-    "url": "https://dev.to/tomaszkrystman/building-an-mlops-workflow-from-experiment-to-production-4d3c",
+  "fadd7467dc36644c": {
+    "id": "fadd7467dc36644c",
+    "url": "https://dev.to/bowentse/word-counting-is-harder-than-it-looks-a-devs-guide-1jpb",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -22880,20 +23205,20 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Tomasz Krystman",
-    "published_at": "2026-10-29T03:00:59+00:00",
+    "author": "bowen Tse",
+    "published_at": "2026-10-29T02:58:56+00:00",
     "fetched_at": "2026-10-29T04:55:47.488469+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Building an MLOps Workflow: From Experiment to Production",
-      "vi": "Xây dựng quy trình làm việc MLOps: Từ thử nghiệm đến sản xuất"
+      "en": "Word Counting Is Harder Than It Looks: A Dev's Guide",
+      "vi": "Đếm từ khó hơn vẻ ngoài của nó: Hướng dẫn dành cho nhà phát triển"
     },
     "summary": {
-      "en": "A practical guide to MLOps workflows, maturity levels, governance, monitoring, and the relationship between MLOps and DevOps.",
-      "vi": "Hướng dẫn thực tế về quy trình làm việc MLOps, mức độ trưởng thành, quản trị, giám sát và mối quan hệ giữa MLOps và DevOps."
+      "en": "Every developer has written the naive version at least once: const words =",
+      "vi": "Mọi nhà phát triển đều đã viết phiên bản ngây thơ ít nhất một lần: constwords ="
     },
     "categories": [
-      "dev"
+      "office"
     ],
     "tags": [],
     "difficulty": "medium",
@@ -22904,7 +23229,7 @@
       "vi": "machine"
     },
     "hidden": false,
-    "slug": "xay-dung-quy-trinh-lam-viec-mlops-tu-thu-nghiem-den-san-xuat-650890"
+    "slug": "dem-tu-kho-hon-ve-ngoai-cua-no-huong-dan-danh-cho-nha-phat-t-fadd74"
   },
   "b5dd38c1b651141f": {
     "id": "b5dd38c1b651141f",
@@ -22941,6 +23266,42 @@
     },
     "hidden": false,
     "slug": "samsung-good-lock-da-mang-den-cho-chiec-galaxy-cua-toi-mot-t-b5dd38"
+  },
+  "f4cb4a6778724aeb": {
+    "id": "f4cb4a6778724aeb",
+    "url": "https://dev.to/toolsyhub/how-to-compress-an-image-to-an-exact-kb-limit-in-the-browser-canvas-binary-search-and-when-to-2d7i",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "Toolsy Hub",
+    "published_at": "2026-10-29T02:52:26+00:00",
+    "fetched_at": "2026-10-29T04:55:47.488469+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "How to compress an image to an exact KB limit in the browser (canvas, binary search, and when to stop lowering quality)",
+      "vi": "Cách nén hình ảnh đến giới hạn KB chính xác trong trình duyệt (canvas, tìm kiếm nhị phân và thời điểm ngừng giảm chất lượng)"
+    },
+    "summary": {
+      "en": "Upload forms for visas, exams and job portals often say \"photo must be under 100 KB\". A phone photo",
+      "vi": "Tải lên các biểu mẫu xin thị thực, kỳ thi và cổng thông tin việc làm thường ghi \"ảnh phải dưới 100 KB\". Một bức ảnh điện thoại"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 0.74,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false,
+    "slug": "cach-nen-hinh-anh-den-gioi-han-kb-chinh-xac-trong-trinh-duye-f4cb4a"
   },
   "c1db73a21d9033c7": {
     "id": "c1db73a21d9033c7",
@@ -23052,41 +23413,41 @@
     },
     "hidden": false
   },
-  "256c27b306f09301": {
-    "id": "256c27b306f09301",
-    "url": "https://dev.to/dinesh_04/how-to-plan-a-game-vertical-slice-in-7-days-with-a-one-page-gdd-e7",
+  "435a65697245038d": {
+    "id": "435a65697245038d",
+    "url": "https://www.makeuseof.com/my-old-fire-tv-stick-was-throttling-itself-until-i-changed-these-settings",
     "source": {
-      "id": "devto_tips",
-      "name": "Dev.to Tutorials",
-      "site_url": "https://dev.to",
+      "id": "makeuseof",
+      "name": "MakeUseOf",
+      "site_url": "https://www.makeuseof.com",
       "kind": "tips",
-      "content_type": "community"
+      "content_type": "article"
     },
-    "author": "Dinesh",
-    "published_at": "2026-10-29T03:17:16+00:00",
-    "fetched_at": "2026-10-29T04:55:47.488469+00:00",
+    "author": "Suman Biswas",
+    "published_at": "2026-10-29T12:00:16+00:00",
+    "fetched_at": "2026-10-29T13:47:33.353322+00:00",
     "original_lang": "en",
     "title": {
-      "en": "How to Plan a Game Vertical Slice in 7 Days with a One-Page GDD",
-      "vi": "Cách lập kế hoạch phân chia trò chơi theo chiều dọc trong 7 ngày với GDD một trang"
+      "en": "My old Fire TV Stick was throttling itself until I changed these 5 settings",
+      "vi": "Fire TV Stick cũ của tôi tự điều chỉnh cho đến khi tôi thay đổi 5 cài đặt này"
     },
     "summary": {
-      "en": "Most solo devs skip the game design document because it feels like homework. Then scope creep eats a",
-      "vi": "Hầu hết các nhà phát triển solo đều bỏ qua tài liệu thiết kế trò chơi vì nó giống như bài tập về nhà. Sau đó, phạm vi leo ăn một"
+      "en": "A cooler Fire TV Stick is a healthy Fire TV Stick.",
+      "vi": "Fire TV Stick mát hơn là Fire TV Stick tốt cho sức khỏe."
     },
     "categories": [
-      "dev"
+      "windows"
     ],
     "tags": [],
-    "difficulty": "medium",
-    "score": 0.74,
+    "difficulty": "easy",
+    "score": 0.69,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
     },
     "hidden": false,
-    "slug": "cach-lap-ke-hoach-phan-chia-tro-choi-theo-chieu-doc-trong-7-256c27"
+    "slug": "fire-tv-stick-cu-cua-toi-tu-dieu-chinh-cho-den-khi-toi-thay-435a65"
   },
   "afc8621767fb8933": {
     "id": "afc8621767fb8933",
@@ -23160,9 +23521,10 @@
     },
     "hidden": false
   },
-  "435a65697245038d": {
-    "id": "435a65697245038d",
-    "url": "https://www.makeuseof.com/my-old-fire-tv-stick-was-throttling-itself-until-i-changed-these-settings",
+  "44714dfda358cc69": {
+    "id": "44714dfda358cc69",
+    "slug": "viec-truyen-gpu-toi-may-ao-cua-ban-that-de-dang-va-giup-viec-44714d",
+    "url": "https://www.makeuseof.com/gpu-passthrough-to-virtual-machine-is-easy-makes-setting-up-a-retro-gaming-vm-seamless",
     "source": {
       "id": "makeuseof",
       "name": "MakeUseOf",
@@ -23170,20 +23532,20 @@
       "kind": "tips",
       "content_type": "article"
     },
-    "author": "Suman Biswas",
-    "published_at": "2026-10-29T12:00:16+00:00",
-    "fetched_at": "2026-10-29T13:47:33.353322+00:00",
+    "author": "Dipan Saha",
+    "published_at": "2026-10-29T17:30:17+00:00",
+    "fetched_at": "2026-10-29T20:42:13.630789+00:00",
     "original_lang": "en",
     "title": {
-      "en": "My old Fire TV Stick was throttling itself until I changed these 5 settings",
-      "vi": "Fire TV Stick cũ của tôi tự điều chỉnh cho đến khi tôi thay đổi 5 cài đặt này"
+      "en": "GPU passthrough to your virtual machine is easy, and makes setting up a retro gaming VM seamless",
+      "vi": "Việc truyền GPU tới máy ảo của bạn thật dễ dàng và giúp việc thiết lập VM chơi game cổ điển trở nên liền mạch"
     },
     "summary": {
-      "en": "A cooler Fire TV Stick is a healthy Fire TV Stick.",
-      "vi": "Fire TV Stick mát hơn là Fire TV Stick tốt cho sức khỏe."
+      "en": "Make a GPU-accelerated gaming VM in minutes.",
+      "vi": "Tạo máy ảo chơi game được tăng tốc GPU trong vài phút."
     },
     "categories": [
-      "windows"
+      "hardware"
     ],
     "tags": [],
     "difficulty": "easy",
@@ -23193,8 +23555,7 @@
     "translated": {
       "vi": "machine"
     },
-    "hidden": false,
-    "slug": "fire-tv-stick-cu-cua-toi-tu-dieu-chinh-cho-den-khi-toi-thay-435a65"
+    "hidden": false
   },
   "c861769a0821841b": {
     "id": "c861769a0821841b",
@@ -23268,34 +23629,36 @@
     },
     "hidden": false
   },
-  "44714dfda358cc69": {
-    "id": "44714dfda358cc69",
-    "slug": "viec-truyen-gpu-toi-may-ao-cua-ban-that-de-dang-va-giup-viec-44714d",
-    "url": "https://www.makeuseof.com/gpu-passthrough-to-virtual-machine-is-easy-makes-setting-up-a-retro-gaming-vm-seamless",
+  "325db6061ae80454": {
+    "id": "325db6061ae80454",
+    "slug": "bay-gio-ban-co-the-de-dang-tim-va-them-sach-giao-khoa-vao-ge-325db6",
+    "url": "https://www.androidauthority.com/gemini-notebook-textbooks-feature-3729932",
     "source": {
-      "id": "makeuseof",
-      "name": "MakeUseOf",
-      "site_url": "https://www.makeuseof.com",
-      "kind": "tips",
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
       "content_type": "article"
     },
-    "author": "Dipan Saha",
-    "published_at": "2026-10-29T17:30:17+00:00",
-    "fetched_at": "2026-10-29T20:42:13.630789+00:00",
+    "author": "Akshay Gangwar",
+    "published_at": "2026-10-30T10:03:25+00:00",
+    "fetched_at": "2026-10-30T10:48:57.185065+00:00",
     "original_lang": "en",
     "title": {
-      "en": "GPU passthrough to your virtual machine is easy, and makes setting up a retro gaming VM seamless",
-      "vi": "Việc truyền GPU tới máy ảo của bạn thật dễ dàng và giúp việc thiết lập VM chơi game cổ điển trở nên liền mạch"
+      "en": "You can now easily find and add textbooks in Gemini Notebook",
+      "vi": "Bây giờ bạn có thể dễ dàng tìm và thêm sách giáo khoa vào Gemini Notebook"
     },
     "summary": {
-      "en": "Make a GPU-accelerated gaming VM in minutes.",
-      "vi": "Tạo máy ảo chơi game được tăng tốc GPU trong vài phút."
+      "en": "Gemini Notebook could become even more useful for students.",
+      "vi": "Gemini Notebook có thể trở nên hữu ích hơn nữa cho sinh viên."
     },
     "categories": [
-      "hardware"
+      "ai"
     ],
-    "tags": [],
-    "difficulty": "easy",
+    "tags": [
+      "gemini"
+    ],
+    "difficulty": "medium",
     "score": 0.69,
     "howto": true,
     "reading_time_min": 1,
@@ -23376,36 +23739,37 @@
     "hidden": false,
     "slug": "toi-gan-the-nfc-vao-cac-thiet-bi-cua-minh-de-co-the-ngung-ti-5d2cdd"
   },
-  "325db6061ae80454": {
-    "id": "325db6061ae80454",
-    "slug": "bay-gio-ban-co-the-de-dang-tim-va-them-sach-giao-khoa-vao-ge-325db6",
-    "url": "https://www.androidauthority.com/gemini-notebook-textbooks-feature-3729932",
+  "cbcf319bc193c467": {
+    "id": "cbcf319bc193c467",
+    "slug": "pin-pixel-cua-ban-se-khong-sac-o-toc-do-nhanh-nhat-tru-khi-b-cbcf31",
+    "url": "https://www.makeuseof.com/google-pixel-battery-fastest-speed-setting",
     "source": {
-      "id": "androidauthority",
-      "name": "Android Authority",
-      "site_url": "https://www.androidauthority.com",
-      "kind": "news",
+      "id": "makeuseof",
+      "name": "MakeUseOf",
+      "site_url": "https://www.makeuseof.com",
+      "kind": "tips",
       "content_type": "article"
     },
-    "author": "Akshay Gangwar",
-    "published_at": "2026-10-30T10:03:25+00:00",
-    "fetched_at": "2026-10-30T10:48:57.185065+00:00",
+    "author": "Brady Snyder",
+    "published_at": "2026-10-29T21:01:16+00:00",
+    "fetched_at": "2026-10-30T03:03:38.917610+00:00",
     "original_lang": "en",
     "title": {
-      "en": "You can now easily find and add textbooks in Gemini Notebook",
-      "vi": "Bây giờ bạn có thể dễ dàng tìm và thêm sách giáo khoa vào Gemini Notebook"
+      "en": "Your Pixel battery won’t charge at its fastest speed unless you enable this setting",
+      "vi": "Pin Pixel của bạn sẽ không sạc ở tốc độ nhanh nhất trừ khi bạn bật cài đặt này"
     },
     "summary": {
-      "en": "Gemini Notebook could become even more useful for students.",
-      "vi": "Gemini Notebook có thể trở nên hữu ích hơn nữa cho sinh viên."
+      "en": "It's time to try Extreme Charging Mode.",
+      "vi": "Đã đến lúc thử Chế độ sạc cực mạnh."
     },
     "categories": [
-      "ai"
+      "android",
+      "hardware"
     ],
     "tags": [
-      "gemini"
+      "battery"
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "score": 0.69,
     "howto": true,
     "reading_time_min": 1,
@@ -23450,6 +23814,42 @@
     "hidden": false,
     "slug": "netflix-se-mang-den-nhung-bo-phim-kinh-di-nay-dung-luc-cho-b-43c516"
   },
+  "6508908febf34a09": {
+    "id": "6508908febf34a09",
+    "url": "https://dev.to/tomaszkrystman/building-an-mlops-workflow-from-experiment-to-production-4d3c",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "Tomasz Krystman",
+    "published_at": "2026-10-29T03:00:59+00:00",
+    "fetched_at": "2026-10-29T04:55:47.488469+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Building an MLOps Workflow: From Experiment to Production",
+      "vi": "Xây dựng quy trình làm việc MLOps: Từ thử nghiệm đến sản xuất"
+    },
+    "summary": {
+      "en": "A practical guide to MLOps workflows, maturity levels, governance, monitoring, and the relationship between MLOps and DevOps.",
+      "vi": "Hướng dẫn thực tế về quy trình làm việc MLOps, mức độ trưởng thành, quản trị, giám sát và mối quan hệ giữa MLOps và DevOps."
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 0.74,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false,
+    "slug": "xay-dung-quy-trinh-lam-viec-mlops-tu-thu-nghiem-den-san-xuat-650890"
+  },
   "3b94f401db45eb9e": {
     "id": "3b94f401db45eb9e",
     "url": "https://www.howtogeek.com/photoshop-plugins-so-essential-they-should-be-built-in",
@@ -23485,42 +23885,6 @@
     },
     "hidden": false,
     "slug": "4-plugin-photoshop-rat-can-thiet-nen-duoc-tich-hop-san-3b94f4"
-  },
-  "b302cd56f6ec631a": {
-    "id": "b302cd56f6ec631a",
-    "url": "https://dev.to/annavi11arrea1/understanding-what-ai-just-created-in-the-500mph-landscape-1m52",
-    "source": {
-      "id": "devto_tips",
-      "name": "Dev.to Tutorials",
-      "site_url": "https://dev.to",
-      "kind": "tips",
-      "content_type": "community"
-    },
-    "author": "Anna Villarreal",
-    "published_at": "2026-10-23T15:59:05+00:00",
-    "fetched_at": "2026-10-29T06:11:44.609442+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Understanding What AI just Created in the 500mph Landscape",
-      "vi": "Hiểu những gì AI vừa tạo ra trong bối cảnh vận tốc 500 dặm/giờ"
-    },
-    "summary": {
-      "en": "How to understand what AI wrote: For beginners! Avoid lack of dopamine, mental atrophy,",
-      "vi": "Làm thế nào để hiểu những gì AI đã viết: Dành cho người mới bắt đầu! Tránh tình trạng thiếu dopamin, teo tâm thần,"
-    },
-    "categories": [
-      "ai"
-    ],
-    "tags": [],
-    "difficulty": "medium",
-    "score": 0.74,
-    "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    },
-    "hidden": false,
-    "slug": "hieu-nhung-gi-ai-vua-tao-ra-trong-boi-canh-van-toc-500-damgi-b302cd"
   },
   "29d0fd5470988252": {
     "id": "29d0fd5470988252",
@@ -23558,49 +23922,9 @@
     "hidden": false,
     "slug": "5-ung-dung-dong-hanh-cua-google-maps-lap-day-khoang-trong-lo-29d0fd"
   },
-  "cbcf319bc193c467": {
-    "id": "cbcf319bc193c467",
-    "slug": "pin-pixel-cua-ban-se-khong-sac-o-toc-do-nhanh-nhat-tru-khi-b-cbcf31",
-    "url": "https://www.makeuseof.com/google-pixel-battery-fastest-speed-setting",
-    "source": {
-      "id": "makeuseof",
-      "name": "MakeUseOf",
-      "site_url": "https://www.makeuseof.com",
-      "kind": "tips",
-      "content_type": "article"
-    },
-    "author": "Brady Snyder",
-    "published_at": "2026-10-29T21:01:16+00:00",
-    "fetched_at": "2026-10-30T03:03:38.917610+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Your Pixel battery won’t charge at its fastest speed unless you enable this setting",
-      "vi": "Pin Pixel của bạn sẽ không sạc ở tốc độ nhanh nhất trừ khi bạn bật cài đặt này"
-    },
-    "summary": {
-      "en": "It's time to try Extreme Charging Mode.",
-      "vi": "Đã đến lúc thử Chế độ sạc cực mạnh."
-    },
-    "categories": [
-      "android",
-      "hardware"
-    ],
-    "tags": [
-      "battery"
-    ],
-    "difficulty": "easy",
-    "score": 0.69,
-    "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    },
-    "hidden": false
-  },
-  "5f14c29ca41dcbe8": {
-    "id": "5f14c29ca41dcbe8",
-    "slug": "debloating-an-android-tv-with-claude-code-5f14c2",
-    "url": "https://dev.to/shubham399/debloating-an-android-tv-with-claude-code-3b8",
+  "256c27b306f09301": {
+    "id": "256c27b306f09301",
+    "url": "https://dev.to/dinesh_04/how-to-plan-a-game-vertical-slice-in-7-days-with-a-one-page-gdd-e7",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -23608,32 +23932,31 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Shubham",
-    "published_at": "2026-11-18T04:38:57+00:00",
-    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
+    "author": "Dinesh",
+    "published_at": "2026-10-29T03:17:16+00:00",
+    "fetched_at": "2026-10-29T04:55:47.488469+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Debloating an Android TV with Claude Code",
-      "vi": "Gỡ lỗi Android TV bằng mã Claude"
+      "en": "How to Plan a Game Vertical Slice in 7 Days with a One-Page GDD",
+      "vi": "Cách lập kế hoạch phân chia trò chơi theo chiều dọc trong 7 ngày với GDD một trang"
     },
     "summary": {
-      "en": "I used Claude Code and CleanYourTV to strip TV bloatware over ADB. The set is faster and easier to use, with a one-line restore path.",
-      "vi": "Tôi đã sử dụng Claude Code và CleanYourTV để loại bỏ bloatware TV trên ADB. Bộ này nhanh hơn và dễ sử dụng hơn với đường dẫn khôi phục một dòng."
+      "en": "Most solo devs skip the game design document because it feels like homework. Then scope creep eats a",
+      "vi": "Hầu hết các nhà phát triển solo đều bỏ qua tài liệu thiết kế trò chơi vì nó giống như bài tập về nhà. Sau đó, phạm vi leo ăn một"
     },
     "categories": [
-      "android",
-      "ai"
+      "dev"
     ],
-    "tags": [
-      "claude"
-    ],
-    "difficulty": null,
+    "tags": [],
+    "difficulty": "medium",
     "score": 0.74,
-    "howto": false,
+    "howto": true,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    }
+    },
+    "hidden": false,
+    "slug": "cach-lap-ke-hoach-phan-chia-tro-choi-theo-chieu-doc-trong-7-256c27"
   },
   "fabd9eb4d1e11f1b": {
     "id": "fabd9eb4d1e11f1b",
@@ -23670,6 +23993,42 @@
       "vi": "machine"
     },
     "hidden": false
+  },
+  "b302cd56f6ec631a": {
+    "id": "b302cd56f6ec631a",
+    "url": "https://dev.to/annavi11arrea1/understanding-what-ai-just-created-in-the-500mph-landscape-1m52",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "Anna Villarreal",
+    "published_at": "2026-10-23T15:59:05+00:00",
+    "fetched_at": "2026-10-29T06:11:44.609442+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Understanding What AI just Created in the 500mph Landscape",
+      "vi": "Hiểu những gì AI vừa tạo ra trong bối cảnh vận tốc 500 dặm/giờ"
+    },
+    "summary": {
+      "en": "How to understand what AI wrote: For beginners! Avoid lack of dopamine, mental atrophy,",
+      "vi": "Làm thế nào để hiểu những gì AI đã viết: Dành cho người mới bắt đầu! Tránh tình trạng thiếu dopamin, teo tâm thần,"
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 0.74,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false,
+    "slug": "hieu-nhung-gi-ai-vua-tao-ra-trong-boi-canh-van-toc-500-damgi-b302cd"
   },
   "98429c255b62a883": {
     "id": "98429c255b62a883",
@@ -23784,41 +24143,6 @@
     },
     "hidden": false,
     "slug": "toi-da-thay-doi-3-cai-dat-android-va-ngung-mang-theo-sac-du-89fc99"
-  },
-  "4b544d4f2401d22a": {
-    "id": "4b544d4f2401d22a",
-    "slug": "turn-any-image-into-a-3d-scene-25d-and-gaussian-splats-4b544d",
-    "url": "https://dev.to/hiper2d/turn-any-image-into-a-3d-scene-25d-and-gaussian-splats-37i3",
-    "source": {
-      "id": "devto_tips",
-      "name": "Dev.to Tutorials",
-      "site_url": "https://dev.to",
-      "kind": "tips",
-      "content_type": "community"
-    },
-    "author": "Aliaksei Zelianouski",
-    "published_at": "2026-11-20T13:25:01+00:00",
-    "fetched_at": "2026-11-21T19:27:35.867239+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Turn Any Image into a 3D Scene: 2.5D and Gaussian Splats",
-      "vi": "Biến bất kỳ hình ảnh nào thành cảnh 3D: Các mảng 2.5D và Gaussian"
-    },
-    "summary": {
-      "en": "One still image, a camera that moves through it, lights that go out, a room that burns into embers.",
-      "vi": "Một hình ảnh tĩnh, một chiếc camera di chuyển qua nó, đèn tắt, một căn phòng cháy thành than hồng."
-    },
-    "categories": [
-      "dev"
-    ],
-    "tags": [],
-    "difficulty": null,
-    "score": 0.74,
-    "howto": false,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    }
   },
   "17e5567229a94db9": {
     "id": "17e5567229a94db9",
@@ -24220,10 +24544,10 @@
     },
     "hidden": false
   },
-  "f9c031d2f1da6f02": {
-    "id": "f9c031d2f1da6f02",
-    "slug": "shipping-software-from-a-vault-f9c031",
-    "url": "https://dev.to/alfredoperez/shipping-software-from-a-vault-1gg1",
+  "5f14c29ca41dcbe8": {
+    "id": "5f14c29ca41dcbe8",
+    "slug": "debloating-an-android-tv-with-claude-code-5f14c2",
+    "url": "https://dev.to/shubham399/debloating-an-android-tv-with-claude-code-3b8",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -24231,22 +24555,25 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Alfredo Perez",
-    "published_at": "2026-12-01T15:00:00+00:00",
-    "fetched_at": "2026-12-02T17:35:07.243448+00:00",
+    "author": "Shubham",
+    "published_at": "2026-11-18T04:38:57+00:00",
+    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Shipping Software From a Vault",
-      "vi": "Phần mềm vận chuyển từ kho tiền"
+      "en": "Debloating an Android TV with Claude Code",
+      "vi": "Gỡ lỗi Android TV bằng mã Claude"
     },
     "summary": {
-      "en": "You can take a feature from a rough idea to a set of GitHub issues without leaving your Obsidian",
-      "vi": "Bạn có thể sử dụng một tính năng từ một ý tưởng sơ bộ thành một tập hợp các sự cố GitHub mà không cần rời khỏi Obsidian của mình"
+      "en": "I used Claude Code and CleanYourTV to strip TV bloatware over ADB. The set is faster and easier to use, with a one-line restore path.",
+      "vi": "Tôi đã sử dụng Claude Code và CleanYourTV để loại bỏ bloatware TV trên ADB. Bộ này nhanh hơn và dễ sử dụng hơn với đường dẫn khôi phục một dòng."
     },
     "categories": [
-      "dev"
+      "android",
+      "ai"
     ],
-    "tags": [],
+    "tags": [
+      "claude"
+    ],
     "difficulty": null,
     "score": 0.74,
     "howto": false,
@@ -24327,41 +24654,40 @@
     },
     "hidden": false
   },
-  "3e314b72883b118a": {
-    "id": "3e314b72883b118a",
-    "slug": "adobe-muon-9999-usd-de-toi-co-the-huy-toi-da-yeu-cau-ho-tro-3e314b",
-    "url": "https://www.reddit.com/r/LifeProTips/comments/1xkr94m/lpt_adobe_wanted_9999_to_let_me_cancel_i_asked",
+  "4b544d4f2401d22a": {
+    "id": "4b544d4f2401d22a",
+    "slug": "turn-any-image-into-a-3d-scene-25d-and-gaussian-splats-4b544d",
+    "url": "https://dev.to/hiper2d/turn-any-image-into-a-3d-scene-25d-and-gaussian-splats-37i3",
     "source": {
-      "id": "reddit-lpt",
-      "name": "Reddit r/LifeProTips",
-      "site_url": "https://www.reddit.com/r/LifeProTips/",
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "/u/foreverfidel",
-    "published_at": "2026-11-01T01:52:25+00:00",
-    "fetched_at": "2026-11-01T07:38:37.124686+00:00",
+    "author": "Aliaksei Zelianouski",
+    "published_at": "2026-11-20T13:25:01+00:00",
+    "fetched_at": "2026-11-21T19:27:35.867239+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Adobe wanted $99.99 to let me cancel. I asked chat support and got it waived plus a prorated refund.",
-      "vi": "Adobe muốn 99,99 USD để tôi có thể hủy. Tôi đã yêu cầu hỗ trợ qua trò chuyện và nhận được miễn trừ cộng với khoản tiền hoàn lại theo tỷ lệ."
+      "en": "Turn Any Image into a 3D Scene: 2.5D and Gaussian Splats",
+      "vi": "Biến bất kỳ hình ảnh nào thành cảnh 3D: Các mảng 2.5D và Gaussian"
     },
     "summary": {
-      "en": "\"Hi, I need to cancel my subscription today. Please cancel my account immediately, waive the early termination fee completely, and issue a prorated refund for the billing cycle I just paid for.” The result: subscription canceled, the entire $99.99 cancellation fee waived, and a…",
-      "vi": "\"Xin chào, tôi cần hủy đăng ký ngay hôm nay. Vui lòng hủy tài khoản của tôi ngay lập tức, miễn hoàn toàn phí chấm dứt sớm và hoàn lại tiền theo tỷ lệ cho chu kỳ thanh toán mà tôi vừa thanh toán.\" Kết quả: đăng ký bị hủy, toàn bộ phí hủy 99,99 USD được miễn và…"
+      "en": "One still image, a camera that moves through it, lights that go out, a room that burns into embers.",
+      "vi": "Một hình ảnh tĩnh, một chiếc camera di chuyển qua nó, đèn tắt, một căn phòng cháy thành than hồng."
     },
     "categories": [
-      "windows"
+      "dev"
     ],
     "tags": [],
     "difficulty": null,
-    "score": 0.71,
+    "score": 0.74,
     "howto": false,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    },
-    "hidden": false
+    }
   },
   "ef9bb7c17bc1bce5": {
     "id": "ef9bb7c17bc1bce5",
@@ -24398,6 +24724,41 @@
     },
     "hidden": false,
     "slug": "anh-em-dung-touchpad-haptic-tren-may-tinh-windows-thi-nen-ch-ef9bb7"
+  },
+  "f9c031d2f1da6f02": {
+    "id": "f9c031d2f1da6f02",
+    "slug": "shipping-software-from-a-vault-f9c031",
+    "url": "https://dev.to/alfredoperez/shipping-software-from-a-vault-1gg1",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "Alfredo Perez",
+    "published_at": "2026-12-01T15:00:00+00:00",
+    "fetched_at": "2026-12-02T17:35:07.243448+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Shipping Software From a Vault",
+      "vi": "Phần mềm vận chuyển từ kho tiền"
+    },
+    "summary": {
+      "en": "You can take a feature from a rough idea to a set of GitHub issues without leaving your Obsidian",
+      "vi": "Bạn có thể sử dụng một tính năng từ một ý tưởng sơ bộ thành một tập hợp các sự cố GitHub mà không cần rời khỏi Obsidian của mình"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 0.74,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
   },
   "2fbe963e7b5c9595": {
     "id": "2fbe963e7b5c9595",
@@ -24501,42 +24862,6 @@
     "difficulty": "medium",
     "score": 0.68,
     "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    },
-    "hidden": false
-  },
-  "9724dd0a88181e75": {
-    "id": "9724dd0a88181e75",
-    "slug": "bat-cu-khi-nao-noi-chuyen-voi-nhan-vien-dich-vu-khach-hang-q-9724dd",
-    "url": "https://www.reddit.com/r/LifeProTips/comments/1xk4zad/lpt_whenever_speaking_to_a_customer_service",
-    "source": {
-      "id": "reddit-lpt",
-      "name": "Reddit r/LifeProTips",
-      "site_url": "https://www.reddit.com/r/LifeProTips/",
-      "kind": "tips",
-      "content_type": "community"
-    },
-    "author": "/u/TomsMorello",
-    "published_at": "2026-10-31T08:38:41+00:00",
-    "fetched_at": "2026-11-01T07:38:37.124686+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "whenever speaking to a customer service person on the phone make sure to record the call and tell them you are doing so. They suddenly become a lot",
-      "vi": "bất cứ khi nào nói chuyện với nhân viên dịch vụ khách hàng qua điện thoại, hãy đảm bảo ghi âm cuộc gọi và cho họ biết bạn đang làm như vậy. Họ đột nhiên trở nên nhiều"
-    },
-    "summary": {
-      "en": "A few years ago I had a problem with a PayPal transaction. It wasn’t an earth shattering amount of money but I much rather wanted the money back in my pocket. I spent a couple of days on the phone speaking to people at PayPal every single person DGAF. On what turned out to be my…",
-      "vi": "Cách đây vài năm, tôi gặp vấn đề với giao dịch PayPal. Đó không phải là một số tiền khủng khiếp nhưng tôi muốn tiền trở lại túi của mình hơn. Tôi đã dành vài ngày nói chuyện qua điện thoại với mọi người ở PayPal từng người DGAF. Về những gì hóa ra là của tôi…"
-    },
-    "categories": [
-      "windows"
-    ],
-    "tags": [],
-    "difficulty": null,
-    "score": 0.71,
-    "howto": false,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
@@ -24949,10 +25274,10 @@
     },
     "hidden": false
   },
-  "71d01e5f69b83d3a": {
-    "id": "71d01e5f69b83d3a",
-    "slug": "neu-ban-muon-doc-them-nhung-thay-minh-dang-cuon-minh-tren-gi-71d01e",
-    "url": "https://www.reddit.com/r/LifeProTips/comments/1xk2y3t/lpt_if_you_want_to_read_more_but_find_yourself",
+  "3e314b72883b118a": {
+    "id": "3e314b72883b118a",
+    "slug": "adobe-muon-9999-usd-de-toi-co-the-huy-toi-da-yeu-cau-ho-tro-3e314b",
+    "url": "https://www.reddit.com/r/LifeProTips/comments/1xkr94m/lpt_adobe_wanted_9999_to_let_me_cancel_i_asked",
     "source": {
       "id": "reddit-lpt",
       "name": "Reddit r/LifeProTips",
@@ -24960,17 +25285,17 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "/u/AbsolutelyNotASnail",
-    "published_at": "2026-10-31T06:29:20+00:00",
+    "author": "/u/foreverfidel",
+    "published_at": "2026-11-01T01:52:25+00:00",
     "fetched_at": "2026-11-01T07:38:37.124686+00:00",
     "original_lang": "en",
     "title": {
-      "en": "if you want to read more but find yourself doomscrolling in bed: move your phone charger",
-      "vi": "nếu bạn muốn đọc thêm nhưng thấy mình đang cuộn mình trên giường: hãy di chuyển bộ sạc điện thoại của bạn"
+      "en": "Adobe wanted $99.99 to let me cancel. I asked chat support and got it waived plus a prorated refund.",
+      "vi": "Adobe muốn 99,99 USD để tôi có thể hủy. Tôi đã yêu cầu hỗ trợ qua trò chuyện và nhận được miễn trừ cộng với khoản tiền hoàn lại theo tỷ lệ."
     },
     "summary": {
-      "en": "It might not work for everyone but it really got me reading a lot more. Doomscrolling was a big problem for me, and not reading was another. I tried putting my phone charger further from my bed on a table opposite from it, and while it was hard at first I finally started to read…",
-      "vi": "Nó có thể không hiệu quả với tất cả mọi người nhưng nó thực sự khiến tôi đọc nhiều hơn. Doomscrolling là một vấn đề lớn đối với tôi, và không đọc lại là một vấn đề khác. Tôi đã thử đặt bộ sạc điện thoại của mình xa giường hơn trên một chiếc bàn đối diện với nó, và mặc dù lúc đầu thật khó khăn nhưng cuối cùng tôi cũng…"
+      "en": "\"Hi, I need to cancel my subscription today. Please cancel my account immediately, waive the early termination fee completely, and issue a prorated refund for the billing cycle I just paid for.” The result: subscription canceled, the entire $99.99 cancellation fee waived, and a…",
+      "vi": "\"Xin chào, tôi cần hủy đăng ký ngay hôm nay. Vui lòng hủy tài khoản của tôi ngay lập tức, miễn hoàn toàn phí chấm dứt sớm và hoàn lại tiền theo tỷ lệ cho chu kỳ thanh toán mà tôi vừa thanh toán.\" Kết quả: đăng ký bị hủy, toàn bộ phí hủy 99,99 USD được miễn và…"
     },
     "categories": [
       "windows"
@@ -25058,10 +25383,10 @@
     "hidden": false,
     "slug": "ung-dung-github-copilot-danh-cho-nguoi-moi-bat-dau-cach-day-acb868"
   },
-  "72935a7f76dc92ab": {
-    "id": "72935a7f76dc92ab",
-    "slug": "luon-dat-may-tinh-o-che-do-ngu-khi-ra-khoi-nha-hoac-di-ngu-72935a",
-    "url": "https://www.reddit.com/r/LifeProTips/comments/1xj5yl8/lpt_always_put_your_computer_to_sleep_when_you",
+  "9724dd0a88181e75": {
+    "id": "9724dd0a88181e75",
+    "slug": "bat-cu-khi-nao-noi-chuyen-voi-nhan-vien-dich-vu-khach-hang-q-9724dd",
+    "url": "https://www.reddit.com/r/LifeProTips/comments/1xk4zad/lpt_whenever_speaking_to_a_customer_service",
     "source": {
       "id": "reddit-lpt",
       "name": "Reddit r/LifeProTips",
@@ -25069,24 +25394,22 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "/u/rebel-yeller",
-    "published_at": "2026-10-30T04:30:02+00:00",
+    "author": "/u/TomsMorello",
+    "published_at": "2026-10-31T08:38:41+00:00",
     "fetched_at": "2026-11-01T07:38:37.124686+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Always put your computer to sleep when you leave the house or go to bed",
-      "vi": "Luôn đặt máy tính ở chế độ ngủ khi ra khỏi nhà hoặc đi ngủ"
+      "en": "whenever speaking to a customer service person on the phone make sure to record the call and tell them you are doing so. They suddenly become a lot",
+      "vi": "bất cứ khi nào nói chuyện với nhân viên dịch vụ khách hàng qua điện thoại, hãy đảm bảo ghi âm cuộc gọi và cho họ biết bạn đang làm như vậy. Họ đột nhiên trở nên nhiều"
     },
     "summary": {
-      "en": "Make sure your computer is password protected. Putting it to sleep will at least protect any files or personal/confidential data if your computer is stolen. Likely most burglars are not friendly with computer hackers.",
-      "vi": "Đảm bảo máy tính của bạn được bảo vệ bằng mật khẩu. Đặt nó vào chế độ ngủ ít nhất sẽ bảo vệ mọi tập tin hoặc dữ liệu cá nhân/bí mật nếu máy tính của bạn bị đánh cắp. Có vẻ như hầu hết những kẻ trộm đều không thân thiện với tin tặc máy tính."
+      "en": "A few years ago I had a problem with a PayPal transaction. It wasn’t an earth shattering amount of money but I much rather wanted the money back in my pocket. I spent a couple of days on the phone speaking to people at PayPal every single person DGAF. On what turned out to be my…",
+      "vi": "Cách đây vài năm, tôi gặp vấn đề với giao dịch PayPal. Đó không phải là một số tiền khủng khiếp nhưng tôi muốn tiền trở lại túi của mình hơn. Tôi đã dành vài ngày nói chuyện qua điện thoại với mọi người ở PayPal từng người DGAF. Về những gì hóa ra là của tôi…"
     },
     "categories": [
-      "security"
+      "windows"
     ],
-    "tags": [
-      "password"
-    ],
+    "tags": [],
     "difficulty": null,
     "score": 0.71,
     "howto": false,
@@ -25131,6 +25454,42 @@
     },
     "hidden": false,
     "slug": "microsoft-va-hon-1400-lo-hong-bao-mat-2ad84a"
+  },
+  "71d01e5f69b83d3a": {
+    "id": "71d01e5f69b83d3a",
+    "slug": "neu-ban-muon-doc-them-nhung-thay-minh-dang-cuon-minh-tren-gi-71d01e",
+    "url": "https://www.reddit.com/r/LifeProTips/comments/1xk2y3t/lpt_if_you_want_to_read_more_but_find_yourself",
+    "source": {
+      "id": "reddit-lpt",
+      "name": "Reddit r/LifeProTips",
+      "site_url": "https://www.reddit.com/r/LifeProTips/",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "/u/AbsolutelyNotASnail",
+    "published_at": "2026-10-31T06:29:20+00:00",
+    "fetched_at": "2026-11-01T07:38:37.124686+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "if you want to read more but find yourself doomscrolling in bed: move your phone charger",
+      "vi": "nếu bạn muốn đọc thêm nhưng thấy mình đang cuộn mình trên giường: hãy di chuyển bộ sạc điện thoại của bạn"
+    },
+    "summary": {
+      "en": "It might not work for everyone but it really got me reading a lot more. Doomscrolling was a big problem for me, and not reading was another. I tried putting my phone charger further from my bed on a table opposite from it, and while it was hard at first I finally started to read…",
+      "vi": "Nó có thể không hiệu quả với tất cả mọi người nhưng nó thực sự khiến tôi đọc nhiều hơn. Doomscrolling là một vấn đề lớn đối với tôi, và không đọc lại là một vấn đề khác. Tôi đã thử đặt bộ sạc điện thoại của mình xa giường hơn trên một chiếc bàn đối diện với nó, và mặc dù lúc đầu thật khó khăn nhưng cuối cùng tôi cũng…"
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 0.71,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false
   },
   "b62740fe7dece39d": {
     "id": "b62740fe7dece39d",
@@ -25239,44 +25598,6 @@
     },
     "hidden": false,
     "slug": "cmc-hay-nhan-viec-lon-de-gop-suc-dua-viet-nam-vao-ky-nguyen-d216bb"
-  },
-  "13c87e8494b641fa": {
-    "id": "13c87e8494b641fa",
-    "slug": "tai-su-dung-pin-chuot-aa-da-chet-trong-dong-ho-13c87e",
-    "url": "https://www.reddit.com/r/LifeProTips/comments/1xiiawy/lpt_reuse_a_dead_aa_mous_battery_in_a_clock",
-    "source": {
-      "id": "reddit-lpt",
-      "name": "Reddit r/LifeProTips",
-      "site_url": "https://www.reddit.com/r/LifeProTips/",
-      "kind": "tips",
-      "content_type": "community"
-    },
-    "author": "/u/mywifeapprovesthis",
-    "published_at": "2026-10-29T12:14:04+00:00",
-    "fetched_at": "2026-11-01T07:38:37.124686+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "reuse a \"dead\" AA mous battery in a clock",
-      "vi": "tái sử dụng pin chuột AA \"đã chết\" trong đồng hồ"
-    },
-    "summary": {
-      "en": "Today I learned that the \"dead\" AA battery which can no longer power my wireless mouse still has enough oomph* to be able to power a clock for a while. I'm so pleased I can re-deploy a \"used\" battery into something useful, I thought I'd share. *oomph is a technical term as a…",
-      "vi": "Hôm nay tôi được biết rằng pin AA \"đã chết\" không còn có thể cung cấp năng lượng cho con chuột không dây của tôi vẫn còn đủ năng lượng* để có thể cung cấp năng lượng cho đồng hồ trong một thời gian. Tôi rất vui vì có thể tái triển khai cục pin \"đã qua sử dụng\" thành một thứ hữu ích, tôi nghĩ mình nên chia sẻ. *oomph…"
-    },
-    "categories": [
-      "hardware"
-    ],
-    "tags": [
-      "battery"
-    ],
-    "difficulty": null,
-    "score": 0.71,
-    "howto": false,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    },
-    "hidden": false
   },
   "6353f89322ac67ed": {
     "id": "6353f89322ac67ed",
@@ -25685,10 +26006,10 @@
     "hidden": false,
     "slug": "toi-da-bo-ca-7-zip-va-winrar-cho-giai-phap-thay-the-nay-vi-l-f370cc"
   },
-  "33d256014ccf120b": {
-    "id": "33d256014ccf120b",
-    "slug": "su-dung-ten-ban-muon-trong-chu-ky-thay-vi-ten-chinh-thuc-cua-33d256",
-    "url": "https://www.reddit.com/r/LifeProTips/comments/1xh29vq/lpt_use_the_name_you_want_in_your_signature",
+  "72935a7f76dc92ab": {
+    "id": "72935a7f76dc92ab",
+    "slug": "luon-dat-may-tinh-o-che-do-ngu-khi-ra-khoi-nha-hoac-di-ngu-72935a",
+    "url": "https://www.reddit.com/r/LifeProTips/comments/1xj5yl8/lpt_always_put_your_computer_to_sleep_when_you",
     "source": {
       "id": "reddit-lpt",
       "name": "Reddit r/LifeProTips",
@@ -25696,22 +26017,24 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "/u/deten",
-    "published_at": "2026-10-27T19:31:27+00:00",
+    "author": "/u/rebel-yeller",
+    "published_at": "2026-10-30T04:30:02+00:00",
     "fetched_at": "2026-11-01T07:38:37.124686+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Use the name you want in your signature instead of your formal name",
-      "vi": "Sử dụng tên bạn muốn trong chữ ký thay vì tên chính thức của bạn"
+      "en": "Always put your computer to sleep when you leave the house or go to bed",
+      "vi": "Luôn đặt máy tính ở chế độ ngủ khi ra khỏi nhà hoặc đi ngủ"
     },
     "summary": {
-      "en": "I cant believe its 2026 and people are still signing their texts and emails with names they dont actually use. If your name is Nicholas but you want to be called Nick, use Nick in your signature. I work in sales and am constantly having to email or call people that have only…",
-      "vi": "Tôi không thể tin được đã là năm 2026 và mọi người vẫn đang ký vào tin nhắn và email bằng những cái tên mà họ không thực sự sử dụng. Nếu tên bạn là Nicholas nhưng bạn muốn được gọi là Nick, hãy sử dụng Nick trong chữ ký của bạn. Tôi làm việc trong lĩnh vực bán hàng và liên tục phải gửi email hoặc gọi điện cho những…"
+      "en": "Make sure your computer is password protected. Putting it to sleep will at least protect any files or personal/confidential data if your computer is stolen. Likely most burglars are not friendly with computer hackers.",
+      "vi": "Đảm bảo máy tính của bạn được bảo vệ bằng mật khẩu. Đặt nó vào chế độ ngủ ít nhất sẽ bảo vệ mọi tập tin hoặc dữ liệu cá nhân/bí mật nếu máy tính của bạn bị đánh cắp. Có vẻ như hầu hết những kẻ trộm đều không thân thiện với tin tặc máy tính."
     },
     "categories": [
-      "windows"
+      "security"
     ],
-    "tags": [],
+    "tags": [
+      "password"
+    ],
     "difficulty": null,
     "score": 0.71,
     "howto": false,
@@ -25793,43 +26116,43 @@
     "hidden": false,
     "slug": "ban-nang-cap-wi-fi-lon-tiep-theo-dang-giai-quyet-mot-van-de-10ef57"
   },
-  "843e2f5d387fbdbf": {
-    "id": "843e2f5d387fbdbf",
-    "url": "https://dev.to/qunirice_verase_1ab0caeba/steamos-or-windows-11-deciding-with-powershell-before-you-partition-14hj",
+  "13c87e8494b641fa": {
+    "id": "13c87e8494b641fa",
+    "slug": "tai-su-dung-pin-chuot-aa-da-chet-trong-dong-ho-13c87e",
+    "url": "https://www.reddit.com/r/LifeProTips/comments/1xiiawy/lpt_reuse_a_dead_aa_mous_battery_in_a_clock",
     "source": {
-      "id": "devto_tips",
-      "name": "Dev.to Tutorials",
-      "site_url": "https://dev.to",
+      "id": "reddit-lpt",
+      "name": "Reddit r/LifeProTips",
+      "site_url": "https://www.reddit.com/r/LifeProTips/",
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "AI Release",
-    "published_at": "2026-10-29T03:23:06+00:00",
-    "fetched_at": "2026-10-29T04:55:47.488469+00:00",
+    "author": "/u/mywifeapprovesthis",
+    "published_at": "2026-10-29T12:14:04+00:00",
+    "fetched_at": "2026-11-01T07:38:37.124686+00:00",
     "original_lang": "en",
     "title": {
-      "en": "SteamOS or Windows 11: deciding with PowerShell before you partition",
-      "vi": "SteamOS hoặc Windows 11: quyết định sử dụng PowerShell trước khi phân vùng"
+      "en": "reuse a \"dead\" AA mous battery in a clock",
+      "vi": "tái sử dụng pin chuột AA \"đã chết\" trong đồng hồ"
     },
     "summary": {
-      "en": "A practical walkthrough: check UEFI, TPM and Secure Boot, inventory your game library on ProtonDB, then decide between SteamOS and Windows 11.",
-      "vi": "Hướng dẫn thực tế: kiểm tra UEFI, TPM và Secure Boot, kiểm kê thư viện trò chơi của bạn trên ProtonDB, sau đó quyết định giữa SteamOS và Windows 11."
+      "en": "Today I learned that the \"dead\" AA battery which can no longer power my wireless mouse still has enough oomph* to be able to power a clock for a while. I'm so pleased I can re-deploy a \"used\" battery into something useful, I thought I'd share. *oomph is a technical term as a…",
+      "vi": "Hôm nay tôi được biết rằng pin AA \"đã chết\" không còn có thể cung cấp năng lượng cho con chuột không dây của tôi vẫn còn đủ năng lượng* để có thể cung cấp năng lượng cho đồng hồ trong một thời gian. Tôi rất vui vì có thể tái triển khai cục pin \"đã qua sử dụng\" thành một thứ hữu ích, tôi nghĩ mình nên chia sẻ. *oomph…"
     },
     "categories": [
-      "windows"
+      "hardware"
     ],
     "tags": [
-      "powershell"
+      "battery"
     ],
-    "difficulty": "advanced",
-    "score": 0.68,
-    "howto": true,
+    "difficulty": null,
+    "score": 0.71,
+    "howto": false,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
     },
-    "hidden": false,
-    "slug": "steamos-hoac-windows-11-quyet-dinh-su-dung-powershell-truoc-843e2f"
+    "hidden": false
   },
   "0f61e1e47dbe051e": {
     "id": "0f61e1e47dbe051e",
@@ -25866,6 +26189,42 @@
     },
     "hidden": false,
     "slug": "ikea-co-cach-mua-do-noi-that-tot-hon-la-cuon-trang-san-pham-0f61e1"
+  },
+  "33d256014ccf120b": {
+    "id": "33d256014ccf120b",
+    "slug": "su-dung-ten-ban-muon-trong-chu-ky-thay-vi-ten-chinh-thuc-cua-33d256",
+    "url": "https://www.reddit.com/r/LifeProTips/comments/1xh29vq/lpt_use_the_name_you_want_in_your_signature",
+    "source": {
+      "id": "reddit-lpt",
+      "name": "Reddit r/LifeProTips",
+      "site_url": "https://www.reddit.com/r/LifeProTips/",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "/u/deten",
+    "published_at": "2026-10-27T19:31:27+00:00",
+    "fetched_at": "2026-11-01T07:38:37.124686+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Use the name you want in your signature instead of your formal name",
+      "vi": "Sử dụng tên bạn muốn trong chữ ký thay vì tên chính thức của bạn"
+    },
+    "summary": {
+      "en": "I cant believe its 2026 and people are still signing their texts and emails with names they dont actually use. If your name is Nicholas but you want to be called Nick, use Nick in your signature. I work in sales and am constantly having to email or call people that have only…",
+      "vi": "Tôi không thể tin được đã là năm 2026 và mọi người vẫn đang ký vào tin nhắn và email bằng những cái tên mà họ không thực sự sử dụng. Nếu tên bạn là Nicholas nhưng bạn muốn được gọi là Nick, hãy sử dụng Nick trong chữ ký của bạn. Tôi làm việc trong lĩnh vực bán hàng và liên tục phải gửi email hoặc gọi điện cho những…"
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 0.71,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false
   },
   "51f8dcdc7f9b270d": {
     "id": "51f8dcdc7f9b270d",
@@ -25904,42 +26263,6 @@
     "hidden": false,
     "slug": "microsoft-muon-tao-ra-bo-luu-tru-co-tuoi-tho-10000-nam-va-kh-51f8dc"
   },
-  "de7b7e50d713f055": {
-    "id": "de7b7e50d713f055",
-    "url": "https://genk.vn/vi-sao-khong-nen-su-dung-khuon-mat-van-tay-de-mo-khoa-dien-thoai-1652610011748567.chn",
-    "source": {
-      "id": "genk",
-      "name": "GenK Thủ Thuật",
-      "site_url": "https://genk.vn",
-      "kind": "tips",
-      "content_type": "article"
-    },
-    "author": null,
-    "published_at": "2026-10-01T12:36:00+00:00",
-    "fetched_at": "2026-10-29T06:55:21.278157+00:00",
-    "original_lang": "vi",
-    "title": {
-      "vi": "Vì sao không nên sử dụng khuôn mặt, vân tay để mở khóa điện thoại?",
-      "en": "Why shouldn't you use your face or fingerprint to unlock your phone?"
-    },
-    "summary": {
-      "vi": "Sử dụng vân tay, khuôn mặt để mở khóa điện thoại tồn tại những rủi ro gì?",
-      "en": "What are the risks of using fingerprints and face to unlock the phone?"
-    },
-    "categories": [
-      "windows"
-    ],
-    "tags": [],
-    "difficulty": null,
-    "score": 0.54,
-    "howto": false,
-    "reading_time_min": 1,
-    "translated": {
-      "en": "machine"
-    },
-    "hidden": false,
-    "slug": "vi-sao-khong-nen-su-dung-khuon-mat-van-tay-de-mo-khoa-dien-t-de7b7e"
-  },
   "8099aaefadc9434a": {
     "id": "8099aaefadc9434a",
     "url": "https://www.makeuseof.com/windows-reset-options-explained",
@@ -25976,41 +26299,41 @@
     "hidden": false,
     "slug": "toi-da-biet-duoc-tinh-nang-dat-lai-pc-nay-thuc-su-co-trong-w-8099aa"
   },
-  "f40b528329589c5c": {
-    "id": "f40b528329589c5c",
-    "slug": "making-it-easier-to-build-and-ship-games-on-xbox-f40b52",
-    "url": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox",
+  "de7b7e50d713f055": {
+    "id": "de7b7e50d713f055",
+    "url": "https://genk.vn/vi-sao-khong-nen-su-dung-khuon-mat-van-tay-de-mo-khoa-dien-thoai-1652610011748567.chn",
     "source": {
-      "id": "hackernews",
-      "name": "Hacker News",
-      "site_url": "https://news.ycombinator.com",
-      "kind": "news",
-      "content_type": "community"
+      "id": "genk",
+      "name": "GenK Thủ Thuật",
+      "site_url": "https://genk.vn",
+      "kind": "tips",
+      "content_type": "article"
     },
-    "author": "msephton",
-    "published_at": "2026-12-02T22:04:52+00:00",
-    "fetched_at": "2026-12-07T00:22:40.193327+00:00",
-    "original_lang": "en",
+    "author": null,
+    "published_at": "2026-10-01T12:36:00+00:00",
+    "fetched_at": "2026-10-29T06:55:21.278157+00:00",
+    "original_lang": "vi",
     "title": {
-      "en": "Making It Easier to Build and Ship Games on Xbox",
-      "vi": "Giúp việc xây dựng và vận chuyển trò chơi trên Xbox dễ dàng hơn"
+      "vi": "Vì sao không nên sử dụng khuôn mặt, vân tay để mở khóa điện thoại?",
+      "en": "Why shouldn't you use your face or fingerprint to unlock your phone?"
     },
     "summary": {
-      "en": "Discussion on Hacker News (147 points, 66 comments).",
-      "vi": "Thảo luận về Hacker News (147 điểm, 66 bình luận)."
+      "vi": "Sử dụng vân tay, khuôn mặt để mở khóa điện thoại tồn tại những rủi ro gì?",
+      "en": "What are the risks of using fingerprints and face to unlock the phone?"
     },
     "categories": [
-      "security"
+      "windows"
     ],
     "tags": [],
-    "difficulty": "medium",
-    "score": 0.66,
-    "howto": true,
+    "difficulty": null,
+    "score": 0.54,
+    "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": "machine"
+      "en": "machine"
     },
-    "hn_points": 147
+    "hidden": false,
+    "slug": "vi-sao-khong-nen-su-dung-khuon-mat-van-tay-de-mo-khoa-dien-t-de7b7e"
   },
   "e3b74b75e702204f": {
     "id": "e3b74b75e702204f",
@@ -26271,10 +26594,9 @@
     "hidden": false,
     "slug": "vi-sao-wifi-trong-nha-o-rat-gan-nhung-tin-hieu-lai-yeu-hon-c-7bc142"
   },
-  "d74845d6a8fab723": {
-    "id": "d74845d6a8fab723",
-    "slug": "c-without-a-project-file-file-based-apps-in-net-11-a-5-minut-d74845",
-    "url": "https://dev.to/mrviduus/c-without-a-project-file-file-based-apps-in-net-11-a-5-minute-refresh-1pif",
+  "843e2f5d387fbdbf": {
+    "id": "843e2f5d387fbdbf",
+    "url": "https://dev.to/qunirice_verase_1ab0caeba/steamos-or-windows-11-deciding-with-powershell-before-you-partition-14hj",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -26282,29 +26604,33 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Vasyl",
-    "published_at": "2026-11-17T11:01:57+00:00",
-    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
+    "author": "AI Release",
+    "published_at": "2026-10-29T03:23:06+00:00",
+    "fetched_at": "2026-10-29T04:55:47.488469+00:00",
     "original_lang": "en",
     "title": {
-      "en": "C# Without a Project File: File-Based Apps in .NET 11 (a 5-Minute Refresh)",
-      "vi": "C# không có tệp dự án: Ứng dụng dựa trên tệp trong .NET 11 (Làm mới trong 5 phút)"
+      "en": "SteamOS or Windows 11: deciding with PowerShell before you partition",
+      "vi": "SteamOS hoặc Windows 11: quyết định sử dụng PowerShell trước khi phân vùng"
     },
     "summary": {
-      "en": "Since .NET 10 you can run a C# file without a project: dotnet run app.cs. No .sln, no .csproj. But it",
-      "vi": "Vì .NET 10 nên bạn có thể chạy tệp C# mà không cần dự án: dotnet run app.cs. Không .sln, không .csproj. Nhưng nó"
+      "en": "A practical walkthrough: check UEFI, TPM and Secure Boot, inventory your game library on ProtonDB, then decide between SteamOS and Windows 11.",
+      "vi": "Hướng dẫn thực tế: kiểm tra UEFI, TPM và Secure Boot, kiểm kê thư viện trò chơi của bạn trên ProtonDB, sau đó quyết định giữa SteamOS và Windows 11."
     },
     "categories": [
-      "dev"
+      "windows"
     ],
-    "tags": [],
-    "difficulty": null,
-    "score": 0.65,
-    "howto": false,
+    "tags": [
+      "powershell"
+    ],
+    "difficulty": "advanced",
+    "score": 0.68,
+    "howto": true,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    }
+    },
+    "hidden": false,
+    "slug": "steamos-hoac-windows-11-quyet-dinh-su-dung-powershell-truoc-843e2f"
   },
   "da96698ef028a283": {
     "id": "da96698ef028a283",
@@ -26380,40 +26706,41 @@
     "hidden": false,
     "slug": "dat-wifi-xuong-san-nha-co-lam-sao-khong-hoa-ra-day-la-loi-nh-5e6652"
   },
-  "63e336f5f5613547": {
-    "id": "63e336f5f5613547",
-    "slug": "rate-limiting-and-queuing-long-ai-jobs-in-nextjs-with-upstas-63e336",
-    "url": "https://dev.to/dumebii/rate-limiting-and-queuing-long-ai-jobs-in-nextjs-with-upstash-redis-and-qstash-4a8a",
+  "f40b528329589c5c": {
+    "id": "f40b528329589c5c",
+    "slug": "making-it-easier-to-build-and-ship-games-on-xbox-f40b52",
+    "url": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox",
     "source": {
-      "id": "devto_tips",
-      "name": "Dev.to Tutorials",
-      "site_url": "https://dev.to",
-      "kind": "tips",
+      "id": "hackernews",
+      "name": "Hacker News",
+      "site_url": "https://news.ycombinator.com",
+      "kind": "news",
       "content_type": "community"
     },
-    "author": "Dumebi Okolo",
-    "published_at": "2026-12-01T13:32:20+00:00",
-    "fetched_at": "2026-12-05T01:54:20.419055+00:00",
+    "author": "msephton",
+    "published_at": "2026-12-02T22:04:52+00:00",
+    "fetched_at": "2026-12-07T00:22:40.193327+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Rate Limiting and Queuing Long AI Jobs in Next.js with Upstash Redis and QStash",
-      "vi": "Giới hạn tỷ lệ và xếp hàng các công việc AI dài trong Next.js với Upstash Redis và QStash"
+      "en": "Making It Easier to Build and Ship Games on Xbox",
+      "vi": "Giúp việc xây dựng và vận chuyển trò chơi trên Xbox dễ dàng hơn"
     },
     "summary": {
-      "en": "While building Ozigi, an AI content tool, we ran into two problems along the way. Its main",
-      "vi": "Trong khi xây dựng Ozigi, một công cụ nội dung AI, chúng tôi đã gặp phải hai vấn đề trong quá trình thực hiện. chính của nó"
+      "en": "Discussion on Hacker News (147 points, 66 comments).",
+      "vi": "Thảo luận về Hacker News (147 điểm, 66 bình luận)."
     },
     "categories": [
-      "ai"
+      "security"
     ],
     "tags": [],
-    "difficulty": null,
-    "score": 0.65,
-    "howto": false,
+    "difficulty": "medium",
+    "score": 0.66,
+    "howto": true,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    }
+    },
+    "hn_points": 147
   },
   "789154b52a9575e1": {
     "id": "789154b52a9575e1",
@@ -26486,6 +26813,76 @@
     },
     "hidden": false,
     "slug": "loi-khuyen-cho-nhung-nguoi-dang-dung-android-677923"
+  },
+  "d74845d6a8fab723": {
+    "id": "d74845d6a8fab723",
+    "slug": "c-without-a-project-file-file-based-apps-in-net-11-a-5-minut-d74845",
+    "url": "https://dev.to/mrviduus/c-without-a-project-file-file-based-apps-in-net-11-a-5-minute-refresh-1pif",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "Vasyl",
+    "published_at": "2026-11-17T11:01:57+00:00",
+    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "C# Without a Project File: File-Based Apps in .NET 11 (a 5-Minute Refresh)",
+      "vi": "C# không có tệp dự án: Ứng dụng dựa trên tệp trong .NET 11 (Làm mới trong 5 phút)"
+    },
+    "summary": {
+      "en": "Since .NET 10 you can run a C# file without a project: dotnet run app.cs. No .sln, no .csproj. But it",
+      "vi": "Vì .NET 10 nên bạn có thể chạy tệp C# mà không cần dự án: dotnet run app.cs. Không .sln, không .csproj. Nhưng nó"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 0.65,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "63e336f5f5613547": {
+    "id": "63e336f5f5613547",
+    "slug": "rate-limiting-and-queuing-long-ai-jobs-in-nextjs-with-upstas-63e336",
+    "url": "https://dev.to/dumebii/rate-limiting-and-queuing-long-ai-jobs-in-nextjs-with-upstash-redis-and-qstash-4a8a",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "Dumebi Okolo",
+    "published_at": "2026-12-01T13:32:20+00:00",
+    "fetched_at": "2026-12-05T01:54:20.419055+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Rate Limiting and Queuing Long AI Jobs in Next.js with Upstash Redis and QStash",
+      "vi": "Giới hạn tỷ lệ và xếp hàng các công việc AI dài trong Next.js với Upstash Redis và QStash"
+    },
+    "summary": {
+      "en": "While building Ozigi, an AI content tool, we ran into two problems along the way. Its main",
+      "vi": "Trong khi xây dựng Ozigi, một công cụ nội dung AI, chúng tôi đã gặp phải hai vấn đề trong quá trình thực hiện. chính của nó"
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 0.65,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
   },
   "e21a1751fff0a4bf": {
     "id": "e21a1751fff0a4bf",
