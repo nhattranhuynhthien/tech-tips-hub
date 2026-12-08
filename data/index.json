@@ -1880,8 +1880,12 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 2,
-      "en": 2
+      "vi": 3,
+      "en": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-09T20:35:38+00:00",
+      "en": "2026-12-09T20:35:43+00:00"
     }
   },
   "8e9d6cd611401712": {
@@ -1922,8 +1926,8 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 1,
-      "en": 1
+      "vi": 2,
+      "en": 2
     }
   },
   "0b9c41ecea584a86": {
@@ -1965,8 +1969,12 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 2,
-      "en": 2
+      "vi": 3,
+      "en": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-09T20:35:38+00:00",
+      "en": "2026-12-09T20:35:43+00:00"
     }
   },
   "db25684f15884c44": {
@@ -2008,8 +2016,12 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 2,
-      "en": 2
+      "vi": 3,
+      "en": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-09T20:35:38+00:00",
+      "en": "2026-12-09T20:35:43+00:00"
     }
   },
   "afd443be98439e19": {
@@ -2047,7 +2059,7 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 1
+      "en": 2
     }
   },
   "b547b503d282d751": {
@@ -2089,8 +2101,50 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 2,
-      "en": 2
+      "vi": 3,
+      "en": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-09T20:35:38+00:00",
+      "en": "2026-12-09T20:35:43+00:00"
+    }
+  },
+  "940d1668fce4f0ee": {
+    "id": "940d1668fce4f0ee",
+    "slug": "10-hacks-every-sonos-user-should-know-940d16",
+    "url": "https://lifehacker.com/tech/besst-sonos-hacks",
+    "source": {
+      "id": "lifehacker",
+      "name": "Lifehacker",
+      "site_url": "https://lifehacker.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "David Nield",
+    "published_at": "2026-12-08T15:00:00+00:00",
+    "fetched_at": "2026-12-08T20:35:04.089858+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "10 Hacks Every Sonos User Should Know",
+      "vi": "10 Hacks Every Sonos User Should Know"
+    },
+    "summary": {
+      "en": "From hidden controls to one-touch presets, you can do more with your high-end speaker setup.",
+      "vi": "From hidden controls to one-touch presets, you can do more with your high-end speaker setup."
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "77e32da8e58573a6": {
@@ -2376,6 +2430,45 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "cf136f95d9dc8696": {
+    "id": "cf136f95d9dc8696",
+    "slug": "i-am-running-this-mini-linux-distro-from-a-usb-drive-and-lov-cf136f",
+    "url": "https://feed.itsfoss.com/link/24361/17562030/minios",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Sourav Rudra",
+    "published_at": "2026-12-08T13:25:44+00:00",
+    "fetched_at": "2026-12-08T20:35:04.089858+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "I am Running This Mini Linux Distro from a USB Drive (And Loving it...Mostly)",
+      "vi": "I am Running This Mini Linux Distro from a USB Drive (And Loving it...Mostly)"
+    },
+    "summary": {
+      "en": "MiniOS is built to live on a USB stick, and it does a fine job at that. But apps and multi-monitor setups are where it gets bumpy.",
+      "vi": "MiniOS is built to live on a USB stick, and it does a fine job at that. But apps and multi-monitor setups are where it gets bumpy."
+    },
+    "categories": [
+      "linux",
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.42,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "9b755754b5efea43": {
@@ -3986,7 +4079,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-09T20:35:49+00:00"
     }
   },
   "7b5831ff59912a7d": {
@@ -4024,7 +4120,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-09T20:35:49+00:00"
     }
   },
   "2882dcf775b541e4": {
@@ -4062,7 +4161,162 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-09T20:35:49+00:00"
+    }
+  },
+  "d40ca6dcf69cd72c": {
+    "id": "d40ca6dcf69cd72c",
+    "slug": "microsoft-december-2026-patch-tuesday-fixes-1541-flaws-four-d40ca6",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days",
+    "source": {
+      "id": "bleepingcomputer",
+      "name": "BleepingComputer",
+      "site_url": "https://www.bleepingcomputer.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Lawrence Abrams",
+    "published_at": "2026-12-08T19:03:53+00:00",
+    "fetched_at": "2026-12-08T20:35:04.089858+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+      "vi": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days"
+    },
+    "summary": {
+      "en": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks.",
+      "vi": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks."
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "69dbfacbf0f55d27": {
+    "id": "69dbfacbf0f55d27",
+    "slug": "mophies-imperfect-charging-stand-fixes-my-biggest-frustratio-69dbfa",
+    "url": "https://9to5mac.com/2026/12/08/mophie-charging-stand-fixes-my-biggest-frustration-airpods-max-2",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Zac Hall",
+    "published_at": "2026-12-08T19:00:00+00:00",
+    "fetched_at": "2026-12-08T20:35:04.089858+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Mophie’s imperfect charging stand fixes my biggest frustration with AirPods Max 2",
+      "vi": "Mophie’s imperfect charging stand fixes my biggest frustration with AirPods Max 2"
+    },
+    "summary": {
+      "en": "Last year, I featured Mophie’s Max Charging Stand ($110.22, reg. $149.95) as a promising solution to my biggest complaint about AirPods Max: the lack of wireless charging. After using it for a while, I now consider it an essential accessory for my USB-C AirPods Max 2 ($449, reg.…",
+      "vi": "Last year, I featured Mophie’s Max Charging Stand ($110.22, reg. $149.95) as a promising solution to my biggest complaint about AirPods Max: the lack of wireless charging. After using it for a while, I now consider it an essential accessory for my USB-C AirPods Max 2 ($449, reg.…"
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "34eaa3e5870e59a5": {
+    "id": "34eaa3e5870e59a5",
+    "slug": "android-autos-google-maps-black-screen-problem-has-a-potenti-34eaa3",
+    "url": "https://www.androidauthority.com/android-auto-maps-black-screen-fix-3744102",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Ryan McNeal",
+    "published_at": "2026-12-08T18:26:50+00:00",
+    "fetched_at": "2026-12-08T20:35:04.089858+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Android Auto’s Google Maps black screen problem has a potential fix",
+      "vi": "Android Auto’s Google Maps black screen problem has a potential fix"
+    },
+    "summary": {
+      "en": "Google Maps showing a black screen on Android Auto? The latest beta update may fix it.",
+      "vi": "Google Maps showing a black screen on Android Auto? The latest beta update may fix it."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "0d902a4e84a0bad4": {
+    "id": "0d902a4e84a0bad4",
+    "slug": "the-ultimate-guide-to-getting-around-town-in-gta-6-0d902a",
+    "url": "https://lifehacker.com/entertainment/ultimate-guide-to-travel-in-gta-6",
+    "source": {
+      "id": "lifehacker",
+      "name": "Lifehacker",
+      "site_url": "https://lifehacker.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Eric Ravenscraft",
+    "published_at": "2026-12-08T19:30:00+00:00",
+    "fetched_at": "2026-12-08T20:35:04.089858+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "The Ultimate Guide to Getting Around Town In GTA 6",
+      "vi": "The Ultimate Guide to Getting Around Town In GTA 6"
+    },
+    "summary": {
+      "en": "Cars, planes, boats, buses, trains, bikes, scooters...is there any way you can't travel in GTA6?",
+      "vi": "Cars, planes, boats, buses, trains, bikes, scooters...is there any way you can't travel in GTA6?"
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "009d89703dd91abd": {
@@ -5597,7 +5851,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-09T20:35:53+00:00"
     }
   },
   "a127fcc0f7cff187": {
@@ -5635,7 +5892,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-09T20:35:53+00:00"
     }
   },
   "4e27e0026c774188": {
@@ -5674,7 +5934,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-09T20:35:58+00:00"
     }
   },
   "3bef621bfb577b39": {
@@ -5713,7 +5976,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-09T20:35:58+00:00"
     }
   },
   "d3ae00d151c5a915": {
@@ -5741,6 +6007,82 @@
     },
     "categories": [
       "windows"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 2
+    }
+  },
+  "c5d874fe44d15867": {
+    "id": "c5d874fe44d15867",
+    "slug": "canva-introduces-cora-its-next-generation-ai-design-agent-c5d874",
+    "url": "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Marcus Mendes",
+    "published_at": "2026-12-08T18:00:00+00:00",
+    "fetched_at": "2026-12-08T20:35:04.089858+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Canva introduces Cora, its next-generation AI design agent",
+      "vi": "Canva introduces Cora, its next-generation AI design agent"
+    },
+    "summary": {
+      "en": "Canva is completely overhauling its AI platform today with the introduction of Cora, a new AI agent that can create and edit entire projects across its apps. Here are the details.",
+      "vi": "Canva is completely overhauling its AI platform today with the introduction of Cora, a new AI agent that can create and edit entire projects across its apps. Here are the details."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "e76e2cccc9cdb5cb": {
+    "id": "e76e2cccc9cdb5cb",
+    "slug": "canvas-new-ai-agent-can-design-across-its-entire-platform-e76e2c",
+    "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+    "source": {
+      "id": "theverge",
+      "name": "The Verge",
+      "site_url": "https://www.theverge.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Emma Roth",
+    "published_at": "2026-12-08T18:00:00+00:00",
+    "fetched_at": "2026-12-08T20:35:04.089858+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Canva’s new AI agent can design across its entire platform",
+      "vi": "Canva’s new AI agent can design across its entire platform"
+    },
+    "summary": {
+      "en": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites…",
+      "vi": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites…"
+    },
+    "categories": [
+      "ai"
     ],
     "tags": [],
     "difficulty": "medium",
@@ -8559,6 +8901,117 @@
       "vi": 1
     }
   },
+  "70621e5e273263f5": {
+    "id": "70621e5e273263f5",
+    "slug": "open-protocol-matrix-is-winning-european-governments-70621e",
+    "url": "https://feed.itsfoss.com/link/24361/17562327/matrix-winning-european-governments",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Abhishek Prakash",
+    "published_at": "2026-12-08T15:56:55+00:00",
+    "fetched_at": "2026-12-08T20:35:04.089858+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Open Protocol Matrix Is Winning European Governments",
+      "vi": "Open Protocol Matrix Is Winning European Governments"
+    },
+    "summary": {
+      "en": "Sweden's 41-agency eSam programme now formally recommends Matrix for chat between government agencies. Elements says over 200 million people use Matrix-based communications worldwide.",
+      "vi": "Sweden's 41-agency eSam programme now formally recommends Matrix for chat between government agencies. Elements says over 200 million people use Matrix-based communications worldwide."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "6c9653b5713a633d": {
+    "id": "6c9653b5713a633d",
+    "slug": "meta-gave-velox-to-the-linux-foundation-but-the-group-meant-6c9653",
+    "url": "https://feed.itsfoss.com/link/24361/17562031/meta-velox-linux-foundation",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Sourav Rudra",
+    "published_at": "2026-12-08T13:16:54+00:00",
+    "fetched_at": "2026-12-08T20:35:04.089858+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Meta Gave Velox to The Linux Foundation, But The Group Meant to Govern it Has No Launch Date",
+      "vi": "Meta Gave Velox to The Linux Foundation, But The Group Meant to Govern it Has No Launch Date"
+    },
+    "summary": {
+      "en": "This move matters most to developers and companies building data engines on the open source C++ library.",
+      "vi": "This move matters most to developers and companies building data engines on the open source C++ library."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {}
+  },
+  "586e1c3d32bd0a64": {
+    "id": "586e1c3d32bd0a64",
+    "slug": "firefox-162-is-out-fulfils-a-13-year-old-feature-request-586e1c",
+    "url": "https://www.omgubuntu.co.uk/2026/12/firefox-162-released",
+    "source": {
+      "id": "omgubuntu",
+      "name": "OMG! Ubuntu!",
+      "site_url": "https://www.omgubuntu.co.uk",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Joey Sneddon",
+    "published_at": "2026-12-08T16:03:44+00:00",
+    "fetched_at": "2026-12-08T20:35:04.089858+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Firefox 162 is out, fulfils a 13-year-old feature request",
+      "vi": "Firefox 162 is out, fulfils a 13-year-old feature request"
+    },
+    "summary": {
+      "en": "Firefox 162 has been released, the final major update of 2026, bringing a present one user has been waiting for since 2013. This update finally adds a --start-maximized flag, which will open the browser in a maximised window, some 13 years after a user first requested it. All…",
+      "vi": "Firefox 162 has been released, the final major update of 2026, bringing a present one user has been waiting for since 2013. This update finally adds a --start-maximized flag, which will open the browser in a maximised window, some 13 years after a user first requested it. All…"
+    },
+    "categories": [
+      "browser"
+    ],
+    "tags": [
+      "firefox"
+    ],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
   "c80c5fcac2e3fe98": {
     "id": "c80c5fcac2e3fe98",
     "slug": "euro-office-the-onlyoffice-fork-now-has-a-desktop-app-c80c5f",
@@ -8629,7 +9082,7 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 1
+      "en": 2
     }
   },
   "6cbe051d67674bdd": {
@@ -8915,7 +9368,10 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 2
+      "en": 3
+    },
+    "translate_next_retry": {
+      "en": "2026-12-09T20:36:11+00:00"
     }
   },
   "8304ef5f4f46473a": {
@@ -10204,7 +10660,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "7bf34d5b42bc4beb": {
@@ -11493,7 +11949,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-09T20:36:02+00:00"
     }
   },
   "8e94a9781c5f7821": {
@@ -11572,7 +12031,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-09T20:36:02+00:00"
     }
   },
   "71de21a5339f1f74": {
@@ -11610,7 +12072,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-09T20:36:02+00:00"
     }
   },
   "6f4459e29bbf821f": {
@@ -11649,7 +12114,7 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 1
+      "en": 2
     }
   },
   "be33a13ba9153395": {
@@ -11689,7 +12154,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-09T20:36:02+00:00"
     }
   },
   "091c34ab0c5ff08e": {
@@ -11727,7 +12195,7 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 1
+      "en": 2
     }
   },
   "54c44e16fc876087": {
@@ -11765,7 +12233,45 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 1
+      "en": 2
+    }
+  },
+  "1f32f3b7e9206f98": {
+    "id": "1f32f3b7e9206f98",
+    "slug": "linus-torvalds-fixes-years-of-unreliable-wi-fi-on-his-person-1f32f3",
+    "url": "https://www.tomshardware.com/software/linux/linus-torvalds-fixes-years-of-unreliable-wi-fi-on-his-personal-dell-xps-13-with-one-line-patch-ath10k-driver-patch-now-means-a-restart-isnt-necessary-every-time-the-firmware-breaks",
+    "source": {
+      "id": "tomshardware",
+      "name": "Tom's Hardware",
+      "site_url": "https://www.tomshardware.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Mark Tyson",
+    "published_at": "2026-12-08T12:40:00+00:00",
+    "fetched_at": "2026-12-08T20:35:04.089858+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Linus Torvalds fixes years of unreliable Wi-Fi on his personal Dell XPS 13 with one-line patch",
+      "vi": "Linus Torvalds fixes years of unreliable Wi-Fi on his personal Dell XPS 13 with one-line patch"
+    },
+    "summary": {
+      "en": "Linus Torvalds has fixed an annoying Wi-Fi bug that he has been affecting the connection stability of his Dell XPS 13 laptop for years.",
+      "vi": "Linus Torvalds has fixed an annoying Wi-Fi bug that he has been affecting the connection stability of his Dell XPS 13 laptop for years."
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "db85abacb121d037": {
@@ -12943,8 +13449,12 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 2,
-      "en": 2
+      "vi": 3,
+      "en": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-09T20:35:39+00:00",
+      "en": "2026-12-09T20:35:44+00:00"
     }
   },
   "6f35d28347aacf68": {
@@ -15013,7 +15523,7 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 1
+      "en": 2
     }
   },
   "99203b87e23ba4cf": {
@@ -15052,7 +15562,45 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 1
+      "en": 2
+    }
+  },
+  "76cc91978765c4ba": {
+    "id": "76cc91978765c4ba",
+    "slug": "secure-your-repository-in-two-minutes-with-gh-secure-76cc91",
+    "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+    "source": {
+      "id": "githubblog",
+      "name": "GitHub Blog",
+      "site_url": "https://github.blog",
+      "kind": "news",
+      "content_type": "vendor"
+    },
+    "author": "Xavier René-Corail",
+    "published_at": "2026-12-08T20:06:26+00:00",
+    "fetched_at": "2026-12-08T20:35:04.089858+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Secure your repository in two minutes with gh secure",
+      "vi": "Secure your repository in two minutes with gh secure"
+    },
+    "summary": {
+      "en": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass.",
+      "vi": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass."
+    },
+    "categories": [
+      "browser"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "d9c39429d489eec5": {
@@ -24334,7 +24882,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "3dc4efcd06779d78": {
