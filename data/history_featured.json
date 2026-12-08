@@ -1,17 +1,5 @@
 [
   {
-    "id": "ae6c3ff4fe1c414b",
-    "title": "Chương 3: Xây dựng quy trình làm việc đầu tiên của bạn trong n8n",
-    "featured_at": "2026-11-23T03:48:09.347068+00:00",
-    "date": "2026-11-23"
-  },
-  {
-    "id": "4c626d1f1609f29d",
-    "title": "Máy tính xách tay Linux của bạn sẽ không bị treo? Đây là những gì bạn có thể làm",
-    "featured_at": "2026-11-24T02:22:19.459048+00:00",
-    "date": "2026-11-24"
-  },
-  {
     "id": "83d486224772a424",
     "title": "Zhang Xue Motorcycle có kế hoạch ra mắt một chiếc xe máy điện dành cho người giao đồ ăn vào năm tới, với mức giá được giữ ở mức khoảng 10.000 nhân dân tệ.",
     "featured_at": "2026-11-25T05:30:04.594883+00:00",
@@ -88,5 +76,11 @@
     "title": "Elecrow PiTower Gen 2 mang đến cho Raspberry Pi 5 của bạn một diện mạo mới cho PC mini",
     "featured_at": "2026-12-07T00:23:31.187626+00:00",
     "date": "2026-12-07"
+  },
+  {
+    "id": "afd443be98439e19",
+    "title": "Cách tắt thông báo ảnh tức thì trên Facebook, Messenger để tránh bị làm phiền",
+    "featured_at": "2026-12-08T08:20:02.638845+00:00",
+    "date": "2026-12-08"
   }
 ]
