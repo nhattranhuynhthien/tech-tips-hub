@@ -1926,8 +1926,12 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 2,
-      "en": 2
+      "vi": 3,
+      "en": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-10T05:56:18+00:00",
+      "en": "2026-12-10T05:56:19+00:00"
     }
   },
   "0b9c41ecea584a86": {
@@ -2059,7 +2063,10 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 2
+      "en": 3
+    },
+    "translate_next_retry": {
+      "en": "2026-12-10T05:56:43+00:00"
     }
   },
   "b547b503d282d751": {
@@ -2131,6 +2138,89 @@
     "summary": {
       "en": "From hidden controls to one-touch presets, you can do more with your high-end speaker setup.",
       "vi": "From hidden controls to one-touch presets, you can do more with your high-end speaker setup."
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 2
+    }
+  },
+  "bae33753fe2f350e": {
+    "id": "bae33753fe2f350e",
+    "slug": "win11-bae337",
+    "url": "https://www.ithome.com/1/039/124.htm",
+    "source": {
+      "id": "ithome-cn",
+      "name": "IT之家",
+      "site_url": "https://www.ithome.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-09T05:38:55+00:00",
+    "fetched_at": "2026-12-09T05:55:32.301541+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "微软推送 Win11 年末累积更新：重塑搜索体验，焕新“运行”框",
+      "vi": "微软推送 Win11 年末累积更新：重塑搜索体验，焕新“运行”框",
+      "en": "微软推送 Win11 年末累积更新：重塑搜索体验，焕新“运行”框"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 9 日消息，微软今天（12 月 9 日）面向 Windows 11 推送 KB5135566 累积更新， 这也是微软 2026 年推送的最后一个安全累积更新。 版本号方面，26H2 版本安装后升级到 Build 26300.10248，而 25H2 安装后升至 Build 26200.10248，包含 11 月 19 日发布的可选更新所有内容。 功能方面，本次更新最大的亮点，在于全面重构 Windows Search 搜索体验。微软使用 WinUI 3 重写搜索体验，不再每次调用 Edge 网页实例。实测内存占用约…",
+      "vi": "IT之家 12 月 9 日消息，微软今天（12 月 9 日）面向 Windows 11 推送 KB5135566 累积更新， 这也是微软 2026 年推送的最后一个安全累积更新。 版本号方面，26H2 版本安装后升级到 Build 26300.10248，而 25H2 安装后升至 Build 26200.10248，包含 11 月 19 日发布的可选更新所有内容。 功能方面，本次更新最大的亮点，在于全面重构 Windows Search 搜索体验。微软使用 WinUI 3 重写搜索体验，不再每次调用 Edge 网页实例。实测内存占用约…",
+      "en": "IT之家 12 月 9 日消息，微软今天（12 月 9 日）面向 Windows 11 推送 KB5135566 累积更新， 这也是微软 2026 年推送的最后一个安全累积更新。 版本号方面，26H2 版本安装后升级到 Build 26300.10248，而 25H2 安装后升至 Build 26200.10248，包含 11 月 19 日发布的可选更新所有内容。 功能方面，本次更新最大的亮点，在于全面重构 Windows Search 搜索体验。微软使用 WinUI 3 重写搜索体验，不再每次调用 Edge 网页实例。实测内存占用约…"
+    },
+    "categories": [
+      "windows",
+      "browser"
+    ],
+    "tags": [
+      "edge"
+    ],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
+    }
+  },
+  "884003ee0b48094e": {
+    "id": "884003ee0b48094e",
+    "slug": "strategic-dog-treats-map-secrets-and-more-hidden-features-yo-884003",
+    "url": "https://lifehacker.com/home/best-gta-6-secret-controls-and-hidden-features",
+    "source": {
+      "id": "lifehacker",
+      "name": "Lifehacker",
+      "site_url": "https://lifehacker.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Stephen Johnson",
+    "published_at": "2026-12-08T22:03:21+00:00",
+    "fetched_at": "2026-12-09T05:55:32.301541+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Strategic Dog Treats, Map Secrets, and More Hidden Features You Can Find in GTA 6",
+      "vi": "Strategic Dog Treats, Map Secrets, and More Hidden Features You Can Find in GTA 6"
+    },
+    "summary": {
+      "en": "There are so many hidden controls and fun features in \"GTA 6\" that they don't tell you about.",
+      "vi": "There are so many hidden controls and fun features in \"GTA 6\" that they don't tell you about."
     },
     "categories": [
       "windows"
@@ -2468,7 +2558,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "9b755754b5efea43": {
@@ -4202,7 +4292,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "69dbfacbf0f55d27": {
@@ -4240,7 +4330,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "34eaa3e5870e59a5": {
@@ -4278,7 +4368,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "0d902a4e84a0bad4": {
@@ -4308,6 +4398,46 @@
       "windows"
     ],
     "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 2
+    }
+  },
+  "2b7542691e9edeef": {
+    "id": "2b7542691e9edeef",
+    "slug": "openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-he-2b7542",
+    "url": "https://9to5mac.com/2026/12/08/openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-heres-how-to-set-it-up",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Zac Hall",
+    "published_at": "2026-12-08T22:15:06+00:00",
+    "fetched_at": "2026-12-09T05:55:32.301541+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "OpenAI rolls out Dotmail email addresses for ChatGPT Dots, here’s how to set it up",
+      "vi": "OpenAI rolls out Dotmail email addresses for ChatGPT Dots, here’s how to set it up"
+    },
+    "summary": {
+      "en": "OpenAI has announced Dotmail, giving ChatGPT Dots their own email addresses. The feature lets you send your assistant a task, forward a thread or attachment, or CC it on a conversation without connecting your inbox to ChatGPT.",
+      "vi": "OpenAI has announced Dotmail, giving ChatGPT Dots their own email addresses. The feature lets you send your assistant a task, forward a thread or attachment, or CC it on a conversation without connecting your inbox to ChatGPT."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [
+      "chatgpt"
+    ],
     "difficulty": "medium",
     "score": 1.41,
     "howto": true,
@@ -6017,7 +6147,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-10T05:56:28+00:00"
     }
   },
   "c5d874fe44d15867": {
@@ -6055,7 +6188,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "e76e2cccc9cdb5cb": {
@@ -6093,7 +6226,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "73d60418285cd4ad": {
@@ -8822,7 +8955,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-10T05:56:37+00:00"
     }
   },
   "00766a140d563b94": {
@@ -8860,7 +8996,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "224321ecfe6c545a": {
@@ -8898,7 +9034,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "70621e5e273263f5": {
@@ -8936,7 +9072,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "6c9653b5713a633d": {
@@ -8970,7 +9106,12 @@
     "score": 1.27,
     "howto": false,
     "reading_time_min": 1,
-    "translated": {}
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
   },
   "586e1c3d32bd0a64": {
     "id": "586e1c3d32bd0a64",
@@ -9009,7 +9150,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "c80c5fcac2e3fe98": {
@@ -9082,7 +9223,10 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 2
+      "en": 3
+    },
+    "translate_next_retry": {
+      "en": "2026-12-10T05:56:43+00:00"
     }
   },
   "6cbe051d67674bdd": {
@@ -10660,7 +10804,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-10T05:56:33+00:00"
     }
   },
   "7bf34d5b42bc4beb": {
@@ -12114,7 +12261,10 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 2
+      "en": 3
+    },
+    "translate_next_retry": {
+      "en": "2026-12-10T05:56:43+00:00"
     }
   },
   "be33a13ba9153395": {
@@ -12195,7 +12345,10 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 2
+      "en": 3
+    },
+    "translate_next_retry": {
+      "en": "2026-12-10T05:56:43+00:00"
     }
   },
   "54c44e16fc876087": {
@@ -12233,7 +12386,10 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 2
+      "en": 3
+    },
+    "translate_next_retry": {
+      "en": "2026-12-10T05:56:43+00:00"
     }
   },
   "1f32f3b7e9206f98": {
@@ -12271,7 +12427,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "db85abacb121d037": {
@@ -15523,7 +15679,10 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 2
+      "en": 3
+    },
+    "translate_next_retry": {
+      "en": "2026-12-10T05:56:46+00:00"
     }
   },
   "99203b87e23ba4cf": {
@@ -15562,7 +15721,10 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 2
+      "en": 3
+    },
+    "translate_next_retry": {
+      "en": "2026-12-10T05:56:46+00:00"
     }
   },
   "76cc91978765c4ba": {
@@ -15600,7 +15762,45 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
+    }
+  },
+  "8e24641ed75b4ba4": {
+    "id": "8e24641ed75b4ba4",
+    "slug": "google-tang-suc-ep-len-photoshop-voi-ai-tao-anh-the-he-moi-8e2464",
+    "url": "https://thanhnien.vn/google-tang-suc-ep-len-photoshop-voi-ai-tao-anh-the-he-moi-185261209100932212.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-09T03:18:00+00:00",
+    "fetched_at": "2026-12-09T05:55:32.301541+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Google tăng sức ép lên Photoshop với AI tạo ảnh thế hệ mới",
+      "en": "Google tăng sức ép lên Photoshop với AI tạo ảnh thế hệ mới"
+    },
+    "summary": {
+      "vi": "Nano Banana 3 không chỉ tạo ảnh từ câu lệnh mà còn hỗ trợ tách lớp và chỉnh sửa từng đối tượng tương tự các phần mềm thiết kế chuyên nghiệp.",
+      "en": "Nano Banana 3 không chỉ tạo ảnh từ câu lệnh mà còn hỗ trợ tách lớp và chỉnh sửa từng đối tượng tương tự các phần mềm thiết kế chuyên nghiệp."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": false
+    },
+    "translate_attempts": {
+      "en": 1
     }
   },
   "d9c39429d489eec5": {
@@ -24882,7 +25082,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-10T05:56:33+00:00"
     }
   },
   "3dc4efcd06779d78": {

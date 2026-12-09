@@ -1,11 +1,5 @@
 [
   {
-    "id": "83d486224772a424",
-    "title": "Zhang Xue Motorcycle có kế hoạch ra mắt một chiếc xe máy điện dành cho người giao đồ ăn vào năm tới, với mức giá được giữ ở mức khoảng 10.000 nhân dân tệ.",
-    "featured_at": "2026-11-25T05:30:04.594883+00:00",
-    "date": "2026-11-25"
-  },
-  {
     "id": "d3ae90b2571686e8",
     "title": "Ứng dụng dành cho máy tính để bàn của Claude hiện có thể tạo và cài đặt ứng dụng (chưa có trên Linux)",
     "featured_at": "2026-11-26T01:51:16.952374+00:00",
@@ -82,5 +76,11 @@
     "title": "Cách tắt thông báo ảnh tức thì trên Facebook, Messenger để tránh bị làm phiền",
     "featured_at": "2026-12-08T08:20:02.638845+00:00",
     "date": "2026-12-08"
+  },
+  {
+    "id": "56d491ee42677a02",
+    "title": "Tencent Cloud: Hunyuan 3D 3.6&Các điểm kết cấu sẽ được điều chỉnh vào lúc 0:00 ngày 8 tháng 12, với ba mức thanh toán: tiêu chuẩn, độ phân giải cao và độ phân giải siêu cao 8K.",
+    "featured_at": "2026-12-09T05:56:46.249666+00:00",
+    "date": "2026-12-09"
   }
 ]
