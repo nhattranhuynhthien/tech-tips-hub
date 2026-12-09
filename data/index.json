@@ -1833,12 +1833,12 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 3,
-      "en": 3
+      "vi": 4,
+      "en": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-09T08:19:25+00:00",
-      "en": "2026-12-09T08:19:33+00:00"
+      "vi": "2026-12-10T21:21:43+00:00",
+      "en": "2026-12-10T21:21:54+00:00"
     }
   },
   "b6bd3128af7cc03d": {
@@ -1880,12 +1880,12 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 3,
-      "en": 3
+      "vi": 4,
+      "en": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-09T20:35:38+00:00",
-      "en": "2026-12-09T20:35:43+00:00"
+      "vi": "2026-12-10T21:21:39+00:00",
+      "en": "2026-12-10T21:21:48+00:00"
     }
   },
   "8e9d6cd611401712": {
@@ -1973,12 +1973,12 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 3,
-      "en": 3
+      "vi": 4,
+      "en": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-09T20:35:38+00:00",
-      "en": "2026-12-09T20:35:43+00:00"
+      "vi": "2026-12-10T21:21:39+00:00",
+      "en": "2026-12-10T21:21:48+00:00"
     }
   },
   "db25684f15884c44": {
@@ -2020,12 +2020,12 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 3,
-      "en": 3
+      "vi": 4,
+      "en": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-09T20:35:38+00:00",
-      "en": "2026-12-09T20:35:43+00:00"
+      "vi": "2026-12-10T21:21:39+00:00",
+      "en": "2026-12-10T21:21:48+00:00"
     }
   },
   "afd443be98439e19": {
@@ -2108,12 +2108,12 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 3,
-      "en": 3
+      "vi": 4,
+      "en": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-09T20:35:38+00:00",
-      "en": "2026-12-09T20:35:43+00:00"
+      "vi": "2026-12-10T21:21:43+00:00",
+      "en": "2026-12-10T21:21:54+00:00"
     }
   },
   "940d1668fce4f0ee": {
@@ -2151,7 +2151,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-10T21:21:59+00:00"
     }
   },
   "bae33753fe2f350e": {
@@ -2195,8 +2198,8 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 1,
-      "en": 1
+      "vi": 2,
+      "en": 2
     }
   },
   "884003ee0b48094e": {
@@ -2224,6 +2227,162 @@
     },
     "categories": [
       "windows"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 2
+    }
+  },
+  "e21819fb4886858b": {
+    "id": "e21819fb4886858b",
+    "slug": "mac-apple-at-work-e21819",
+    "url": "https://sspai.com/post/120244",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "waychane",
+    "published_at": "2026-12-09T09:30:00+00:00",
+    "fetched_at": "2026-12-09T21:21:06.643322+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
+      "vi": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
+      "en": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法"
+    },
+    "summary": {
+      "zh-CN": "在近期举行的一场AppleatWork活动上，咖啡品牌三顿半向我们讲起了一件看似简单的事：在品牌发起的回收咖啡空罐的长期计划「返航计划」中，如何数清从用户手中回收上来的咖啡空罐。不过，三顿半的咖啡空罐 ... 查看全文",
+      "vi": "在近期举行的一场AppleatWork活动上，咖啡品牌三顿半向我们讲起了一件看似简单的事：在品牌发起的回收咖啡空罐的长期计划「返航计划」中，如何数清从用户手中回收上来的咖啡空罐。不过，三顿半的咖啡空罐 ... 查看全文",
+      "en": "在近期举行的一场AppleatWork活动上，咖啡品牌三顿半向我们讲起了一件看似简单的事：在品牌发起的回收咖啡空罐的长期计划「返航计划」中，如何数清从用户手中回收上来的咖啡空罐。不过，三顿半的咖啡空罐 ... 查看全文"
+    },
+    "categories": [
+      "macos"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
+    }
+  },
+  "82ceeb2d838f7b74": {
+    "id": "82ceeb2d838f7b74",
+    "slug": "kde-plasmas-screenshot-tool-does-more-than-you-think-82ceeb",
+    "url": "https://feed.itsfoss.com/link/24361/17566218/kde-screenshot-tool",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Sreenath",
+    "published_at": "2026-12-09T07:18:00+00:00",
+    "fetched_at": "2026-12-09T21:21:06.643322+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "KDE Plasma's Screenshot Tool Does More Than You Think",
+      "vi": "KDE Plasma's Screenshot Tool Does More Than You Think"
+    },
+    "summary": {
+      "en": "KDE Plasma's built-in Spectacle tool does more than just take screenshots. Learn how to make the most of its screenshot, annotation, text extraction, and screen recording features without installing additional software.",
+      "vi": "KDE Plasma's built-in Spectacle tool does more than just take screenshots. Learn how to make the most of its screenshot, annotation, text extraction, and screen recording features without installing additional software."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "c6e72f5adbf26dc5": {
+    "id": "c6e72f5adbf26dc5",
+    "slug": "how-to-upgrade-to-ubuntu-2610-from-2604-c6e72f",
+    "url": "https://www.omgubuntu.co.uk/2026/12/upgrade-to-ubuntu-2610",
+    "source": {
+      "id": "omgubuntu",
+      "name": "OMG! Ubuntu!",
+      "site_url": "https://www.omgubuntu.co.uk",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Joey Sneddon",
+    "published_at": "2026-12-09T16:00:49+00:00",
+    "fetched_at": "2026-12-09T21:21:06.643322+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "How to Upgrade to Ubuntu 26.10 from 26.04",
+      "vi": "How to Upgrade to Ubuntu 26.10 from 26.04"
+    },
+    "summary": {
+      "en": "Upgrades from Ubuntu 26.04 LTS to Ubuntu 26.10 are now live, but don’t wait for your system to tell you about it because it won’t. By default, Ubuntu’s long-term support (LTS) releases only check for and notify you about new LTS releases. The next one of those isn’t out until…",
+      "vi": "Upgrades from Ubuntu 26.04 LTS to Ubuntu 26.10 are now live, but don’t wait for your system to tell you about it because it won’t. By default, Ubuntu’s long-term support (LTS) releases only check for and notify you about new LTS releases. The next one of those isn’t out until…"
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "97baa3df57c9acf6": {
+    "id": "97baa3df57c9acf6",
+    "slug": "opinionated-build-guidance-for-large-projects-97baa3",
+    "url": "https://developer.android.com/blog/posts/opinionated-build-guidance-for-large-projects",
+    "source": {
+      "id": "android-dev",
+      "name": "Android Developers Blog",
+      "site_url": "https://android-developers.googleblog.com",
+      "kind": "news",
+      "content_type": "vendor"
+    },
+    "author": "Aurimas Liutikas",
+    "published_at": "2026-12-09T00:00:00+00:00",
+    "fetched_at": "2026-12-09T21:21:06.643322+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Opinionated Build Guidance for Large Projects",
+      "vi": "Opinionated Build Guidance for Large Projects"
+    },
+    "summary": {
+      "en": "Over the years, we have heard from many development teams that one of their biggest challenges as their app grows in size and complexity, is around build performance and speed. To add to the difficulty, our Android documentation didn't provide many specifics around how to tackle…",
+      "vi": "Over the years, we have heard from many development teams that one of their biggest challenges as their app grows in size and complexity, is around build performance and speed. To add to the difficulty, our Android documentation didn't provide many specifics around how to tackle…"
+    },
+    "categories": [
+      "android"
     ],
     "tags": [],
     "difficulty": "medium",
@@ -4127,10 +4286,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-09T08:19:37+00:00"
+      "vi": "2026-12-10T21:22:03+00:00"
     }
   },
   "385107f3bc6cae71": {
@@ -4169,10 +4328,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-09T20:35:49+00:00"
+      "vi": "2026-12-10T21:22:03+00:00"
     }
   },
   "7b5831ff59912a7d": {
@@ -4210,10 +4369,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-09T20:35:49+00:00"
+      "vi": "2026-12-10T21:22:03+00:00"
     }
   },
   "2882dcf775b541e4": {
@@ -4251,10 +4410,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-09T20:35:49+00:00"
+      "vi": "2026-12-10T21:22:03+00:00"
     }
   },
   "d40ca6dcf69cd72c": {
@@ -4292,7 +4451,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-10T21:22:03+00:00"
     }
   },
   "69dbfacbf0f55d27": {
@@ -4330,7 +4492,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-10T21:22:08+00:00"
     }
   },
   "34eaa3e5870e59a5": {
@@ -4368,7 +4533,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-10T21:22:08+00:00"
     }
   },
   "0d902a4e84a0bad4": {
@@ -4406,7 +4574,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-10T21:22:08+00:00"
     }
   },
   "2b7542691e9edeef": {
@@ -4437,6 +4608,201 @@
     ],
     "tags": [
       "chatgpt"
+    ],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 2
+    }
+  },
+  "d409afe476698b49": {
+    "id": "d409afe476698b49",
+    "slug": "clickfix-attacks-install-opencode-ai-agent-to-steal-victims-d409af",
+    "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data",
+    "source": {
+      "id": "bleepingcomputer",
+      "name": "BleepingComputer",
+      "site_url": "https://www.bleepingcomputer.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Bill Toulas",
+    "published_at": "2026-12-09T20:11:08+00:00",
+    "fetched_at": "2026-12-09T21:21:06.643322+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+      "vi": "ClickFix attacks install OpenCode AI agent to steal victim’s data"
+    },
+    "summary": {
+      "en": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems.",
+      "vi": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems."
+    },
+    "categories": [
+      "ai",
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "0c52d77506534dbf": {
+    "id": "0c52d77506534dbf",
+    "slug": "microsoft-fixes-boot-issues-caused-by-recent-windows-updates-0c52d7",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates",
+    "source": {
+      "id": "bleepingcomputer",
+      "name": "BleepingComputer",
+      "site_url": "https://www.bleepingcomputer.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Sergiu Gatlan",
+    "published_at": "2026-12-09T09:44:22+00:00",
+    "fetched_at": "2026-12-09T21:21:06.643322+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Microsoft fixes boot issues caused by recent Windows updates",
+      "vi": "Microsoft fixes boot issues caused by recent Windows updates"
+    },
+    "summary": {
+      "en": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026.",
+      "vi": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026."
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "64da6859ba2de00f": {
+    "id": "64da6859ba2de00f",
+    "slug": "apple-cautions-apple-card-users-to-take-these-four-steps-to-64da68",
+    "url": "https://9to5mac.com/2026/12/09/apple-cautions-apple-card-users-to-take-these-four-steps-to-protect-account",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Ryan Christoffel",
+    "published_at": "2026-12-09T19:35:33+00:00",
+    "fetched_at": "2026-12-09T21:21:06.643322+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Apple cautions Apple Card users to take these four steps to protect account",
+      "vi": "Apple cautions Apple Card users to take these four steps to protect account"
+    },
+    "summary": {
+      "en": "Apple has started sending emails to Apple Card users advising them on how to best protect their accounts against scammers, including four specific actions to take.",
+      "vi": "Apple has started sending emails to Apple Card users advising them on how to best protect their accounts against scammers, including four specific actions to take."
+    },
+    "categories": [
+      "macos"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "876f8afe763a7ee5": {
+    "id": "876f8afe763a7ee5",
+    "slug": "new-google-home-update-fixes-live-video-unavailable-errors-l-876f8a",
+    "url": "https://9to5google.com/2026/12/09/google-home-update-gemini-memory-live-video-errors",
+    "source": {
+      "id": "9to5google",
+      "name": "9to5Google",
+      "site_url": "https://9to5google.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Ben Schoon",
+    "published_at": "2026-12-09T20:05:00+00:00",
+    "fetched_at": "2026-12-09T21:21:06.643322+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "New Google Home update fixes ‘Live video unavailable’ errors, lets Gemini remember your dog’s name",
+      "vi": "New Google Home update fixes ‘Live video unavailable’ errors, lets Gemini remember your dog’s name"
+    },
+    "summary": {
+      "en": "The latest Google Home update is now rolling out with more Gemini, Nest, and app updates, with two notable inclusions being saved information in Gemini as well as fixes for the all-too-common “Live video unavailable” error Nest Cam users run into.",
+      "vi": "The latest Google Home update is now rolling out with more Gemini, Nest, and app updates, with two notable inclusions being saved information in Gemini as well as fixes for the all-too-common “Live video unavailable” error Nest Cam users run into."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [
+      "gemini"
+    ],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "2b8398d5bfaaee62": {
+    "id": "2b8398d5bfaaee62",
+    "slug": "googles-updating-nest-wifi-pro-google-home-speaker-and-nest-2b8398",
+    "url": "https://www.androidauthority.com/nest-protect-fix-3744772",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Stephen Schenck",
+    "published_at": "2026-12-09T20:53:12+00:00",
+    "fetched_at": "2026-12-09T21:21:06.643322+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Google’s updating Nest Wifi Pro, Google Home Speaker, and Nest Protect hardware with new fixes",
+      "vi": "Google’s updating Nest Wifi Pro, Google Home Speaker, and Nest Protect hardware with new fixes"
+    },
+    "summary": {
+      "en": "Google keeps Nest Protect updated with a fix even after its 2025 retirement.",
+      "vi": "Google keeps Nest Protect updated with a fix even after its 2025 retirement."
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [
+      "wifi"
     ],
     "difficulty": "medium",
     "score": 1.41,
@@ -5899,10 +6265,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-09T08:19:37+00:00"
+      "vi": "2026-12-10T21:22:12+00:00"
     }
   },
   "fe72a5f6bbde8267": {
@@ -5940,10 +6306,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-09T08:19:42+00:00"
+      "vi": "2026-12-10T21:22:17+00:00"
     }
   },
   "c1f1a6b5426601e0": {
@@ -5981,10 +6347,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-09T20:35:53+00:00"
+      "vi": "2026-12-10T21:22:17+00:00"
     }
   },
   "a127fcc0f7cff187": {
@@ -6022,10 +6388,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-09T20:35:53+00:00"
+      "vi": "2026-12-10T21:22:17+00:00"
     }
   },
   "4e27e0026c774188": {
@@ -6064,10 +6430,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-09T20:35:58+00:00"
+      "vi": "2026-12-10T21:22:17+00:00"
     }
   },
   "3bef621bfb577b39": {
@@ -6106,10 +6472,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-09T20:35:58+00:00"
+      "vi": "2026-12-10T21:22:17+00:00"
     }
   },
   "d3ae00d151c5a915": {
@@ -6188,7 +6554,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-10T21:22:21+00:00"
     }
   },
   "e76e2cccc9cdb5cb": {
@@ -6226,7 +6595,87 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-10T21:22:21+00:00"
+    }
+  },
+  "b271350c082d9b6c": {
+    "id": "b271350c082d9b6c",
+    "slug": "bare-metal-host-latitudesh-breach-led-to-customer-server-hac-b27135",
+    "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks",
+    "source": {
+      "id": "bleepingcomputer",
+      "name": "BleepingComputer",
+      "site_url": "https://www.bleepingcomputer.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Bill Toulas",
+    "published_at": "2026-12-09T20:57:15+00:00",
+    "fetched_at": "2026-12-09T21:21:06.643322+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Bare metal host Latitude.sh breach led to customer server hacks",
+      "vi": "Bare metal host Latitude.sh breach led to customer server hacks"
+    },
+    "summary": {
+      "en": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines.",
+      "vi": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines."
+    },
+    "categories": [
+      "security"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "22c162ba897be544": {
+    "id": "22c162ba897be544",
+    "slug": "emperador-ransomware-uses-new-systemkiller-tool-to-disable-s-22c162",
+    "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security",
+    "source": {
+      "id": "bleepingcomputer",
+      "name": "BleepingComputer",
+      "site_url": "https://www.bleepingcomputer.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Bill Toulas",
+    "published_at": "2026-12-09T11:00:00+00:00",
+    "fetched_at": "2026-12-09T21:21:06.643322+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Emperador ransomware uses new SystemKiller tool to disable security",
+      "vi": "Emperador ransomware uses new SystemKiller tool to disable security"
+    },
+    "summary": {
+      "en": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files.",
+      "vi": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files."
+    },
+    "categories": [
+      "security",
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "73d60418285cd4ad": {
@@ -8910,12 +9359,12 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 3,
-      "en": 3
+      "vi": 4,
+      "en": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-09T08:19:25+00:00",
-      "en": "2026-12-09T08:19:33+00:00"
+      "vi": "2026-12-10T21:21:43+00:00",
+      "en": "2026-12-10T21:21:54+00:00"
     }
   },
   "042d1bba6fd9fcc5": {
@@ -9152,6 +9601,117 @@
     "translate_attempts": {
       "vi": 2
     }
+  },
+  "b616fab3c101b0dd": {
+    "id": "b616fab3c101b0dd",
+    "slug": "tip-b616fa",
+    "url": "https://sspai.com/post/120224",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "少数派编辑部",
+    "published_at": "2026-12-09T07:00:00+00:00",
+    "fetched_at": "2026-12-09T21:21:06.643322+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事",
+      "vi": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事",
+      "en": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事"
+    },
+    "summary": {
+      "zh-CN": "12月5日晚，由中央广播电视总台联合广东省人民政府打造的2026鸿蒙星光盛典在深圳湾体育中心「春茧」落幕。操作系统向来是藏在屏幕背后、晦涩枯燥的底层工程，把这样一件事连续两年搬上大众文艺晚会的舞台，本 ... 查看全文",
+      "vi": "12月5日晚，由中央广播电视总台联合广东省人民政府打造的2026鸿蒙星光盛典在深圳湾体育中心「春茧」落幕。操作系统向来是藏在屏幕背后、晦涩枯燥的底层工程，把这样一件事连续两年搬上大众文艺晚会的舞台，本 ... 查看全文",
+      "en": "12月5日晚，由中央广播电视总台联合广东省人民政府打造的2026鸿蒙星光盛典在深圳湾体育中心「春茧」落幕。操作系统向来是藏在屏幕背后、晦涩枯燥的底层工程，把这样一件事连续两年搬上大众文艺晚会的舞台，本 ... 查看全文"
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
+    }
+  },
+  "b0fb650c5213cfe4": {
+    "id": "b0fb650c5213cfe4",
+    "slug": "what-is-local-ai-a-linux-users-introduction-to-running-ai-on-b0fb65",
+    "url": "https://feed.itsfoss.com/link/24361/17566411/what-is-local-ai",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Abhishek Prakash",
+    "published_at": "2026-12-09T14:28:24+00:00",
+    "fetched_at": "2026-12-09T21:21:06.643322+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "What Is Local AI? A Linux User's Introduction to Running AI on Your Own Hardware",
+      "vi": "What Is Local AI? A Linux User's Introduction to Running AI on Your Own Hardware"
+    },
+    "summary": {
+      "en": "ChatGPT runs on someone else's computer and keeps your data. Local AI runs on yours. Here's what that really means, and what it can and can't do on a regular laptop.",
+      "vi": "ChatGPT runs on someone else's computer and keeps your data. Local AI runs on yours. Here's what that really means, and what it can and can't do on a regular laptop."
+    },
+    "categories": [
+      "ai",
+      "linux"
+    ],
+    "tags": [
+      "chatgpt"
+    ],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {}
+  },
+  "de566f44a6a26dec": {
+    "id": "de566f44a6a26dec",
+    "slug": "ubuntu-finally-enables-direct-upgrades-from-2604-to-2610-de566f",
+    "url": "https://www.omgubuntu.co.uk/2026/12/ubuntu-uprade-2604-to-2610-enabled",
+    "source": {
+      "id": "omgubuntu",
+      "name": "OMG! Ubuntu!",
+      "site_url": "https://www.omgubuntu.co.uk",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Joey Sneddon",
+    "published_at": "2026-12-09T15:44:45+00:00",
+    "fetched_at": "2026-12-09T21:21:06.643322+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Ubuntu finally enables direct upgrades from 26.04 to 26.10",
+      "vi": "Ubuntu finally enables direct upgrades from 26.04 to 26.10"
+    },
+    "summary": {
+      "en": "Upgrades to Ubuntu 26.10 from 26.04 LTS have now been enabled, some two months after the stable release of the ‘Stonking Stingray’ went live. Why the delay? The distro’s engineered needed to preemptively account for planned boot changes the distro is making ahead of 28.04 LTS…",
+      "vi": "Upgrades to Ubuntu 26.10 from 26.04 LTS have now been enabled, some two months after the stable release of the ‘Stonking Stingray’ went live. Why the delay? The distro’s engineered needed to preemptively account for planned boot changes the distro is making ahead of 28.04 LTS…"
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {}
   },
   "c80c5fcac2e3fe98": {
     "id": "c80c5fcac2e3fe98",
@@ -9512,10 +10072,10 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 3
+      "en": 4
     },
     "translate_next_retry": {
-      "en": "2026-12-09T20:36:11+00:00"
+      "en": "2026-12-10T21:22:22+00:00"
     }
   },
   "8304ef5f4f46473a": {
@@ -13605,12 +14165,12 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 3,
-      "en": 3
+      "vi": 4,
+      "en": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-09T20:35:39+00:00",
-      "en": "2026-12-09T20:35:44+00:00"
+      "vi": "2026-12-10T21:21:43+00:00",
+      "en": "2026-12-10T21:21:54+00:00"
     }
   },
   "6f35d28347aacf68": {
@@ -14936,6 +15496,39 @@
       "vi": "2026-12-09T08:19:51+00:00"
     }
   },
+  "552752e135da6d3c": {
+    "id": "552752e135da6d3c",
+    "slug": "spotifys-latest-bug-is-locking-users-out-of-their-listening-552752",
+    "url": "https://www.androidauthority.com/spotify-android-profile-menu-crash-3744685",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Karandeep Singh Oberoi",
+    "published_at": "2026-12-09T16:05:17+00:00",
+    "fetched_at": "2026-12-09T21:21:06.643322+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Spotify’s latest bug is locking users out of their listening stats, settings, and more",
+      "vi": "Spotify’s latest bug is locking users out of their listening stats, settings, and more"
+    },
+    "summary": {
+      "en": "Thankfully, playback works just fine.",
+      "vi": "Thankfully, playback works just fine."
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.01,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {}
+  },
   "ffbcd371e948ddd6": {
     "id": "ffbcd371e948ddd6",
     "slug": "rocket-report-a-weekend-of-ups-and-downs-stoke-celebrates-en-ffbcd3",
@@ -15802,6 +16395,72 @@
     "translate_attempts": {
       "en": 1
     }
+  },
+  "a92b7a7e4d3b7850": {
+    "id": "a92b7a7e4d3b7850",
+    "slug": "google-will-spin-up-quantum-computer-at-mit-in-2028-a92b7a",
+    "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028",
+    "source": {
+      "id": "arstechnica",
+      "name": "Ars Technica",
+      "site_url": "https://arstechnica.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Ryan Whitwam",
+    "published_at": "2026-12-09T20:36:12+00:00",
+    "fetched_at": "2026-12-09T21:21:06.643322+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Google will spin up quantum computer at MIT in 2028",
+      "vi": "Google will spin up quantum computer at MIT in 2028"
+    },
+    "summary": {
+      "en": "Google is being paid an undisclosed sum to build and operate the computer for MIT.",
+      "vi": "Google is being paid an undisclosed sum to build and operate the computer for MIT."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {}
+  },
+  "7ae593d298746aa9": {
+    "id": "7ae593d298746aa9",
+    "slug": "samsung-dat-cuoc-lon-vao-galaxy-z-fold9-ban-gap-rong-7ae593",
+    "url": "https://thanhnien.vn/samsung-dat-cuoc-lon-vao-galaxy-z-fold9-ban-gap-rong-185261209141142712.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-09T09:31:00+00:00",
+    "fetched_at": "2026-12-09T21:21:06.643322+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Samsung đặt cược lớn vào Galaxy Z Fold9 bản gập rộng",
+      "en": "Samsung đặt cược lớn vào Galaxy Z Fold9 bản gập rộng"
+    },
+    "summary": {
+      "vi": "Kế hoạch sản xuất năm 2027 cho thấy Samsung ưu tiên phiên bản Galaxy Z Fold9 gập rộng gấp đôi bản Ultra, đồng thời điều chỉnh giảm tổng sản lượng smartphone.",
+      "en": "Kế hoạch sản xuất năm 2027 cho thấy Samsung ưu tiên phiên bản Galaxy Z Fold9 gập rộng gấp đôi bản Ultra, đồng thời điều chỉnh giảm tổng sản lượng smartphone."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {}
   },
   "d9c39429d489eec5": {
     "id": "d9c39429d489eec5",
