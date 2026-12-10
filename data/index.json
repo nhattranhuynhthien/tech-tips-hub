@@ -1926,12 +1926,12 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 3,
-      "en": 3
+      "vi": 4,
+      "en": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-10T05:56:18+00:00",
-      "en": "2026-12-10T05:56:19+00:00"
+      "vi": "2026-12-11T09:49:04+00:00",
+      "en": "2026-12-11T09:49:10+00:00"
     }
   },
   "0b9c41ecea584a86": {
@@ -2063,10 +2063,10 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 3
+      "en": 4
     },
     "translate_next_retry": {
-      "en": "2026-12-10T05:56:43+00:00"
+      "en": "2026-12-11T09:49:42+00:00"
     }
   },
   "b547b503d282d751": {
@@ -2198,8 +2198,12 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 2,
-      "en": 2
+      "vi": 3,
+      "en": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-11T09:49:04+00:00",
+      "en": "2026-12-11T09:49:10+00:00"
     }
   },
   "884003ee0b48094e": {
@@ -2237,7 +2241,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-11T09:49:17+00:00"
     }
   },
   "e21819fb4886858b": {
@@ -2278,8 +2285,8 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 1,
-      "en": 1
+      "vi": 2,
+      "en": 2
     }
   },
   "82ceeb2d838f7b74": {
@@ -2317,7 +2324,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "c6e72f5adbf26dc5": {
@@ -2355,7 +2362,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "97baa3df57c9acf6": {
@@ -2383,6 +2390,45 @@
     },
     "categories": [
       "android"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 2
+    }
+  },
+  "5914056228d80b14": {
+    "id": "5914056228d80b14",
+    "slug": "the-best-carplay-tips-and-tricks-591405",
+    "url": "https://9to5mac.com/2026/12/09/best-carplay-features-tips",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Chance Miller",
+    "published_at": "2026-12-09T22:57:05+00:00",
+    "fetched_at": "2026-12-10T09:48:10.975313+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "The best CarPlay tips and tricks",
+      "vi": "The best CarPlay tips and tricks"
+    },
+    "summary": {
+      "en": "For the majority of people, CarPlay is a must-have. Apple’s in-car experience provides a vastly superior infotainment experience than most options from carmakers. There’s quick access to your favorite apps, integration with Siri, seamless connectivity, and more. Here are all of…",
+      "vi": "For the majority of people, CarPlay is a must-have. Apple’s in-car experience provides a vastly superior infotainment experience than most options from carmakers. There’s quick access to your favorite apps, integration with Siri, seamless connectivity, and more. Here are all of…"
+    },
+    "categories": [
+      "ios",
+      "macos"
     ],
     "tags": [],
     "difficulty": "medium",
@@ -4617,7 +4663,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-11T09:49:23+00:00"
     }
   },
   "d409afe476698b49": {
@@ -4656,7 +4705,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "0c52d77506534dbf": {
@@ -4694,7 +4743,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "64da6859ba2de00f": {
@@ -4732,7 +4781,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "876f8afe763a7ee5": {
@@ -4772,7 +4821,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "2b8398d5bfaaee62": {
@@ -4812,7 +4861,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "009d89703dd91abd": {
@@ -5189,6 +5238,48 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "e592a5de2dbb4e95": {
+    "id": "e592a5de2dbb4e95",
+    "slug": "tip-e592a5",
+    "url": "https://sspai.com/post/93614",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "烟酸Niacin",
+    "published_at": "2026-12-10T03:32:51+00:00",
+    "fetched_at": "2026-12-10T09:48:10.975313+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
+      "vi": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
+      "en": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南"
+    },
+    "summary": {
+      "zh-CN": "你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。 查看全文",
+      "vi": "你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。 查看全文",
+      "en": "你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。 查看全文"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.3,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
     }
   },
   "776f5abe5fb88ecb": {
@@ -6513,10 +6604,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-10T05:56:28+00:00"
+      "vi": "2026-12-11T09:49:28+00:00"
     }
   },
   "c5d874fe44d15867": {
@@ -6636,7 +6727,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "22c162ba897be544": {
@@ -6667,6 +6758,124 @@
       "windows"
     ],
     "tags": [],
+    "difficulty": "easy",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 2
+    }
+  },
+  "c7718d8faefe0df1": {
+    "id": "c7718d8faefe0df1",
+    "slug": "gemini-notebook-getting-gemini-4-upgrade-toggle-to-fully-dis-c7718d",
+    "url": "https://9to5google.com/2026/12/09/gemini-4-notebook",
+    "source": {
+      "id": "9to5google",
+      "name": "9to5Google",
+      "site_url": "https://9to5google.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Abner Li",
+    "published_at": "2026-12-09T23:39:11+00:00",
+    "fetched_at": "2026-12-10T09:48:10.975313+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Gemini Notebook getting Gemini 4 upgrade, toggle to fully disable web search",
+      "vi": "Gemini Notebook getting Gemini 4 upgrade, toggle to fully disable web search"
+    },
+    "summary": {
+      "en": "Gemini 4 models are coming to Gemini Notebook, and Google today detailed what to expect from these updates.",
+      "vi": "Gemini 4 models are coming to Gemini Notebook, and Google today detailed what to expect from these updates."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [
+      "gemini"
+    ],
+    "difficulty": "easy",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "724806d2f7779cfe": {
+    "id": "724806d2f7779cfe",
+    "slug": "android-document-backups-could-soon-get-their-own-mobile-dat-724806",
+    "url": "https://www.androidauthority.com/android-document-backups-mobile-data-toggle-apk-teardown-3745019",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Aamir Siddiqui",
+    "published_at": "2026-12-10T09:23:42+00:00",
+    "fetched_at": "2026-12-10T09:48:10.975313+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Android document backups could soon get their own mobile data toggle",
+      "vi": "Android document backups could soon get their own mobile data toggle"
+    },
+    "summary": {
+      "en": "A new Play services string points to a separate metered network setting for backing up local documents.",
+      "vi": "A new Play services string points to a separate metered network setting for backing up local documents."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "ac11c85fbf6b0d13": {
+    "id": "ac11c85fbf6b0d13",
+    "slug": "gemini-notebook-gets-a-big-gemini-4-upgrade-for-faster-answe-ac11c8",
+    "url": "https://www.androidauthority.com/gemini-notebook-gemini-4-upgrade-3744972",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Akshay Gangwar",
+    "published_at": "2026-12-10T08:17:04+00:00",
+    "fetched_at": "2026-12-10T09:48:10.975313+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Gemini Notebook gets a big Gemini 4 upgrade for faster answers, fewer hallucinations",
+      "vi": "Gemini Notebook gets a big Gemini 4 upgrade for faster answers, fewer hallucinations"
+    },
+    "summary": {
+      "en": "It also gets a dedicated toggle to disable web search entirely.",
+      "vi": "It also gets a dedicated toggle to disable web search entirely."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [
+      "gemini"
+    ],
     "difficulty": "easy",
     "score": 1.29,
     "howto": true,
@@ -9640,8 +9849,8 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 1,
-      "en": 1
+      "vi": 2,
+      "en": 2
     }
   },
   "b0fb650c5213cfe4": {
@@ -9713,6 +9922,48 @@
     "reading_time_min": 1,
     "translated": {}
   },
+  "ded6e71c11a6b3d5": {
+    "id": "ded6e71c11a6b3d5",
+    "slug": "esp8266-nas-ded6e7",
+    "url": "https://sspai.com/post/117393",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Leshao",
+    "published_at": "2026-12-10T06:10:09+00:00",
+    "fetched_at": "2026-12-10T09:48:10.975313+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "一日一技｜借 ESP8266 实现 NAS 远程开机",
+      "vi": "一日一技｜借 ESP8266 实现 NAS 远程开机",
+      "en": "一日一技｜借 ESP8266 实现 NAS 远程开机"
+    },
+    "summary": {
+      "zh-CN": "用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。 查看全文",
+      "vi": "用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。 查看全文",
+      "en": "用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。 查看全文"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
+    }
+  },
   "c80c5fcac2e3fe98": {
     "id": "c80c5fcac2e3fe98",
     "slug": "euro-office-the-onlyoffice-fork-now-has-a-desktop-app-c80c5f",
@@ -9783,10 +10034,10 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 3
+      "en": 4
     },
     "translate_next_retry": {
-      "en": "2026-12-10T05:56:43+00:00"
+      "en": "2026-12-11T09:49:42+00:00"
     }
   },
   "6cbe051d67674bdd": {
@@ -11364,10 +11615,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-10T05:56:33+00:00"
+      "vi": "2026-12-11T09:49:33+00:00"
     }
   },
   "7bf34d5b42bc4beb": {
@@ -12656,10 +12907,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-09T20:36:02+00:00"
+      "vi": "2026-12-11T09:49:33+00:00"
     }
   },
   "8e94a9781c5f7821": {
@@ -12697,10 +12948,10 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 3
+      "en": 4
     },
     "translate_next_retry": {
-      "en": "2026-12-09T08:19:58+00:00"
+      "en": "2026-12-11T09:49:42+00:00"
     }
   },
   "c6c237164d0fc2e9": {
@@ -12738,10 +12989,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-09T20:36:02+00:00"
+      "vi": "2026-12-11T09:49:33+00:00"
     }
   },
   "71de21a5339f1f74": {
@@ -12779,10 +13030,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-09T20:36:02+00:00"
+      "vi": "2026-12-11T09:49:37+00:00"
     }
   },
   "6f4459e29bbf821f": {
@@ -12821,10 +13072,10 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 3
+      "en": 4
     },
     "translate_next_retry": {
-      "en": "2026-12-10T05:56:43+00:00"
+      "en": "2026-12-11T09:49:42+00:00"
     }
   },
   "be33a13ba9153395": {
@@ -12864,10 +13115,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-09T20:36:02+00:00"
+      "vi": "2026-12-11T09:49:37+00:00"
     }
   },
   "091c34ab0c5ff08e": {
@@ -12905,10 +13156,10 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 3
+      "en": 4
     },
     "translate_next_retry": {
-      "en": "2026-12-10T05:56:43+00:00"
+      "en": "2026-12-11T09:49:42+00:00"
     }
   },
   "54c44e16fc876087": {
@@ -12946,10 +13197,10 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 3
+      "en": 4
     },
     "translate_next_retry": {
-      "en": "2026-12-10T05:56:43+00:00"
+      "en": "2026-12-11T09:49:47+00:00"
     }
   },
   "1f32f3b7e9206f98": {
@@ -12987,7 +13238,125 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-11T09:49:37+00:00"
+    }
+  },
+  "9e3a72c1395cb770": {
+    "id": "9e3a72c1395cb770",
+    "slug": "deo-thu-sony-mdr-3r-usb-c-mot-chiec-tai-nghe-phong-cach-retr-9e3a72",
+    "url": "https://tinhte.vn/thread/deo-thu-sony-mdr-3r-usb-c-mot-chiec-tai-nghe-phong-cach-retro-ma-minh-thich.4199315",
+    "source": {
+      "id": "tinhte",
+      "name": "Tinh tế",
+      "site_url": "https://tinhte.vn",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Anh Tú.",
+    "published_at": "2026-12-10T03:58:49+00:00",
+    "fetched_at": "2026-12-10T09:48:10.975313+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Đeo thử Sony MDR-3R USB-C: Một chiếc tai nghe phong cách retro mà mình thích",
+      "en": "Đeo thử Sony MDR-3R USB-C: Một chiếc tai nghe phong cách retro mà mình thích"
+    },
+    "summary": {
+      "vi": "Đây là chiếc tai nghe đã làm mình FOMO trong suốt một hai tháng qua, và cho tới hiện tại mình vẫn chưa mua được nó. Nếu bây giờ lên web đặt thì phải khoảng tháng 2 mình mới nhận được. Nhưng mình",
+      "en": "Đây là chiếc tai nghe đã làm mình FOMO trong suốt một hai tháng qua, và cho tới hiện tại mình vẫn chưa mua được nó. Nếu bây giờ lên web đặt thì phải khoảng tháng 2 mình mới nhận được. Nhưng mình"
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": false
+    },
+    "translate_attempts": {
+      "en": 1
+    }
+  },
+  "73d9ade301d9028d": {
+    "id": "73d9ade301d9028d",
+    "slug": "cach-doc-va-hieu-cac-chi-so-suc-khoe-tren-dong-ho-thong-minh-73d9ad",
+    "url": "https://thanhnien.vn/cach-doc-va-hieu-cac-chi-so-suc-khoe-tren-dong-ho-thong-minh-185261206142549135.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-10T09:41:00+00:00",
+    "fetched_at": "2026-12-10T09:48:10.975313+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Cách đọc và hiểu các chỉ số sức khỏe trên đồng hồ thông minh",
+      "en": "Cách đọc và hiểu các chỉ số sức khỏe trên đồng hồ thông minh"
+    },
+    "summary": {
+      "vi": "Thay vì chỉ quan sát những con số trên cổ tay, người dùng có thể tận dụng dữ liệu từ thiết bị đeo để điều chỉnh thói quen sinh hoạt.",
+      "en": "Thay vì chỉ quan sát những con số trên cổ tay, người dùng có thể tận dụng dữ liệu từ thiết bị đeo để điều chỉnh thói quen sinh hoạt."
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": false
+    },
+    "translate_attempts": {
+      "en": 1
+    }
+  },
+  "54bcb653a2fcaf8d": {
+    "id": "54bcb653a2fcaf8d",
+    "slug": "motorola-razr-flex-tim-cach-tao-khac-biet-truoc-samsung-va-a-54bcb6",
+    "url": "https://thanhnien.vn/motorola-razr-flex-tim-cach-tao-khac-biet-truoc-samsung-va-apple-185261210083812895.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-10T03:41:00+00:00",
+    "fetched_at": "2026-12-10T09:48:10.975313+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Motorola Razr Flex tìm cách tạo khác biệt trước Samsung và Apple",
+      "en": "Motorola Razr Flex tìm cách tạo khác biệt trước Samsung và Apple"
+    },
+    "summary": {
+      "vi": "Hình ảnh rò rỉ cho thấy Motorola Razr Flex sẽ mang đến ba lựa chọn màu sắc, nhỏ gọn và chế độ gập hỗ trợ đa nhiệm linh hoạt.",
+      "en": "Hình ảnh rò rỉ cho thấy Motorola Razr Flex sẽ mang đến ba lựa chọn màu sắc, nhỏ gọn và chế độ gập hỗ trợ đa nhiệm linh hoạt."
+    },
+    "categories": [
+      "android",
+      "macos"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": false
+    },
+    "translate_attempts": {
+      "en": 1
     }
   },
   "db85abacb121d037": {
@@ -14083,12 +14452,12 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 3,
-      "en": 3
+      "vi": 4,
+      "en": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-09T08:19:25+00:00",
-      "en": "2026-12-09T08:19:33+00:00"
+      "vi": "2026-12-11T09:49:06+00:00",
+      "en": "2026-12-11T09:49:13+00:00"
     }
   },
   "493e91c50238a66c": {
@@ -15527,7 +15896,12 @@
     "score": 1.01,
     "howto": true,
     "reading_time_min": 1,
-    "translated": {}
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
   },
   "ffbcd371e948ddd6": {
     "id": "ffbcd371e948ddd6",
@@ -16454,6 +16828,39 @@
     },
     "categories": [
       "android"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {}
+  },
+  "67d266fb871762bf": {
+    "id": "67d266fb871762bf",
+    "slug": "tiktok-bi-phat-tai-uc-67d266",
+    "url": "https://thanhnien.vn/tiktok-bi-phat-tai-uc-185261210070436049.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-10T00:28:00+00:00",
+    "fetched_at": "2026-12-10T09:48:10.975313+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "TikTok bị phạt tại Úc",
+      "en": "TikTok bị phạt tại Úc"
+    },
+    "summary": {
+      "vi": "Một năm trước, Úc trở thành quốc gia tiên phong ban hành luật điều chỉnh việc truy cập mạng xã hội đối với trẻ em dưới 16 tuổi và TikTok là công ty đầu tiên bị phạt vì không tuân thủ quy định.",
+      "en": "Một năm trước, Úc trở thành quốc gia tiên phong ban hành luật điều chỉnh việc truy cập mạng xã hội đối với trẻ em dưới 16 tuổi và TikTok là công ty đầu tiên bị phạt vì không tuân thủ quy định."
+    },
+    "categories": [
+      "ios"
     ],
     "tags": [],
     "difficulty": "medium",

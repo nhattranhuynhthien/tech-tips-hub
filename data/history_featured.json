@@ -1,11 +1,5 @@
 [
   {
-    "id": "d3ae90b2571686e8",
-    "title": "Ứng dụng dành cho máy tính để bàn của Claude hiện có thể tạo và cài đặt ứng dụng (chưa có trên Linux)",
-    "featured_at": "2026-11-26T01:51:16.952374+00:00",
-    "date": "2026-11-26"
-  },
-  {
     "id": "b63967e9c50969f4",
     "title": "iOS 27 bổ sung cài đặt ứng dụng Tin nhắn mới mà tôi đã bắt đầu sử dụng ngay lập tức",
     "featured_at": "2026-11-27T02:56:58.532936+00:00",
@@ -82,5 +76,11 @@
     "title": "Tencent Cloud: Hunyuan 3D 3.6&Các điểm kết cấu sẽ được điều chỉnh vào lúc 0:00 ngày 8 tháng 12, với ba mức thanh toán: tiêu chuẩn, độ phân giải cao và độ phân giải siêu cao 8K.",
     "featured_at": "2026-12-09T05:56:46.249666+00:00",
     "date": "2026-12-09"
+  },
+  {
+    "id": "cbfa72c74089ca49",
+    "title": "Cách khắc phục điện thoại Samsung chạy chậm sau khi lên One UI 9",
+    "featured_at": "2026-12-10T09:49:47.150107+00:00",
+    "date": "2026-12-10"
   }
 ]
