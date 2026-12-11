@@ -1926,12 +1926,12 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 4,
-      "en": 4
+      "vi": 5,
+      "en": 5
     },
     "translate_next_retry": {
-      "vi": "2026-12-11T09:49:04+00:00",
-      "en": "2026-12-11T09:49:10+00:00"
+      "vi": "2026-12-12T21:03:21+00:00",
+      "en": "2026-12-12T21:03:28+00:00"
     }
   },
   "0b9c41ecea584a86": {
@@ -2063,10 +2063,10 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 4
+      "en": 5
     },
     "translate_next_retry": {
-      "en": "2026-12-11T09:49:42+00:00"
+      "en": "2026-12-12T21:03:58+00:00"
     }
   },
   "b547b503d282d751": {
@@ -2198,12 +2198,12 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 3,
-      "en": 3
+      "vi": 4,
+      "en": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-11T09:49:04+00:00",
-      "en": "2026-12-11T09:49:10+00:00"
+      "vi": "2026-12-12T21:03:21+00:00",
+      "en": "2026-12-12T21:03:28+00:00"
     }
   },
   "884003ee0b48094e": {
@@ -2241,10 +2241,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-11T09:49:17+00:00"
+      "vi": "2026-12-12T21:03:37+00:00"
     }
   },
   "e21819fb4886858b": {
@@ -2452,7 +2452,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-12T21:03:37+00:00"
     }
   },
   "632d95b20614f965": {
@@ -2494,7 +2497,7 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 1
+      "en": 2
     }
   },
   "02b2dfa59afe2524": {
@@ -2532,7 +2535,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "c4ff907b293b346e": {
@@ -2570,7 +2573,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "39de11a34a5566f0": {
@@ -2608,7 +2611,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "3a67def9580c1c2c": {
@@ -2649,7 +2652,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "964d1fe674ebc6b2": {
@@ -2688,7 +2691,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "8549560e8f847a82": {
@@ -2728,7 +2731,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "9bc498fc8cc77c36": {
@@ -2759,6 +2762,125 @@
     ],
     "tags": [],
     "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 2
+    }
+  },
+  "b02f0e5cf18ded5f": {
+    "id": "b02f0e5cf18ded5f",
+    "slug": "things-windows-b02f0e",
+    "url": "https://sspai.com/post/84834",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Vanilla",
+    "published_at": "2026-12-11T07:00:36+00:00",
+    "fetched_at": "2026-12-11T21:02:24.321517+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
+      "vi": "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
+      "en": "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案"
+    },
+    "summary": {
+      "zh-CN": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+      "vi": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+      "en": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文"
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
+    }
+  },
+  "e6a342b77ffecc15": {
+    "id": "e6a342b77ffecc15",
+    "slug": "ubuntu-may-swap-gnome-initial-setup-for-its-own-tool-e6a342",
+    "url": "https://www.omgubuntu.co.uk/2026/12/ubuntu-redesigned-welcome-screen",
+    "source": {
+      "id": "omgubuntu",
+      "name": "OMG! Ubuntu!",
+      "site_url": "https://www.omgubuntu.co.uk",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Joey Sneddon",
+    "published_at": "2026-12-10T23:13:49+00:00",
+    "fetched_at": "2026-12-11T21:02:24.321517+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Ubuntu may swap GNOME Initial Setup for its own tool",
+      "vi": "Ubuntu may swap GNOME Initial Setup for its own tool"
+    },
+    "summary": {
+      "en": "Ubuntu has begun working on a revamped first-run welcome tool, which could replace the current GNOME Initial Setup wizard in a future release. You see a welcome screen the first time you log in after a fresh install (or the first time you log in to a new user account on an…",
+      "vi": "Ubuntu has begun working on a revamped first-run welcome tool, which could replace the current GNOME Initial Setup wizard in a future release. You see a welcome screen the first time you log in after a fresh install (or the first time you log in to a new user account on an…"
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "d2d80a74c542ca55": {
+    "id": "d2d80a74c542ca55",
+    "slug": "the-iphone-duo-may-have-fixed-foldable-cases-and-i-hope-andr-d2d80a",
+    "url": "https://9to5google.com/2026/12/11/the-iphone-duo-may-have-fixed-foldable-cases-and-i-hope-android-phones-take-note",
+    "source": {
+      "id": "9to5google",
+      "name": "9to5Google",
+      "site_url": "https://9to5google.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Nicholas Sutrich",
+    "published_at": "2026-12-11T18:13:00+00:00",
+    "fetched_at": "2026-12-11T21:02:24.321517+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "The iPhone Duo may have fixed foldable cases, and I hope Android phones take note",
+      "vi": "The iPhone Duo may have fixed foldable cases, and I hope Android phones take note"
+    },
+    "summary": {
+      "en": "A hidden setting on the iPhone Duo shifts the screen 1.4mm to the right, and that gives foldable cases the extra room they need to work right.",
+      "vi": "A hidden setting on the iPhone Duo shifts the screen 1.4mm to the right, and that gives foldable cases the extra room they need to work right."
+    },
+    "categories": [
+      "ios",
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "easy",
     "score": 1.5,
     "howto": true,
     "reading_time_min": 1,
@@ -3091,6 +3213,44 @@
     },
     "translate_attempts": {
       "vi": 2
+    }
+  },
+  "df7e604dd2d00f2d": {
+    "id": "df7e604dd2d00f2d",
+    "slug": "lhb-linux-digest-2622-hidden-file-hunting-container-snooping-df7e60",
+    "url": "https://linuxhandbook.com/newsletter/26-22",
+    "source": {
+      "id": "linuxhandbook",
+      "name": "Linux Handbook",
+      "site_url": "https://linuxhandbook.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Abhishek Prakash",
+    "published_at": "2026-12-11T12:45:42+00:00",
+    "fetched_at": "2026-12-11T21:02:24.321517+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "LHB Linux Digest #26.22: Hidden File Hunting, Container Snooping and More",
+      "vi": "LHB Linux Digest #26.22: Hidden File Hunting, Container Snooping and More"
+    },
+    "summary": {
+      "en": "Warm up your recon skills before the next flag hunt.",
+      "vi": "Warm up your recon skills before the next flag hunt."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.42,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "9b755754b5efea43": {
@@ -4990,10 +5150,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-11T09:49:23+00:00"
+      "vi": "2026-12-12T21:03:45+00:00"
     }
   },
   "d409afe476698b49": {
@@ -5243,7 +5403,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "df22a9d614257a7b": {
@@ -5281,7 +5441,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "e3e09b1a197f7e9a": {
@@ -5319,7 +5479,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "bdec4b0ed2714081": {
@@ -5347,6 +5507,161 @@
     },
     "categories": [
       "windows"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 2
+    }
+  },
+  "f0eab43f5dfb0b32": {
+    "id": "f0eab43f5dfb0b32",
+    "slug": "fl-studio-tells-users-please-update-to-fix-code-execution-fl-f0eab4",
+    "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw",
+    "source": {
+      "id": "bleepingcomputer",
+      "name": "BleepingComputer",
+      "site_url": "https://www.bleepingcomputer.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Ax Sharma",
+    "published_at": "2026-12-11T17:30:58+00:00",
+    "fetched_at": "2026-12-11T21:02:24.321517+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "FL Studio tells users 'please update' to fix code execution flaw",
+      "vi": "FL Studio tells users 'please update' to fix code execution flaw"
+    },
+    "summary": {
+      "en": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a…",
+      "vi": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a…"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "0c4bc08ff1548c53": {
+    "id": "0c4bc08ff1548c53",
+    "slug": "editing-wordpress-in-safari-this-small-fix-solves-an-major-b-0c4bc0",
+    "url": "https://9to5mac.com/2026/12/11/fix-wordpress-text-highlighting-safari",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Zac Hall",
+    "published_at": "2026-12-11T17:36:06+00:00",
+    "fetched_at": "2026-12-11T21:02:24.321517+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Editing WordPress in Safari? This small fix solves an major bug",
+      "vi": "Editing WordPress in Safari? This small fix solves an major bug"
+    },
+    "summary": {
+      "en": "I’ve been running into an annoying issue with WordPress in Safari: selected text doesn’t show a visible highlight. This is a super frustrating bug that makes it seem like text selection just doesn’t work. Fortunately, a small CSS file provides a workaround.",
+      "vi": "I’ve been running into an annoying issue with WordPress in Safari: selected text doesn’t show a visible highlight. This is a super frustrating bug that makes it seem like text selection just doesn’t work. Fortunately, a small CSS file provides a workaround."
+    },
+    "categories": [
+      "browser"
+    ],
+    "tags": [
+      "safari"
+    ],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "9689bb3d5856eacf": {
+    "id": "9689bb3d5856eacf",
+    "slug": "2026-tech-gift-guide-for-apple-users-9689bb",
+    "url": "https://9to5mac.com/2026/12/11/2026-tech-gift-guide-for-apple-users-personally-tested-and-recommended",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Zac Hall",
+    "published_at": "2026-12-11T15:00:08+00:00",
+    "fetched_at": "2026-12-11T21:02:24.321517+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "2026 tech gift guide for Apple users",
+      "vi": "2026 tech gift guide for Apple users"
+    },
+    "summary": {
+      "en": "Christmas Day is two weeks away, and if you’re still shopping for an Apple user, I’ve got a few ideas. My gift guide is built around the things I’ve enjoyed using this year, from Beats cables that keep CarPlay connected to the Birdbuddy that sends bird photos to my iPhone. I’ve…",
+      "vi": "Christmas Day is two weeks away, and if you’re still shopping for an Apple user, I’ve got a few ideas. My gift guide is built around the things I’ve enjoyed using this year, from Beats cables that keep CarPlay connected to the Birdbuddy that sends bird photos to my iPhone. I’ve…"
+    },
+    "categories": [
+      "macos",
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "a3691e9385f9fe9b": {
+    "id": "a3691e9385f9fe9b",
+    "slug": "magsafe-accessories-are-too-easy-to-detach-but-this-quad-loc-a3691e",
+    "url": "https://9to5google.com/2026/12/11/magsafe-accessories-are-too-easy-to-detach-but-this-quad-lock-power-bank-seems-to-fix-that",
+    "source": {
+      "id": "9to5google",
+      "name": "9to5Google",
+      "site_url": "https://9to5google.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Nicholas Sutrich",
+    "published_at": "2026-12-11T19:38:54+00:00",
+    "fetched_at": "2026-12-11T21:02:24.321517+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "MagSafe accessories are too easy to detach, but this Quad Lock power bank seems to fix that",
+      "vi": "MagSafe accessories are too easy to detach, but this Quad Lock power bank seems to fix that"
+    },
+    "summary": {
+      "en": "It’s a 5,000mAh power bank from Quad Lock, with 18W wired charging and Quad Lock MAG compatibility.",
+      "vi": "It’s a 5,000mAh power bank from Quad Lock, with 18W wired charging and Quad Lock MAG compatibility."
+    },
+    "categories": [
+      "browser"
     ],
     "tags": [],
     "difficulty": "medium",
@@ -5774,8 +6089,12 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 2,
-      "en": 2
+      "vi": 3,
+      "en": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-12T21:03:21+00:00",
+      "en": "2026-12-12T21:03:28+00:00"
     }
   },
   "776f5abe5fb88ecb": {
@@ -7141,10 +7460,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-10T21:22:21+00:00"
+      "vi": "2026-12-12T21:03:53+00:00"
     }
   },
   "e76e2cccc9cdb5cb": {
@@ -7182,10 +7501,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-10T21:22:21+00:00"
+      "vi": "2026-12-12T21:03:53+00:00"
     }
   },
   "b271350c082d9b6c": {
@@ -7223,7 +7542,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-12T21:03:53+00:00"
     }
   },
   "22c162ba897be544": {
@@ -7262,7 +7584,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-12T21:03:53+00:00"
     }
   },
   "c7718d8faefe0df1": {
@@ -7302,7 +7627,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "724806d2f7779cfe": {
@@ -7340,7 +7665,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "ac11c85fbf6b0d13": {
@@ -7380,7 +7705,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "40d229666beaa7f7": {
@@ -7418,7 +7743,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "73d60418285cd4ad": {
@@ -10102,12 +10427,12 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 4,
-      "en": 4
+      "vi": 5,
+      "en": 5
     },
     "translate_next_retry": {
-      "vi": "2026-12-10T21:21:43+00:00",
-      "en": "2026-12-10T21:21:54+00:00"
+      "vi": "2026-12-12T21:03:24+00:00",
+      "en": "2026-12-12T21:03:32+00:00"
     }
   },
   "042d1bba6fd9fcc5": {
@@ -10498,8 +10823,12 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 2,
-      "en": 2
+      "vi": 3,
+      "en": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-12T21:03:21+00:00",
+      "en": "2026-12-12T21:03:32+00:00"
     }
   },
   "6fa756940f3c5635": {
@@ -10562,6 +10891,105 @@
     "categories": [
       "linux",
       "dev"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {}
+  },
+  "82369b3a40dbce39": {
+    "id": "82369b3a40dbce39",
+    "slug": "libreoffice-keeps-breaking-download-and-donation-records-82369b",
+    "url": "https://www.omgubuntu.co.uk/2026/12/libreoffice-download-and-donation-records",
+    "source": {
+      "id": "omgubuntu",
+      "name": "OMG! Ubuntu!",
+      "site_url": "https://www.omgubuntu.co.uk",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Joey Sneddon",
+    "published_at": "2026-12-11T17:27:48+00:00",
+    "fetched_at": "2026-12-11T21:02:24.321517+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "LibreOffice keeps breaking download and donation records",
+      "vi": "LibreOffice keeps breaking download and donation records"
+    },
+    "summary": {
+      "en": "Downloads and donations have seen record growth for LibreOffice, despite an increase in rival office suites. LibreOffice was downloaded close to 6 million times in November 2026, and the project received more than 22,000 donations – record numbers according to The Document…",
+      "vi": "Downloads and donations have seen record growth for LibreOffice, despite an increase in rival office suites. LibreOffice was downloaded close to 6 million times in November 2026, and the project received more than 22,000 donations – record numbers according to The Document…"
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {}
+  },
+  "54e971cf907a049b": {
+    "id": "54e971cf907a049b",
+    "slug": "maintainers-complaining-that-github-sponsor-bug-took-100-of-54e971",
+    "url": "https://feed.itsfoss.com/link/24361/17567883/github-sponsors-one-time-donation-bug",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Sourav Rudra",
+    "published_at": "2026-12-11T11:27:00+00:00",
+    "fetched_at": "2026-12-11T21:02:24.321517+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Maintainers Complaining That GitHub Sponsor Bug Took 100% of Their Donations",
+      "vi": "Maintainers Complaining That GitHub Sponsor Bug Took 100% of Their Donations"
+    },
+    "summary": {
+      "en": "The bug swapped the sponsorship amount and the fee on one-time payments. GitHub says it has paid affected maintainers directly on Stripe.",
+      "vi": "The bug swapped the sponsorship amount and the fee on one-time payments. GitHub says it has paid affected maintainers directly on Stripe."
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {}
+  },
+  "0379056e1aa2b93b": {
+    "id": "0379056e1aa2b93b",
+    "slug": "superpod-os-openeulers-attempt-to-treat-a-rack-of-servers-as-037905",
+    "url": "https://feed.itsfoss.com/link/24361/17567858/superpod-os-openeuler",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Abhishek Prakash",
+    "published_at": "2026-12-11T10:14:24+00:00",
+    "fetched_at": "2026-12-11T21:02:24.321517+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "SuperPoD OS: openEuler's Attempt to Treat a Rack of Servers as a Single Computer",
+      "vi": "SuperPoD OS: openEuler's Attempt to Treat a Rack of Servers as a Single Computer"
+    },
+    "summary": {
+      "en": "openEuler's SuperPoD OS lets a program use memory on another machine almost like its own. It's built for AI data centers, not your desktop. But still something worth knowing about.",
+      "vi": "openEuler's SuperPoD OS lets a program use memory on another machine almost like its own. It's built for AI data centers, not your desktop. But still something worth knowing about."
+    },
+    "categories": [
+      "ai"
     ],
     "tags": [],
     "difficulty": null,
@@ -14031,6 +14459,72 @@
     "reading_time_min": 1,
     "translated": {}
   },
+  "1a6903a6f014312c": {
+    "id": "1a6903a6f014312c",
+    "slug": "cho-con-doc-sach-tieng-anh-khong-ton-dong-nao-7-web-mien-phi-1a6903",
+    "url": "https://tinhte.vn/thread/cho-con-doc-sach-tieng-anh-khong-ton-dong-nao-7-web-mien-phi-ba-me-nen-biet-se-cap-nhat-them.4200089",
+    "source": {
+      "id": "tinhte",
+      "name": "Tinh tế",
+      "site_url": "https://tinhte.vn",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Kimcin",
+    "published_at": "2026-12-11T07:28:41+00:00",
+    "fetched_at": "2026-12-11T21:02:24.321517+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Cho con đọc sách tiếng Anh không tốn đồng nào: 7 web miễn phí ba mẹ nên biết (sẽ cập nhật thêm)",
+      "en": "Cho con đọc sách tiếng Anh không tốn đồng nào: 7 web miễn phí ba mẹ nên biết (sẽ cập nhật thêm)"
+    },
+    "summary": {
+      "vi": "Nhà mình tự học cùng 2 bạn nhỏ, cũng tìm tòi nhiều cách đọc khác nhau, sách giấy tiếng Anh thì đẹp nhưng mua hoài cũng tốn kém lắm, nên sau một thời gian tìm kiếm, mình gom được mấy thư viện",
+      "en": "Nhà mình tự học cùng 2 bạn nhỏ, cũng tìm tòi nhiều cách đọc khác nhau, sách giấy tiếng Anh thì đẹp nhưng mua hoài cũng tốn kém lắm, nên sau một thời gian tìm kiếm, mình gom được mấy thư viện"
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {}
+  },
+  "aac867029b3176dd": {
+    "id": "aac867029b3176dd",
+    "slug": "100-nguoi-anh-huong-nhat-lich-su-25-martin-luther-95-luan-de-aac867",
+    "url": "https://tinhte.vn/thread/100-nguoi-anh-huong-nhat-lich-su-25-martin-luther-95-luan-de-va-cuon-kinh-thanh-in-200-000-ban.4198359",
+    "source": {
+      "id": "tinhte",
+      "name": "Tinh tế",
+      "site_url": "https://tinhte.vn",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Quocxi",
+    "published_at": "2026-12-11T13:30:36+00:00",
+    "fetched_at": "2026-12-11T21:02:24.321517+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "100 người ảnh hưởng nhất lịch sử #25: Martin Luther, 95 luận đề và cuốn Kinh Thánh in 200.000 bản",
+      "en": "100 người ảnh hưởng nhất lịch sử #25: Martin Luther, 95 luận đề và cuốn Kinh Thánh in 200.000 bản"
+    },
+    "summary": {
+      "vi": "Nếu có dịp ở Đức vào ngày 31/10, bạn sẽ thấy người dân ở 9 bang như Saxony, Brandenburg hay Hamburg được nghỉ làm, vì đó là Ngày Cải cách. Ngày lễ này nhắc tới chuyện xảy ra đúng ngày 31/10/1517,",
+      "en": "Nếu có dịp ở Đức vào ngày 31/10, bạn sẽ thấy người dân ở 9 bang như Saxony, Brandenburg hay Hamburg được nghỉ làm, vì đó là Ngày Cải cách. Ngày lễ này nhắc tới chuyện xảy ra đúng ngày 31/10/1517,"
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {}
+  },
   "db85abacb121d037": {
     "id": "db85abacb121d037",
     "slug": "sanket-cho-phep-ban-thiet-ke-lai-menu-ngay-va-cai-dat-nhanh-db85ab",
@@ -15124,12 +15618,12 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 4,
-      "en": 4
+      "vi": 5,
+      "en": 5
     },
     "translate_next_retry": {
-      "vi": "2026-12-11T09:49:06+00:00",
-      "en": "2026-12-11T09:49:13+00:00"
+      "vi": "2026-12-12T21:03:24+00:00",
+      "en": "2026-12-12T21:03:32+00:00"
     }
   },
   "493e91c50238a66c": {
@@ -15206,12 +15700,54 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 4,
-      "en": 4
+      "vi": 5,
+      "en": 5
     },
     "translate_next_retry": {
-      "vi": "2026-12-10T21:21:43+00:00",
-      "en": "2026-12-10T21:21:54+00:00"
+      "vi": "2026-12-12T21:03:24+00:00",
+      "en": "2026-12-12T21:03:32+00:00"
+    }
+  },
+  "d69cc4116886a287": {
+    "id": "d69cc4116886a287",
+    "slug": "ai-d69cc4",
+    "url": "https://sspai.com/post/118462",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "朱近野",
+    "published_at": "2026-12-11T02:45:51+00:00",
+    "fetched_at": "2026-12-11T21:02:24.321517+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "AI 时代，孩子还需要培养阅读能力吗？",
+      "vi": "AI 时代，孩子还需要培养阅读能力吗？",
+      "en": "AI 时代，孩子还需要培养阅读能力吗？"
+    },
+    "summary": {
+      "zh-CN": "人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。 查看全文",
+      "vi": "人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。 查看全文",
+      "en": "人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。 查看全文"
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.05,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
     }
   },
   "6f35d28347aacf68": {
@@ -16647,6 +17183,40 @@
     "reading_time_min": 1,
     "translated": {}
   },
+  "4caa481d725e150b": {
+    "id": "4caa481d725e150b",
+    "slug": "running-ios-on-your-android-phone-is-now-as-simple-as-sidelo-4caa48",
+    "url": "https://www.androidauthority.com/idroid-run-ios-on-android-3745743",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Karandeep Singh Oberoi",
+    "published_at": "2026-12-11T18:28:02+00:00",
+    "fetched_at": "2026-12-11T21:02:24.321517+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Running iOS on your Android phone is now as simple as sideloading an APK",
+      "vi": "Running iOS on your Android phone is now as simple as sideloading an APK"
+    },
+    "summary": {
+      "en": "iDroid lets you set up iOS 27 on your Android in minutes.",
+      "vi": "iDroid lets you set up iOS 27 on your Android in minutes."
+    },
+    "categories": [
+      "android",
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.01,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {}
+  },
   "95067d171bc4ab81": {
     "id": "95067d171bc4ab81",
     "slug": "trump-wants-to-ban-us-companies-from-building-overseas-data-95067d",
@@ -17603,6 +18173,72 @@
     },
     "categories": [
       "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {}
+  },
+  "e8d1dc62aa15db24": {
+    "id": "e8d1dc62aa15db24",
+    "slug": "elon-musk-plans-to-build-massive-64-foot-tall-wall-around-co-e8d1dc",
+    "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-plans-to-build-massive-64ft-wall-around-colossus-ai-data-center-power-plant-to-reduce-noise-pollution-barriers-will-be-taller-than-mexico-border-wall-and-great-wall-of-china",
+    "source": {
+      "id": "tomshardware",
+      "name": "Tom's Hardware",
+      "site_url": "https://www.tomshardware.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Jowi Morales",
+    "published_at": "2026-12-11T17:27:18+00:00",
+    "fetched_at": "2026-12-11T21:02:24.321517+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Elon Musk plans to build massive 64-foot-tall wall around Colossus AI data center power plant to reduce noise pollution",
+      "vi": "Elon Musk plans to build massive 64-foot-tall wall around Colossus AI data center power plant to reduce noise pollution"
+    },
+    "summary": {
+      "en": "The 64-foot-tall wall should help absorb and redirect some of the noise produced by the powerplant away from its neighbors.",
+      "vi": "The 64-foot-tall wall should help absorb and redirect some of the noise produced by the powerplant away from its neighbors."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {}
+  },
+  "41ebffb526109690": {
+    "id": "41ebffb526109690",
+    "slug": "nguoi-dung-netflix-tai-viet-nam-sap-phai-tra-phi-cao-hon-41ebff",
+    "url": "https://thanhnien.vn/nguoi-dung-netflix-tai-viet-nam-sap-phai-tra-phi-cao-hon-185261211121437796.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-11T05:27:00+00:00",
+    "fetched_at": "2026-12-11T21:02:24.321517+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Người dùng Netflix tại Việt Nam sắp phải trả phí cao hơn",
+      "en": "Người dùng Netflix tại Việt Nam sắp phải trả phí cao hơn"
+    },
+    "summary": {
+      "vi": "Netflix đang điều chỉnh giá cả 4 gói thuê bao tại Việt Nam với mức tăng lên đến 16,5%, song chưa áp dụng đồng loạt trên các tài khoản.",
+      "en": "Netflix đang điều chỉnh giá cả 4 gói thuê bao tại Việt Nam với mức tăng lên đến 16,5%, song chưa áp dụng đồng loạt trên các tài khoản."
+    },
+    "categories": [
+      "ios"
     ],
     "tags": [],
     "difficulty": "medium",
