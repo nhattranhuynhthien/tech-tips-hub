@@ -1833,12 +1833,12 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 4,
-      "en": 4
+      "vi": 5,
+      "en": 5
     },
     "translate_next_retry": {
-      "vi": "2026-12-10T21:21:43+00:00",
-      "en": "2026-12-10T21:21:54+00:00"
+      "vi": "2026-12-12T03:38:06+00:00",
+      "en": "2026-12-12T03:38:15+00:00"
     }
   },
   "b6bd3128af7cc03d": {
@@ -1880,12 +1880,12 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 4,
-      "en": 4
+      "vi": 5,
+      "en": 5
     },
     "translate_next_retry": {
-      "vi": "2026-12-10T21:21:39+00:00",
-      "en": "2026-12-10T21:21:48+00:00"
+      "vi": "2026-12-12T03:38:02+00:00",
+      "en": "2026-12-12T03:38:11+00:00"
     }
   },
   "8e9d6cd611401712": {
@@ -1973,12 +1973,12 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 4,
-      "en": 4
+      "vi": 5,
+      "en": 5
     },
     "translate_next_retry": {
-      "vi": "2026-12-10T21:21:39+00:00",
-      "en": "2026-12-10T21:21:48+00:00"
+      "vi": "2026-12-12T03:38:02+00:00",
+      "en": "2026-12-12T03:38:11+00:00"
     }
   },
   "db25684f15884c44": {
@@ -2020,12 +2020,12 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 4,
-      "en": 4
+      "vi": 5,
+      "en": 5
     },
     "translate_next_retry": {
-      "vi": "2026-12-10T21:21:39+00:00",
-      "en": "2026-12-10T21:21:48+00:00"
+      "vi": "2026-12-12T03:38:02+00:00",
+      "en": "2026-12-12T03:38:11+00:00"
     }
   },
   "afd443be98439e19": {
@@ -2108,12 +2108,12 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 4,
-      "en": 4
+      "vi": 5,
+      "en": 5
     },
     "translate_next_retry": {
-      "vi": "2026-12-10T21:21:43+00:00",
-      "en": "2026-12-10T21:21:54+00:00"
+      "vi": "2026-12-12T03:38:06+00:00",
+      "en": "2026-12-12T03:38:15+00:00"
     }
   },
   "940d1668fce4f0ee": {
@@ -2151,10 +2151,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-10T21:21:59+00:00"
+      "vi": "2026-12-12T03:38:19+00:00"
     }
   },
   "bae33753fe2f350e": {
@@ -2285,8 +2285,12 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 2,
-      "en": 2
+      "vi": 3,
+      "en": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-12T03:38:02+00:00",
+      "en": "2026-12-12T03:38:11+00:00"
     }
   },
   "82ceeb2d838f7b74": {
@@ -2324,7 +2328,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-12T03:38:19+00:00"
     }
   },
   "c6e72f5adbf26dc5": {
@@ -2362,7 +2369,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-12T03:38:19+00:00"
     }
   },
   "97baa3df57c9acf6": {
@@ -2400,7 +2410,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-12T03:38:19+00:00"
     }
   },
   "5914056228d80b14": {
@@ -2429,6 +2442,320 @@
     "categories": [
       "ios",
       "macos"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 2
+    }
+  },
+  "632d95b20614f965": {
+    "id": "632d95b20614f965",
+    "slug": "dien-thoai-di-dong-dong-xiaomi-redmi-k100-pro-va-operation-d-632d95",
+    "url": "https://www.ithome.com/1/040/333.htm",
+    "source": {
+      "id": "ithome-cn",
+      "name": "IT之家",
+      "site_url": "https://www.ithome.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-11T02:52:52+00:00",
+    "fetched_at": "2026-12-11T03:37:28.544397+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "小米 REDMI K100 Pro 系列手机与《三角洲行动》联合定制“分区触控”功能上线",
+      "vi": "Điện thoại di động dòng Xiaomi REDMI K100 Pro và \"Operation Delta\" cùng tùy chỉnh chức năng \"cảm ứng vùng\" trực tuyến",
+      "en": "小米 REDMI K100 Pro 系列手机与《三角洲行动》联合定制“分区触控”功能上线"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 11 日消息，小米 REDMI 官方今日宣布， REDMI K100 Pro 系列与《三角洲行动》联合定制「分区触控」功能 12 月 11 日正式上线。 轮盘区：优化防断触，灵活走位，微操更跟手 开镜区：提升灵敏度，开枪快人一步 小地图：优化首点识别准确性、稳定性 据IT之家此前报道，8 月 11 日， 小米 REDMI K100 Pro / Max 手机发布 ，分别搭载第五代骁龙 8 至尊版 V Series / 第五代骁龙 8 至尊版处理器，标配 185Hz 高刷新率屏幕与 AI 游戏独显 D2 芯片。 博主 @数码闲聊站…",
+      "vi": "IT House đưa tin vào ngày 11 tháng 12 rằng Xiaomi REDMI hôm nay đã chính thức thông báo rằng chức năng \"zoned touch\" được tùy chỉnh chung bởi dòng REDMI K100 Pro và \"Operation Delta\" sẽ chính thức ra mắt vào ngày 11 tháng 12. Khu vực Roulette: Tối ưu hóa khả năng chống đột phá, định vị linh hoạt và vi điều khiển để…",
+      "en": "IT之家 12 月 11 日消息，小米 REDMI 官方今日宣布， REDMI K100 Pro 系列与《三角洲行动》联合定制「分区触控」功能 12 月 11 日正式上线。 轮盘区：优化防断触，灵活走位，微操更跟手 开镜区：提升灵敏度，开枪快人一步 小地图：优化首点识别准确性、稳定性 据IT之家此前报道，8 月 11 日， 小米 REDMI K100 Pro / Max 手机发布 ，分别搭载第五代骁龙 8 至尊版 V Series / 第五代骁龙 8 至尊版处理器，标配 185Hz 高刷新率屏幕与 AI 游戏独显 D2 芯片。 博主 @数码闲聊站…"
+    },
+    "categories": [
+      "android",
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine",
+      "en": false
+    },
+    "translate_attempts": {
+      "en": 1
+    }
+  },
+  "02b2dfa59afe2524": {
+    "id": "02b2dfa59afe2524",
+    "slug": "a-year-after-its-debut-collabora-office-for-desktop-has-ente-02b2df",
+    "url": "https://feed.itsfoss.com/link/24361/17567312/collabora-office-desktop-enterprise",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Sourav Rudra",
+    "published_at": "2026-12-10T15:16:00+00:00",
+    "fetched_at": "2026-12-11T03:37:28.544397+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "A Year After Its Debut, Collabora Office for Desktop Has Enterprise Support",
+      "vi": "A Year After Its Debut, Collabora Office for Desktop Has Enterprise Support"
+    },
+    "summary": {
+      "en": "Each major release is covered for three years, with monthly security and bug-fix updates, as well as support from Collabora engineers.",
+      "vi": "Each major release is covered for three years, with monthly security and bug-fix updates, as well as support from Collabora engineers."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "c4ff907b293b346e": {
+    "id": "c4ff907b293b346e",
+    "slug": "red-hat-fixed-1000-hidden-java-flaws-the-rest-now-depends-on-c4ff90",
+    "url": "https://feed.itsfoss.com/link/24361/17567209/red-hat-lightwell-1000-java-vulnerabilities",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Abhishek Prakash",
+    "published_at": "2026-12-10T15:09:37+00:00",
+    "fetched_at": "2026-12-11T03:37:28.544397+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Red Hat Fixed 1,000+ Hidden Java Flaws. The Rest Now Depends on Upstream",
+      "vi": "Red Hat Fixed 1,000+ Hidden Java Flaws. The Rest Now Depends on Upstream"
+    },
+    "summary": {
+      "en": "Red Hat says its AI-assisted Lightwell program has found and patched over 1,000 Java vulnerabilities that had no CVEs. Paying customers get the fixes now. Everyone else gets them only if upstream merges them, and more than 250 have been sent so far.",
+      "vi": "Red Hat says its AI-assisted Lightwell program has found and patched over 1,000 Java vulnerabilities that had no CVEs. Paying customers get the fixes now. Everyone else gets them only if upstream merges them, and more than 250 have been sent so far."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "39de11a34a5566f0": {
+    "id": "39de11a34a5566f0",
+    "slug": "edit-html-files-from-google-drive-in-google-sites-39de11",
+    "url": "http://workspaceupdates.googleblog.com/2026/12/edit-html-files-from-google-drive-in-google-sites.html",
+    "source": {
+      "id": "workspace-updates",
+      "name": "Google Workspace Updates",
+      "site_url": "https://workspaceupdates.googleblog.com",
+      "kind": "news",
+      "content_type": "vendor"
+    },
+    "author": "Paul Jiménez Vela (noreply@blogger.com)",
+    "published_at": "2026-12-10T17:03:55+00:00",
+    "fetched_at": "2026-12-11T03:37:28.544397+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Edit HTML files from Google Drive in Google Sites",
+      "vi": "Edit HTML files from Google Drive in Google Sites"
+    },
+    "summary": {
+      "en": "You can now open HTML files stored in Google Drive directly in Google Sites on the web. With one click, your file is added to a new, private site draft — fully interactive and ready to customize. From there, you can add more content, publish the site, and share it just like any…",
+      "vi": "You can now open HTML files stored in Google Drive directly in Google Sites on the web. With one click, your file is added to a new, private site draft — fully interactive and ready to customize. From there, you can add more content, publish the site, and share it just like any…"
+    },
+    "categories": [
+      "office"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "3a67def9580c1c2c": {
+    "id": "3a67def9580c1c2c",
+    "slug": "preview-html-files-natively-in-google-drive-3a67de",
+    "url": "http://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html",
+    "source": {
+      "id": "workspace-updates",
+      "name": "Google Workspace Updates",
+      "site_url": "https://workspaceupdates.googleblog.com",
+      "kind": "news",
+      "content_type": "vendor"
+    },
+    "author": "Paul Jiménez Vela (noreply@blogger.com)",
+    "published_at": "2026-12-10T16:39:32+00:00",
+    "fetched_at": "2026-12-11T03:37:28.544397+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Preview HTML files natively in Google Drive",
+      "vi": "Preview HTML files natively in Google Drive"
+    },
+    "summary": {
+      "en": "We’re introducing the ability to preview HTML (.html) files directly in Google Drive. Instead of a wall of raw code, you can now view a fully rendered, interactive version of HTML files right in the Drive file previewer on the web. With the rise of AI tools like Gemini, users…",
+      "vi": "We’re introducing the ability to preview HTML (.html) files directly in Google Drive. Instead of a wall of raw code, you can now view a fully rendered, interactive version of HTML files right in the Drive file previewer on the web. With the rise of AI tools like Gemini, users…"
+    },
+    "categories": [
+      "ai",
+      "dev"
+    ],
+    "tags": [
+      "gemini"
+    ],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "964d1fe674ebc6b2": {
+    "id": "964d1fe674ebc6b2",
+    "slug": "start-building-audio-experiences-for-intelligent-eyewear-tod-964d1f",
+    "url": "https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today",
+    "source": {
+      "id": "android-dev",
+      "name": "Android Developers Blog",
+      "site_url": "https://android-developers.googleblog.com",
+      "kind": "news",
+      "content_type": "vendor"
+    },
+    "author": "Stevan Silva",
+    "published_at": "2026-12-10T00:00:00+00:00",
+    "fetched_at": "2026-12-11T03:37:28.544397+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Start building audio experiences for intelligent eyewear today",
+      "vi": "Start building audio experiences for intelligent eyewear today"
+    },
+    "summary": {
+      "en": "Android XR unlocks an exciting way to build helpful audio experiences using the Android tools and code patterns you already know. And today, Gentle Monster and Warby Parker Intelligent Eyewear collections are available for purchase.",
+      "vi": "Android XR unlocks an exciting way to build helpful audio experiences using the Android tools and code patterns you already know. And today, Gentle Monster and Warby Parker Intelligent Eyewear collections are available for purchase."
+    },
+    "categories": [
+      "android",
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "8549560e8f847a82": {
+    "id": "8549560e8f847a82",
+    "slug": "get-more-out-of-the-gemini-app-with-new-plugins-854956",
+    "url": "http://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html",
+    "source": {
+      "id": "workspace-updates",
+      "name": "Google Workspace Updates",
+      "site_url": "https://workspaceupdates.googleblog.com",
+      "kind": "news",
+      "content_type": "vendor"
+    },
+    "author": "Paul Jiménez Vela (noreply@blogger.com)",
+    "published_at": "2026-12-10T16:36:31+00:00",
+    "fetched_at": "2026-12-11T03:37:28.544397+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Get more out of the Gemini app with new plugins",
+      "vi": "Get more out of the Gemini app with new plugins"
+    },
+    "summary": {
+      "en": "Plugins are rolling out in the Gemini app to help students, teachers, and other professionals set up useful skills and discover relevant apps for topics they care about. Plugins are bundles of Connected Apps and skills in categories like business or travel to help users get more…",
+      "vi": "Plugins are rolling out in the Gemini app to help students, teachers, and other professionals set up useful skills and discover relevant apps for topics they care about. Plugins are bundles of Connected Apps and skills in categories like business or travel to help users get more…"
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [
+      "gemini"
+    ],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "9bc498fc8cc77c36": {
+    "id": "9bc498fc8cc77c36",
+    "slug": "making-the-web-a-better-place-to-discover-and-install-apps-9bc498",
+    "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps",
+    "source": {
+      "id": "windows-blog",
+      "name": "Windows Blogs",
+      "site_url": "https://blogs.windows.com",
+      "kind": "news",
+      "content_type": "vendor"
+    },
+    "author": "Patrick Brosset",
+    "published_at": "2026-12-10T17:31:13+00:00",
+    "fetched_at": "2026-12-11T03:37:28.544397+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Making the web a better place to discover and install apps",
+      "vi": "Making the web a better place to discover and install apps"
+    },
+    "summary": {
+      "en": "The web is a great platform for building, discovering, and using applications. That's why we've been working with the Chromium open-source community to make web app installation simpler and more flexible. We're excited to announce a new feature, ava",
+      "vi": "The web is a great platform for building, discovering, and using applications. That's why we've been working with the Chromium open-source community to make web app installation simpler and more flexible. We're excited to announce a new feature, ava"
+    },
+    "categories": [
+      "linux"
     ],
     "tags": [],
     "difficulty": "medium",
@@ -4332,10 +4659,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 4
+      "vi": 5
     },
     "translate_next_retry": {
-      "vi": "2026-12-10T21:22:03+00:00"
+      "vi": "2026-12-12T03:38:28+00:00"
     }
   },
   "385107f3bc6cae71": {
@@ -4374,10 +4701,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 4
+      "vi": 5
     },
     "translate_next_retry": {
-      "vi": "2026-12-10T21:22:03+00:00"
+      "vi": "2026-12-12T03:38:28+00:00"
     }
   },
   "7b5831ff59912a7d": {
@@ -4415,10 +4742,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 4
+      "vi": 5
     },
     "translate_next_retry": {
-      "vi": "2026-12-10T21:22:03+00:00"
+      "vi": "2026-12-12T03:38:28+00:00"
     }
   },
   "2882dcf775b541e4": {
@@ -4456,10 +4783,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 4
+      "vi": 5
     },
     "translate_next_retry": {
-      "vi": "2026-12-10T21:22:03+00:00"
+      "vi": "2026-12-12T03:38:33+00:00"
     }
   },
   "d40ca6dcf69cd72c": {
@@ -4497,10 +4824,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-10T21:22:03+00:00"
+      "vi": "2026-12-12T03:38:33+00:00"
     }
   },
   "69dbfacbf0f55d27": {
@@ -4538,10 +4865,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-10T21:22:08+00:00"
+      "vi": "2026-12-12T03:38:33+00:00"
     }
   },
   "34eaa3e5870e59a5": {
@@ -4579,10 +4906,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-10T21:22:08+00:00"
+      "vi": "2026-12-12T03:38:33+00:00"
     }
   },
   "0d902a4e84a0bad4": {
@@ -4620,10 +4947,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-10T21:22:08+00:00"
+      "vi": "2026-12-12T03:38:33+00:00"
     }
   },
   "2b7542691e9edeef": {
@@ -4705,7 +5032,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-12T03:38:37+00:00"
     }
   },
   "0c52d77506534dbf": {
@@ -4743,7 +5073,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-12T03:38:37+00:00"
     }
   },
   "64da6859ba2de00f": {
@@ -4781,7 +5114,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-12T03:38:37+00:00"
     }
   },
   "876f8afe763a7ee5": {
@@ -4821,7 +5157,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-12T03:38:37+00:00"
     }
   },
   "2b8398d5bfaaee62": {
@@ -4861,7 +5200,164 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-12T03:38:37+00:00"
+    }
+  },
+  "d58652ac5f9517fe": {
+    "id": "d58652ac5f9517fe",
+    "slug": "chatgpt-web-and-codex-are-experiencing-outages-openai-is-rol-d58652",
+    "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix",
+    "source": {
+      "id": "bleepingcomputer",
+      "name": "BleepingComputer",
+      "site_url": "https://www.bleepingcomputer.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Mayank Parmar",
+    "published_at": "2026-12-10T12:15:11+00:00",
+    "fetched_at": "2026-12-11T03:37:28.544397+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
+      "vi": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix"
+    },
+    "summary": {
+      "en": "ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web.",
+      "vi": "ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [
+      "chatgpt"
+    ],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "df22a9d614257a7b": {
+    "id": "df22a9d614257a7b",
+    "slug": "microsoft-fixes-printing-issues-triggered-by-security-update-df22a9",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates",
+    "source": {
+      "id": "bleepingcomputer",
+      "name": "BleepingComputer",
+      "site_url": "https://www.bleepingcomputer.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Sergiu Gatlan",
+    "published_at": "2026-12-10T10:52:26+00:00",
+    "fetched_at": "2026-12-11T03:37:28.544397+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Microsoft fixes printing issues triggered by security updates",
+      "vi": "Microsoft fixes printing issues triggered by security updates"
+    },
+    "summary": {
+      "en": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates.",
+      "vi": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates."
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "e3e09b1a197f7e9a": {
+    "id": "e3e09b1a197f7e9a",
+    "slug": "google-will-fix-nest-doorbells-throwing-unwarranted-extreme-e3e09b",
+    "url": "https://9to5google.com/2026/12/10/google-nest-doorbell-extreme-temperature-bug",
+    "source": {
+      "id": "9to5google",
+      "name": "9to5Google",
+      "site_url": "https://9to5google.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Andrew Romero",
+    "published_at": "2026-12-10T19:59:24+00:00",
+    "fetched_at": "2026-12-11T03:37:28.544397+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Google will fix Nest Doorbells throwing unwarranted ‘extreme temperature’ errors [U]",
+      "vi": "Google will fix Nest Doorbells throwing unwarranted ‘extreme temperature’ errors [U]"
+    },
+    "summary": {
+      "en": "A number of Google Nest Doorbells are failing due to what Google Home thinks are “extreme temperatures. The users who have reported this bug claim conditions are anything but.",
+      "vi": "A number of Google Nest Doorbells are failing due to what Google Home thinks are “extreme temperatures. The users who have reported this bug claim conditions are anything but."
+    },
+    "categories": [
+      "browser"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "bdec4b0ed2714081": {
+    "id": "bdec4b0ed2714081",
+    "slug": "your-bank-might-be-leaking-your-social-security-number-to-ad-bdec4b",
+    "url": "https://lifehacker.com/tech/your-banks-might-be-sending-your-social-security-numberto-advertisers",
+    "source": {
+      "id": "lifehacker",
+      "name": "Lifehacker",
+      "site_url": "https://lifehacker.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Ritoban Mukherjee",
+    "published_at": "2026-12-10T20:30:00+00:00",
+    "fetched_at": "2026-12-11T03:37:28.544397+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Your Bank Might Be Leaking Your Social Security Number to Advertisers",
+      "vi": "Your Bank Might Be Leaking Your Social Security Number to Advertisers"
+    },
+    "summary": {
+      "en": "Here's how to check if your bank's online forms are leaking sensitive information.",
+      "vi": "Here's how to check if your bank's online forms are leaking sensitive information."
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "009d89703dd91abd": {
@@ -5278,8 +5774,8 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 1,
-      "en": 1
+      "vi": 2,
+      "en": 2
     }
   },
   "776f5abe5fb88ecb": {
@@ -6876,6 +7372,44 @@
     "tags": [
       "gemini"
     ],
+    "difficulty": "easy",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "40d229666beaa7f7": {
+    "id": "40d229666beaa7f7",
+    "slug": "new-turntag-ics-malware-changed-settings-in-attacks-on-water-40d229",
+    "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities",
+    "source": {
+      "id": "bleepingcomputer",
+      "name": "BleepingComputer",
+      "site_url": "https://www.bleepingcomputer.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Bill Toulas",
+    "published_at": "2026-12-10T21:38:10+00:00",
+    "fetched_at": "2026-12-11T03:37:28.544397+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "New TurnTag ICS malware changed settings in attacks on water utilities",
+      "vi": "New TurnTag ICS malware changed settings in attacks on water utilities"
+    },
+    "summary": {
+      "en": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers.",
+      "vi": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers."
+    },
+    "categories": [
+      "security"
+    ],
+    "tags": [],
     "difficulty": "easy",
     "score": 1.29,
     "howto": true,
@@ -9849,8 +10383,12 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 2,
-      "en": 2
+      "vi": 3,
+      "en": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-12T03:38:06+00:00",
+      "en": "2026-12-12T03:38:15+00:00"
     }
   },
   "b0fb650c5213cfe4": {
@@ -9960,9 +10498,77 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 1,
-      "en": 1
+      "vi": 2,
+      "en": 2
     }
+  },
+  "6fa756940f3c5635": {
+    "id": "6fa756940f3c5635",
+    "slug": "quantum-resistant-tuta-drive-is-finally-out-of-closed-beta-6fa756",
+    "url": "https://feed.itsfoss.com/link/24361/17567210/tuta-drive-public-beta",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Sourav Rudra",
+    "published_at": "2026-12-10T14:21:06+00:00",
+    "fetched_at": "2026-12-11T03:37:28.544397+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Quantum-resistant Tuta Drive is Finally Out of Closed Beta",
+      "vi": "Quantum-resistant Tuta Drive is Finally Out of Closed Beta"
+    },
+    "summary": {
+      "en": "Tuta's quantum-resistant storage is open to Legend and Unlimited subscribers on Linux, Windows, macOS, Android, and iOS.",
+      "vi": "Tuta's quantum-resistant storage is open to Legend and Unlimited subscribers on Linux, Windows, macOS, Android, and iOS."
+    },
+    "categories": [
+      "android",
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {}
+  },
+  "bc55fff8c8b03d1a": {
+    "id": "bc55fff8c8b03d1a",
+    "slug": "protons-new-open-source-coding-agent-runs-on-linux-too-bc55ff",
+    "url": "https://feed.itsfoss.com/link/24361/17567108/proton-lumo-code-api-launch",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Sourav Rudra",
+    "published_at": "2026-12-10T11:55:47+00:00",
+    "fetched_at": "2026-12-11T03:37:28.544397+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Proton's New Open Source Coding Agent Runs on Linux Too",
+      "vi": "Proton's New Open Source Coding Agent Runs on Linux Too"
+    },
+    "summary": {
+      "en": "Lumo Code arrives with an API that existing OpenAI-compatible clients can use.",
+      "vi": "Lumo Code arrives with an API that existing OpenAI-compatible clients can use."
+    },
+    "categories": [
+      "linux",
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {}
   },
   "c80c5fcac2e3fe98": {
     "id": "c80c5fcac2e3fe98",
@@ -13359,6 +13965,72 @@
       "en": 1
     }
   },
+  "db74f0f54262da2d": {
+    "id": "db74f0f54262da2d",
+    "slug": "homelabber-sources-dream-25tb-home-server-for-less-than-385-db74f0",
+    "url": "https://www.tomshardware.com/desktops/pc-building/thrifty-homelabber-spends-just-usd385-on-a-massive-25tb-home-server-after-trawling-through-ebay-and-local-markets-for-two-years-system-offers-hybrid-storage-of-20tb-hdd-5tb-ssds-for-media-server-backups-and-games",
+    "source": {
+      "id": "tomshardware",
+      "name": "Tom's Hardware",
+      "site_url": "https://www.tomshardware.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Mark Tyson",
+    "published_at": "2026-12-10T11:59:00+00:00",
+    "fetched_at": "2026-12-11T03:37:28.544397+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Homelabber sources dream 25TB home server for less than $385 by scouring eBay and local markets for two years",
+      "vi": "Homelabber sources dream 25TB home server for less than $385 by scouring eBay and local markets for two years"
+    },
+    "summary": {
+      "en": "A Redditor has shared their budget home server setup, which has brought online 25TB mixed SSD/HDD storage for under $385.",
+      "vi": "A Redditor has shared their budget home server setup, which has brought online 25TB mixed SSD/HDD storage for under $385."
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {}
+  },
+  "22146be8b4e4fa34": {
+    "id": "22146be8b4e4fa34",
+    "slug": "buying-used-pc-hardware-can-save-you-money-amid-rising-price-22146b",
+    "url": "https://www.tomshardware.com/pc-components/buying-used-pc-hardware-can-save-you-money-amid-rising-prices-heres-how-to-avoid-costly-mistakes",
+    "source": {
+      "id": "tomshardware",
+      "name": "Tom's Hardware",
+      "site_url": "https://www.tomshardware.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Ben Stockton",
+    "published_at": "2026-12-10T11:00:00+00:00",
+    "fetched_at": "2026-12-11T03:37:28.544397+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Buying used PC hardware can save you money amid rising prices — here's how to avoid costly mistakes",
+      "vi": "Buying used PC hardware can save you money amid rising prices — here's how to avoid costly mistakes"
+    },
+    "summary": {
+      "en": "Buying parts for a PC, especially at the top end, is becoming prohibitively expensive. Navigating the second-hand market can deliver the performance you need for far less, as long as you know how to steer clear of potentially costly mistakes.",
+      "vi": "Buying parts for a PC, especially at the top end, is becoming prohibitively expensive. Navigating the second-hand market can deliver the performance you need for far less, as long as you know how to steer clear of potentially costly mistakes."
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {}
+  },
   "db85abacb121d037": {
     "id": "db85abacb121d037",
     "slug": "sanket-cho-phep-ban-thiet-ke-lai-menu-ngay-va-cai-dat-nhanh-db85ab",
@@ -15938,6 +16610,43 @@
       "vi": "machine"
     }
   },
+  "d435c68cb7f1a2a9": {
+    "id": "d435c68cb7f1a2a9",
+    "slug": "gemini-in-chrome-can-now-use-your-saved-skills-automatically-d435c6",
+    "url": "https://www.androidauthority.com/gemini-chrome-skills-updates-3745151",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Akshay Gangwar",
+    "published_at": "2026-12-10T18:00:47+00:00",
+    "fetched_at": "2026-12-11T03:37:28.544397+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Gemini in Chrome can now use your saved skills automatically",
+      "vi": "Gemini in Chrome can now use your saved skills automatically"
+    },
+    "summary": {
+      "en": "It's now also easier to create new skills.",
+      "vi": "It's now also easier to create new skills."
+    },
+    "categories": [
+      "browser",
+      "ai"
+    ],
+    "tags": [
+      "chrome",
+      "gemini"
+    ],
+    "difficulty": "medium",
+    "score": 1.01,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {}
+  },
   "95067d171bc4ab81": {
     "id": "95067d171bc4ab81",
     "slug": "trump-wants-to-ban-us-companies-from-building-overseas-data-95067d",
@@ -16861,6 +17570,39 @@
     },
     "categories": [
       "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {}
+  },
+  "156ca4ac4d7e907f": {
+    "id": "156ca4ac4d7e907f",
+    "slug": "spacex-wins-7-2-zoning-vote-for-50-billion-6-gigawatt-coloss-156ca4",
+    "url": "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife",
+    "source": {
+      "id": "tomshardware",
+      "name": "Tom's Hardware",
+      "site_url": "https://www.tomshardware.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Ben Stockton",
+    "published_at": "2026-12-10T12:35:47+00:00",
+    "fetched_at": "2026-12-11T03:37:28.544397+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "SpaceX wins 7-2 zoning vote for $50 billion, 6-gigawatt Colossus 3 AI data center in Arizona despite huge public opposition",
+      "vi": "SpaceX wins 7-2 zoning vote for $50 billion, 6-gigawatt Colossus 3 AI data center in Arizona despite huge public opposition"
+    },
+    "summary": {
+      "en": "A zoning commission in Arizona has given SpaceX approval to use land to build a new six-gigawatt AI data center, despite huge public opposition to the move in a near-10 hour public meeting.",
+      "vi": "A zoning commission in Arizona has given SpaceX approval to use land to build a new six-gigawatt AI data center, despite huge public opposition to the move in a near-10 hour public meeting."
+    },
+    "categories": [
+      "ai"
     ],
     "tags": [],
     "difficulty": "medium",

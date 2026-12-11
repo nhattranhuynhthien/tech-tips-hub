@@ -1,11 +1,5 @@
 [
   {
-    "id": "b63967e9c50969f4",
-    "title": "iOS 27 bổ sung cài đặt ứng dụng Tin nhắn mới mà tôi đã bắt đầu sử dụng ngay lập tức",
-    "featured_at": "2026-11-27T02:56:58.532936+00:00",
-    "date": "2026-11-27"
-  },
-  {
     "id": "801e86407e3d3393",
     "title": "Ít nhất 5 lần thử trong khoảng 23 năm: Microsoft lại đấu \"con người\", widget Win11 có thể vào thẳng chat",
     "featured_at": "2026-11-28T04:00:02.330870+00:00",
@@ -82,5 +76,11 @@
     "title": "Cách khắc phục điện thoại Samsung chạy chậm sau khi lên One UI 9",
     "featured_at": "2026-12-10T09:49:47.150107+00:00",
     "date": "2026-12-10"
+  },
+  {
+    "id": "632d95b20614f965",
+    "title": "Điện thoại di động dòng Xiaomi REDMI K100 Pro và \"Operation Delta\" cùng tùy chỉnh chức năng \"cảm ứng vùng\" trực tuyến",
+    "featured_at": "2026-12-11T03:38:42.567622+00:00",
+    "date": "2026-12-11"
   }
 ]
