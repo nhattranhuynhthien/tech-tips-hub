@@ -11704,16 +11704,550 @@
     "title": {
       "zh-CN": "小米 REDMI K100 Pro 系列手机与《三角洲行动》联合定制“分区触控”功能上线",
       "vi": "Điện thoại di động dòng Xiaomi REDMI K100 Pro và \"Operation Delta\" cùng tùy chỉnh chức năng \"cảm ứng vùng\" trực tuyến",
-      "en": "小米 REDMI K100 Pro 系列手机与《三角洲行动》联合定制“分区触控”功能上线"
+      "en": "Xiaomi REDMI K100 Pro series mobile phones and \"Operation Delta\" jointly customize the \"zoned touch\" function online"
     },
     "summary": {
       "zh-CN": "IT之家 12 月 11 日消息，小米 REDMI 官方今日宣布， REDMI K100 Pro 系列与《三角洲行动》联合定制「分区触控」功能 12 月 11 日正式上线。 轮盘区：优化防断触，灵活走位，微操更跟手 开镜区：提升灵敏度，开枪快人一步 小地图：优化首点识别准确性、稳定性 据IT之家此前报道，8 月 11 日， 小米 REDMI K100 Pro / Max 手机发布 ，分别搭载第五代骁龙 8 至尊版 V Series / 第五代骁龙 8 至尊版处理器，标配 185Hz 高刷新率屏幕与 AI 游戏独显 D2 芯片。 博主 @数码闲聊站…",
       "vi": "IT House đưa tin vào ngày 11 tháng 12 rằng Xiaomi REDMI hôm nay đã chính thức thông báo rằng chức năng \"zoned touch\" được tùy chỉnh chung bởi dòng REDMI K100 Pro và \"Operation Delta\" sẽ chính thức ra mắt vào ngày 11 tháng 12. Khu vực Roulette: Tối ưu hóa khả năng chống đột phá, định vị linh hoạt và vi điều khiển để…",
-      "en": "IT之家 12 月 11 日消息，小米 REDMI 官方今日宣布， REDMI K100 Pro 系列与《三角洲行动》联合定制「分区触控」功能 12 月 11 日正式上线。 轮盘区：优化防断触，灵活走位，微操更跟手 开镜区：提升灵敏度，开枪快人一步 小地图：优化首点识别准确性、稳定性 据IT之家此前报道，8 月 11 日， 小米 REDMI K100 Pro / Max 手机发布 ，分别搭载第五代骁龙 8 至尊版 V Series / 第五代骁龙 8 至尊版处理器，标配 185Hz 高刷新率屏幕与 AI 游戏独显 D2 芯片。 博主 @数码闲聊站…"
+      "en": "IT House reported on December 11 that Xiaomi REDMI officially announced today that the \"zoned touch\" function jointly customized by the REDMI K100 Pro series and \"Operation Delta\" will be officially launched on December 11. Roulette area: Optimize anti-breakout, flexible positioning, and micro-control to follow the…"
     },
     "translated": {
       "vi": "machine",
-      "en": false
+      "en": "machine"
+    }
+  },
+  "551290b6935edd62": {
+    "title": {
+      "zh-CN": "微软 Win11 获本月第二次带外更新：修复蓝牙免提通话故障，版本号升至 26x00.10253 等",
+      "vi": "Microsoft Win11 nhận được bản cập nhật ngoài băng tần thứ hai trong tháng này: sửa lỗi gọi rảnh tay Bluetooth, số phiên bản được nâng lên 26x00.10253, v.v.",
+      "en": "Microsoft Win11 gets its second out-of-band update this month: fixes Bluetooth hands-free calling glitch, version number raised to 26x00.10253, etc."
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 12 日消息，微软今日向 Windows 11 24H2、25H2 和 26H2 受支持版本用户推送了最新的非安全带外（OOB）更新 KB5143899，这是微软本月发布的第二个带外更新。 安装该更新后，24H2、25H2 和 26H2 三个版本的系统版本号分别提升至 26100.10253、26200.10253 和 26300.10253。 微软支持页面显示，此次更新修复了蓝牙呼叫相关的已知问题。安装 2026 年 12 月 Windows 安全更新 KB5135566 后，部分设备可能无法通过使用蓝牙 Hands-Free…",
+      "vi": "IT House đưa tin vào ngày 12 tháng 12 rằng Microsoft hôm nay đã đẩy bản cập nhật ngoài băng tần (OOB) không an toàn mới nhất KB5143899 tới người dùng Windows 11 các phiên bản được hỗ trợ 24H2, 25H2 và 26H2. Đây là bản cập nhật ngoài luồng thứ hai được Microsoft phát hành trong tháng này. Sau khi cài đặt bản cập nhật…",
+      "en": "IT House reported on December 12 that Microsoft today pushed the latest non-secure out-of-band (OOB) update KB5143899 to users of Windows 11 24H2, 25H2 and 26H2 supported versions. This is the second out-of-band update released by Microsoft this month. After installing this update, the system version numbers of the…"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "1c847a110fd7f0eb": {
+    "title": {
+      "zh-CN": "Meta 与英伟达把 Muse Spark Open 模型预训练提速 4 倍，其中一半来自软件优化",
+      "vi": "Meta và NVIDIA tăng tốc độ đào tạo trước mô hình Muse Spark Open lên 4 lần, một nửa trong số đó đến từ việc tối ưu hóa phần mềm",
+      "en": "Meta and NVIDIA speed up Muse Spark Open model pre-training by 4 times, half of which comes from software optimization"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 12 日消息，据 PyTorch 官方博客昨日更新，Meta 的 PyTorch 团队与英伟达联合优化 TorchTitan 训练栈后，在 NVIDIA Vera Rubin NVL72 上，将基于 Muse Spark Open 预训练建模的工作负载相比最初的 NVIDIA GB300 NVL72 基线加速了 4 倍。 团队的测试规模是配备 64 个 GPU 的单个机架、32000 序列长度、每步约 210 万个 token、8160…",
+      "vi": "IT House đã báo cáo vào ngày 12 tháng 12 rằng theo bản cập nhật blog chính thức của PyTorch ngày hôm qua, sau khi nhóm PyTorch của Meta và NVIDIA cùng tối ưu hóa hệ thống đào tạo TorchTitan, khối lượng công việc dựa trên mô hình đào tạo trước Muse Spark Open đã được tăng tốc gấp 4 lần trên NVIDIA Vera Rubin NVL72 so…",
+      "en": "IT House reported on December 12 that according to the official PyTorch blog update yesterday, after Meta’s PyTorch team and NVIDIA jointly optimized the TorchTitan training stack, the workload based on Muse Spark Open pre-training modeling was accelerated by 4 times on NVIDIA Vera Rubin NVL72 compared to the original…"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "417850d601539bc4": {
+    "title": {
+      "zh-CN": "微软 Edge、谷歌 Chrome 支持全新 Web Install API，网页应用可直接点击安装",
+      "vi": "Microsoft Edge và Google Chrome hỗ trợ API cài đặt web mới và các ứng dụng web có thể được cài đặt trực tiếp chỉ bằng một cú nhấp chuột.",
+      "en": "Microsoft Edge and Google Chrome support the new Web Install API, and web applications can be installed directly with one click."
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 12 日消息，微软于当地时间 12 月 10 日宣布，Edge 和 Chrome 浏览器现已支持全新的 Web Install API（网页应用安装接口）。 这项功能由微软与 Chromium 开源社区合作开发，允许网站直接在自身页面中提供网页应用安装按钮，用户无需再专门寻找浏览器地址栏中的安装入口。 安装 Web 网页应用并非新功能，但此前用户通常需要通过浏览器菜单或地址栏中的安装图标完成操作，开发者也难以灵活控制安装入口的展示位置和时机。微软表示，新 API…",
+      "vi": "IT House đưa tin vào ngày 12/12 rằng Microsoft đã công bố vào ngày 10/12, giờ địa phương, rằng các trình duyệt Edge và Chrome hiện hỗ trợ API Cài đặt Web (giao diện cài đặt ứng dụng web) mới. Tính năng này, được phát triển với sự hợp tác giữa Microsoft và cộng đồng nguồn mở Chrome, cho phép các trang web cung cấp các…",
+      "en": "IT House reported on December 12 that Microsoft announced on December 10, local time, that Edge and Chrome browsers now support the new Web Install API (web application installation interface). This feature, developed in collaboration between Microsoft and the Chromium open source community, allows websites to provide…"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "f7bc131bccf769e5": {
+    "title": {
+      "zh-CN": "如何看待可穿戴设备给出的健康建议？",
+      "vi": "Bạn nghĩ gì về lời khuyên sức khỏe được đưa ra bởi các thiết bị đeo được?",
+      "en": "What do you think about the health advice given by wearable devices?"
+    },
+    "summary": {
+      "zh-CN": "自从6年前入手第一个Fitbit，可穿戴设备已经变成了我生活中不可缺少的一部分。从最开始只是运动的时候每天戴，到现在两三个设备双管齐下，「能实时观测身体数据」这件事总让能让我安心。今年最让我期待的新玩 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
+      "vi": "Kể từ khi tôi mua chiếc Fitbit đầu tiên cách đây 6 năm, các thiết bị đeo đã trở thành một phần không thể thiếu trong cuộc sống của tôi. Ngay từ đầu, tôi chỉ đeo nó mỗi ngày khi tập thể dục và bây giờ tôi sử dụng nó với hai hoặc ba thiết bị. Việc “nó có thể quan sát dữ liệu cơ thể theo thời gian thực” luôn khiến tôi…",
+      "en": "Since I bought my first Fitbit 6 years ago, wearable devices have become an indispensable part of my life. From the beginning, I just wore it every day during exercise, and now I use it with two or three devices. The fact that \"it can observe body data in real time\" always makes me feel at ease. The new game I'm most…"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "b02f0e5cf18ded5f": {
+    "title": {
+      "zh-CN": "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
+      "vi": "Điều gì xảy ra nếu Things không có máy khách Windows? Đây là giải pháp đa sinh thái của tôi",
+      "en": "What if Things doesn’t have a Windows client? This is my cross-ecological solution"
+    },
+    "summary": {
+      "zh-CN": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+      "vi": "Được đề xuất trên trang chủ Matrix Matrix là một cộng đồng viết lách thiểu số. Chúng tôi chủ trương chia sẻ trải nghiệm thực tế về sản phẩm, kinh nghiệm và suy nghĩ thực tế. Thỉnh thoảng, chúng tôi sẽ chọn những bài viết chất lượng cao nhất của Matrix để giới thiệu những trải nghiệm và ý kiến ​​xác thực nhất từ…",
+      "en": "Recommended on Matrix home page Matrix is ​​a minority writing community. We advocate sharing real product experiences, practical experiences and thoughts. We will occasionally select Matrix's highest-quality articles to showcase the most authentic experiences and opinions from users. The article represents the…"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "e21819fb4886858b": {
+    "title": {
+      "zh-CN": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
+      "vi": "Các công ty lớn sử dụng máy Mac như thế nào? Hãy nói về lối chơi mới mà chúng tôi đã thấy tại Apple at Work",
+      "en": "How do large companies use Macs? Let’s talk about the new gameplay we saw at Apple at Work"
+    },
+    "summary": {
+      "zh-CN": "在近期举行的一场AppleatWork活动上，咖啡品牌三顿半向我们讲起了一件看似简单的事：在品牌发起的回收咖啡空罐的长期计划「返航计划」中，如何数清从用户手中回收上来的咖啡空罐。不过，三顿半的咖啡空罐 ... 查看全文",
+      "vi": "Tại sự kiện AppleatWork gần đây, thương hiệu cà phê Sandun đã kể cho chúng tôi nghe về một vấn đề tưởng chừng đơn giản: làm thế nào để đếm số lon cà phê rỗng được tái chế từ người dùng trong kế hoạch dài hạn “Kế hoạch hoàn trả” được thương hiệu đưa ra nhằm tái chế những lon cà phê rỗng. Tuy nhiên, ba lon cà phê…",
+      "en": "At a recent AppleatWork event, the coffee brand Sandun told us about a seemingly simple matter: how to count the empty coffee cans recycled from users in the long-term plan \"Return Plan\" launched by the brand to recycle empty coffee cans. However, three and a half empty coffee cans... View full text"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "b6bd3128af7cc03d": {
+    "title": {
+      "zh-CN": "苹果 watchOS 27.3 RC 发布",
+      "vi": "Apple watchOS 27.3 RC được phát hành",
+      "en": "Apple watchOS 27.3 RC released"
+    },
+    "summary": {
+      "zh-CN": "【 点此直达升级教程 】 IT之家 12 月 8 日消息，苹果今日向 Apple Watch 用户推送了 watchOS 27.3 RC 更新（内部版本号：24S309），本次更新距离上次发布 Beta/RC 间隔 7 天。 如何升级 iOS / iPadOS / watchOS / macOS 开发版和公测版？ • 公开测试版 ：需注册 Apple Beta 版软件计划 ，之后通过【设置】【通用】【软件更新】【Beta 版更新】来升级； • 开发预览版 ：需登录注册 苹果开发者计划 ，之后通过【设置】【通用】【软件更新】来升级。 附苹果 iOS…",
+      "vi": "[Bấm vào đây để truy cập trực tiếp vào hướng dẫn nâng cấp] IT House đã báo cáo vào ngày 8 tháng 12 rằng Apple đã đẩy bản cập nhật watchOS 27.3 RC (số bản dựng: 24S309) cho người dùng Apple Watch ngay hôm nay. Bản cập nhật này xuất hiện 7 ngày sau bản phát hành Beta/RC cuối cùng. Làm cách nào để nâng cấp phiên bản phát…",
+      "en": "[Click here to go directly to the upgrade tutorial] IT House reported on December 8 that Apple pushed the watchOS 27.3 RC update (build number: 24S309) to Apple Watch users today. This update comes 7 days after the last Beta/RC release. How to upgrade iOS / iPadOS / watchOS / macOS development version and public beta…"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "0b9c41ecea584a86": {
+    "title": {
+      "zh-CN": "苹果 macOS 27.3 RC 发布",
+      "vi": "Apple macOS 27.3 RC đã được phát hành",
+      "en": "Apple macOS 27.3 RC released"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 8 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.3 RC 更新（内部版本号：26C60），本次更新距离上次发布 Beta/RC 间隔 7 天。 如何升级 iOS / iPadOS / watchOS / macOS 开发版和公测版？ • 公开测试版 ：需注册 Apple Beta 版软件计划 ，之后通过【设置】【通用】【软件更新】【Beta 版更新】来升级； • 开发预览版 ：需登录注册 苹果开发者计划 ，之后通过【设置】【通用】【软件更新】来升级。 附苹果 iOS 历史固件下载大全： 《 苹果 iOS /…",
+      "vi": "IT House đưa tin vào ngày 8 tháng 12 rằng Apple hôm nay đã đẩy mạnh bản cập nhật macOS 27.3 RC (số phiên bản nội bộ: 26C60) cho người dùng máy tính Mac. Bản cập nhật này còn 7 ngày nữa mới có bản Beta/RC cuối cùng. Làm cách nào để nâng cấp phiên bản phát triển iOS/iPadOS/watchOS/macOS và phiên bản beta công khai? •…",
+      "en": "IT House reported on December 8 that Apple today pushed macOS 27.3 RC update (internal version number: 26C60) to Mac computer users. This update is 7 days away from the last Beta/RC release. How to upgrade iOS / iPadOS / watchOS / macOS development version and public beta version? • Public beta: You need to register…"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "db25684f15884c44": {
+    "title": {
+      "zh-CN": "苹果 iOS/iPadOS 27.3 RC 发布",
+      "vi": "Apple iOS/iPadOS 27.3 RC đã được phát hành",
+      "en": "Apple iOS/iPadOS 27.3 RC released"
+    },
+    "summary": {
+      "zh-CN": "【 点此直达升级教程 】 IT之家 12 月 8 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS/iPadOS 27.3 RC 更新（内部版本号：24C65），本次更新距离上次发布 Beta/RC 间隔 7 天。 如何升级 iOS / iPadOS / watchOS / macOS 开发版和公测版？ • 公开测试版 ：需注册 Apple Beta 版软件计划 ，之后通过【设置】【通用】【软件更新】【Beta 版更新】来升级； • 开发预览版 ：需登录注册 苹果开发者计划 ，之后通过【设置】【通用】【软件更新】来升级。 附苹果…",
+      "vi": "[Bấm vào đây để xem trực tiếp hướng dẫn nâng cấp] IT House đã báo cáo vào ngày 8 tháng 12 rằng Apple đã đẩy bản cập nhật iOS/iPadOS 27.3 RC (số phiên bản nội bộ: 24C65) cho người dùng iPhone và iPad ngay hôm nay. Bản cập nhật này xuất hiện 7 ngày sau bản phát hành Beta/RC cuối cùng. Làm cách nào để nâng cấp phiên bản…",
+      "en": "[Click here to go directly to the upgrade tutorial] IT House reported on December 8 that Apple pushed the iOS/iPadOS 27.3 RC update (internal version number: 24C65) to iPhone and iPad users today. This update comes 7 days after the last Beta/RC release. How to upgrade iOS / iPadOS / watchOS / macOS development version…"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "940d1668fce4f0ee": {
+    "title": {
+      "en": "10 Hacks Every Sonos User Should Know",
+      "vi": "10 thủ thuật mà người dùng Sonos nên biết"
+    },
+    "summary": {
+      "en": "From hidden controls to one-touch presets, you can do more with your high-end speaker setup.",
+      "vi": "Từ các điều khiển ẩn đến cài đặt trước một chạm, bạn có thể làm được nhiều việc hơn với thiết lập loa cao cấp của mình."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "82ceeb2d838f7b74": {
+    "title": {
+      "en": "KDE Plasma's Screenshot Tool Does More Than You Think",
+      "vi": "Công cụ chụp ảnh màn hình của KDE Plasma làm được nhiều việc hơn bạn nghĩ"
+    },
+    "summary": {
+      "en": "KDE Plasma's built-in Spectacle tool does more than just take screenshots. Learn how to make the most of its screenshot, annotation, text extraction, and screen recording features without installing additional software.",
+      "vi": "Công cụ Spectacle tích hợp của KDE Plasma làm được nhiều việc hơn là chỉ chụp ảnh màn hình. Tìm hiểu cách tận dụng tối đa các tính năng chụp ảnh màn hình, chú thích, trích xuất văn bản và ghi màn hình mà không cần cài đặt phần mềm bổ sung."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "c6e72f5adbf26dc5": {
+    "title": {
+      "en": "How to Upgrade to Ubuntu 26.10 from 26.04",
+      "vi": "Cách nâng cấp lên Ubuntu 26.10 từ 26.04"
+    },
+    "summary": {
+      "en": "Upgrades from Ubuntu 26.04 LTS to Ubuntu 26.10 are now live, but don’t wait for your system to tell you about it because it won’t. By default, Ubuntu’s long-term support (LTS) releases only check for and notify you about new LTS releases. The next one of those isn’t out until…",
+      "vi": "Hiện đã có các bản nâng cấp từ Ubuntu 26.04 LTS lên Ubuntu 26.10, nhưng đừng đợi hệ thống thông báo cho bạn về điều đó vì điều đó sẽ không xảy ra. Theo mặc định, các bản phát hành hỗ trợ dài hạn (LTS) của Ubuntu chỉ kiểm tra và thông báo cho bạn về các bản phát hành LTS mới. Phần tiếp theo trong số đó sẽ không ra mắt…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "97baa3df57c9acf6": {
+    "title": {
+      "en": "Opinionated Build Guidance for Large Projects",
+      "vi": "Hướng dẫn xây dựng có ý kiến ​​​​cho các dự án lớn"
+    },
+    "summary": {
+      "en": "Over the years, we have heard from many development teams that one of their biggest challenges as their app grows in size and complexity, is around build performance and speed. To add to the difficulty, our Android documentation didn't provide many specifics around how to tackle…",
+      "vi": "Trong những năm qua, chúng tôi đã nghe nhiều nhóm phát triển nói rằng một trong những thách thức lớn nhất của họ khi ứng dụng của họ ngày càng phát triển về quy mô và độ phức tạp là xoay quanh hiệu suất và tốc độ xây dựng. Thêm vào đó là khó khăn, tài liệu Android của chúng tôi không cung cấp nhiều thông tin cụ thể về…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "02b2dfa59afe2524": {
+    "title": {
+      "en": "A Year After Its Debut, Collabora Office for Desktop Has Enterprise Support",
+      "vi": "Một năm sau khi ra mắt, Collabora Office dành cho máy tính để bàn có hỗ trợ cho doanh nghiệp"
+    },
+    "summary": {
+      "en": "Each major release is covered for three years, with monthly security and bug-fix updates, as well as support from Collabora engineers.",
+      "vi": "Mỗi bản phát hành chính được bảo hành trong ba năm, với các bản cập nhật sửa lỗi và bảo mật hàng tháng cũng như sự hỗ trợ từ các kỹ sư của Collabora."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "c4ff907b293b346e": {
+    "title": {
+      "en": "Red Hat Fixed 1,000+ Hidden Java Flaws. The Rest Now Depends on Upstream",
+      "vi": "Red Hat Đã sửa hơn 1.000 lỗ hổng Java ẩn. Phần còn lại bây giờ phụ thuộc vào thượng nguồn"
+    },
+    "summary": {
+      "en": "Red Hat says its AI-assisted Lightwell program has found and patched over 1,000 Java vulnerabilities that had no CVEs. Paying customers get the fixes now. Everyone else gets them only if upstream merges them, and more than 250 have been sent so far.",
+      "vi": "Red Hat cho biết chương trình Lightwell được hỗ trợ bởi AI của họ đã tìm thấy và vá hơn 1.000 lỗ hổng Java không có CVE. Khách hàng trả tiền sẽ nhận được bản sửa lỗi ngay bây giờ. Những người khác chỉ nhận được chúng nếu ngược dòng hợp nhất chúng và hơn 250 đã được gửi cho đến nay."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "39de11a34a5566f0": {
+    "title": {
+      "en": "Edit HTML files from Google Drive in Google Sites",
+      "vi": "Chỉnh sửa tệp HTML từ Google Drive trong Google Sites"
+    },
+    "summary": {
+      "en": "You can now open HTML files stored in Google Drive directly in Google Sites on the web. With one click, your file is added to a new, private site draft — fully interactive and ready to customize. From there, you can add more content, publish the site, and share it just like any…",
+      "vi": "Giờ đây, bạn có thể mở tệp HTML được lưu trữ trong Google Drive trực tiếp trong Google Sites trên web. Chỉ với một cú nhấp chuột, tệp của bạn sẽ được thêm vào bản nháp trang web riêng tư mới — hoàn toàn tương tác và sẵn sàng tùy chỉnh. Từ đó, bạn có thể thêm nhiều nội dung hơn, xuất bản trang web và chia sẻ nó giống…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "3a67def9580c1c2c": {
+    "title": {
+      "en": "Preview HTML files natively in Google Drive",
+      "vi": "Xem trước các tệp HTML nguyên bản trong Google Drive"
+    },
+    "summary": {
+      "en": "We’re introducing the ability to preview HTML (.html) files directly in Google Drive. Instead of a wall of raw code, you can now view a fully rendered, interactive version of HTML files right in the Drive file previewer on the web. With the rise of AI tools like Gemini, users…",
+      "vi": "Chúng tôi đang giới thiệu khả năng xem trước tệp HTML (.html) trực tiếp trong Google Drive. Thay vì một bức tường mã thô, giờ đây bạn có thể xem phiên bản tương tác, được hiển thị đầy đủ của tệp HTML ngay trong trình xem trước tệp Drive trên web. Với sự phát triển của các công cụ AI như Gemini, người dùng…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "964d1fe674ebc6b2": {
+    "title": {
+      "en": "Start building audio experiences for intelligent eyewear today",
+      "vi": "Bắt đầu xây dựng trải nghiệm âm thanh cho kính mắt thông minh ngay hôm nay"
+    },
+    "summary": {
+      "en": "Android XR unlocks an exciting way to build helpful audio experiences using the Android tools and code patterns you already know. And today, Gentle Monster and Warby Parker Intelligent Eyewear collections are available for purchase.",
+      "vi": "Android XR mở ra một cách thú vị để xây dựng trải nghiệm âm thanh hữu ích bằng cách sử dụng các công cụ Android và mẫu mã mà bạn đã biết. Và hôm nay, bộ sưu tập Kính mắt thông minh Gentle Monster và Warby Parker đã có sẵn để mua."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "8549560e8f847a82": {
+    "title": {
+      "en": "Get more out of the Gemini app with new plugins",
+      "vi": "Khai thác tối đa ứng dụng Gemini với các plugin mới"
+    },
+    "summary": {
+      "en": "Plugins are rolling out in the Gemini app to help students, teachers, and other professionals set up useful skills and discover relevant apps for topics they care about. Plugins are bundles of Connected Apps and skills in categories like business or travel to help users get more…",
+      "vi": "Các plugin đang được triển khai trong ứng dụng Gemini để giúp sinh viên, giáo viên và các chuyên gia khác thiết lập các kỹ năng hữu ích và khám phá các ứng dụng có liên quan cho các chủ đề mà họ quan tâm. Plugin là gói Ứng dụng được kết nối và các kỹ năng trong các danh mục như kinh doanh hoặc du lịch để giúp người…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "9bc498fc8cc77c36": {
+    "title": {
+      "en": "Making the web a better place to discover and install apps",
+      "vi": "Làm cho web trở thành một nơi tốt hơn để khám phá và cài đặt ứng dụng"
+    },
+    "summary": {
+      "en": "The web is a great platform for building, discovering, and using applications. That's why we've been working with the Chromium open-source community to make web app installation simpler and more flexible. We're excited to announce a new feature, ava",
+      "vi": "Web là một nền tảng tuyệt vời để xây dựng, khám phá và sử dụng các ứng dụng. Đó là lý do tại sao chúng tôi đang làm việc với cộng đồng nguồn mở Chrome để giúp việc cài đặt ứng dụng web trở nên đơn giản và linh hoạt hơn. Chúng tôi rất vui mừng được thông báo về một tính năng mới, ava"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "e6a342b77ffecc15": {
+    "title": {
+      "en": "Ubuntu may swap GNOME Initial Setup for its own tool",
+      "vi": "Ubuntu có thể hoán đổi Thiết lập ban đầu Gnome bằng công cụ riêng của nó"
+    },
+    "summary": {
+      "en": "Ubuntu has begun working on a revamped first-run welcome tool, which could replace the current GNOME Initial Setup wizard in a future release. You see a welcome screen the first time you log in after a fresh install (or the first time you log in to a new user account on an…",
+      "vi": "Ubuntu đã bắt đầu làm việc trên một công cụ chào mừng chạy lần đầu được cải tiến, công cụ này có thể thay thế trình hướng dẫn Thiết lập ban đầu Gnome hiện tại trong bản phát hành tương lai. Bạn thấy màn hình chào mừng khi đăng nhập lần đầu sau lần cài đặt mới (hoặc lần đầu tiên bạn đăng nhập vào tài khoản người dùng…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "d2d80a74c542ca55": {
+    "title": {
+      "en": "The iPhone Duo may have fixed foldable cases, and I hope Android phones take note",
+      "vi": "iPhone Duo có thể đã sửa lỗi ốp lưng gập, mong điện thoại Android lưu ý"
+    },
+    "summary": {
+      "en": "A hidden setting on the iPhone Duo shifts the screen 1.4mm to the right, and that gives foldable cases the extra room they need to work right.",
+      "vi": "Một cài đặt ẩn trên iPhone Duo sẽ dịch chuyển màn hình 1,4mm sang phải và điều đó mang lại cho những chiếc ốp lưng có thể gập lại thêm không gian cần thiết để chúng hoạt động bình thường."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "df7e604dd2d00f2d": {
+    "title": {
+      "en": "LHB Linux Digest #26.22: Hidden File Hunting, Container Snooping and More",
+      "vi": "LHB Linux Digest #26.22: Săn tìm tệp ẩn, rình mò vùng chứa và hơn thế nữa"
+    },
+    "summary": {
+      "en": "Warm up your recon skills before the next flag hunt.",
+      "vi": "Hãy rèn luyện kỹ năng trinh sát của bạn trước cuộc săn cờ tiếp theo."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "d40ca6dcf69cd72c": {
+    "title": {
+      "en": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+      "vi": "Bản vá thứ ba tháng 12 năm 2026 của Microsoft sửa 1.541 lỗi, bốn ngày không"
+    },
+    "summary": {
+      "en": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks.",
+      "vi": "Hôm nay là Bản vá thứ ba tháng 12 năm 2026 của Microsoft, với các bản cập nhật bảo mật giải quyết 1.541 lỗ hổng kỷ lục, bao gồm hai lỗ hổng được tiết lộ công khai và hai lỗ hổng zero-day bị khai thác trong các cuộc tấn công."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "0d902a4e84a0bad4": {
+    "title": {
+      "en": "The Ultimate Guide to Getting Around Town In GTA 6",
+      "vi": "Hướng dẫn cơ bản để di chuyển quanh thị trấn trong GTA 6"
+    },
+    "summary": {
+      "en": "Cars, planes, boats, buses, trains, bikes, scooters...is there any way you can't travel in GTA6?",
+      "vi": "Ô tô, máy bay, thuyền, xe buýt, xe lửa, xe đạp, xe tay ga... có cách nào bạn không thể di chuyển trong GTA6 không?"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "d409afe476698b49": {
+    "title": {
+      "en": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+      "vi": "Tấn công ClickFix cài đặt tác nhân OpenCode AI để đánh cắp dữ liệu của nạn nhân"
+    },
+    "summary": {
+      "en": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems.",
+      "vi": "Chiến dịch ClickFix nhắm mục tiêu vào người dùng tiền điện tử lạm dụng ứng dụng OpenCode hợp pháp để gửi các hướng dẫn độc hại cho các tác nhân AI thông qua các tập lệnh được cài đặt trên các hệ thống Windows bị xâm nhập."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "0c52d77506534dbf": {
+    "title": {
+      "en": "Microsoft fixes boot issues caused by recent Windows updates",
+      "vi": "Microsoft khắc phục sự cố khởi động do các bản cập nhật Windows gần đây gây ra"
+    },
+    "summary": {
+      "en": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026.",
+      "vi": "Microsoft đã giải quyết một sự cố đã biết gây ra sự cố khởi động trên hệ thống có trình điều khiển PxHlpa64.sys lỗi thời sau khi cài đặt các bản cập nhật Windows 11 được phát hành kể từ tháng 10 năm 2026."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "64da6859ba2de00f": {
+    "title": {
+      "en": "Apple cautions Apple Card users to take these four steps to protect account",
+      "vi": "Apple cảnh báo người dùng Apple Card thực hiện bốn bước sau để bảo vệ tài khoản"
+    },
+    "summary": {
+      "en": "Apple has started sending emails to Apple Card users advising them on how to best protect their accounts against scammers, including four specific actions to take.",
+      "vi": "Apple đã bắt đầu gửi email tới người dùng Apple Card để tư vấn cho họ cách bảo vệ tài khoản của họ tốt nhất trước những kẻ lừa đảo, bao gồm bốn hành động cụ thể cần thực hiện."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "876f8afe763a7ee5": {
+    "title": {
+      "en": "New Google Home update fixes ‘Live video unavailable’ errors, lets Gemini remember your dog’s name",
+      "vi": "Bản cập nhật Google Home mới sửa lỗi 'Không có video trực tiếp', cho phép Song Tử nhớ tên chú chó của bạn"
+    },
+    "summary": {
+      "en": "The latest Google Home update is now rolling out with more Gemini, Nest, and app updates, with two notable inclusions being saved information in Gemini as well as fixes for the all-too-common “Live video unavailable” error Nest Cam users run into.",
+      "vi": "Bản cập nhật Google Home mới nhất hiện đang được tung ra với nhiều bản cập nhật Gemini, Nest và ứng dụng hơn, với hai tính năng đáng chú ý là thông tin đã lưu trong Gemini cũng như các bản sửa lỗi cho lỗi “Không có video trực tiếp” quá phổ biến mà người dùng Nest Cam gặp phải."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "2b8398d5bfaaee62": {
+    "title": {
+      "en": "Google’s updating Nest Wifi Pro, Google Home Speaker, and Nest Protect hardware with new fixes",
+      "vi": "Google đang cập nhật phần cứng Nest Wifi Pro, Google Home Loa và Nest Protect với các bản sửa lỗi mới"
+    },
+    "summary": {
+      "en": "Google keeps Nest Protect updated with a fix even after its 2025 retirement.",
+      "vi": "Google luôn cập nhật bản sửa lỗi cho Nest Protect ngay cả sau khi ngừng hoạt động vào năm 2025."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "d58652ac5f9517fe": {
+    "title": {
+      "en": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
+      "vi": "Web ChatGPT và Codex đang gặp sự cố ngừng hoạt động, OpenAI đang triển khai bản sửa lỗi"
+    },
+    "summary": {
+      "en": "ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web.",
+      "vi": "ChatGPT đang gặp phải lỗi nghiêm trọng trên web, trong đó người dùng báo cáo khó khăn khi tải cuộc trò chuyện, truy cập Dự án, GPT và các tính năng khác. OpenAI cũng đã xác nhận các vấn đề ảnh hưởng đến Codex Web."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "df22a9d614257a7b": {
+    "title": {
+      "en": "Microsoft fixes printing issues triggered by security updates",
+      "vi": "Microsoft khắc phục sự cố in do các bản cập nhật bảo mật gây ra"
+    },
+    "summary": {
+      "en": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates.",
+      "vi": "Microsoft đã khắc phục sự cố đã biết khiến việc in tài liệu có định dạng phức tạp bị gián đoạn sau khi cài đặt bản cập nhật bảo mật Windows tháng 11 năm 2026."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "e3e09b1a197f7e9a": {
+    "title": {
+      "en": "Google will fix Nest Doorbells throwing unwarranted ‘extreme temperature’ errors [U]",
+      "vi": "Google sẽ sửa Nest Doorbells gây ra lỗi 'nhiệt độ cực cao' không đáng có [U]"
+    },
+    "summary": {
+      "en": "A number of Google Nest Doorbells are failing due to what Google Home thinks are “extreme temperatures. The users who have reported this bug claim conditions are anything but.",
+      "vi": "Một số Chuông cửa Google Nest không hoạt động do những gì Google Home cho là \"nhiệt độ khắc nghiệt. Những người dùng đã báo cáo lỗi này yêu cầu các điều kiện không phải như vậy."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "bdec4b0ed2714081": {
+    "title": {
+      "en": "Your Bank Might Be Leaking Your Social Security Number to Advertisers",
+      "vi": "Ngân hàng của bạn có thể đang rò rỉ số an sinh xã hội của bạn cho các nhà quảng cáo"
+    },
+    "summary": {
+      "en": "Here's how to check if your bank's online forms are leaking sensitive information.",
+      "vi": "Dưới đây là cách kiểm tra xem các biểu mẫu trực tuyến của ngân hàng của bạn có bị rò rỉ thông tin nhạy cảm hay không."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "f0eab43f5dfb0b32": {
+    "title": {
+      "en": "FL Studio tells users 'please update' to fix code execution flaw",
+      "vi": "FL Studio yêu cầu người dùng 'vui lòng cập nhật' để sửa lỗi thực thi mã"
+    },
+    "summary": {
+      "en": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a…",
+      "vi": "Image-Line đang gửi email cho người dùng FL Studio để cài đặt bản cập nhật bảo mật 'quan trọng', sửa lỗi thực thi mã trong mọi phiên bản từ FruityLoops 2.7 đến 2026.1. Việc mở tệp dự án .flp được tạo thủ công có thể chạy mã trên máy tính của người dùng. Công ty cho biết họ chưa bao giờ thấy một…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "0c4bc08ff1548c53": {
+    "title": {
+      "en": "Editing WordPress in Safari? This small fix solves an major bug",
+      "vi": "Chỉnh sửa WordPress trong Safari? Bản sửa lỗi nhỏ này giải quyết được một lỗi lớn"
+    },
+    "summary": {
+      "en": "I’ve been running into an annoying issue with WordPress in Safari: selected text doesn’t show a visible highlight. This is a super frustrating bug that makes it seem like text selection just doesn’t work. Fortunately, a small CSS file provides a workaround.",
+      "vi": "Tôi đang gặp phải một sự cố khó chịu với WordPress trong Safari: văn bản đã chọn không hiển thị phần đánh dấu rõ ràng. Đây là một lỗi cực kỳ khó chịu khiến cho việc chọn văn bản có vẻ như không hoạt động. May mắn thay, một tệp CSS nhỏ có thể giải quyết vấn đề này."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "9689bb3d5856eacf": {
+    "title": {
+      "en": "2026 tech gift guide for Apple users",
+      "vi": "Hướng dẫn quà tặng công nghệ 2026 dành cho người dùng Apple"
+    },
+    "summary": {
+      "en": "Christmas Day is two weeks away, and if you’re still shopping for an Apple user, I’ve got a few ideas. My gift guide is built around the things I’ve enjoyed using this year, from Beats cables that keep CarPlay connected to the Birdbuddy that sends bird photos to my iPhone. I’ve…",
+      "vi": "Còn hai tuần nữa là đến Ngày Giáng sinh và nếu bạn vẫn đang mua sắm cho người dùng Apple thì tôi có một vài ý tưởng. Hướng dẫn quà tặng của tôi được xây dựng dựa trên những thứ tôi thích sử dụng trong năm nay, từ cáp Beats giúp kết nối CarPlay với Birdbuddy gửi ảnh chim đến iPhone của tôi. Tôi đã…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "a3691e9385f9fe9b": {
+    "title": {
+      "en": "MagSafe accessories are too easy to detach, but this Quad Lock power bank seems to fix that",
+      "vi": "Phụ kiện MagSafe quá dễ tháo rời nhưng cục sạc dự phòng Quad Lock này dường như đã khắc phục được điều đó"
+    },
+    "summary": {
+      "en": "It’s a 5,000mAh power bank from Quad Lock, with 18W wired charging and Quad Lock MAG compatibility.",
+      "vi": "Đó là bộ sạc dự phòng 5.000mAh của Quad Lock, với khả năng sạc có dây 18W và khả năng tương thích Quad Lock MAG."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "9a9574fbc4c6d85c": {
+    "title": {
+      "en": "How to watch ‘A Charlie Brown Christmas’ for free on Apple TV this weekend",
+      "vi": "Cách xem ‘A Charlie Brown Christmas’ miễn phí trên Apple TV vào cuối tuần này"
+    },
+    "summary": {
+      "en": "As it has done in recent years, Apple TV is making the classic Peanuts holiday special “ A Charlie Brown Christmas ” available to stream for free this weekend, no subscription required. Here’s how to watch it.",
+      "vi": "Như đã làm trong những năm gần đây, Apple TV đang cung cấp chương trình đặc biệt dành cho kỳ nghỉ Peanuts cổ điển “A Charlie Brown Christmas” để phát trực tuyến miễn phí vào cuối tuần này mà không cần đăng ký. Đây là cách để xem nó."
+    },
+    "translated": {
+      "vi": "machine"
     }
   }
 }
