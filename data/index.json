@@ -1794,7 +1794,7 @@
   },
   "b4bf8e7d6d00e4b3": {
     "id": "b4bf8e7d6d00e4b3",
-    "slug": "ai-ios-b4bf8e",
+    "slug": "voi-su-gia-tang-cua-cac-dai-ly-ai-co-thong-tin-cho-rang-giam-b4bf8e",
     "url": "https://www.ithome.com/1/038/084.htm",
     "source": {
       "id": "ithome-cn",
@@ -1809,13 +1809,13 @@
     "original_lang": "zh-CN",
     "title": {
       "zh-CN": "AI 智能体兴起下，消息称苹果高管克雷格反对重构 iOS",
-      "vi": "AI 智能体兴起下，消息称苹果高管克雷格反对重构 iOS",
-      "en": "AI 智能体兴起下，消息称苹果高管克雷格反对重构 iOS"
+      "vi": "Với sự gia tăng của các đại lý AI, có thông tin cho rằng giám đốc điều hành Apple Craig phản đối việc tái cấu trúc iOS",
+      "en": "With the rise of AI agents, it is reported that Apple executive Craig is opposed to restructuring iOS"
     },
     "summary": {
       "zh-CN": "IT之家 12 月 7 日消息，彭博社记者马克 · 古尔曼昨天在最新一期《Power On》通讯中透露，苹果从今年开始，讨论如何应对 AI 智能体兴起的新局面。 古尔曼表示，苹果软件工程高级副总裁克雷格 · 费德里吉（Craig Federighi）曾在内部表态，对“从根本上重构 iOS 系统”的想法提出反对意见。 IT之家注意到，古尔曼曾在此前透露，苹果看到 Meta Muse、ChatGPT Dots 等智能体出现后，计划最早于明年为 Siri 推出一系列新功能，让这款 AI 助手具备更强的智能体能力。 不过从目前的情况来看 ， 用户不必期待…",
-      "vi": "IT之家 12 月 7 日消息，彭博社记者马克 · 古尔曼昨天在最新一期《Power On》通讯中透露，苹果从今年开始，讨论如何应对 AI 智能体兴起的新局面。 古尔曼表示，苹果软件工程高级副总裁克雷格 · 费德里吉（Craig Federighi）曾在内部表态，对“从根本上重构 iOS 系统”的想法提出反对意见。 IT之家注意到，古尔曼曾在此前透露，苹果看到 Meta Muse、ChatGPT Dots 等智能体出现后，计划最早于明年为 Siri 推出一系列新功能，让这款 AI 助手具备更强的智能体能力。 不过从目前的情况来看 ， 用户不必期待…",
-      "en": "IT之家 12 月 7 日消息，彭博社记者马克 · 古尔曼昨天在最新一期《Power On》通讯中透露，苹果从今年开始，讨论如何应对 AI 智能体兴起的新局面。 古尔曼表示，苹果软件工程高级副总裁克雷格 · 费德里吉（Craig Federighi）曾在内部表态，对“从根本上重构 iOS 系统”的想法提出反对意见。 IT之家注意到，古尔曼曾在此前透露，苹果看到 Meta Muse、ChatGPT Dots 等智能体出现后，计划最早于明年为 Siri 推出一系列新功能，让这款 AI 助手具备更强的智能体能力。 不过从目前的情况来看 ， 用户不必期待…"
+      "vi": "IT House đưa tin vào ngày 7 tháng 12 rằng phóng viên Mark Gurman của Bloomberg đã tiết lộ trong số mới nhất của bản tin \"Power On\" ngày hôm qua rằng Apple sẽ bắt đầu thảo luận về cách đối phó với tình hình mới về sự trỗi dậy của các tác nhân AI trong năm nay. Gurman cho biết Craig Federighi, phó chủ tịch cấp cao về kỹ…",
+      "en": "IT House reported on December 7 that Bloomberg reporter Mark Gurman revealed in the latest issue of the \"Power On\" newsletter yesterday that Apple will start discussing how to deal with the new situation of the rise of AI agents this year. Gurman said that Craig Federighi, Apple's senior vice president of software…"
     },
     "categories": [
       "ai",
@@ -1829,16 +1829,8 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false,
-      "en": false
-    },
-    "translate_attempts": {
-      "vi": 5,
-      "en": 5
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-12T03:38:06+00:00",
-      "en": "2026-12-12T03:38:15+00:00"
+      "vi": "machine",
+      "en": "machine"
     }
   },
   "b6bd3128af7cc03d": {
@@ -1882,7 +1874,7 @@
   },
   "8e9d6cd611401712": {
     "id": "8e9d6cd611401712",
-    "slug": "tip-8e9d6c",
+    "slug": "viet-bai-chi-la-buoc-khoi-dau-huong-dan-danh-gia-va-sua-doi-8e9d6c",
     "url": "https://sspai.com/post/120065",
     "source": {
       "id": "sspai-cn",
@@ -1897,13 +1889,13 @@
     "original_lang": "zh-CN",
     "title": {
       "zh-CN": "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
-      "vi": "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
-      "en": "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南"
+      "vi": "Viết bài chỉ là bước khởi đầu: hướng dẫn đánh giá và sửa đổi trước khi nộp bài để giúp bạn tránh đi đường vòng",
+      "en": "Writing the paper is just the beginning: a guide to pre-submission review and revision to help you avoid detours"
     },
     "summary": {
       "zh-CN": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
-      "vi": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
-      "en": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文"
+      "vi": "Được đề xuất trên trang chủ Matrix Matrix là một cộng đồng viết lách thiểu số. Chúng tôi chủ trương chia sẻ trải nghiệm thực tế về sản phẩm, kinh nghiệm và suy nghĩ thực tế. Thỉnh thoảng, chúng tôi sẽ chọn những bài viết chất lượng cao nhất của Matrix để giới thiệu những trải nghiệm và ý kiến ​​xác thực nhất từ…",
+      "en": "Recommended on Matrix home page Matrix is ​​a minority writing community. We advocate sharing real product experiences, practical experiences and thoughts. We will occasionally select Matrix's highest-quality articles to showcase the most authentic experiences and opinions from users. The article represents the…"
     },
     "categories": [
       "dev"
@@ -1914,16 +1906,8 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false,
-      "en": false
-    },
-    "translate_attempts": {
-      "vi": 5,
-      "en": 5
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-12T21:03:21+00:00",
-      "en": "2026-12-12T21:03:28+00:00"
+      "vi": "machine",
+      "en": "machine"
     }
   },
   "0b9c41ecea584a86": {
@@ -2021,11 +2005,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "Cách tắt thông báo ảnh tức thì trên Facebook, Messenger để tránh bị làm phiền",
-      "en": "Cách tắt thông báo ảnh tức thì trên Facebook, Messenger để tránh bị làm phiền"
+      "en": "How to turn off instant photo notifications on Facebook and Messenger to avoid being disturbed"
     },
     "summary": {
       "vi": "Nếu không có nhu cầu sử dụng và muốn hạn chế thông báo phát sinh, người dùng có thể tắt riêng chức năng này trong phần cài đặt.",
-      "en": "Nếu không có nhu cầu sử dụng và muốn hạn chế thông báo phát sinh, người dùng có thể tắt riêng chức năng này trong phần cài đặt."
+      "en": "If you do not need to use it and want to limit notifications, users can turn off this function separately in the settings."
     },
     "categories": [
       "windows"
@@ -2036,18 +2020,12 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": false
-    },
-    "translate_attempts": {
-      "en": 5
-    },
-    "translate_next_retry": {
-      "en": "2026-12-12T21:03:58+00:00"
+      "en": "machine"
     }
   },
   "b547b503d282d751": {
     "id": "b547b503d282d751",
-    "slug": "apple-watch-id-iphone-b547b5",
+    "slug": "mo-khoa-apple-watch-du-kien-se-nhanh-hon-nguon-tin-cho-biet-b547b5",
     "url": "https://www.ithome.com/1/038/305.htm",
     "source": {
       "id": "ithome-cn",
@@ -2062,13 +2040,13 @@
     "original_lang": "zh-CN",
     "title": {
       "zh-CN": "Apple Watch 解锁有望提速，消息称苹果为配备面容 ID 的 iPhone 测试免等待解锁",
-      "vi": "Apple Watch 解锁有望提速，消息称苹果为配备面容 ID 的 iPhone 测试免等待解锁",
-      "en": "Apple Watch 解锁有望提速，消息称苹果为配备面容 ID 的 iPhone 测试免等待解锁"
+      "vi": "Mở khóa Apple Watch dự kiến ​​sẽ nhanh hơn, nguồn tin cho biết Apple đang thử nghiệm tính năng mở khóa không chờ cho iPhone được trang bị Face ID",
+      "en": "Apple Watch unlocking is expected to be faster, sources say Apple is testing no-wait unlocking for iPhones equipped with Face ID"
     },
     "summary": {
       "zh-CN": "IT之家 12 月 7 日消息，据代码发掘者 pdfu 今日爆料，苹果正在为配备面容 ID 的 iPhone 优化 Apple Watch 解锁逻辑， 让手机能够立刻启动 Apple Watch 解锁 。 据IT之家了解，苹果最早在 2021 年的 iOS 14.5 中，为 iPhone 加入 Apple Watch 解锁功能。当时这项功能的设计初衷，是应对用户经常佩戴口罩的场景。当面容 ID 检测到用户面部被口罩遮挡时，就会启动 Apple Watch 解锁。 如今这项功能的逻辑，在配备面容 ID 的 iPhone…",
-      "vi": "IT之家 12 月 7 日消息，据代码发掘者 pdfu 今日爆料，苹果正在为配备面容 ID 的 iPhone 优化 Apple Watch 解锁逻辑， 让手机能够立刻启动 Apple Watch 解锁 。 据IT之家了解，苹果最早在 2021 年的 iOS 14.5 中，为 iPhone 加入 Apple Watch 解锁功能。当时这项功能的设计初衷，是应对用户经常佩戴口罩的场景。当面容 ID 检测到用户面部被口罩遮挡时，就会启动 Apple Watch 解锁。 如今这项功能的逻辑，在配备面容 ID 的 iPhone…",
-      "en": "IT之家 12 月 7 日消息，据代码发掘者 pdfu 今日爆料，苹果正在为配备面容 ID 的 iPhone 优化 Apple Watch 解锁逻辑， 让手机能够立刻启动 Apple Watch 解锁 。 据IT之家了解，苹果最早在 2021 年的 iOS 14.5 中，为 iPhone 加入 Apple Watch 解锁功能。当时这项功能的设计初衷，是应对用户经常佩戴口罩的场景。当面容 ID 检测到用户面部被口罩遮挡时，就会启动 Apple Watch 解锁。 如今这项功能的逻辑，在配备面容 ID 的 iPhone…"
+      "vi": "IT House đưa tin vào ngày 7 tháng 12 rằng theo máy đào mã pdfu hôm nay, Apple đang tối ưu hóa logic mở khóa Apple Watch cho iPhone được trang bị Face ID, để điện thoại có thể bắt đầu mở khóa Apple Watch ngay lập tức. Theo IT House, Apple sẽ bổ sung chức năng mở khóa Apple Watch cho iPhone sớm nhất là trên iOS 14.5 vào…",
+      "en": "IT House reported on December 7 that according to code digger pdfu today, Apple is optimizing the Apple Watch unlocking logic for iPhones equipped with Face ID, so that the phone can immediately start Apple Watch unlocking. According to IT House, Apple will add the Apple Watch unlocking function to the iPhone as early…"
     },
     "categories": [
       "macos",
@@ -2080,16 +2058,8 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false,
-      "en": false
-    },
-    "translate_attempts": {
-      "vi": 5,
-      "en": 5
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-12T03:38:06+00:00",
-      "en": "2026-12-12T03:38:15+00:00"
+      "vi": "machine",
+      "en": "machine"
     }
   },
   "940d1668fce4f0ee": {
@@ -2129,7 +2099,7 @@
   },
   "bae33753fe2f350e": {
     "id": "bae33753fe2f350e",
-    "slug": "win11-bae337",
+    "slug": "microsoft-tung-ban-cap-nhat-tich-luy-cuoi-nam-win11-dinh-hin-bae337",
     "url": "https://www.ithome.com/1/039/124.htm",
     "source": {
       "id": "ithome-cn",
@@ -2144,13 +2114,13 @@
     "original_lang": "zh-CN",
     "title": {
       "zh-CN": "微软推送 Win11 年末累积更新：重塑搜索体验，焕新“运行”框",
-      "vi": "微软推送 Win11 年末累积更新：重塑搜索体验，焕新“运行”框",
-      "en": "微软推送 Win11 年末累积更新：重塑搜索体验，焕新“运行”框"
+      "vi": "Microsoft tung bản cập nhật tích lũy cuối năm Win11: định hình lại trải nghiệm tìm kiếm và làm mới hộp \"Run\"",
+      "en": "Microsoft pushes Win11 year-end cumulative update: reshape the search experience and refresh the \"Run\" box"
     },
     "summary": {
       "zh-CN": "IT之家 12 月 9 日消息，微软今天（12 月 9 日）面向 Windows 11 推送 KB5135566 累积更新， 这也是微软 2026 年推送的最后一个安全累积更新。 版本号方面，26H2 版本安装后升级到 Build 26300.10248，而 25H2 安装后升至 Build 26200.10248，包含 11 月 19 日发布的可选更新所有内容。 功能方面，本次更新最大的亮点，在于全面重构 Windows Search 搜索体验。微软使用 WinUI 3 重写搜索体验，不再每次调用 Edge 网页实例。实测内存占用约…",
-      "vi": "IT之家 12 月 9 日消息，微软今天（12 月 9 日）面向 Windows 11 推送 KB5135566 累积更新， 这也是微软 2026 年推送的最后一个安全累积更新。 版本号方面，26H2 版本安装后升级到 Build 26300.10248，而 25H2 安装后升至 Build 26200.10248，包含 11 月 19 日发布的可选更新所有内容。 功能方面，本次更新最大的亮点，在于全面重构 Windows Search 搜索体验。微软使用 WinUI 3 重写搜索体验，不再每次调用 Edge 网页实例。实测内存占用约…",
-      "en": "IT之家 12 月 9 日消息，微软今天（12 月 9 日）面向 Windows 11 推送 KB5135566 累积更新， 这也是微软 2026 年推送的最后一个安全累积更新。 版本号方面，26H2 版本安装后升级到 Build 26300.10248，而 25H2 安装后升至 Build 26200.10248，包含 11 月 19 日发布的可选更新所有内容。 功能方面，本次更新最大的亮点，在于全面重构 Windows Search 搜索体验。微软使用 WinUI 3 重写搜索体验，不再每次调用 Edge 网页实例。实测内存占用约…"
+      "vi": "IT House ngày 9/12 đưa tin Microsoft sẽ tung ra bản cập nhật tích lũy KB5135566 cho Windows 11 vào hôm nay (9/12). Đây cũng là bản cập nhật tích lũy bảo mật cuối cùng mà Microsoft tung ra trong năm 2026. Về số phiên bản, phiên bản 26H2 sẽ được nâng cấp lên Build 26300.10248 sau khi cài đặt, trong khi phiên bản 25H2 sẽ…",
+      "en": "IT House reported on December 9 that Microsoft will push the KB5135566 cumulative update for Windows 11 today (December 9). This is also the last security cumulative update that Microsoft will push in 2026. In terms of version numbers, the 26H2 version will be upgraded to Build 26300.10248 after installation, while…"
     },
     "categories": [
       "windows",
@@ -2164,16 +2134,8 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false,
-      "en": false
-    },
-    "translate_attempts": {
-      "vi": 4,
-      "en": 4
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-12T21:03:21+00:00",
-      "en": "2026-12-12T21:03:28+00:00"
+      "vi": "machine",
+      "en": "machine"
     }
   },
   "884003ee0b48094e": {
@@ -2193,11 +2155,11 @@
     "original_lang": "en",
     "title": {
       "en": "Strategic Dog Treats, Map Secrets, and More Hidden Features You Can Find in GTA 6",
-      "vi": "Strategic Dog Treats, Map Secrets, and More Hidden Features You Can Find in GTA 6"
+      "vi": "Món ăn chiến lược dành cho chó, Bí mật về bản đồ và nhiều tính năng ẩn khác mà bạn có thể tìm thấy trong GTA 6"
     },
     "summary": {
       "en": "There are so many hidden controls and fun features in \"GTA 6\" that they don't tell you about.",
-      "vi": "There are so many hidden controls and fun features in \"GTA 6\" that they don't tell you about."
+      "vi": "Có rất nhiều điều khiển ẩn và tính năng thú vị trong \"GTA 6\" mà họ không cho bạn biết."
     },
     "categories": [
       "windows"
@@ -2208,13 +2170,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 4
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-12T21:03:37+00:00"
+      "vi": "machine"
     }
   },
   "e21819fb4886858b": {
@@ -2377,11 +2333,11 @@
     "original_lang": "en",
     "title": {
       "en": "The best CarPlay tips and tricks",
-      "vi": "The best CarPlay tips and tricks"
+      "vi": "Các mẹo và thủ thuật CarPlay hay nhất"
     },
     "summary": {
       "en": "For the majority of people, CarPlay is a must-have. Apple’s in-car experience provides a vastly superior infotainment experience than most options from carmakers. There’s quick access to your favorite apps, integration with Siri, seamless connectivity, and more. Here are all of…",
-      "vi": "For the majority of people, CarPlay is a must-have. Apple’s in-car experience provides a vastly superior infotainment experience than most options from carmakers. There’s quick access to your favorite apps, integration with Siri, seamless connectivity, and more. Here are all of…"
+      "vi": "Đối với đa số mọi người, CarPlay là thứ phải có. Trải nghiệm trong xe hơi của Apple mang lại trải nghiệm thông tin giải trí vượt trội hơn nhiều so với hầu hết các lựa chọn từ các nhà sản xuất ô tô. Có khả năng truy cập nhanh vào các ứng dụng yêu thích của bạn, tích hợp với Siri, kết nối liền mạch và hơn thế nữa. Dưới…"
     },
     "categories": [
       "ios",
@@ -2393,13 +2349,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 3
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-12T21:03:37+00:00"
+      "vi": "machine"
     }
   },
   "632d95b20614f965": {
@@ -2915,41 +2865,40 @@
       "en": "machine"
     }
   },
-  "77e32da8e58573a6": {
-    "id": "77e32da8e58573a6",
-    "slug": "sap-xep-va-truyen-dat-thong-tin-phuc-tap-bang-danh-sach-duoc-77e32d",
-    "url": "http://workspaceupdates.googleblog.com/2026/11/organize-and-communicate-complex-information-with-numbered-and-nested-lists-in-Google-Chat.html",
+  "ccdc7911c6acd0c2": {
+    "id": "ccdc7911c6acd0c2",
+    "slug": "french-organizations-are-chipping-in-to-build-a-jira-and-con-ccdc79",
+    "url": "https://feed.itsfoss.com/link/24361/17569017/french-organizations-jira-confluence-alternative",
     "source": {
-      "id": "workspace-updates",
-      "name": "Google Workspace Updates",
-      "site_url": "https://workspaceupdates.googleblog.com",
-      "kind": "news",
-      "content_type": "vendor"
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
     },
-    "author": "Paul Jiménez Vela (noreply@blogger.com)",
-    "published_at": "2026-11-11T21:18:23+00:00",
-    "fetched_at": "2026-11-11T22:47:17.796215+00:00",
+    "author": "Sourav Rudra",
+    "published_at": "2026-12-12T13:22:58+00:00",
+    "fetched_at": "2026-12-13T03:01:52.068635+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Organize and communicate complex information with numbered and nested lists in Google Chat",
-      "vi": "Sắp xếp và truyền đạt thông tin phức tạp bằng danh sách được đánh số và lồng nhau trong Google Chat"
+      "en": "French Organizations Are Chipping in to Build a Jira and Confluence Alternative",
+      "vi": "Các tổ chức của Pháp đang nỗ lực xây dựng giải pháp thay thế Jira và hợp lưu"
     },
     "summary": {
-      "en": "You can now use numbered lists and nested lists in your Google Chat messages. Numbered lists work well for step-by-step instructions, rankings, and agendas. Nested lists let you break a main point into smaller details, which helps for meeting notes, project plans, and status…",
-      "vi": "Giờ đây, bạn có thể sử dụng danh sách được đánh số và danh sách lồng nhau trong tin nhắn trên Google Chat. Danh sách được đánh số hoạt động tốt cho hướng dẫn từng bước, xếp hạng và chương trình làm việc. Danh sách lồng nhau cho phép bạn chia ý chính thành các chi tiết nhỏ hơn, giúp ghi chú cuộc họp, kế hoạch dự án và…"
+      "en": "The platform builds on OpenProject and XWiki, and the organizations that fund it will shape its roadmap.",
+      "vi": "Nền tảng này được xây dựng trên OpenProject và XWiki, đồng thời các tổ chức tài trợ cho nó sẽ định hình lộ trình của nó."
     },
     "categories": [
-      "office"
+      "linux"
     ],
     "tags": [],
     "difficulty": "medium",
-    "score": 1.49,
+    "score": 1.5,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    },
-    "hidden": false
+    }
   },
   "417850d601539bc4": {
     "id": "417850d601539bc4",
@@ -2992,6 +2941,80 @@
       "vi": "machine",
       "en": "machine"
     }
+  },
+  "1dc205c8220aea37": {
+    "id": "1dc205c8220aea37",
+    "slug": "fimi-ra-mat-may-bay-khong-nguoi-lai-fimi-x8t-v2027-ho-tro-di-1dc205",
+    "url": "https://www.ithome.com/1/041/098.htm",
+    "source": {
+      "id": "ithome-cn",
+      "name": "IT之家",
+      "site_url": "https://www.ithome.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-13T01:57:49+00:00",
+    "fetched_at": "2026-12-13T03:01:52.068635+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "飞米推出 FIMI X8T V2027 无人机：支持厘米级定位稳定悬停、搭载 VIO 视觉导航避障功能",
+      "vi": "Fimi ra mắt máy bay không người lái FIMI X8T V2027: hỗ trợ định vị ở độ cao centimet và bay ổn định, được trang bị chức năng tránh chướng ngại vật điều hướng trực quan VIO",
+      "en": "Fimi launches FIMI X8T V2027 drone: supports centimeter-level positioning and stable hovering, equipped with VIO visual navigation obstacle avoidance function"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 13 日消息，据 FIMI 飞米科技，飞米现已推出 FIMI X8T V2027 无人机，聚焦视觉感知、远程控制与智能通信三大核心能力升级。 据官方介绍，X8T V2027 经过气动仿真优化设计的机臂，采用玻纤加强材料，在减轻重量的同时提高了强度减小了前飞阻力，最高前飞速度增加到 22m/s，最大上升速度增加到 5m/s，最大下降速度增加到 7m/s。 该无人机搭载前视和下视双目相机模组，融合 IMU 惯导，在 GNSS 拒止、卫星信号遮挡、电磁干扰等复杂工况下，同步实现前向、下向视觉避障与 VIO…",
+      "vi": "IT House đưa tin vào ngày 13 tháng 12 rằng theo FIMI Technology, FIMI hiện đã ra mắt máy bay không người lái FIMI X8T V2027, tập trung vào việc nâng cấp ba khả năng cốt lõi là nhận thức trực quan, điều khiển từ xa và giao tiếp thông minh. Theo giới thiệu chính thức, cánh tay của X8T V2027 đã được tối ưu hóa thông qua…",
+      "en": "IT House reported on December 13 that according to FIMI Technology, FIMI has now launched the FIMI X8T V2027 drone, which focuses on upgrading the three core capabilities of visual perception, remote control and intelligent communication. According to the official introduction, the X8T V2027’s arm has been optimized…"
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "77e32da8e58573a6": {
+    "id": "77e32da8e58573a6",
+    "slug": "sap-xep-va-truyen-dat-thong-tin-phuc-tap-bang-danh-sach-duoc-77e32d",
+    "url": "http://workspaceupdates.googleblog.com/2026/11/organize-and-communicate-complex-information-with-numbered-and-nested-lists-in-Google-Chat.html",
+    "source": {
+      "id": "workspace-updates",
+      "name": "Google Workspace Updates",
+      "site_url": "https://workspaceupdates.googleblog.com",
+      "kind": "news",
+      "content_type": "vendor"
+    },
+    "author": "Paul Jiménez Vela (noreply@blogger.com)",
+    "published_at": "2026-11-11T21:18:23+00:00",
+    "fetched_at": "2026-11-11T22:47:17.796215+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Organize and communicate complex information with numbered and nested lists in Google Chat",
+      "vi": "Sắp xếp và truyền đạt thông tin phức tạp bằng danh sách được đánh số và lồng nhau trong Google Chat"
+    },
+    "summary": {
+      "en": "You can now use numbered lists and nested lists in your Google Chat messages. Numbered lists work well for step-by-step instructions, rankings, and agendas. Nested lists let you break a main point into smaller details, which helps for meeting notes, project plans, and status…",
+      "vi": "Giờ đây, bạn có thể sử dụng danh sách được đánh số và danh sách lồng nhau trong tin nhắn trên Google Chat. Danh sách được đánh số hoạt động tốt cho hướng dẫn từng bước, xếp hạng và chương trình làm việc. Danh sách lồng nhau cho phép bạn chia ý chính thành các chi tiết nhỏ hơn, giúp ghi chú cuộc họp, kế hoạch dự án và…"
+    },
+    "categories": [
+      "office"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.49,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false
   },
   "7b79f8be4c63a7e9": {
     "id": "7b79f8be4c63a7e9",
@@ -4864,11 +4887,11 @@
     "original_lang": "en",
     "title": {
       "en": "Exclusive: Android Auto’s long-awaited widgets are almost ready, and here’s how they work",
-      "vi": "Exclusive: Android Auto’s long-awaited widgets are almost ready, and here’s how they work"
+      "vi": "Độc quyền: Các tiện ích được chờ đợi từ lâu của Android Auto gần như đã sẵn sàng và đây là cách chúng hoạt động"
     },
     "summary": {
       "en": "We activated Android Auto's upcoming car widgets and walked through the whole setup.",
-      "vi": "We activated Android Auto's upcoming car widgets and walked through the whole setup."
+      "vi": "Chúng tôi đã kích hoạt các tiện ích ô tô sắp ra mắt của Android Auto và thực hiện toàn bộ quá trình thiết lập."
     },
     "categories": [
       "android"
@@ -4879,13 +4902,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 5
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-12T03:38:28+00:00"
+      "vi": "machine"
     }
   },
   "385107f3bc6cae71": {
@@ -4905,11 +4922,11 @@
     "original_lang": "en",
     "title": {
       "en": "iOS 27.3 adds brand new app icon in RC for unreleased Apple app",
-      "vi": "iOS 27.3 adds brand new app icon in RC for unreleased Apple app"
+      "vi": "iOS 27.3 bổ sung biểu tượng ứng dụng hoàn toàn mới trong RC cho ứng dụng Apple chưa phát hành"
     },
     "summary": {
       "en": "iOS 27.3’s RC (release candidate) debuted today , and Andreas Storm discovered it includes a hidden new app icon for an unreleased ‘Soundscapes’ app. Here’s what we know so far.",
-      "vi": "iOS 27.3’s RC (release candidate) debuted today , and Andreas Storm discovered it includes a hidden new app icon for an unreleased ‘Soundscapes’ app. Here’s what we know so far."
+      "vi": "RC (ứng cử viên phát hành) của iOS 27.3 đã ra mắt hôm nay và Andreas Storm đã phát hiện ra rằng nó bao gồm một biểu tượng ứng dụng mới ẩn cho ứng dụng 'Soundscapes' chưa được phát hành. Đây là những gì chúng ta biết cho đến nay."
     },
     "categories": [
       "ios",
@@ -4921,13 +4938,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 5
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-12T03:38:28+00:00"
+      "vi": "machine"
     }
   },
   "7b5831ff59912a7d": {
@@ -4947,11 +4958,11 @@
     "original_lang": "en",
     "title": {
       "en": "Holiday gift guide: The best voice translators of 2026 for family, travel, and work",
-      "vi": "Holiday gift guide: The best voice translators of 2026 for family, travel, and work"
+      "vi": "Hướng dẫn quà tặng ngày lễ: Trình dịch giọng nói tốt nhất năm 2026 cho gia đình, du lịch và công việc"
     },
     "summary": {
       "en": "From live conversations to calls, videos, lectures, and more, these voice translators cover everything.",
-      "vi": "From live conversations to calls, videos, lectures, and more, these voice translators cover everything."
+      "vi": "Từ các cuộc trò chuyện trực tiếp đến cuộc gọi, video, bài giảng, v.v., những trình dịch giọng nói này bao gồm mọi thứ."
     },
     "categories": [
       "hardware"
@@ -4962,13 +4973,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 5
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-12T03:38:28+00:00"
+      "vi": "machine"
     }
   },
   "2882dcf775b541e4": {
@@ -4988,11 +4993,11 @@
     "original_lang": "en",
     "title": {
       "en": "The Verge’s 2026 fitness and wellness gift guide",
-      "vi": "The Verge’s 2026 fitness and wellness gift guide"
+      "vi": "Hướng dẫn quà tặng sức khỏe và thể dục năm 2026 của The Verge"
     },
     "summary": {
       "en": "We could all use a hand when it comes to being more mindful about our health and fitness. The holidays provide plenty of reasons to focus on wellness in body and mind, and a good gift can be just the thing to spur a new hobby or support healthy habits. With that in mind, we're",
-      "vi": "We could all use a hand when it comes to being more mindful about our health and fitness. The holidays provide plenty of reasons to focus on wellness in body and mind, and a good gift can be just the thing to spur a new hobby or support healthy habits. With that in mind, we're"
+      "vi": "Tất cả chúng ta đều có thể giúp đỡ khi quan tâm hơn đến sức khỏe và thể lực của mình. Những ngày nghỉ lễ cung cấp rất nhiều lý do để tập trung vào sức khỏe thể chất và tinh thần, và một món quà tốt có thể chỉ là thứ thúc đẩy một sở thích mới hoặc hỗ trợ những thói quen lành mạnh. Với ý nghĩ đó, chúng tôi"
     },
     "categories": [
       "hardware"
@@ -5003,13 +5008,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 5
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-12T03:38:33+00:00"
+      "vi": "machine"
     }
   },
   "d40ca6dcf69cd72c": {
@@ -5064,11 +5063,11 @@
     "original_lang": "en",
     "title": {
       "en": "Mophie’s imperfect charging stand fixes my biggest frustration with AirPods Max 2",
-      "vi": "Mophie’s imperfect charging stand fixes my biggest frustration with AirPods Max 2"
+      "vi": "Đế sạc không hoàn hảo của Mophie khắc phục nỗi thất vọng lớn nhất của tôi với AirPods Max 2"
     },
     "summary": {
       "en": "Last year, I featured Mophie’s Max Charging Stand ($110.22, reg. $149.95) as a promising solution to my biggest complaint about AirPods Max: the lack of wireless charging. After using it for a while, I now consider it an essential accessory for my USB-C AirPods Max 2 ($449, reg.…",
-      "vi": "Last year, I featured Mophie’s Max Charging Stand ($110.22, reg. $149.95) as a promising solution to my biggest complaint about AirPods Max: the lack of wireless charging. After using it for a while, I now consider it an essential accessory for my USB-C AirPods Max 2 ($449, reg.…"
+      "vi": "Năm ngoái, tôi đã giới thiệu Đế sạc Max của Mophie ($ 110,22, quy định $ 149,95) như một giải pháp đầy hứa hẹn cho khiếu nại lớn nhất của tôi về AirPods Max: thiếu sạc không dây. Sau khi sử dụng một thời gian, giờ đây tôi coi nó là một phụ kiện thiết yếu cho USB-C AirPods Max 2 của mình ($449, reg.…"
     },
     "categories": [
       "ios"
@@ -5079,13 +5078,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 4
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-12T03:38:33+00:00"
+      "vi": "machine"
     }
   },
   "34eaa3e5870e59a5": {
@@ -5105,11 +5098,11 @@
     "original_lang": "en",
     "title": {
       "en": "Android Auto’s Google Maps black screen problem has a potential fix",
-      "vi": "Android Auto’s Google Maps black screen problem has a potential fix"
+      "vi": "Sự cố màn hình đen Google Maps của Android Auto có thể được khắc phục"
     },
     "summary": {
       "en": "Google Maps showing a black screen on Android Auto? The latest beta update may fix it.",
-      "vi": "Google Maps showing a black screen on Android Auto? The latest beta update may fix it."
+      "vi": "Google Maps hiển thị màn hình đen trên Android Auto? Bản cập nhật beta mới nhất có thể khắc phục nó."
     },
     "categories": [
       "android"
@@ -5120,13 +5113,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 4
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-12T03:38:33+00:00"
+      "vi": "machine"
     }
   },
   "0d902a4e84a0bad4": {
@@ -5181,11 +5168,11 @@
     "original_lang": "en",
     "title": {
       "en": "OpenAI rolls out Dotmail email addresses for ChatGPT Dots, here’s how to set it up",
-      "vi": "OpenAI rolls out Dotmail email addresses for ChatGPT Dots, here’s how to set it up"
+      "vi": "OpenAI triển khai địa chỉ email Dotmail cho ChatGPT Dots, đây là cách thiết lập nó"
     },
     "summary": {
       "en": "OpenAI has announced Dotmail, giving ChatGPT Dots their own email addresses. The feature lets you send your assistant a task, forward a thread or attachment, or CC it on a conversation without connecting your inbox to ChatGPT.",
-      "vi": "OpenAI has announced Dotmail, giving ChatGPT Dots their own email addresses. The feature lets you send your assistant a task, forward a thread or attachment, or CC it on a conversation without connecting your inbox to ChatGPT."
+      "vi": "OpenAI đã công bố Dotmail, cung cấp cho ChatGPT Dots địa chỉ email riêng của họ. Tính năng này cho phép bạn gửi nhiệm vụ cho trợ lý của mình, chuyển tiếp chuỗi hoặc tệp đính kèm hoặc CC trong cuộc trò chuyện mà không cần kết nối hộp thư đến của bạn với ChatGPT."
     },
     "categories": [
       "ai"
@@ -5198,13 +5185,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 4
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-12T21:03:45+00:00"
+      "vi": "machine"
     }
   },
   "d409afe476698b49": {
@@ -5707,6 +5688,41 @@
       "vi": "machine"
     }
   },
+  "4429d9be47df310e": {
+    "id": "4429d9be47df310e",
+    "slug": "time-to-get-back-into-fortnite-4429d9",
+    "url": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
+    "source": {
+      "id": "theverge",
+      "name": "The Verge",
+      "site_url": "https://www.theverge.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "David Pierce",
+    "published_at": "2026-12-12T13:00:00+00:00",
+    "fetched_at": "2026-12-13T03:01:52.068635+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Time to get back into Fortnite",
+      "vi": "Đã đến lúc quay trở lại Fortnite"
+    },
+    "summary": {
+      "en": "Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy 12-12, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about iShowSpeed and Meta's design…",
+      "vi": "Xin chào các bạn! Chào mừng bạn đến với Trình cài đặt số 155, hướng dẫn của bạn về những thứ tốt nhất và tốt nhất trên thế giới. (Nếu bạn là người mới ở đây, xin chào mừng, chúc mừng ngày 12-12 và bạn cũng có thể đọc tất cả các ấn bản cũ tại trang chủ Trình cài đặt.) Tuần này, tôi đã đọc về iShowSpeed ​​và thiết kế…"
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "009d89703dd91abd": {
     "id": "009d89703dd91abd",
     "slug": "chinh-sua-toan-bo-ban-trinh-bay-voi-gemini-trong-google-tran-009d89",
@@ -6085,7 +6101,7 @@
   },
   "e592a5de2dbb4e95": {
     "id": "e592a5de2dbb4e95",
-    "slug": "tip-e592a5",
+    "slug": "khong-can-phai-quan-minh-trong-qua-bong-vao-mua-dong-day-la-e592a5",
     "url": "https://sspai.com/post/93614",
     "source": {
       "id": "sspai-cn",
@@ -6100,13 +6116,13 @@
     "original_lang": "zh-CN",
     "title": {
       "zh-CN": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
-      "vi": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
-      "en": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南"
+      "vi": "Không cần phải quấn mình trong quả bóng vào mùa đông, đây là những điều bạn cần biết về hướng dẫn mặc quần áo mùa đông",
+      "en": "No need to wrap yourself up in a ball in winter, here’s what you need to know about winter dressing guidelines"
     },
     "summary": {
       "zh-CN": "你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。 查看全文",
-      "vi": "你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。 查看全文",
-      "en": "你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。 查看全文"
+      "vi": "Những điều bạn cần biết về áo khoác ngoài cho mùa thu và chi tiết về hệ thống trang phục ECWCS. Xem toàn văn",
+      "en": "What you need to know about outerwear for fall and the details of the ECWCS dressing system. View full text"
     },
     "categories": [
       "dev"
@@ -6117,16 +6133,8 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false,
-      "en": false
-    },
-    "translate_attempts": {
-      "vi": 3,
-      "en": 3
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-12T21:03:21+00:00",
-      "en": "2026-12-12T21:03:28+00:00"
+      "vi": "machine",
+      "en": "machine"
     }
   },
   "776f5abe5fb88ecb": {
@@ -7185,11 +7193,11 @@
     "original_lang": "en",
     "title": {
       "en": "From OnePlus 11 to OnePlus 12R: OnePlus reveals ColorOS 17 rollout for December",
-      "vi": "From OnePlus 11 to OnePlus 12R: OnePlus reveals ColorOS 17 rollout for December"
+      "vi": "Từ OnePlus 11 đến OnePlus 12R: OnePlus tiết lộ triển khai ColorOS 17 vào tháng 12"
     },
     "summary": {
       "en": "The update brings redesigned Quick Settings, smoother animations, and new AI features.",
-      "vi": "The update brings redesigned Quick Settings, smoother animations, and new AI features."
+      "vi": "Bản cập nhật mang đến Cài đặt nhanh được thiết kế lại, hình động mượt mà hơn và các tính năng AI mới."
     },
     "categories": [
       "ai"
@@ -7200,13 +7208,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 4
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-10T21:22:12+00:00"
+      "vi": "machine"
     }
   },
   "fe72a5f6bbde8267": {
@@ -7226,11 +7228,11 @@
     "original_lang": "en",
     "title": {
       "en": "GrapheneOS delays stable Android 17 QPR2 rollout over bootloop bug",
-      "vi": "GrapheneOS delays stable Android 17 QPR2 rollout over bootloop bug"
+      "vi": "GrapheneOS trì hoãn việc triển khai Android 17 QPR2 ổn định do lỗi bootloop"
     },
     "summary": {
       "en": "The project has already patched the bug in its latest Alpha build.",
-      "vi": "The project has already patched the bug in its latest Alpha build."
+      "vi": "Dự án đã vá lỗi trong bản dựng Alpha mới nhất của mình."
     },
     "categories": [
       "android"
@@ -7241,13 +7243,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 4
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-10T21:22:17+00:00"
+      "vi": "machine"
     }
   },
   "c1f1a6b5426601e0": {
@@ -7267,11 +7263,11 @@
     "original_lang": "en",
     "title": {
       "en": "DoorDash hack allegedly exposed 274 million email addresses",
-      "vi": "DoorDash hack allegedly exposed 274 million email addresses"
+      "vi": "Vụ hack DoorDash bị cáo buộc đã làm lộ 274 triệu địa chỉ email"
     },
     "summary": {
       "en": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week.",
-      "vi": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week."
+      "vi": "Dịch vụ thông báo vi phạm Have I Been Pwned (HIBP) đã nhận được 274 triệu địa chỉ email duy nhất được cho là có được từ vụ hack DoorDash được tiết lộ vào tuần trước."
     },
     "categories": [
       "security"
@@ -7282,13 +7278,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 4
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-10T21:22:17+00:00"
+      "vi": "machine"
     }
   },
   "a127fcc0f7cff187": {
@@ -7308,11 +7298,11 @@
     "original_lang": "en",
     "title": {
       "en": "Google Voice continues to build out RCS support in latest updates",
-      "vi": "Google Voice continues to build out RCS support in latest updates"
+      "vi": "Google Voice tiếp tục xây dựng hỗ trợ RCS trong các bản cập nhật mới nhất"
     },
     "summary": {
       "en": "Google Voice is gearing up for a long-overdue update, with the service picking up support for RCS based on recent code findings, and the latest updates only continue to build on that.",
-      "vi": "Google Voice is gearing up for a long-overdue update, with the service picking up support for RCS based on recent code findings, and the latest updates only continue to build on that."
+      "vi": "Google Voice đang chuẩn bị cho một bản cập nhật đã quá hạn lâu, với dịch vụ này sẽ hỗ trợ RCS dựa trên các phát hiện mã gần đây và các bản cập nhật mới nhất chỉ tiếp tục được phát triển dựa trên đó."
     },
     "categories": [
       "dev"
@@ -7323,13 +7313,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 4
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-10T21:22:17+00:00"
+      "vi": "machine"
     }
   },
   "4e27e0026c774188": {
@@ -7349,11 +7333,11 @@
     "original_lang": "en",
     "title": {
       "en": "Microsoft Teams, Outlook, and other Intune-managed apps are crashing on Android 18 Beta 1",
-      "vi": "Microsoft Teams, Outlook, and other Intune-managed apps are crashing on Android 18 Beta 1"
+      "vi": "Microsoft Teams, Outlook và các ứng dụng do Intune quản lý khác đang gặp sự cố trên Android 18 Beta 1"
     },
     "summary": {
       "en": "This isn't the first time Microsoft's apps have stopped working after a new Android build.",
-      "vi": "This isn't the first time Microsoft's apps have stopped working after a new Android build."
+      "vi": "Đây không phải là lần đầu tiên các ứng dụng của Microsoft ngừng hoạt động sau bản dựng Android mới."
     },
     "categories": [
       "android",
@@ -7365,13 +7349,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 4
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-10T21:22:17+00:00"
+      "vi": "machine"
     }
   },
   "3bef621bfb577b39": {
@@ -7391,11 +7369,11 @@
     "original_lang": "en",
     "title": {
       "en": "Xbox now lets you sign in with a Google or Apple account",
-      "vi": "Xbox now lets you sign in with a Google or Apple account"
+      "vi": "Xbox hiện cho phép bạn đăng nhập bằng tài khoản Google hoặc Apple"
     },
     "summary": {
       "en": "Xbox is making it easier to create a profile without having to register and use a Microsoft account. Starting this week, a new option to use an existing Apple or Google account is being enabled, letting you create and sign in to an Xbox profile without having to create or use a…",
-      "vi": "Xbox is making it easier to create a profile without having to register and use a Microsoft account. Starting this week, a new option to use an existing Apple or Google account is being enabled, letting you create and sign in to an Xbox profile without having to create or use a…"
+      "vi": "Xbox đang giúp việc tạo hồ sơ trở nên dễ dàng hơn mà không cần phải đăng ký và sử dụng tài khoản Microsoft. Bắt đầu từ tuần này, một tùy chọn mới để sử dụng tài khoản Apple hoặc Google hiện có sẽ được bật, cho phép bạn tạo và đăng nhập vào hồ sơ Xbox mà không cần phải tạo hoặc sử dụng…"
     },
     "categories": [
       "macos",
@@ -7407,13 +7385,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 4
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-10T21:22:17+00:00"
+      "vi": "machine"
     }
   },
   "d3ae00d151c5a915": {
@@ -7433,11 +7405,11 @@
     "original_lang": "en",
     "title": {
       "en": "10 Hacks Every Google Calendar User Should Know",
-      "vi": "10 Hacks Every Google Calendar User Should Know"
+      "vi": "10 thủ thuật mà người dùng Lịch Google nên biết"
     },
     "summary": {
       "en": "You don't need another productivity app to take better control of your schedule.",
-      "vi": "You don't need another productivity app to take better control of your schedule."
+      "vi": "Bạn không cần một ứng dụng năng suất khác để kiểm soát lịch trình của mình tốt hơn."
     },
     "categories": [
       "windows"
@@ -7448,13 +7420,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 4
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-11T09:49:28+00:00"
+      "vi": "machine"
     }
   },
   "c5d874fe44d15867": {
@@ -7474,11 +7440,11 @@
     "original_lang": "en",
     "title": {
       "en": "Canva introduces Cora, its next-generation AI design agent",
-      "vi": "Canva introduces Cora, its next-generation AI design agent"
+      "vi": "Canva giới thiệu Cora, đại diện thiết kế AI thế hệ tiếp theo"
     },
     "summary": {
       "en": "Canva is completely overhauling its AI platform today with the introduction of Cora, a new AI agent that can create and edit entire projects across its apps. Here are the details.",
-      "vi": "Canva is completely overhauling its AI platform today with the introduction of Cora, a new AI agent that can create and edit entire projects across its apps. Here are the details."
+      "vi": "Canva hôm nay đang đại tu hoàn toàn nền tảng AI của mình với việc giới thiệu Cora, một tác nhân AI mới có thể tạo và chỉnh sửa toàn bộ dự án trên các ứng dụng của mình. Dưới đây là chi tiết."
     },
     "categories": [
       "ai"
@@ -7489,13 +7455,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 4
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-12T21:03:53+00:00"
+      "vi": "machine"
     }
   },
   "e76e2cccc9cdb5cb": {
@@ -7515,11 +7475,11 @@
     "original_lang": "en",
     "title": {
       "en": "Canva’s new AI agent can design across its entire platform",
-      "vi": "Canva’s new AI agent can design across its entire platform"
+      "vi": "Tác nhân AI mới của Canva có thể thiết kế trên toàn bộ nền tảng của nó"
     },
     "summary": {
       "en": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites…",
-      "vi": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites…"
+      "vi": "Canva cho biết họ đang nâng cấp nền tảng của mình bằng một tác nhân AI mới có hiểu biết sâu hơn về các định dạng và công cụ, cho phép tạo ra các thiết kế tốt hơn, hiệu quả hơn. Tác nhân AI, được gọi là Cora, sử dụng bộ công cụ sáng tạo của Canva để tạo bài thuyết trình, tài liệu, trang tính, trang web…"
     },
     "categories": [
       "ai"
@@ -7530,13 +7490,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 4
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-12T21:03:53+00:00"
+      "vi": "machine"
     }
   },
   "b271350c082d9b6c": {
@@ -7556,11 +7510,11 @@
     "original_lang": "en",
     "title": {
       "en": "Bare metal host Latitude.sh breach led to customer server hacks",
-      "vi": "Bare metal host Latitude.sh breach led to customer server hacks"
+      "vi": "Vi phạm máy chủ kim loại trần Latitude.sh dẫn đến hack máy chủ của khách hàng"
     },
     "summary": {
       "en": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines.",
-      "vi": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines."
+      "vi": "Nhà cung cấp cơ sở hạ tầng đám mây Latitude.sh đã bị tấn công mạng gây ra sự gián đoạn dịch vụ đối với nền tảng quản lý và máy ảo."
     },
     "categories": [
       "security"
@@ -7571,13 +7525,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 3
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-12T21:03:53+00:00"
+      "vi": "machine"
     }
   },
   "22c162ba897be544": {
@@ -7597,11 +7545,11 @@
     "original_lang": "en",
     "title": {
       "en": "Emperador ransomware uses new SystemKiller tool to disable security",
-      "vi": "Emperador ransomware uses new SystemKiller tool to disable security"
+      "vi": "Emperador ransomware sử dụng công cụ SystemKiller mới để vô hiệu hóa bảo mật"
     },
     "summary": {
       "en": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files.",
-      "vi": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files."
+      "vi": "Một nhóm ransomware tương đối mới có tên Emperador đang sử dụng một công cụ tùy chỉnh, có chữ ký của Microsoft có tên SystemKiller. Công cụ này có thể vô hiệu hóa các sản phẩm bảo mật của 30 nhà cung cấp trước khi mã hóa tệp."
     },
     "categories": [
       "security",
@@ -7613,13 +7561,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 3
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-12T21:03:53+00:00"
+      "vi": "machine"
     }
   },
   "c7718d8faefe0df1": {
@@ -7639,11 +7581,11 @@
     "original_lang": "en",
     "title": {
       "en": "Gemini Notebook getting Gemini 4 upgrade, toggle to fully disable web search",
-      "vi": "Gemini Notebook getting Gemini 4 upgrade, toggle to fully disable web search"
+      "vi": "Máy tính xách tay Gemini nhận được bản nâng cấp Gemini 4, chuyển đổi để tắt hoàn toàn tìm kiếm trên web"
     },
     "summary": {
       "en": "Gemini 4 models are coming to Gemini Notebook, and Google today detailed what to expect from these updates.",
-      "vi": "Gemini 4 models are coming to Gemini Notebook, and Google today detailed what to expect from these updates."
+      "vi": "Các mẫu Gemini 4 sắp có mặt trên Gemini Notebook và Google hôm nay đã trình bày chi tiết những gì mong đợi từ những bản cập nhật này."
     },
     "categories": [
       "ai"
@@ -7656,10 +7598,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 2
+      "vi": "machine"
     }
   },
   "724806d2f7779cfe": {
@@ -7679,11 +7618,11 @@
     "original_lang": "en",
     "title": {
       "en": "Android document backups could soon get their own mobile data toggle",
-      "vi": "Android document backups could soon get their own mobile data toggle"
+      "vi": "Sao lưu tài liệu Android có thể sớm chuyển đổi dữ liệu di động của riêng họ"
     },
     "summary": {
       "en": "A new Play services string points to a separate metered network setting for backing up local documents.",
-      "vi": "A new Play services string points to a separate metered network setting for backing up local documents."
+      "vi": "Chuỗi dịch vụ Play mới trỏ đến cài đặt mạng có đồng hồ đo riêng để sao lưu tài liệu cục bộ."
     },
     "categories": [
       "android"
@@ -7694,10 +7633,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 2
+      "vi": "machine"
     }
   },
   "ac11c85fbf6b0d13": {
@@ -7717,11 +7653,11 @@
     "original_lang": "en",
     "title": {
       "en": "Gemini Notebook gets a big Gemini 4 upgrade for faster answers, fewer hallucinations",
-      "vi": "Gemini Notebook gets a big Gemini 4 upgrade for faster answers, fewer hallucinations"
+      "vi": "Gemini Notebook được nâng cấp lớn Gemini 4 để có câu trả lời nhanh hơn, ít ảo giác hơn"
     },
     "summary": {
       "en": "It also gets a dedicated toggle to disable web search entirely.",
-      "vi": "It also gets a dedicated toggle to disable web search entirely."
+      "vi": "Nó cũng có một nút chuyển đổi chuyên dụng để tắt hoàn toàn tính năng tìm kiếm trên web."
     },
     "categories": [
       "ai"
@@ -7734,10 +7670,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 2
+      "vi": "machine"
     }
   },
   "40d229666beaa7f7": {
@@ -7757,11 +7690,11 @@
     "original_lang": "en",
     "title": {
       "en": "New TurnTag ICS malware changed settings in attacks on water utilities",
-      "vi": "New TurnTag ICS malware changed settings in attacks on water utilities"
+      "vi": "Phần mềm độc hại TurnTag ICS mới đã thay đổi cài đặt trong các cuộc tấn công vào các tiện ích nước"
     },
     "summary": {
       "en": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers.",
-      "vi": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers."
+      "vi": "Phần mềm độc hại hệ thống điều khiển công nghiệp (ICS) mới có tên TurnTag đã được sử dụng trong các cuộc tấn công nhắm vào ngành nước của Hoa Kỳ, nơi nó thao túng các giá trị trong bộ điều khiển Rockwell Automation CompactLogix và ControlLogix."
     },
     "categories": [
       "security"
@@ -7772,10 +7705,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 2
+      "vi": "machine"
     }
   },
   "2e75134d8c4eb185": {
@@ -7795,11 +7725,11 @@
     "original_lang": "en",
     "title": {
       "en": "10 Hacks Every Google Tasks User Should Know",
-      "vi": "10 Hacks Every Google Tasks User Should Know"
+      "vi": "10 thủ thuật mà người dùng Google Task nên biết"
     },
     "summary": {
       "en": "Google's deceptively simple to-do app has a lot more to offer, especially if you already live in the Google ecosystem.",
-      "vi": "Google's deceptively simple to-do app has a lot more to offer, especially if you already live in the Google ecosystem."
+      "vi": "Ứng dụng việc cần làm tưởng chừng như đơn giản của Google lại có nhiều thứ hơn để cung cấp, đặc biệt nếu bạn đã sống trong hệ sinh thái Google."
     },
     "categories": [
       "windows"
@@ -7809,7 +7739,44 @@
     "score": 1.29,
     "howto": true,
     "reading_time_min": 1,
-    "translated": {}
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "316c87b960dade1d": {
+    "id": "316c87b960dade1d",
+    "slug": "i-tested-youtubes-mobile-data-usage-and-one-setting-mattered-316c87",
+    "url": "https://www.androidauthority.com/youtube-mobile-data-usage-3745189",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Karandeep Singh",
+    "published_at": "2026-12-12T13:00:02+00:00",
+    "fetched_at": "2026-12-13T03:01:52.068635+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "I tested YouTube’s mobile data usage, and one setting mattered more than any other",
+      "vi": "Tôi đã kiểm tra mức sử dụng dữ liệu di động của YouTube và có một cài đặt quan trọng hơn bất kỳ cài đặt nào khác"
+    },
+    "summary": {
+      "en": "Your travel data pack can stretch quite far with the right YouTube settings.",
+      "vi": "Gói dữ liệu du lịch của bạn có thể kéo dài khá xa nếu cài đặt YouTube phù hợp."
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
   },
   "73d60418285cd4ad": {
     "id": "73d60418285cd4ad",
@@ -10456,7 +10423,7 @@
   },
   "a6231ca0de00846c": {
     "id": "a6231ca0de00846c",
-    "slug": "launchos-a6231c",
+    "slug": "launchos-launchpad-goc-danh-cho-nhung-ai-nho-ve-qua-khu-a6231c",
     "url": "https://sspai.com/post/103701",
     "source": {
       "id": "sspai-cn",
@@ -10471,13 +10438,13 @@
     "original_lang": "zh-CN",
     "title": {
       "zh-CN": "LaunchOS：原生的启动台，给念旧的你",
-      "vi": "LaunchOS：原生的启动台，给念旧的你",
-      "en": "LaunchOS：原生的启动台，给念旧的你"
+      "vi": "LaunchOS: Launchpad gốc dành cho những ai nhớ về quá khứ",
+      "en": "LaunchOS: A native launchpad for those of you who miss the past"
     },
     "summary": {
       "zh-CN": "LaunchOS 是一个专为 macOS 26 及以上研发的启动台替代产品，可以通过它找回近乎一模一样的原生旧版启动台的使用体验。 查看全文",
-      "vi": "LaunchOS 是一个专为 macOS 26 及以上研发的启动台替代产品，可以通过它找回近乎一模一样的原生旧版启动台的使用体验。 查看全文",
-      "en": "LaunchOS 是一个专为 macOS 26 及以上研发的启动台替代产品，可以通过它找回近乎一模一样的原生旧版启动台的使用体验。 查看全文"
+      "vi": "LaunchOS là sản phẩm thay thế launchpad được phát triển đặc biệt cho macOS 26 trở lên. Bạn có thể sử dụng nó để có được trải nghiệm gần như giống hệt với phiên bản cũ của launchpad. Xem toàn văn",
+      "en": "LaunchOS is a launchpad replacement product specially developed for macOS 26 and above. You can use it to get an almost identical experience of the native old version of the launchpad. View full text"
     },
     "categories": [
       "macos"
@@ -10488,16 +10455,8 @@
     "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": false,
-      "en": false
-    },
-    "translate_attempts": {
-      "vi": 5,
-      "en": 5
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-12T21:03:24+00:00",
-      "en": "2026-12-12T21:03:32+00:00"
+      "vi": "machine",
+      "en": "machine"
     }
   },
   "042d1bba6fd9fcc5": {
@@ -10737,7 +10696,7 @@
   },
   "b616fab3c101b0dd": {
     "id": "b616fab3c101b0dd",
-    "slug": "tip-b616fa",
+    "slug": "khi-he-dieu-hanh-den-voi-dai-chung-hay-nhin-con-nguoi-va-su-b616fa",
     "url": "https://sspai.com/post/120224",
     "source": {
       "id": "sspai-cn",
@@ -10752,13 +10711,13 @@
     "original_lang": "zh-CN",
     "title": {
       "zh-CN": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事",
-      "vi": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事",
-      "en": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事"
+      "vi": "Khi hệ điều hành đến với đại chúng, hãy nhìn con người và sự việc đằng sau con số 100 triệu của Hongmeng",
+      "en": "When an operating system comes to the public party, look at the people and things behind Hongmeng's 100 million number"
     },
     "summary": {
       "zh-CN": "12月5日晚，由中央广播电视总台联合广东省人民政府打造的2026鸿蒙星光盛典在深圳湾体育中心「春茧」落幕。操作系统向来是藏在屏幕背后、晦涩枯燥的底层工程，把这样一件事连续两年搬上大众文艺晚会的舞台，本 ... 查看全文",
-      "vi": "12月5日晚，由中央广播电视总台联合广东省人民政府打造的2026鸿蒙星光盛典在深圳湾体育中心「春茧」落幕。操作系统向来是藏在屏幕背后、晦涩枯燥的底层工程，把这样一件事连续两年搬上大众文艺晚会的舞台，本 ... 查看全文",
-      "en": "12月5日晚，由中央广播电视总台联合广东省人民政府打造的2026鸿蒙星光盛典在深圳湾体育中心「春茧」落幕。操作系统向来是藏在屏幕背后、晦涩枯燥的底层工程，把这样一件事连续两年搬上大众文艺晚会的舞台，本 ... 查看全文"
+      "vi": "Tối ngày 5 tháng 12, Lễ ánh sao Hongmeng 2026 do Đài Phát thanh Truyền hình Trung ương Trung Quốc và Chính quyền Nhân dân tỉnh Quảng Đông tổ chức đã kết thúc tại “Kén xuân” của Trung tâm Thể thao Vịnh Thâm Quyến. Hệ điều hành luôn là một dự án cấp thấp khó hiểu và nhàm chán ẩn sau màn hình. Để đưa một sự việc như vậy…",
+      "en": "On the evening of December 5, the 2026 Hongmeng Starlight Ceremony, organized by China Central Radio and Television and the People’s Government of Guangdong Province, concluded at the “Spring Cocoon” of Shenzhen Bay Sports Center. The operating system has always been an obscure and boring low-level project hidden…"
     },
     "categories": [
       "android"
@@ -10769,16 +10728,8 @@
     "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": false,
-      "en": false
-    },
-    "translate_attempts": {
-      "vi": 3,
-      "en": 3
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-12T03:38:06+00:00",
-      "en": "2026-12-12T03:38:15+00:00"
+      "vi": "machine",
+      "en": "machine"
     }
   },
   "b0fb650c5213cfe4": {
@@ -10852,7 +10803,7 @@
   },
   "ded6e71c11a6b3d5": {
     "id": "ded6e71c11a6b3d5",
-    "slug": "esp8266-nas-ded6e7",
+    "slug": "mot-ky-nang-moi-ngaysu-dung-esp8266-de-thuc-hien-kha-nang-kh-ded6e7",
     "url": "https://sspai.com/post/117393",
     "source": {
       "id": "sspai-cn",
@@ -10867,13 +10818,13 @@
     "original_lang": "zh-CN",
     "title": {
       "zh-CN": "一日一技｜借 ESP8266 实现 NAS 远程开机",
-      "vi": "一日一技｜借 ESP8266 实现 NAS 远程开机",
-      "en": "一日一技｜借 ESP8266 实现 NAS 远程开机"
+      "vi": "Một kỹ năng mỗi ngày｜Sử dụng ESP8266 để thực hiện khả năng khởi động NAS từ xa",
+      "en": "One skill a day｜Use ESP8266 to realize remote booting of NAS"
     },
     "summary": {
       "zh-CN": "用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。 查看全文",
-      "vi": "用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。 查看全文",
-      "en": "用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。 查看全文"
+      "vi": "Sử dụng Cloudflare Worker làm nút mạng bên ngoài và máy trạng thái, đồng thời sử dụng ESP8266 làm trình nhắn tin để gửi Wake-on-LAN. Xem toàn văn",
+      "en": "Use Cloudflare Worker as the external network button and state machine, and use an ESP8266 as the messenger to send Wake-on-LAN. View full text"
     },
     "categories": [
       "dev"
@@ -10884,16 +10835,8 @@
     "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": false,
-      "en": false
-    },
-    "translate_attempts": {
-      "vi": 3,
-      "en": 3
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-12T21:03:21+00:00",
-      "en": "2026-12-12T21:03:32+00:00"
+      "vi": "machine",
+      "en": "machine"
     }
   },
   "6fa756940f3c5635": {
@@ -11063,6 +11006,72 @@
     "reading_time_min": 1,
     "translated": {}
   },
+  "5909e25e0411aa04": {
+    "id": "5909e25e0411aa04",
+    "slug": "a-linux-to-do-app-that-syncs-with-google-tasks-if-you-want-t-5909e2",
+    "url": "https://www.omgubuntu.co.uk/2026/12/gtasks-linux-google-tasks",
+    "source": {
+      "id": "omgubuntu",
+      "name": "OMG! Ubuntu!",
+      "site_url": "https://www.omgubuntu.co.uk",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Joey Sneddon",
+    "published_at": "2026-12-13T02:08:06+00:00",
+    "fetched_at": "2026-12-13T03:01:52.068635+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "A Linux to-do app that syncs with Google Tasks (if you want to)",
+      "vi": "A Linux to-do app that syncs with Google Tasks (if you want to)"
+    },
+    "summary": {
+      "en": "GTasks is a GNOME app that puts your Google Tasks in a native desktop window, and it can keep local lists too if there are things you'd rather not sync. You're reading A Linux to-do app that syncs with Google Tasks (if you want to) , a blog post from OMG! Ubuntu . Do not…",
+      "vi": "GTasks is a GNOME app that puts your Google Tasks in a native desktop window, and it can keep local lists too if there are things you'd rather not sync. You're reading A Linux to-do app that syncs with Google Tasks (if you want to) , a blog post from OMG! Ubuntu . Do not…"
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {}
+  },
+  "30c5718755109d41": {
+    "id": "30c5718755109d41",
+    "slug": "break-free-8-open-source-smartwatches-that-answer-to-you-30c571",
+    "url": "https://feed.itsfoss.com/link/24361/17569000/open-source-smartwatches",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Sourav Rudra",
+    "published_at": "2026-12-12T12:14:00+00:00",
+    "fetched_at": "2026-12-13T03:01:52.068635+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Break Free! 8 Open Source Smartwatches That Answer to You",
+      "vi": "Break Free! 8 Open Source Smartwatches That Answer to You"
+    },
+    "summary": {
+      "en": "Some of these open source watches arrive ready to wear, some need a soldering iron, and one is not expected until summer 2027.",
+      "vi": "Some of these open source watches arrive ready to wear, some need a soldering iron, and one is not expected until summer 2027."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {}
+  },
   "c80c5fcac2e3fe98": {
     "id": "c80c5fcac2e3fe98",
     "slug": "euro-office-the-onlyoffice-fork-now-has-a-desktop-app-c80c5f",
@@ -11115,11 +11124,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "Cách khắc phục điện thoại Samsung chạy chậm sau khi lên One UI 9",
-      "en": "Cách khắc phục điện thoại Samsung chạy chậm sau khi lên One UI 9"
+      "en": "How to fix slow Samsung phone after upgrading to One UI 9"
     },
     "summary": {
       "vi": "Bạn cập nhật lên phiên bản One UI 9 thì máy bỗng nhiên chạy chậm hơn? Dưới đây là 5 bước an toàn giúp tăng tốc trở lại cho điện thoại Galaxy.",
-      "en": "Bạn cập nhật lên phiên bản One UI 9 thì máy bỗng nhiên chạy chậm hơn? Dưới đây là 5 bước an toàn giúp tăng tốc trở lại cho điện thoại Galaxy."
+      "en": "When you update to One UI 9, your device suddenly runs slower? Below are 5 safe steps to help speed up your Galaxy phone again."
     },
     "categories": [
       "android"
@@ -11130,13 +11139,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": false
-    },
-    "translate_attempts": {
-      "en": 4
-    },
-    "translate_next_retry": {
-      "en": "2026-12-11T09:49:42+00:00"
+      "en": "machine"
     }
   },
   "6cbe051d67674bdd": {
@@ -14590,42 +14593,41 @@
     "reading_time_min": 1,
     "translated": {}
   },
-  "db85abacb121d037": {
-    "id": "db85abacb121d037",
-    "slug": "sanket-cho-phep-ban-thiet-ke-lai-menu-ngay-va-cai-dat-nhanh-db85ab",
-    "url": "https://www.omgubuntu.co.uk/2026/10/sanket-rearrange-gnome-calendar-menus",
+  "d299e72fec4bd311": {
+    "id": "d299e72fec4bd311",
+    "slug": "lo-tinh-nang-chong-nhin-trom-privacy-island-tren-iphone-21-d299e7",
+    "url": "https://thanhnien.vn/lo-tinh-nang-chong-nhin-trom-privacy-island-tren-iphone-21-18526121210103631.htm",
     "source": {
-      "id": "omgubuntu",
-      "name": "OMG! Ubuntu!",
-      "site_url": "https://www.omgubuntu.co.uk",
-      "kind": "tips",
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
       "content_type": "article"
     },
-    "author": "Joey Sneddon",
-    "published_at": "2026-10-31T20:51:16+00:00",
-    "fetched_at": "2026-11-01T07:38:37.124686+00:00",
-    "original_lang": "en",
+    "author": null,
+    "published_at": "2026-12-12T23:30:00+00:00",
+    "fetched_at": "2026-12-13T03:01:52.068635+00:00",
+    "original_lang": "vi",
     "title": {
-      "en": "Sanket lets you redesign GNOME’s date menu and Quick Settings",
-      "vi": "Sanket cho phép bạn thiết kế lại menu ngày và Cài đặt nhanh của Gnome"
+      "vi": "Lộ tính năng chống nhìn trộm 'Privacy Island' trên iPhone 21",
+      "en": "Lộ tính năng chống nhìn trộm 'Privacy Island' trên iPhone 21"
     },
     "summary": {
-      "en": "Sanket is a GNOME Shell extension that lets you rejig how the desktop’s date menu, calendar, notifications and Quick Settings look and behave – and then some. It can put notifications beneath the Quick Settings menu in a floating island, or embedded inside of it. Quick Settings…",
-      "vi": "Sanket là một tiện ích mở rộng của Gnome Shell cho phép bạn điều chỉnh lại giao diện và hoạt động của menu ngày, lịch, thông báo và Cài đặt nhanh trên máy tính để bàn – và sau đó là một số. Nó có thể đặt thông báo bên dưới menu Cài đặt nhanh trên một hòn đảo nổi hoặc được nhúng bên trong nó. Cài đặt nhanh…"
+      "vi": "Nguồn tin rò rỉ uy tín cho thấy Apple đang hướng tới việc giới hạn góc nhìn độc lập cho Dynamic Island trên iPhone 21, giúp ẩn thông tin nhạy cảm khỏi người ngồi bên cạnh.",
+      "en": "Nguồn tin rò rỉ uy tín cho thấy Apple đang hướng tới việc giới hạn góc nhìn độc lập cho Dynamic Island trên iPhone 21, giúp ẩn thông tin nhạy cảm khỏi người ngồi bên cạnh."
     },
     "categories": [
-      "linux",
-      "browser"
+      "ios",
+      "security"
     ],
-    "tags": [],
-    "difficulty": "easy",
-    "score": 1.07,
+    "tags": [
+      "privacy"
+    ],
+    "difficulty": "medium",
+    "score": 1.09,
     "howto": true,
     "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    },
-    "hidden": false
+    "translated": {}
   },
   "ff8aa29b5f73ed21": {
     "id": "ff8aa29b5f73ed21",
@@ -14664,6 +14666,43 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {}
+  },
+  "db85abacb121d037": {
+    "id": "db85abacb121d037",
+    "slug": "sanket-cho-phep-ban-thiet-ke-lai-menu-ngay-va-cai-dat-nhanh-db85ab",
+    "url": "https://www.omgubuntu.co.uk/2026/10/sanket-rearrange-gnome-calendar-menus",
+    "source": {
+      "id": "omgubuntu",
+      "name": "OMG! Ubuntu!",
+      "site_url": "https://www.omgubuntu.co.uk",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Joey Sneddon",
+    "published_at": "2026-10-31T20:51:16+00:00",
+    "fetched_at": "2026-11-01T07:38:37.124686+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Sanket lets you redesign GNOME’s date menu and Quick Settings",
+      "vi": "Sanket cho phép bạn thiết kế lại menu ngày và Cài đặt nhanh của Gnome"
+    },
+    "summary": {
+      "en": "Sanket is a GNOME Shell extension that lets you rejig how the desktop’s date menu, calendar, notifications and Quick Settings look and behave – and then some. It can put notifications beneath the Quick Settings menu in a floating island, or embedded inside of it. Quick Settings…",
+      "vi": "Sanket là một tiện ích mở rộng của Gnome Shell cho phép bạn điều chỉnh lại giao diện và hoạt động của menu ngày, lịch, thông báo và Cài đặt nhanh trên máy tính để bàn – và sau đó là một số. Nó có thể đặt thông báo bên dưới menu Cài đặt nhanh trên một hòn đảo nổi hoặc được nhúng bên trong nó. Cài đặt nhanh…"
+    },
+    "categories": [
+      "linux",
+      "browser"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.07,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false
   },
   "a7a4443eb612c81a": {
     "id": "a7a4443eb612c81a",
@@ -15892,7 +15931,7 @@
   },
   "e1ef4f5d509ec070": {
     "id": "e1ef4f5d509ec070",
-    "slug": "2026-ai-e1ef4f",
+    "slug": "khoang-khong-quang-cao-do-luong-mo-hinh-lon-ai-chinh-thong-t-e1ef4f",
     "url": "https://sspai.com/post/120297",
     "source": {
       "id": "sspai-cn",
@@ -15907,13 +15946,13 @@
     "original_lang": "zh-CN",
     "title": {
       "zh-CN": "2026 全球主流 AI 大模型实测盘点",
-      "vi": "2026 全球主流 AI 大模型实测盘点",
-      "en": "2026 全球主流 AI 大模型实测盘点"
+      "vi": "Khoảng không quảng cáo đo lường mô hình lớn AI chính thống toàn cầu năm 2026",
+      "en": "2026 Global Mainstream AI Large Model Measurement Inventory"
     },
     "summary": {
       "zh-CN": "从模型能力、订阅价格到用量额度，今年国内和海外大模型都在卷什么？ 查看全文",
-      "vi": "从模型能力、订阅价格到用量额度，今年国内和海外大模型都在卷什么？ 查看全文",
-      "en": "从模型能力、订阅价格到用量额度，今年国内和海外大模型都在卷什么？ 查看全文"
+      "vi": "Từ khả năng của mô hình, giá đăng ký đến hạn mức sử dụng, các mô hình lớn trong và ngoài nước đang làm gì trong năm nay? Xem toàn văn",
+      "en": "From model capabilities, subscription prices to usage quotas, what are major domestic and overseas models doing this year? View full text"
     },
     "categories": [
       "ai"
@@ -15923,7 +15962,10 @@
     "score": 1.05,
     "howto": false,
     "reading_time_min": 1,
-    "translated": {}
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
   },
   "275a94abd355eccd": {
     "id": "275a94abd355eccd",
@@ -18414,6 +18456,39 @@
     ],
     "tags": [],
     "difficulty": "easy",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {}
+  },
+  "662590492d7a0986": {
+    "id": "662590492d7a0986",
+    "slug": "faa-drone-noise-complaints-triple-as-residents-build-devices-662590",
+    "url": "https://www.tomshardware.com/tech-industry/drones/faa-drone-noise-complaints-triple-as-residents-build-devices-to-track-obnoxious-flying-leaf-blower-delivery-drones-347-droneaware-nodes-log-63-000-detections-posted-to-publicly-available-live-maps",
+    "source": {
+      "id": "tomshardware",
+      "name": "Tom's Hardware",
+      "site_url": "https://www.tomshardware.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Jhet Borja",
+    "published_at": "2026-12-12T21:05:00+00:00",
+    "fetched_at": "2026-12-13T03:01:52.068635+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "FAA drone noise complaints triple as residents build devices to track obnoxious 'flying leaf blower' delivery drones",
+      "vi": "FAA drone noise complaints triple as residents build devices to track obnoxious 'flying leaf blower' delivery drones"
+    },
+    "summary": {
+      "en": "As more delivery drones get deployed, more noise complaints are being filed, and people are building their own drone trackers showing how often the drones pass by their homes.",
+      "vi": "As more delivery drones get deployed, more noise complaints are being filed, and people are building their own drone trackers showing how often the drones pass by their homes."
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
     "score": 1.0,
     "howto": true,
     "reading_time_min": 1,
