@@ -7778,6 +7778,41 @@
       "vi": "machine"
     }
   },
+  "cd4d9843568a7874": {
+    "id": "cd4d9843568a7874",
+    "slug": "how-im-setting-up-my-google-pixel-to-unplug-for-a-week-cd4d98",
+    "url": "https://9to5google.com/2026/12/13/google-pixel-vacation-mode",
+    "source": {
+      "id": "9to5google",
+      "name": "9to5Google",
+      "site_url": "https://9to5google.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Ben Schoon",
+    "published_at": "2026-12-13T14:00:00+00:00",
+    "fetched_at": "2026-12-13T17:59:54.752524+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "How I’m setting up my Google Pixel to unplug for a week",
+      "vi": "Cách tôi thiết lập Google Pixel để rút phích cắm trong một tuần"
+    },
+    "summary": {
+      "en": "By the time you’re reading this, I’m off to disconnect from the web for a week. Here’s how I’m setting up my Google Pixel 10 to help out with that. 9to5Google Weekender by Ben Schoon is a part of our free newsletter that also includes ‘Inbox,’ a twice-weekly roundup of key…",
+      "vi": "Vào thời điểm bạn đang đọc bài viết này, tôi sẽ ngắt kết nối Internet trong một tuần. Đây là cách tôi thiết lập Google Pixel 10 của mình để trợ giúp việc đó. 9to5Google Weekender của Ben Schoon là một phần trong bản tin miễn phí của chúng tôi, bao gồm cả 'Hộp thư đến', một bản tổng hợp hai lần một tuần về các khóa…"
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "73d60418285cd4ad": {
     "id": "73d60418285cd4ad",
     "slug": "firefox-has-a-hidden-snake-game-heres-how-to-play-it-73d604",
@@ -11072,6 +11107,73 @@
     "reading_time_min": 1,
     "translated": {}
   },
+  "1393a4f67675677e": {
+    "id": "1393a4f67675677e",
+    "slug": "the-most-overlooked-part-of-linux-customization-your-cursor-1393a4",
+    "url": "https://feed.itsfoss.com/link/24361/17569448/cursor-themes-linux",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Sreenath",
+    "published_at": "2026-12-13T13:25:00+00:00",
+    "fetched_at": "2026-12-13T17:59:54.752524+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "The Most Overlooked Part of Linux Customization? Your Cursor",
+      "vi": "The Most Overlooked Part of Linux Customization? Your Cursor"
+    },
+    "summary": {
+      "en": "Cursor is often overlooked when customizing the Linux desktop. It doesn't have to be. Here are some interesting cursor themes for you to try on your Linux system.",
+      "vi": "Cursor is often overlooked when customizing the Linux desktop. It doesn't have to be. Here are some interesting cursor themes for you to try on your Linux system."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {}
+  },
+  "ceda7fdb0d6e5038": {
+    "id": "ceda7fdb0d6e5038",
+    "slug": "ubuntu-studios-lead-quit-and-took-the-website-offline-ceda7f",
+    "url": "https://www.omgubuntu.co.uk/2026/12/ubuntu-studio-edubuntu-lead-dev-quits",
+    "source": {
+      "id": "omgubuntu",
+      "name": "OMG! Ubuntu!",
+      "site_url": "https://www.omgubuntu.co.uk",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Joey Sneddon",
+    "published_at": "2026-12-13T17:30:56+00:00",
+    "fetched_at": "2026-12-13T17:59:54.752524+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Ubuntu Studio’s lead quit – and took the website offline",
+      "vi": "Ubuntu Studio’s lead quit – and took the website offline"
+    },
+    "summary": {
+      "en": "The technical lead of Ubuntu Studio and Edubuntu has abruptly quit the Ubuntu project – and took one of the websites offline on his way out. Erich Eickmeyer left because of a ‘disagreement about code of conduct enforcement’, according to Merlijn Sebrecht of the Ubuntu Community…",
+      "vi": "The technical lead of Ubuntu Studio and Edubuntu has abruptly quit the Ubuntu project – and took one of the websites offline on his way out. Erich Eickmeyer left because of a ‘disagreement about code of conduct enforcement’, according to Merlijn Sebrecht of the Ubuntu Community…"
+    },
+    "categories": [
+      "linux",
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {}
+  },
   "c80c5fcac2e3fe98": {
     "id": "c80c5fcac2e3fe98",
     "slug": "euro-office-the-onlyoffice-fork-now-has-a-desktop-app-c80c5f",
@@ -11407,11 +11509,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "5 điều nên tránh khi làm sạch đồng hồ thông minh",
-      "en": "5 điều nên tránh khi làm sạch đồng hồ thông minh"
+      "en": "5 things to avoid when cleaning smart watches"
     },
     "summary": {
       "vi": "Dù có khả năng chống chịu mồ hôi và bụi bẩn, đồng hồ thông minh vẫn có thể hư hại nặng nếu làm sạch sai cách.",
-      "en": "Dù có khả năng chống chịu mồ hôi và bụi bẩn, đồng hồ thông minh vẫn có thể hư hại nặng nếu làm sạch sai cách."
+      "en": "Even though it is resistant to sweat and dirt, smartwatches can still be seriously damaged if cleaned incorrectly."
     },
     "categories": [
       "ios"
@@ -11422,13 +11524,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": false
-    },
-    "translate_attempts": {
-      "en": 4
-    },
-    "translate_next_retry": {
-      "en": "2026-12-10T21:22:22+00:00"
+      "en": "machine"
     }
   },
   "8304ef5f4f46473a": {
@@ -11467,6 +11563,43 @@
       "vi": "machine"
     },
     "hidden": false
+  },
+  "aab59505e3bb3ce7": {
+    "id": "aab59505e3bb3ce7",
+    "slug": "can-trong-khi-tai-gta-6-phien-ban-danh-cho-pc-aab595",
+    "url": "https://thanhnien.vn/can-trong-khi-tai-gta-6-phien-ban-danh-cho-pc-185261213171304153.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-13T13:03:00+00:00",
+    "fetched_at": "2026-12-13T17:59:54.752524+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Cẩn trọng khi tải GTA 6 phiên bản dành cho PC",
+      "en": "Be careful when downloading GTA 6 PC version"
+    },
+    "summary": {
+      "vi": "Chuyên gia bảo mật Huntress cảnh báo tội phạm mạng đang lợi dụng sức nóng của GTA 6 để phát tán mã độc qua các trình cài đặt PC giả mạo.",
+      "en": "Security expert Huntress warns that cybercriminals are taking advantage of the heat of GTA 6 to spread malware through fake PC installers."
+    },
+    "categories": [
+      "security"
+    ],
+    "tags": [
+      "bảo mật"
+    ],
+    "difficulty": "easy",
+    "score": 1.19,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
+    }
   },
   "d5d383be6d2d90ea": {
     "id": "d5d383be6d2d90ea",
@@ -12698,11 +12831,11 @@
     "original_lang": "en",
     "title": {
       "en": "Poll: Has Google’s December Pixel update fixed your Wi-Fi issues?",
-      "vi": "Poll: Has Google’s December Pixel update fixed your Wi-Fi issues?"
+      "vi": "Thăm dò ý kiến: Bản cập nhật Pixel tháng 12 của Google có khắc phục được sự cố Wi-Fi của bạn không?"
     },
     "summary": {
       "en": "Google's enterprise Wi-Fi fix is getting mixed feedback.",
-      "vi": "Google's enterprise Wi-Fi fix is getting mixed feedback."
+      "vi": "Bản sửa lỗi Wi-Fi dành cho doanh nghiệp của Google đang nhận được nhiều phản hồi trái chiều"
     },
     "categories": [
       "hardware",
@@ -12714,13 +12847,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 4
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-11T09:49:33+00:00"
+      "vi": "machine"
     }
   },
   "7bf34d5b42bc4beb": {
@@ -13991,11 +14118,11 @@
     "original_lang": "en",
     "title": {
       "en": "California orders wireless carriers to publish accurate signal strength maps",
-      "vi": "California orders wireless carriers to publish accurate signal strength maps"
+      "vi": "California yêu cầu các nhà mạng không dây xuất bản bản đồ cường độ tín hiệu chính xác"
     },
     "summary": {
       "en": "AT&T, Verizon, and T-Mobile want to keep their internal coverage data secret.",
-      "vi": "AT&T, Verizon, and T-Mobile want to keep their internal coverage data secret."
+      "vi": "AT&T, Verizon và T-Mobile muốn giữ bí mật dữ liệu phủ sóng nội bộ của họ."
     },
     "categories": [
       "linux"
@@ -14006,13 +14133,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 4
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-11T09:49:33+00:00"
+      "vi": "machine"
     }
   },
   "8e94a9781c5f7821": {
@@ -14032,11 +14153,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "8 thủ đoạn lừa đảo mạng phổ biến và cách phòng ngừa",
-      "en": "8 thủ đoạn lừa đảo mạng phổ biến và cách phòng ngừa"
+      "en": "8 common cyber scams and how to prevent them"
     },
     "summary": {
       "vi": "Theo đại diện Cục An ninh mạng, Bộ Công an, lừa đảo trực tuyến ngày càng tinh vi. Để tránh bị thiệt hại, người dân nên chậm lại một nhịp, kiểm chứng thông tin và tham khảo người thứ ba trước khi chuyển tiền hoặc làm theo bất kỳ yêu cầu nào.",
-      "en": "Theo đại diện Cục An ninh mạng, Bộ Công an, lừa đảo trực tuyến ngày càng tinh vi. Để tránh bị thiệt hại, người dân nên chậm lại một nhịp, kiểm chứng thông tin và tham khảo người thứ ba trước khi chuyển tiền hoặc làm theo bất kỳ yêu cầu nào."
+      "en": "According to a representative of the Department of Cyber ​​Security, Ministry of Public Security, online fraud is increasingly sophisticated. To avoid losses, people should slow down, verify information and consult a third person before transferring money or following any request."
     },
     "categories": [
       "ios"
@@ -14047,13 +14168,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": false
-    },
-    "translate_attempts": {
-      "en": 4
-    },
-    "translate_next_retry": {
-      "en": "2026-12-11T09:49:42+00:00"
+      "en": "machine"
     }
   },
   "c6c237164d0fc2e9": {
@@ -14073,11 +14188,11 @@
     "original_lang": "en",
     "title": {
       "en": "Synology NAS unit gets hacked via an exploit whose fix was only one day old — owner forced to yank out network cables a few minutes after intrusion",
-      "vi": "Synology NAS unit gets hacked via an exploit whose fix was only one day old — owner forced to yank out network cables a few minutes after intrusion"
+      "vi": "Thiết bị NAS Synology bị tấn công thông qua một lỗ hổng khai thác mới được sửa một ngày - chủ sở hữu buộc phải rút cáp mạng vài phút sau khi bị xâm nhập"
     },
     "summary": {
       "en": "Synology published a fix for the exploit just a day before one user's NAS was hacked and had a backdoor installed.",
-      "vi": "Synology published a fix for the exploit just a day before one user's NAS was hacked and had a backdoor installed."
+      "vi": "Synology đã công bố bản sửa lỗi khai thác chỉ một ngày trước khi NAS của một người dùng bị hack và cài đặt cửa sau."
     },
     "categories": [
       "hardware"
@@ -14088,13 +14203,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 4
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-11T09:49:33+00:00"
+      "vi": "machine"
     }
   },
   "71de21a5339f1f74": {
@@ -14114,11 +14223,11 @@
     "original_lang": "en",
     "title": {
       "en": "Intel lists Hyper-Threading bug as 'No Fix' for 12th, 13th, and 14th Gen Core CPUs",
-      "vi": "Intel lists Hyper-Threading bug as 'No Fix' for 12th, 13th, and 14th Gen Core CPUs"
+      "vi": "Intel liệt kê lỗi Siêu phân luồng là 'Không sửa được' đối với CPU Core thế hệ thứ 12, 13 và 14"
     },
     "summary": {
       "en": "Intel marks a Hyper-Threading erratum on 12th, 13th and 14th Gen Core and some Core Ultra CPUs as “No Fix.”",
-      "vi": "Intel marks a Hyper-Threading erratum on 12th, 13th and 14th Gen Core and some Core Ultra CPUs as “No Fix.”"
+      "vi": "Intel đánh dấu lỗi siêu phân luồng trên Core thế hệ thứ 12, 13 và 14 và một số CPU Core Ultra là “Không sửa được”."
     },
     "categories": [
       "hardware"
@@ -14129,13 +14238,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 4
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-11T09:49:37+00:00"
+      "vi": "machine"
     }
   },
   "6f4459e29bbf821f": {
@@ -14155,11 +14258,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "Cách tìm thủ phạm âm thầm ngốn pin laptop Windows",
-      "en": "Cách tìm thủ phạm âm thầm ngốn pin laptop Windows"
+      "en": "How to find the culprit that silently consumes Windows laptop battery"
     },
     "summary": {
       "vi": "Windows có hai cách xem mức tiêu thụ điện của ứng dụng, giúp nhận diện phần mềm ảnh hưởng thời lượng pin.",
-      "en": "Windows có hai cách xem mức tiêu thụ điện của ứng dụng, giúp nhận diện phần mềm ảnh hưởng thời lượng pin."
+      "en": "Windows has two ways to view application power consumption, helping to identify software affecting battery life."
     },
     "categories": [
       "windows",
@@ -14171,13 +14274,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": false
-    },
-    "translate_attempts": {
-      "en": 4
-    },
-    "translate_next_retry": {
-      "en": "2026-12-11T09:49:42+00:00"
+      "en": "machine"
     }
   },
   "be33a13ba9153395": {
@@ -14197,11 +14294,11 @@
     "original_lang": "en",
     "title": {
       "en": "Dev let Claude fly a $100 sensorless drone with no floor plan to find a hidden picture",
-      "vi": "Dev let Claude fly a $100 sensorless drone with no floor plan to find a hidden picture"
+      "vi": "Dev để Claude lái một chiếc máy bay không người lái không cảm biến trị giá 100 đô la mà không có sơ đồ mặt bằng để tìm một bức ảnh ẩn"
     },
     "summary": {
       "en": "Developer Oleksandr Gorpynich had Anthropic’s Claude fly a Ryze Tello drone through a doorway to find a picture on a wall.",
-      "vi": "Developer Oleksandr Gorpynich had Anthropic’s Claude fly a Ryze Tello drone through a doorway to find a picture on a wall."
+      "vi": "Nhà phát triển Oleksandr Gorpynich đã nhờ Claude của Anthropic lái máy bay không người lái Ryze Tello qua ngưỡng cửa để tìm một bức tranh trên tường."
     },
     "categories": [
       "ai"
@@ -14214,13 +14311,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 4
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-11T09:49:37+00:00"
+      "vi": "machine"
     }
   },
   "091c34ab0c5ff08e": {
@@ -14240,11 +14331,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "AI trở thành trợ thủ bất ngờ của phụ huynh khi kèm con học",
-      "en": "AI trở thành trợ thủ bất ngờ của phụ huynh khi kèm con học"
+      "en": "AI becomes an unexpected assistant for parents when tutoring their children"
     },
     "summary": {
       "vi": "Nhiều cha mẹ dùng các công cụ AI hiểu cách giải toán hiện đại, thay vì chỉ yêu cầu công cụ đưa đáp án, theo Tech.yahoo.",
-      "en": "Nhiều cha mẹ dùng các công cụ AI hiểu cách giải toán hiện đại, thay vì chỉ yêu cầu công cụ đưa đáp án, theo Tech.yahoo."
+      "en": "Many parents using AI tools understand how to solve modern math, instead of just asking the tool to give the answer, according to Tech.yahoo."
     },
     "categories": [
       "ai"
@@ -14255,13 +14346,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": false
-    },
-    "translate_attempts": {
-      "en": 4
-    },
-    "translate_next_retry": {
-      "en": "2026-12-11T09:49:42+00:00"
+      "en": "machine"
     }
   },
   "54c44e16fc876087": {
@@ -14281,11 +14366,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "Mẹo giúp ảnh chụp trên Samsung Galaxy tự nhiên hơn",
-      "en": "Mẹo giúp ảnh chụp trên Samsung Galaxy tự nhiên hơn"
+      "en": "Tips to help photos taken on Samsung Galaxy more natural"
     },
     "summary": {
       "vi": "Một công cụ mở rộng cho phép người dùng Samsung Galaxy điều chỉnh các thiết lập chuyên sâu cho camera và đem lại bức ảnh đẹp hơn.",
-      "en": "Một công cụ mở rộng cho phép người dùng Samsung Galaxy điều chỉnh các thiết lập chuyên sâu cho camera và đem lại bức ảnh đẹp hơn."
+      "en": "An extensive tool that allows Samsung Galaxy users to adjust advanced camera settings and take better photos."
     },
     "categories": [
       "android"
@@ -14296,13 +14381,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": false
-    },
-    "translate_attempts": {
-      "en": 4
-    },
-    "translate_next_retry": {
-      "en": "2026-12-11T09:49:47+00:00"
+      "en": "machine"
     }
   },
   "1f32f3b7e9206f98": {
@@ -14322,11 +14401,11 @@
     "original_lang": "en",
     "title": {
       "en": "Linus Torvalds fixes years of unreliable Wi-Fi on his personal Dell XPS 13 with one-line patch",
-      "vi": "Linus Torvalds fixes years of unreliable Wi-Fi on his personal Dell XPS 13 with one-line patch"
+      "vi": "Linus Torvalds sửa lỗi Wi-Fi không đáng tin cậy trong nhiều năm trên Dell XPS 13 của riêng mình bằng bản vá một dòng"
     },
     "summary": {
       "en": "Linus Torvalds has fixed an annoying Wi-Fi bug that he has been affecting the connection stability of his Dell XPS 13 laptop for years.",
-      "vi": "Linus Torvalds has fixed an annoying Wi-Fi bug that he has been affecting the connection stability of his Dell XPS 13 laptop for years."
+      "vi": "Linus Torvalds đã sửa một lỗi Wi-Fi khó chịu mà anh ấy đã ảnh hưởng đến độ ổn định kết nối của máy tính xách tay Dell XPS 13 của mình trong nhiều năm."
     },
     "categories": [
       "hardware"
@@ -14337,13 +14416,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 3
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-11T09:49:37+00:00"
+      "vi": "machine"
     }
   },
   "9e3a72c1395cb770": {
@@ -14363,11 +14436,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "Đeo thử Sony MDR-3R USB-C: Một chiếc tai nghe phong cách retro mà mình thích",
-      "en": "Đeo thử Sony MDR-3R USB-C: Một chiếc tai nghe phong cách retro mà mình thích"
+      "en": "Try Sony MDR-3R USB-C: A retro style headset that I like"
     },
     "summary": {
       "vi": "Đây là chiếc tai nghe đã làm mình FOMO trong suốt một hai tháng qua, và cho tới hiện tại mình vẫn chưa mua được nó. Nếu bây giờ lên web đặt thì phải khoảng tháng 2 mình mới nhận được. Nhưng mình",
-      "en": "Đây là chiếc tai nghe đã làm mình FOMO trong suốt một hai tháng qua, và cho tới hiện tại mình vẫn chưa mua được nó. Nếu bây giờ lên web đặt thì phải khoảng tháng 2 mình mới nhận được. Nhưng mình"
+      "en": "This is the headset that has been giving me FOMO for the past month or two, and until now I still haven't been able to buy it. If I order online now, it will take about February to receive it. But me"
     },
     "categories": [
       "ios"
@@ -14378,10 +14451,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": false
-    },
-    "translate_attempts": {
-      "en": 1
+      "en": "machine"
     }
   },
   "73d9ade301d9028d": {
@@ -14401,11 +14471,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "Cách đọc và hiểu các chỉ số sức khỏe trên đồng hồ thông minh",
-      "en": "Cách đọc và hiểu các chỉ số sức khỏe trên đồng hồ thông minh"
+      "en": "How to read and understand health indicators on smart watches"
     },
     "summary": {
       "vi": "Thay vì chỉ quan sát những con số trên cổ tay, người dùng có thể tận dụng dữ liệu từ thiết bị đeo để điều chỉnh thói quen sinh hoạt.",
-      "en": "Thay vì chỉ quan sát những con số trên cổ tay, người dùng có thể tận dụng dữ liệu từ thiết bị đeo để điều chỉnh thói quen sinh hoạt."
+      "en": "Instead of just observing the numbers on their wrist, users can take advantage of data from wearable devices to adjust their living habits."
     },
     "categories": [
       "ios"
@@ -14416,10 +14486,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": false
-    },
-    "translate_attempts": {
-      "en": 1
+      "en": "machine"
     }
   },
   "54bcb653a2fcaf8d": {
@@ -14439,11 +14506,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "Motorola Razr Flex tìm cách tạo khác biệt trước Samsung và Apple",
-      "en": "Motorola Razr Flex tìm cách tạo khác biệt trước Samsung và Apple"
+      "en": "Motorola Razr Flex seeks to differentiate itself from Samsung and Apple"
     },
     "summary": {
       "vi": "Hình ảnh rò rỉ cho thấy Motorola Razr Flex sẽ mang đến ba lựa chọn màu sắc, nhỏ gọn và chế độ gập hỗ trợ đa nhiệm linh hoạt.",
-      "en": "Hình ảnh rò rỉ cho thấy Motorola Razr Flex sẽ mang đến ba lựa chọn màu sắc, nhỏ gọn và chế độ gập hỗ trợ đa nhiệm linh hoạt."
+      "en": "Leaked images show that the Motorola Razr Flex will offer three color options, compact and foldable mode to support flexible multitasking."
     },
     "categories": [
       "android",
@@ -14455,10 +14522,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": false
-    },
-    "translate_attempts": {
-      "en": 1
+      "en": "machine"
     }
   },
   "db74f0f54262da2d": {
@@ -14478,11 +14542,11 @@
     "original_lang": "en",
     "title": {
       "en": "Homelabber sources dream 25TB home server for less than $385 by scouring eBay and local markets for two years",
-      "vi": "Homelabber sources dream 25TB home server for less than $385 by scouring eBay and local markets for two years"
+      "vi": "Homelabber mơ ước có được máy chủ gia đình 25TB với giá dưới 385 USD bằng cách lùng sục eBay và thị trường địa phương trong hai năm"
     },
     "summary": {
       "en": "A Redditor has shared their budget home server setup, which has brought online 25TB mixed SSD/HDD storage for under $385.",
-      "vi": "A Redditor has shared their budget home server setup, which has brought online 25TB mixed SSD/HDD storage for under $385."
+      "vi": "Một Redditor đã chia sẻ thiết lập máy chủ gia đình giá rẻ của họ, cung cấp bộ lưu trữ SSD/HDD hỗn hợp 25TB trực tuyến với giá dưới 385 USD."
     },
     "categories": [
       "hardware"
@@ -14492,7 +14556,9 @@
     "score": 1.09,
     "howto": true,
     "reading_time_min": 1,
-    "translated": {}
+    "translated": {
+      "vi": "machine"
+    }
   },
   "22146be8b4e4fa34": {
     "id": "22146be8b4e4fa34",
@@ -14511,11 +14577,11 @@
     "original_lang": "en",
     "title": {
       "en": "Buying used PC hardware can save you money amid rising prices — here's how to avoid costly mistakes",
-      "vi": "Buying used PC hardware can save you money amid rising prices — here's how to avoid costly mistakes"
+      "vi": "Mua phần cứng PC đã qua sử dụng có thể giúp bạn tiết kiệm tiền trong bối cảnh giá cả tăng cao — đây là cách tránh những sai lầm tốn kém"
     },
     "summary": {
       "en": "Buying parts for a PC, especially at the top end, is becoming prohibitively expensive. Navigating the second-hand market can deliver the performance you need for far less, as long as you know how to steer clear of potentially costly mistakes.",
-      "vi": "Buying parts for a PC, especially at the top end, is becoming prohibitively expensive. Navigating the second-hand market can deliver the performance you need for far less, as long as you know how to steer clear of potentially costly mistakes."
+      "vi": "Việc mua các bộ phận cho PC, đặc biệt là loại PC cao cấp, đang trở nên cực kỳ tốn kém. Điều hướng thị trường đồ cũ có thể mang lại hiệu suất bạn cần với chi phí thấp hơn nhiều, miễn là bạn biết cách tránh xa những sai lầm có thể gây tốn kém."
     },
     "categories": [
       "hardware"
@@ -14525,7 +14591,9 @@
     "score": 1.09,
     "howto": true,
     "reading_time_min": 1,
-    "translated": {}
+    "translated": {
+      "vi": "machine"
+    }
   },
   "1a6903a6f014312c": {
     "id": "1a6903a6f014312c",
@@ -14544,11 +14612,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "Cho con đọc sách tiếng Anh không tốn đồng nào: 7 web miễn phí ba mẹ nên biết (sẽ cập nhật thêm)",
-      "en": "Cho con đọc sách tiếng Anh không tốn đồng nào: 7 web miễn phí ba mẹ nên biết (sẽ cập nhật thêm)"
+      "en": "Let your children read English books without spending any money: 7 free websites parents should know (will update more)"
     },
     "summary": {
       "vi": "Nhà mình tự học cùng 2 bạn nhỏ, cũng tìm tòi nhiều cách đọc khác nhau, sách giấy tiếng Anh thì đẹp nhưng mua hoài cũng tốn kém lắm, nên sau một thời gian tìm kiếm, mình gom được mấy thư viện",
-      "en": "Nhà mình tự học cùng 2 bạn nhỏ, cũng tìm tòi nhiều cách đọc khác nhau, sách giấy tiếng Anh thì đẹp nhưng mua hoài cũng tốn kém lắm, nên sau một thời gian tìm kiếm, mình gom được mấy thư viện"
+      "en": "My family self-study with 2 young friends, and also researched many different ways to read. English paper books are beautiful but buying them all the time is very expensive, so after a while of searching, I collected a few libraries."
     },
     "categories": [
       "ios"
@@ -14558,7 +14626,9 @@
     "score": 1.09,
     "howto": true,
     "reading_time_min": 1,
-    "translated": {}
+    "translated": {
+      "en": "machine"
+    }
   },
   "aac867029b3176dd": {
     "id": "aac867029b3176dd",
@@ -14577,11 +14647,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "100 người ảnh hưởng nhất lịch sử #25: Martin Luther, 95 luận đề và cuốn Kinh Thánh in 200.000 bản",
-      "en": "100 người ảnh hưởng nhất lịch sử #25: Martin Luther, 95 luận đề và cuốn Kinh Thánh in 200.000 bản"
+      "en": "100 most influential people in history #25: Martin Luther, 95 theses and the Bible with 200,000 copies printed"
     },
     "summary": {
       "vi": "Nếu có dịp ở Đức vào ngày 31/10, bạn sẽ thấy người dân ở 9 bang như Saxony, Brandenburg hay Hamburg được nghỉ làm, vì đó là Ngày Cải cách. Ngày lễ này nhắc tới chuyện xảy ra đúng ngày 31/10/1517,",
-      "en": "Nếu có dịp ở Đức vào ngày 31/10, bạn sẽ thấy người dân ở 9 bang như Saxony, Brandenburg hay Hamburg được nghỉ làm, vì đó là Ngày Cải cách. Ngày lễ này nhắc tới chuyện xảy ra đúng ngày 31/10/1517,"
+      "en": "If you have the opportunity to be in Germany on October 31, you will see people in 9 states such as Saxony, Brandenburg or Hamburg taking time off from work, because it is Reform Day. This holiday refers to what happened on October 31, 1517,"
     },
     "categories": [
       "ios"
@@ -14591,7 +14661,9 @@
     "score": 1.09,
     "howto": true,
     "reading_time_min": 1,
-    "translated": {}
+    "translated": {
+      "en": "machine"
+    }
   },
   "d299e72fec4bd311": {
     "id": "d299e72fec4bd311",
@@ -14610,11 +14682,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "Lộ tính năng chống nhìn trộm 'Privacy Island' trên iPhone 21",
-      "en": "Lộ tính năng chống nhìn trộm 'Privacy Island' trên iPhone 21"
+      "en": "Revealing the 'Privacy Island' anti-peeping feature on iPhone 21"
     },
     "summary": {
       "vi": "Nguồn tin rò rỉ uy tín cho thấy Apple đang hướng tới việc giới hạn góc nhìn độc lập cho Dynamic Island trên iPhone 21, giúp ẩn thông tin nhạy cảm khỏi người ngồi bên cạnh.",
-      "en": "Nguồn tin rò rỉ uy tín cho thấy Apple đang hướng tới việc giới hạn góc nhìn độc lập cho Dynamic Island trên iPhone 21, giúp ẩn thông tin nhạy cảm khỏi người ngồi bên cạnh."
+      "en": "Reputable leaked sources show that Apple is aiming to limit independent viewing angles for Dynamic Island on iPhone 21, helping to hide sensitive information from the person sitting next to it."
     },
     "categories": [
       "ios",
@@ -14627,7 +14699,9 @@
     "score": 1.09,
     "howto": true,
     "reading_time_min": 1,
-    "translated": {}
+    "translated": {
+      "en": "machine"
+    }
   },
   "ff8aa29b5f73ed21": {
     "id": "ff8aa29b5f73ed21",
@@ -14646,11 +14720,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "HomeView 27.3 cho dùng ChatGPT, Gemini, Claude trên màn hình, thêm Soundscapes và sửa lỗi Siri",
-      "en": "HomeView 27.3 cho dùng ChatGPT, Gemini, Claude trên màn hình, thêm Soundscapes và sửa lỗi Siri"
+      "en": "HomeView 27.3 allows using ChatGPT, Gemini, Claude on screen, adds Soundscapes and fixes Siri errors"
     },
     "summary": {
       "vi": "Apple phát hành ngày 10/12 (giờ Mỹ) bản HomeView Software 27.3, bản cập nhật lớn đầu tiên cho màn hình thông minh HomeView. Lần đầu tiên máy chạy được app trò chuyện AI của bên thứ ba như ChatGPT,",
-      "en": "Apple phát hành ngày 10/12 (giờ Mỹ) bản HomeView Software 27.3, bản cập nhật lớn đầu tiên cho màn hình thông minh HomeView. Lần đầu tiên máy chạy được app trò chuyện AI của bên thứ ba như ChatGPT,"
+      "en": "Apple released on December 10 (US time) HomeView Software 27.3, the first major update for the HomeView smart display. For the first time, the device can run third-party AI chat apps like ChatGPT,"
     },
     "categories": [
       "ai",
@@ -14665,7 +14739,45 @@
     "score": 1.09,
     "howto": true,
     "reading_time_min": 1,
-    "translated": {}
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "0b07a1e8bb1f8f63": {
+    "id": "0b07a1e8bb1f8f63",
+    "slug": "google-play-sap-mac-dinh-xac-minh-mua-bang-van-tay-khuon-mat-0b07a1",
+    "url": "https://tinhte.vn/thread/google-play-sap-mac-dinh-xac-minh-mua-bang-van-tay-khuon-mat-van-tay-cua-con-cung-duyet-duoc.4200312",
+    "source": {
+      "id": "tinhte",
+      "name": "Tinh tế",
+      "site_url": "https://tinhte.vn",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Quocxi",
+    "published_at": "2026-12-13T08:04:38+00:00",
+    "fetched_at": "2026-12-13T17:59:54.752524+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Google Play sắp mặc định xác minh mua bằng vân tay, khuôn mặt: vân tay của con cũng duyệt được",
+      "en": "Google Play is about to default to verifying purchases using fingerprints and faces: your child's fingerprint can also be approved"
+    },
+    "summary": {
+      "vi": "Mấy ngày qua Google bắt đầu gửi email cho người dùng Android, báo rằng Google Play sẽ đổi cách xác minh giao dịch mua mặc định từ mật khẩu Tài khoản Google sang vân tay hoặc khuôn mặt đã cài trên",
+      "en": "In the past few days, Google started sending emails to Android users, informing them that Google Play will change the default purchase verification method from Google Account password to fingerprint or face installed on the device."
+    },
+    "categories": [
+      "android",
+      "security"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
+    }
   },
   "db85abacb121d037": {
     "id": "db85abacb121d037",
@@ -15724,7 +15836,7 @@
   },
   "68da3bcc441dd251": {
     "id": "68da3bcc441dd251",
-    "slug": "tip-68da3b",
+    "slug": "di-lam-nhieu-nam-co-can-thiet-phai-hoc-thac-si-68da3b",
     "url": "https://sspai.com/post/120120",
     "source": {
       "id": "sspai-cn",
@@ -15739,13 +15851,13 @@
     "original_lang": "zh-CN",
     "title": {
       "zh-CN": "工作多年后，还有必要再读一个硕士吗？",
-      "vi": "工作多年后，还有必要再读一个硕士吗？",
-      "en": "工作多年后，还有必要再读一个硕士吗？"
+      "vi": "Đi làm nhiều năm có cần thiết phải học thạc sĩ?",
+      "en": "After working for many years, is it necessary to study for a master's degree?"
     },
     "summary": {
       "zh-CN": "我对学生身份的一些想象，背后的代价可能远比我能承受的更大。 查看全文",
-      "vi": "我对学生身份的一些想象，背后的代价可能远比我能承受的更大。 查看全文",
-      "en": "我对学生身份的一些想象，背后的代价可能远比我能承受的更大。 查看全文"
+      "vi": "Cái giá đằng sau một số tưởng tượng của tôi về việc trở thành sinh viên có thể lớn hơn nhiều so với mức tôi có thể chịu đựng được. Xem toàn văn",
+      "en": "The price behind some of my imaginations about being a student may be far greater than I can bear. View full text"
     },
     "categories": [
       "dev"
@@ -15756,16 +15868,8 @@
     "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": false,
-      "en": false
-    },
-    "translate_attempts": {
-      "vi": 5,
-      "en": 5
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-12T21:03:24+00:00",
-      "en": "2026-12-12T21:03:32+00:00"
+      "vi": "machine",
+      "en": "machine"
     }
   },
   "493e91c50238a66c": {
@@ -15806,7 +15910,7 @@
   },
   "727a34f2cac99f33": {
     "id": "727a34f2cac99f33",
-    "slug": "app-727a34",
+    "slug": "paiping-nhung-ung-dung-dang-quan-tam-trong-thoi-gian-toi-727a34",
     "url": "https://sspai.com/post/120157",
     "source": {
       "id": "sspai-cn",
@@ -15821,13 +15925,13 @@
     "original_lang": "zh-CN",
     "title": {
       "zh-CN": "派评 | 近期值得关注的 App",
-      "vi": "派评 | 近期值得关注的 App",
-      "en": "派评 | 近期值得关注的 App"
+      "vi": "Paiping | Những ứng dụng đáng quan tâm trong thời gian tới",
+      "en": "Paiping | Apps worthy of attention in the near future"
     },
     "summary": {
       "zh-CN": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
-      "vi": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
-      "en": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文"
+      "vi": ">Tải xuống ứng dụng khách Thiểu số, theo dõi tài khoản chính thức của Thiểu số và mở khóa trải nghiệm đọc mới📰>Phần mềm chính hãng thiết thực và dễ sử dụng, Quà tặng thiểu số dành cho bạn🚀 Xem toàn văn",
+      "en": ">Download the Minority client, follow the Minority official account, and unlock a new reading experience📰>Practical and easy-to-use genuine software, Minority presents to you🚀 View full text"
     },
     "categories": [
       "dev"
@@ -15838,21 +15942,13 @@
     "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": false,
-      "en": false
-    },
-    "translate_attempts": {
-      "vi": 5,
-      "en": 5
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-12T21:03:24+00:00",
-      "en": "2026-12-12T21:03:32+00:00"
+      "vi": "machine",
+      "en": "machine"
     }
   },
   "d69cc4116886a287": {
     "id": "d69cc4116886a287",
-    "slug": "ai-d69cc4",
+    "slug": "trong-thoi-dai-ai-tre-em-con-can-phat-trien-ky-nang-doc-khon-d69cc4",
     "url": "https://sspai.com/post/118462",
     "source": {
       "id": "sspai-cn",
@@ -15867,13 +15963,13 @@
     "original_lang": "zh-CN",
     "title": {
       "zh-CN": "AI 时代，孩子还需要培养阅读能力吗？",
-      "vi": "AI 时代，孩子还需要培养阅读能力吗？",
-      "en": "AI 时代，孩子还需要培养阅读能力吗？"
+      "vi": "Trong thời đại AI, trẻ em còn cần phát triển kỹ năng đọc không?",
+      "en": "In the AI ​​era, do children still need to develop reading skills?"
     },
     "summary": {
       "zh-CN": "人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。 查看全文",
-      "vi": "人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。 查看全文",
-      "en": "人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。 查看全文"
+      "vi": "Mọi người sẽ chọn con đường ít nỗ lực nhất. Khi đó, không chỉ nguyên lý hoạt động của AI mà chính sản phẩm công việc của AI cũng sẽ trở thành “hộp đen”. Xem toàn văn",
+      "en": "People will choose the path with the least effort. At that time, not only the working principle of AI, but also the work output of AI itself will become a \"black box\". View full text"
     },
     "categories": [
       "ai"
@@ -15884,12 +15980,8 @@
     "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": false,
-      "en": false
-    },
-    "translate_attempts": {
-      "vi": 1,
-      "en": 1
+      "vi": "machine",
+      "en": "machine"
     }
   },
   "6f35d28347aacf68": {
@@ -15956,6 +16048,44 @@
     },
     "categories": [
       "ai"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.05,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "8993ac0940eae8fe": {
+    "id": "8993ac0940eae8fe",
+    "slug": "thiet-bi-chung-ta-mua-co-thuc-su-thuoc-ve-chung-ta-khong-mot-8993ac",
+    "url": "https://sspai.com/post/118271",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "纳兰音韵",
+    "published_at": "2026-12-13T02:48:46+00:00",
+    "fetched_at": "2026-12-13T17:59:54.752524+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
+      "vi": "Thiết bị chúng ta mua có thực sự thuộc về chúng ta không? Một báo cáo quan sát từ người tiêu dùng thông thường",
+      "en": "Does the equipment we buy really belong to us? An observation report from ordinary consumers"
+    },
+    "summary": {
+      "zh-CN": "如果一台设备在物理上属于你，在软件和固件层面却始终由厂商决定你能做什么，那么你究竟拥有了这台设备的多少？ 查看全文",
+      "vi": "Nếu một thiết bị thực sự thuộc về bạn, nhưng nhà sản xuất luôn quyết định những gì bạn có thể làm ở cấp độ phần mềm và chương trình cơ sở, thì bạn thực sự sở hữu bao nhiêu phần của thiết bị này? Xem toàn văn",
+      "en": "If a device physically belongs to you, but the manufacturer always decides what you can do at the software and firmware level, then how much of this device do you really own? View full text"
+    },
+    "categories": [
+      "dev"
     ],
     "tags": [],
     "difficulty": null,
@@ -17229,11 +17359,11 @@
     "original_lang": "en",
     "title": {
       "en": "Here’s your first look at the new Android Auto UI with a light theme and Quick Settings",
-      "vi": "Here’s your first look at the new Android Auto UI with a light theme and Quick Settings"
+      "vi": "Đây là cái nhìn đầu tiên của bạn về Giao diện người dùng Android Auto mới với chủ đề nhẹ nhàng và Cài đặt nhanh"
     },
     "summary": {
       "en": "Android Auto's new UI is almost here.",
-      "vi": "Android Auto's new UI is almost here."
+      "vi": "Giao diện người dùng mới của Android Auto sắp ra mắt."
     },
     "categories": [
       "android"
@@ -17244,13 +17374,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 3
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-09T08:19:51+00:00"
+      "vi": "machine"
     }
   },
   "552752e135da6d3c": {
@@ -17270,11 +17394,11 @@
     "original_lang": "en",
     "title": {
       "en": "Spotify’s latest bug is locking users out of their listening stats, settings, and more",
-      "vi": "Spotify’s latest bug is locking users out of their listening stats, settings, and more"
+      "vi": "Lỗi mới nhất của Spotify đang khóa người dùng khỏi các số liệu thống kê, cài đặt nghe và hơn thế nữa"
     },
     "summary": {
       "en": "Thankfully, playback works just fine.",
-      "vi": "Thankfully, playback works just fine."
+      "vi": "Rất may, phát lại hoạt động tốt."
     },
     "categories": [
       "hardware"
@@ -17285,10 +17409,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 1
+      "vi": "machine"
     }
   },
   "ffbcd371e948ddd6": {
@@ -17343,11 +17464,11 @@
     "original_lang": "en",
     "title": {
       "en": "Gemini in Chrome can now use your saved skills automatically",
-      "vi": "Gemini in Chrome can now use your saved skills automatically"
+      "vi": "Gemini trong Chrome hiện có thể tự động sử dụng các kỹ năng đã lưu của bạn"
     },
     "summary": {
       "en": "It's now also easier to create new skills.",
-      "vi": "It's now also easier to create new skills."
+      "vi": "Bây giờ việc tạo ra các kỹ năng mới cũng dễ dàng hơn."
     },
     "categories": [
       "browser",
@@ -17361,7 +17482,9 @@
     "score": 1.01,
     "howto": true,
     "reading_time_min": 1,
-    "translated": {}
+    "translated": {
+      "vi": "machine"
+    }
   },
   "4caa481d725e150b": {
     "id": "4caa481d725e150b",
@@ -17380,11 +17503,11 @@
     "original_lang": "en",
     "title": {
       "en": "Running iOS on your Android phone is now as simple as sideloading an APK",
-      "vi": "Running iOS on your Android phone is now as simple as sideloading an APK"
+      "vi": "Chạy iOS trên điện thoại Android của bạn giờ đây đơn giản như tải APK"
     },
     "summary": {
       "en": "iDroid lets you set up iOS 27 on your Android in minutes.",
-      "vi": "iDroid lets you set up iOS 27 on your Android in minutes."
+      "vi": "iDroid cho phép bạn thiết lập iOS 27 trên Android trong vài phút."
     },
     "categories": [
       "android",
@@ -17395,7 +17518,9 @@
     "score": 1.01,
     "howto": true,
     "reading_time_min": 1,
-    "translated": {}
+    "translated": {
+      "vi": "machine"
+    }
   },
   "95067d171bc4ab81": {
     "id": "95067d171bc4ab81",
@@ -18208,11 +18333,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "Google tăng sức ép lên Photoshop với AI tạo ảnh thế hệ mới",
-      "en": "Google tăng sức ép lên Photoshop với AI tạo ảnh thế hệ mới"
+      "en": "Google increases pressure on Photoshop with new generation image creation AI"
     },
     "summary": {
       "vi": "Nano Banana 3 không chỉ tạo ảnh từ câu lệnh mà còn hỗ trợ tách lớp và chỉnh sửa từng đối tượng tương tự các phần mềm thiết kế chuyên nghiệp.",
-      "en": "Nano Banana 3 không chỉ tạo ảnh từ câu lệnh mà còn hỗ trợ tách lớp và chỉnh sửa từng đối tượng tương tự các phần mềm thiết kế chuyên nghiệp."
+      "en": "Nano Banana 3 not only creates images from commands but also supports layer separation and editing of each object similar to professional design software."
     },
     "categories": [
       "ai"
@@ -18223,10 +18348,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": false
-    },
-    "translate_attempts": {
-      "en": 1
+      "en": "machine"
     }
   },
   "a92b7a7e4d3b7850": {
@@ -18246,11 +18368,11 @@
     "original_lang": "en",
     "title": {
       "en": "Google will spin up quantum computer at MIT in 2028",
-      "vi": "Google will spin up quantum computer at MIT in 2028"
+      "vi": "Google sẽ sản xuất máy tính lượng tử tại MIT vào năm 2028"
     },
     "summary": {
       "en": "Google is being paid an undisclosed sum to build and operate the computer for MIT.",
-      "vi": "Google is being paid an undisclosed sum to build and operate the computer for MIT."
+      "vi": "Google đang được trả một khoản tiền không được tiết lộ để xây dựng và vận hành máy tính cho MIT."
     },
     "categories": [
       "linux"
@@ -18260,7 +18382,9 @@
     "score": 1.0,
     "howto": true,
     "reading_time_min": 1,
-    "translated": {}
+    "translated": {
+      "vi": "machine"
+    }
   },
   "7ae593d298746aa9": {
     "id": "7ae593d298746aa9",
@@ -18279,11 +18403,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "Samsung đặt cược lớn vào Galaxy Z Fold9 bản gập rộng",
-      "en": "Samsung đặt cược lớn vào Galaxy Z Fold9 bản gập rộng"
+      "en": "Samsung bets big on the wide folding Galaxy Z Fold9"
     },
     "summary": {
       "vi": "Kế hoạch sản xuất năm 2027 cho thấy Samsung ưu tiên phiên bản Galaxy Z Fold9 gập rộng gấp đôi bản Ultra, đồng thời điều chỉnh giảm tổng sản lượng smartphone.",
-      "en": "Kế hoạch sản xuất năm 2027 cho thấy Samsung ưu tiên phiên bản Galaxy Z Fold9 gập rộng gấp đôi bản Ultra, đồng thời điều chỉnh giảm tổng sản lượng smartphone."
+      "en": "The 2027 production plan shows that Samsung prioritizes the folding Galaxy Z Fold9 version, which is twice as wide as the Ultra version, while adjusting to reduce total smartphone output."
     },
     "categories": [
       "android"
@@ -18293,7 +18417,9 @@
     "score": 1.0,
     "howto": true,
     "reading_time_min": 1,
-    "translated": {}
+    "translated": {
+      "en": "machine"
+    }
   },
   "67d266fb871762bf": {
     "id": "67d266fb871762bf",
@@ -18312,11 +18438,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "TikTok bị phạt tại Úc",
-      "en": "TikTok bị phạt tại Úc"
+      "en": "TikTok was fined in Australia"
     },
     "summary": {
       "vi": "Một năm trước, Úc trở thành quốc gia tiên phong ban hành luật điều chỉnh việc truy cập mạng xã hội đối với trẻ em dưới 16 tuổi và TikTok là công ty đầu tiên bị phạt vì không tuân thủ quy định.",
-      "en": "Một năm trước, Úc trở thành quốc gia tiên phong ban hành luật điều chỉnh việc truy cập mạng xã hội đối với trẻ em dưới 16 tuổi và TikTok là công ty đầu tiên bị phạt vì không tuân thủ quy định."
+      "en": "A year ago, Australia became the pioneer country to enact laws regulating social media access for children under 16 years old, and TikTok was the first company to be fined for non-compliance with the regulations."
     },
     "categories": [
       "ios"
@@ -18326,7 +18452,9 @@
     "score": 1.0,
     "howto": true,
     "reading_time_min": 1,
-    "translated": {}
+    "translated": {
+      "en": "machine"
+    }
   },
   "156ca4ac4d7e907f": {
     "id": "156ca4ac4d7e907f",
@@ -18345,11 +18473,11 @@
     "original_lang": "en",
     "title": {
       "en": "SpaceX wins 7-2 zoning vote for $50 billion, 6-gigawatt Colossus 3 AI data center in Arizona despite huge public opposition",
-      "vi": "SpaceX wins 7-2 zoning vote for $50 billion, 6-gigawatt Colossus 3 AI data center in Arizona despite huge public opposition"
+      "vi": "SpaceX giành chiến thắng trong cuộc bỏ phiếu phân vùng 7-2 cho trung tâm dữ liệu AI Colossus 3 công suất 6 gigawatt trị giá 50 tỷ USD ở Arizona bất chấp sự phản đối rất lớn của…"
     },
     "summary": {
       "en": "A zoning commission in Arizona has given SpaceX approval to use land to build a new six-gigawatt AI data center, despite huge public opposition to the move in a near-10 hour public meeting.",
-      "vi": "A zoning commission in Arizona has given SpaceX approval to use land to build a new six-gigawatt AI data center, despite huge public opposition to the move in a near-10 hour public meeting."
+      "vi": "Một ủy ban quy hoạch ở Arizona đã cấp phép cho SpaceX sử dụng đất để xây dựng một trung tâm dữ liệu AI mới có công suất 6 gigawatt, bất chấp sự phản đối rất lớn của công chúng đối với động thái này trong một cuộc họp công khai kéo dài gần 10 giờ."
     },
     "categories": [
       "ai"
@@ -18359,7 +18487,9 @@
     "score": 1.0,
     "howto": true,
     "reading_time_min": 1,
-    "translated": {}
+    "translated": {
+      "vi": "machine"
+    }
   },
   "e8d1dc62aa15db24": {
     "id": "e8d1dc62aa15db24",
@@ -18378,11 +18508,11 @@
     "original_lang": "en",
     "title": {
       "en": "Elon Musk plans to build massive 64-foot-tall wall around Colossus AI data center power plant to reduce noise pollution",
-      "vi": "Elon Musk plans to build massive 64-foot-tall wall around Colossus AI data center power plant to reduce noise pollution"
+      "vi": "Elon Musk có kế hoạch xây dựng bức tường khổng lồ cao 64 foot xung quanh nhà máy điện của trung tâm dữ liệu Colossus AI để giảm ô nhiễm tiếng ồn"
     },
     "summary": {
       "en": "The 64-foot-tall wall should help absorb and redirect some of the noise produced by the powerplant away from its neighbors.",
-      "vi": "The 64-foot-tall wall should help absorb and redirect some of the noise produced by the powerplant away from its neighbors."
+      "vi": "Bức tường cao 64 feet sẽ giúp hấp thụ và chuyển hướng một số tiếng ồn do nhà máy điện tạo ra ra xa các nhà lân cận."
     },
     "categories": [
       "ai"
@@ -18392,7 +18522,9 @@
     "score": 1.0,
     "howto": true,
     "reading_time_min": 1,
-    "translated": {}
+    "translated": {
+      "vi": "machine"
+    }
   },
   "41ebffb526109690": {
     "id": "41ebffb526109690",
@@ -18411,11 +18543,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "Người dùng Netflix tại Việt Nam sắp phải trả phí cao hơn",
-      "en": "Người dùng Netflix tại Việt Nam sắp phải trả phí cao hơn"
+      "en": "Netflix users in Vietnam are about to pay higher fees"
     },
     "summary": {
       "vi": "Netflix đang điều chỉnh giá cả 4 gói thuê bao tại Việt Nam với mức tăng lên đến 16,5%, song chưa áp dụng đồng loạt trên các tài khoản.",
-      "en": "Netflix đang điều chỉnh giá cả 4 gói thuê bao tại Việt Nam với mức tăng lên đến 16,5%, song chưa áp dụng đồng loạt trên các tài khoản."
+      "en": "Netflix is ​​adjusting the price of 4 subscription packages in Vietnam with an increase of up to 16.5%, but it has not yet been applied simultaneously to all accounts."
     },
     "categories": [
       "ios"
@@ -18425,7 +18557,9 @@
     "score": 1.0,
     "howto": true,
     "reading_time_min": 1,
-    "translated": {}
+    "translated": {
+      "en": "machine"
+    }
   },
   "0c7e75def56d749c": {
     "id": "0c7e75def56d749c",
@@ -18444,11 +18578,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "Apple Watch hết pin nhanh: 3 chỗ cần chỉnh, từ Màn hình luôn bật tới Chế độ nguồn điện thấp",
-      "en": "Apple Watch hết pin nhanh: 3 chỗ cần chỉnh, từ Màn hình luôn bật tới Chế độ nguồn điện thấp"
+      "en": "Apple Watch runs out of battery quickly: 3 things to adjust, from Always-On Display to Low Power Mode"
     },
     "summary": {
       "vi": "Đồng hồ đeo từ sáng mà chưa tới tối đã báo pin yếu. Trước khi nghĩ tới chuyện pin chai, anh em có thể kiểm tra ba thứ chạy suốt ngày trên đồng hồ: Màn hình luôn bật, các tính năng đo và nhận dữ",
-      "en": "Đồng hồ đeo từ sáng mà chưa tới tối đã báo pin yếu. Trước khi nghĩ tới chuyện pin chai, anh em có thể kiểm tra ba thứ chạy suốt ngày trên đồng hồ: Màn hình luôn bật, các tính năng đo và nhận dữ"
+      "en": "The watch has been worn since morning but before evening it says low battery. Before thinking about the battery, you can check three things that run all day on the watch: Always-on screen, measurement and data reception features."
     },
     "categories": [
       "hardware",
@@ -18459,7 +18593,9 @@
     "score": 1.0,
     "howto": true,
     "reading_time_min": 1,
-    "translated": {}
+    "translated": {
+      "en": "machine"
+    }
   },
   "662590492d7a0986": {
     "id": "662590492d7a0986",
@@ -18478,11 +18614,11 @@
     "original_lang": "en",
     "title": {
       "en": "FAA drone noise complaints triple as residents build devices to track obnoxious 'flying leaf blower' delivery drones",
-      "vi": "FAA drone noise complaints triple as residents build devices to track obnoxious 'flying leaf blower' delivery drones"
+      "vi": "Khiếu nại về tiếng ồn của máy bay không người lái FAA tăng gấp ba khi người dân chế tạo thiết bị để theo dõi máy bay không người lái giao hàng 'máy thổi lá' đáng ghét"
     },
     "summary": {
       "en": "As more delivery drones get deployed, more noise complaints are being filed, and people are building their own drone trackers showing how often the drones pass by their homes.",
-      "vi": "As more delivery drones get deployed, more noise complaints are being filed, and people are building their own drone trackers showing how often the drones pass by their homes."
+      "vi": "Khi nhiều máy bay không người lái giao hàng được triển khai, nhiều khiếu nại về tiếng ồn được đưa ra hơn và mọi người đang xây dựng thiết bị theo dõi máy bay không người lái của riêng mình để hiển thị tần suất máy bay không người lái đi ngang qua nhà của họ."
     },
     "categories": [
       "hardware"
@@ -18492,7 +18628,9 @@
     "score": 1.0,
     "howto": true,
     "reading_time_min": 1,
-    "translated": {}
+    "translated": {
+      "vi": "machine"
+    }
   },
   "d9c39429d489eec5": {
     "id": "d9c39429d489eec5",
@@ -31468,6 +31606,39 @@
     },
     "hidden": false,
     "slug": "loi-khuyen-cho-nhung-nguoi-dang-dung-android-677923"
+  },
+  "8832fbc0b85c51c9": {
+    "id": "8832fbc0b85c51c9",
+    "slug": "build-an-n8n-ai-agent-with-gmi-clouds-community-node-8832fb",
+    "url": "https://dev.to/himanshu_748/build-an-n8n-ai-agent-with-gmi-clouds-community-node-30m6",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "Himanshu Kumar",
+    "published_at": "2026-11-27T15:47:15+00:00",
+    "fetched_at": "2026-12-13T17:59:54.752524+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Build an n8n AI Agent with GMI Cloud's community node",
+      "vi": "Build an n8n AI Agent with GMI Cloud's community node"
+    },
+    "summary": {
+      "en": "I wanted an n8n AI Agent that talks to GMI Cloud without me pasting a custom OpenAI base URL into the",
+      "vi": "I wanted an n8n AI Agent that talks to GMI Cloud without me pasting a custom OpenAI base URL into the"
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 0.68,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {}
   },
   "f40b528329589c5c": {
     "id": "f40b528329589c5c",
