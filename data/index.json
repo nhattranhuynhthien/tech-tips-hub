@@ -3496,6 +3496,45 @@
       "vi": "machine"
     }
   },
+  "ce95da526b7f1484": {
+    "id": "ce95da526b7f1484",
+    "slug": "ai-agents-in-google-chat-now-support-message-streaming-and-s-ce95da",
+    "url": "http://workspaceupdates.googleblog.com/2026/12/ai-agents-in-google-chat-now-support-message-streaming-and-sessions-for-an-improved-experience.html",
+    "source": {
+      "id": "workspace-updates",
+      "name": "Google Workspace Updates",
+      "site_url": "https://workspaceupdates.googleblog.com",
+      "kind": "news",
+      "content_type": "vendor"
+    },
+    "author": "Paul Jiménez Vela (noreply@blogger.com)",
+    "published_at": "2026-12-16T16:23:16+00:00",
+    "fetched_at": "2026-12-16T21:49:59.513089+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "AI agents in Google Chat now support message streaming and sessions for an improved experience",
+      "vi": "AI agents in Google Chat now support message streaming and sessions for an improved experience"
+    },
+    "summary": {
+      "en": "With enhancements to the Google Chat API, developers can now build AI agents in Google Chat using real-time message streaming and conversation sessions to provide responsive, multi-turn agent experiences across web, Android, and iOS. Organize conversations into sessions Turning…",
+      "vi": "With enhancements to the Google Chat API, developers can now build AI agents in Google Chat using real-time message streaming and conversation sessions to provide responsive, multi-turn agent experiences across web, Android, and iOS. Organize conversations into sessions Turning…"
+    },
+    "categories": [
+      "ai",
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
   "77e32da8e58573a6": {
     "id": "77e32da8e58573a6",
     "slug": "sap-xep-va-truyen-dat-thong-tin-phuc-tap-bang-danh-sach-duoc-77e32d",
@@ -3531,41 +3570,6 @@
       "vi": "machine"
     },
     "hidden": false
-  },
-  "7b79f8be4c63a7e9": {
-    "id": "7b79f8be4c63a7e9",
-    "slug": "schedule-meetings-with-a-default-5-minute-buffer-in-google-c-7b79f8",
-    "url": "http://workspaceupdates.googleblog.com/2026/11/schedule-meetings-with-default-buffer-google-calendar.html",
-    "source": {
-      "id": "workspace-updates",
-      "name": "Google Workspace Updates",
-      "site_url": "https://workspaceupdates.googleblog.com",
-      "kind": "news",
-      "content_type": "vendor"
-    },
-    "author": "Dan C (noreply@blogger.com)",
-    "published_at": "2026-11-16T14:41:41+00:00",
-    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Schedule meetings with a default 5-minute buffer in Google Calendar",
-      "vi": "Lên lịch cuộc họp với khoảng thời gian đệm 5 phút mặc định trong Lịch Google"
-    },
-    "summary": {
-      "en": "Back-to-back meetings can leave no time for a break in your day. To help you build in short breaks, we’re expanding the “Speedy meetings” setting in Google Calendar into new, per-calendar Event duration & buffer settings. Previously, Speedy meetings was an account-level setting…",
-      "vi": "Những cuộc họp liên tiếp có thể khiến bạn không có thời gian để nghỉ ngơi trong ngày. Để giúp bạn xây dựng các khoảng thời gian nghỉ ngắn, chúng tôi đang mở rộng cài đặt “Cuộc họp nhanh” trong Lịch Google thành cài đặt thời gian đệm và thời lượng sự kiện mới theo lịch. Trước đây, Cuộc họp nhanh chóng là cài đặt cấp…"
-    },
-    "categories": [
-      "office"
-    ],
-    "tags": [],
-    "difficulty": "easy",
-    "score": 1.49,
-    "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    }
   },
   "673a0004d679b424": {
     "id": "673a0004d679b424",
@@ -3603,6 +3607,41 @@
     "translated": {
       "vi": "machine",
       "en": "machine"
+    }
+  },
+  "7b79f8be4c63a7e9": {
+    "id": "7b79f8be4c63a7e9",
+    "slug": "schedule-meetings-with-a-default-5-minute-buffer-in-google-c-7b79f8",
+    "url": "http://workspaceupdates.googleblog.com/2026/11/schedule-meetings-with-default-buffer-google-calendar.html",
+    "source": {
+      "id": "workspace-updates",
+      "name": "Google Workspace Updates",
+      "site_url": "https://workspaceupdates.googleblog.com",
+      "kind": "news",
+      "content_type": "vendor"
+    },
+    "author": "Dan C (noreply@blogger.com)",
+    "published_at": "2026-11-16T14:41:41+00:00",
+    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Schedule meetings with a default 5-minute buffer in Google Calendar",
+      "vi": "Lên lịch cuộc họp với khoảng thời gian đệm 5 phút mặc định trong Lịch Google"
+    },
+    "summary": {
+      "en": "Back-to-back meetings can leave no time for a break in your day. To help you build in short breaks, we’re expanding the “Speedy meetings” setting in Google Calendar into new, per-calendar Event duration & buffer settings. Previously, Speedy meetings was an account-level setting…",
+      "vi": "Những cuộc họp liên tiếp có thể khiến bạn không có thời gian để nghỉ ngơi trong ngày. Để giúp bạn xây dựng các khoảng thời gian nghỉ ngắn, chúng tôi đang mở rộng cài đặt “Cuộc họp nhanh” trong Lịch Google thành cài đặt thời gian đệm và thời lượng sự kiện mới theo lịch. Trước đây, Cuộc họp nhanh chóng là cài đặt cấp…"
+    },
+    "categories": [
+      "office"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.49,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
     }
   },
   "b24b57126d519d21": {
@@ -6454,6 +6493,120 @@
       "vi": "machine"
     }
   },
+  "c48bd5621c87703b": {
+    "id": "c48bd5621c87703b",
+    "slug": "24-year-old-oracle24shell-database-flaw-lets-remote-hackers-c48bd5",
+    "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands",
+    "source": {
+      "id": "bleepingcomputer",
+      "name": "BleepingComputer",
+      "site_url": "https://www.bleepingcomputer.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Bill Toulas",
+    "published_at": "2026-12-16T18:15:05+00:00",
+    "fetched_at": "2026-12-16T21:49:59.513089+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+      "vi": "24-year-old Oracle24Shell database flaw lets remote hackers run commands"
+    },
+    "summary": {
+      "en": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges.",
+      "vi": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges."
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "636e088b9d0d3304": {
+    "id": "636e088b9d0d3304",
+    "slug": "amazons-iphone-app-adds-dark-mode-heres-how-to-enable-it-636e08",
+    "url": "https://9to5mac.com/2026/12/16/amazons-iphone-app-adds-dark-mode-heres-how-to-enable-it",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Ryan Christoffel",
+    "published_at": "2026-12-16T14:53:00+00:00",
+    "fetched_at": "2026-12-16T21:49:59.513089+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Amazon’s iPhone app adds dark mode, here’s how to enable it",
+      "vi": "Amazon’s iPhone app adds dark mode, here’s how to enable it"
+    },
+    "summary": {
+      "en": "Amazon’s iPhone app has long been one of the most popular apps that doesn’t support dark mode. But that’s finally changed, with a new dark appearance available in beta. Here’s how to enable it.",
+      "vi": "Amazon’s iPhone app has long been one of the most popular apps that doesn’t support dark mode. But that’s finally changed, with a new dark appearance available in beta. Here’s how to enable it."
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "7bfef3730cedc106": {
+    "id": "7bfef3730cedc106",
+    "slug": "how-to-delete-your-amazon-browsing-history-when-shopping-for-7bfef3",
+    "url": "https://lifehacker.com/tech/delete-your-amazon-search-history-when-shopping-for-gifts",
+    "source": {
+      "id": "lifehacker",
+      "name": "Lifehacker",
+      "site_url": "https://lifehacker.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Emily Long",
+    "published_at": "2026-12-16T17:30:00+00:00",
+    "fetched_at": "2026-12-16T21:49:59.513089+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "How to Delete Your Amazon Browsing History When Shopping for Gifts",
+      "vi": "How to Delete Your Amazon Browsing History When Shopping for Gifts"
+    },
+    "summary": {
+      "en": "Pause or delete your browsing history so you don't spoil the surprise.",
+      "vi": "Pause or delete your browsing history so you don't spoil the surprise."
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
   "009d89703dd91abd": {
     "id": "009d89703dd91abd",
     "slug": "chinh-sua-toan-bo-ban-trinh-bay-voi-gemini-trong-google-tran-009d89",
@@ -8830,6 +8983,162 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "4ff11eefc114d186": {
+    "id": "4ff11eefc114d186",
+    "slug": "hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-4ff11e",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts",
+    "source": {
+      "id": "bleepingcomputer",
+      "name": "BleepingComputer",
+      "site_url": "https://www.bleepingcomputer.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Lawrence Abrams",
+    "published_at": "2026-12-16T20:42:34+00:00",
+    "fetched_at": "2026-12-16T21:49:59.513089+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "vi": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts"
+    },
+    "summary": {
+      "en": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications.",
+      "vi": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications."
+    },
+    "categories": [
+      "security"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "fb35ad3c330ae658": {
+    "id": "fb35ad3c330ae658",
+    "slug": "discord-users-today-is-the-day-to-check-on-those-scary-new-p-fb35ad",
+    "url": "https://9to5google.com/2026/12/16/discord-users-today-is-the-day-to-check-on-those-scary-new-privacy-settings",
+    "source": {
+      "id": "9to5google",
+      "name": "9to5Google",
+      "site_url": "https://9to5google.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Nicholas Sutrich",
+    "published_at": "2026-12-16T13:19:38+00:00",
+    "fetched_at": "2026-12-16T21:49:59.513089+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Discord users, today is the day to check on those scary new privacy settings",
+      "vi": "Discord users, today is the day to check on those scary new privacy settings"
+    },
+    "summary": {
+      "en": "Discord made sweeping changes to its privacy policy and in-app data collection that you need to know about.",
+      "vi": "Discord made sweeping changes to its privacy policy and in-app data collection that you need to know about."
+    },
+    "categories": [
+      "security"
+    ],
+    "tags": [
+      "privacy"
+    ],
+    "difficulty": "easy",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "e74b7f3dfabf3496": {
+    "id": "e74b7f3dfabf3496",
+    "slug": "i-tried-claudes-new-ai-agent-and-its-surprisingly-useful-but-e74b7f",
+    "url": "https://lifehacker.com/tech/i-tried-claude-duet-and-its-surprisingly-useful-but-pricey",
+    "source": {
+      "id": "lifehacker",
+      "name": "Lifehacker",
+      "site_url": "https://lifehacker.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Khamosh Pathak",
+    "published_at": "2026-12-16T16:30:00+00:00",
+    "fetched_at": "2026-12-16T21:49:59.513089+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "I Tried Claude's New AI Agent, and It's Surprisingly Useful (but Pricey)",
+      "vi": "I Tried Claude's New AI Agent, and It's Surprisingly Useful (but Pricey)"
+    },
+    "summary": {
+      "en": "Anthropic's proactive AI assistant finds things to do without being asked, but all that enthusiasm comes at a cost.",
+      "vi": "Anthropic's proactive AI assistant finds things to do without being asked, but all that enthusiasm comes at a cost."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [
+      "claude"
+    ],
+    "difficulty": "medium",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "c71c608d4c65d5af": {
+    "id": "c71c608d4c65d5af",
+    "slug": "these-dewalt-tools-are-at-their-lowest-prices-of-the-year-ri-c71c60",
+    "url": "https://lifehacker.com/home/dewalt-tools-at-their-lowest-price-of-the-year",
+    "source": {
+      "id": "lifehacker",
+      "name": "Lifehacker",
+      "site_url": "https://lifehacker.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Becca Lewis",
+    "published_at": "2026-12-16T15:30:00+00:00",
+    "fetched_at": "2026-12-16T21:49:59.513089+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "These DeWalt Tools Are at Their Lowest Prices of the Year Right Now",
+      "vi": "These DeWalt Tools Are at Their Lowest Prices of the Year Right Now"
+    },
+    "summary": {
+      "en": "It's a great time to save on gifts or build your own DIY tool library.",
+      "vi": "It's a great time to save on gifts or build your own DIY tool library."
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "73d60418285cd4ad": {
@@ -12484,7 +12793,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "0fd411b8805d2e48": {
@@ -12522,7 +12831,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "d8918f1c51421b4b": {
@@ -12597,6 +12906,84 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "78a5dcc7b0736453": {
+    "id": "78a5dcc7b0736453",
+    "slug": "which-local-ai-model-can-your-computer-run-78a5dc",
+    "url": "https://feed.itsfoss.com/link/24361/17571173/which-local-llm",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Abhishek Prakash",
+    "published_at": "2026-12-16T14:13:09+00:00",
+    "fetched_at": "2026-12-16T21:49:59.513089+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Which Local AI Model Can Your Computer Run?",
+      "vi": "Which Local AI Model Can Your Computer Run?"
+    },
+    "summary": {
+      "en": "How do you know which LLMs you can run locally on your Linux system? There are tools for this task but they have their own limitations.",
+      "vi": "How do you know which LLMs you can run locally on your Linux system? There are tools for this task but they have their own limitations."
+    },
+    "categories": [
+      "ai",
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "35d15ce49e32ac79": {
+    "id": "35d15ce49e32ac79",
+    "slug": "polo-a-wayland-compositor-for-mate-moves-to-the-official-git-35d15c",
+    "url": "https://www.omgubuntu.co.uk/2026/12/polo-mate-wayland-compositor-official-github",
+    "source": {
+      "id": "omgubuntu",
+      "name": "OMG! Ubuntu!",
+      "site_url": "https://www.omgubuntu.co.uk",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Joey Sneddon",
+    "published_at": "2026-12-16T17:16:41+00:00",
+    "fetched_at": "2026-12-16T21:49:59.513089+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Polo, a Wayland compositor for MATE, moves to the official GitHub",
+      "vi": "Polo, a Wayland compositor for MATE, moves to the official GitHub"
+    },
+    "summary": {
+      "en": "Polo, a community-built Wayland compositor for the MATE desktop, is now being developed under the MATE umbrella. Created by Kerem Söke, Polo wants to keep MATE under Wayland working as ‘closely as possible’ to how it does on X11. This avoids duct-taping add-ons and compromises…",
+      "vi": "Polo, a community-built Wayland compositor for the MATE desktop, is now being developed under the MATE umbrella. Created by Kerem Söke, Polo wants to keep MATE under Wayland working as ‘closely as possible’ to how it does on X11. This avoids duct-taping add-ons and compromises…"
+    },
+    "categories": [
+      "linux",
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "c80c5fcac2e3fe98": {
@@ -12952,42 +13339,44 @@
       "en": "machine"
     }
   },
-  "8304ef5f4f46473a": {
-    "id": "8304ef5f4f46473a",
-    "slug": "ubuntu-users-blast-canonical-for-slow-kernel-security-fix-8304ef",
-    "url": "https://www.omgubuntu.co.uk/2026/11/ubuntu-fix-tcp-bug-criticism",
+  "43c0f01b1d2e1843": {
+    "id": "43c0f01b1d2e1843",
+    "slug": "how-to-use-evals-to-make-github-copilot-more-effective-43c0f0",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
     "source": {
-      "id": "omgubuntu",
-      "name": "OMG! Ubuntu!",
-      "site_url": "https://www.omgubuntu.co.uk",
-      "kind": "tips",
-      "content_type": "article"
+      "id": "githubblog",
+      "name": "GitHub Blog",
+      "site_url": "https://github.blog",
+      "kind": "news",
+      "content_type": "vendor"
     },
-    "author": "Joey Sneddon",
-    "published_at": "2026-11-04T23:47:18+00:00",
-    "fetched_at": "2026-11-07T10:25:58.721404+00:00",
+    "author": "Kay Venkatrajan",
+    "published_at": "2026-12-16T17:31:44+00:00",
+    "fetched_at": "2026-12-16T21:49:59.513089+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Ubuntu users blast Canonical for slow kernel security fix",
-      "vi": "Người dùng Ubuntu phản đối Canonical để sửa lỗi bảo mật kernel chậm"
+      "en": "How to use evals to make GitHub Copilot more effective",
+      "vi": "How to use evals to make GitHub Copilot more effective"
     },
     "summary": {
-      "en": "Canonical is fixing a critical Linux kernel flaw in Ubuntu, weeks after Debian and other distros did – and users aren’t happy about the wait. As of 3 November, patched kernels for CVE-2026-98432 are in testing for Ubuntu 22.04, 24.04 and 26.04 LTS, but are yet to hit the stable…",
-      "vi": "Canonical đang sửa một lỗ hổng nghiêm trọng trong nhân Linux trong Ubuntu, vài tuần sau khi Debian và các bản phân phối khác sửa lỗi – và người dùng không hài lòng về việc phải chờ đợi. Kể từ ngày 3 tháng 11, các nhân được vá cho CVE-2026-98432 đang được thử nghiệm cho Ubuntu 22.04, 24.04 và 26.04 LTS, nhưng vẫn chưa…"
+      "en": "This step-by-step guide will help you make and improve the skills you use every day.",
+      "vi": "This step-by-step guide will help you make and improve the skills you use every day."
     },
     "categories": [
-      "linux",
-      "security"
+      "ai",
+      "dev"
     ],
     "tags": [],
-    "difficulty": "advanced",
-    "score": 1.18,
+    "difficulty": "medium",
+    "score": 1.19,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": "machine"
+      "vi": false
     },
-    "hidden": false
+    "translate_attempts": {
+      "vi": 1
+    }
   },
   "aab59505e3bb3ce7": {
     "id": "aab59505e3bb3ce7",
@@ -13061,41 +13450,42 @@
       "en": "machine"
     }
   },
-  "d5d383be6d2d90ea": {
-    "id": "d5d383be6d2d90ea",
-    "url": "https://feed.itsfoss.com/link/24361/17502832/beamfs-linux-filesystem-proposal",
+  "8304ef5f4f46473a": {
+    "id": "8304ef5f4f46473a",
+    "slug": "ubuntu-users-blast-canonical-for-slow-kernel-security-fix-8304ef",
+    "url": "https://www.omgubuntu.co.uk/2026/11/ubuntu-fix-tcp-bug-criticism",
     "source": {
-      "id": "itsfoss",
-      "name": "It's FOSS",
-      "site_url": "https://itsfoss.com",
+      "id": "omgubuntu",
+      "name": "OMG! Ubuntu!",
+      "site_url": "https://www.omgubuntu.co.uk",
       "kind": "tips",
       "content_type": "article"
     },
-    "author": "Sourav Rudra",
-    "published_at": "2026-10-22T14:39:35+00:00",
-    "fetched_at": "2026-10-29T04:55:47.488469+00:00",
+    "author": "Joey Sneddon",
+    "published_at": "2026-11-04T23:47:18+00:00",
+    "fetched_at": "2026-11-07T10:25:58.721404+00:00",
     "original_lang": "en",
     "title": {
-      "en": "This Newly Proposed Linux Filesystem Can Fix Corrupted Data",
-      "vi": "Hệ thống tập tin Linux mới được đề xuất này có thể sửa dữ liệu bị hỏng"
+      "en": "Ubuntu users blast Canonical for slow kernel security fix",
+      "vi": "Người dùng Ubuntu phản đối Canonical để sửa lỗi bảo mật kernel chậm"
     },
     "summary": {
-      "en": "Aimed at hardware exposed to radiation, like satellites, BeamFS can repair data without keeping a second copy.",
-      "vi": "Nhắm vào phần cứng tiếp xúc với bức xạ, như vệ tinh, BeamFS có thể sửa chữa dữ liệu mà không cần giữ bản sao thứ hai."
+      "en": "Canonical is fixing a critical Linux kernel flaw in Ubuntu, weeks after Debian and other distros did – and users aren’t happy about the wait. As of 3 November, patched kernels for CVE-2026-98432 are in testing for Ubuntu 22.04, 24.04 and 26.04 LTS, but are yet to hit the stable…",
+      "vi": "Canonical đang sửa một lỗ hổng nghiêm trọng trong nhân Linux trong Ubuntu, vài tuần sau khi Debian và các bản phân phối khác sửa lỗi – và người dùng không hài lòng về việc phải chờ đợi. Kể từ ngày 3 tháng 11, các nhân được vá cho CVE-2026-98432 đang được thử nghiệm cho Ubuntu 22.04, 24.04 và 26.04 LTS, nhưng vẫn chưa…"
     },
     "categories": [
-      "linux"
+      "linux",
+      "security"
     ],
     "tags": [],
-    "difficulty": "medium",
+    "difficulty": "advanced",
     "score": 1.18,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
     },
-    "hidden": false,
-    "slug": "he-thong-tap-tin-linux-moi-duoc-de-xuat-nay-co-the-sua-du-li-d5d383"
+    "hidden": false
   },
   "32021d7a0a550440": {
     "id": "32021d7a0a550440",
@@ -13170,27 +13560,27 @@
       "en": "machine"
     }
   },
-  "287908b3e087f501": {
-    "id": "287908b3e087f501",
-    "url": "https://www.omgubuntu.co.uk/2026/10/ubuntu-php2shell-emudhra-security-fixes",
+  "d5d383be6d2d90ea": {
+    "id": "d5d383be6d2d90ea",
+    "url": "https://feed.itsfoss.com/link/24361/17502832/beamfs-linux-filesystem-proposal",
     "source": {
-      "id": "omgubuntu",
-      "name": "OMG! Ubuntu!",
-      "site_url": "https://www.omgubuntu.co.uk",
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
       "kind": "tips",
       "content_type": "article"
     },
-    "author": "Joey Sneddon",
-    "published_at": "2026-10-21T22:19:00+00:00",
-    "fetched_at": "2026-10-28T05:36:09.755308+00:00",
+    "author": "Sourav Rudra",
+    "published_at": "2026-10-22T14:39:35+00:00",
+    "fetched_at": "2026-10-29T04:55:47.488469+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Ubuntu rolls out php2shell, eMudhra certificate fixes",
-      "vi": "Ubuntu tung ra bản sửa lỗi php2shell, chứng chỉ eMudhra"
+      "en": "This Newly Proposed Linux Filesystem Can Fix Corrupted Data",
+      "vi": "Hệ thống tập tin Linux mới được đề xuất này có thể sửa dữ liệu bị hỏng"
     },
     "summary": {
-      "en": "Ubuntu has released security updates for the php2shell PHP flaw that’s led to websites being taken offline, and a key compromise at the eMudhra certificate authority. Desktop Ubuntu isn’t directly affected by php2shell, since PHP isn’t installed by default. The certificate issue is more of a…",
-      "vi": "Ubuntu đã phát hành các bản cập nhật bảo mật cho lỗ hổng php2shell PHP dẫn đến việc các trang web bị ngoại tuyến và một sự xâm phạm nghiêm trọng tại cơ quan cấp chứng chỉ eMudhra. Ubuntu dành cho máy tính để bàn không bị ảnh hưởng trực tiếp bởi php2shell vì PHP không được cài đặt theo mặc định. Vấn đề về chứng chỉ…"
+      "en": "Aimed at hardware exposed to radiation, like satellites, BeamFS can repair data without keeping a second copy.",
+      "vi": "Nhắm vào phần cứng tiếp xúc với bức xạ, như vệ tinh, BeamFS có thể sửa chữa dữ liệu mà không cần giữ bản sao thứ hai."
     },
     "categories": [
       "linux"
@@ -13204,7 +13594,7 @@
       "vi": "machine"
     },
     "hidden": false,
-    "slug": "ubuntu-tung-ra-ban-sua-loi-php2shell-chung-chi-emudhra-287908"
+    "slug": "he-thong-tap-tin-linux-moi-duoc-de-xuat-nay-co-the-sua-du-li-d5d383"
   },
   "2bced22ff0a4a800": {
     "id": "2bced22ff0a4a800",
@@ -13277,6 +13667,42 @@
       "en": "machine"
     }
   },
+  "287908b3e087f501": {
+    "id": "287908b3e087f501",
+    "url": "https://www.omgubuntu.co.uk/2026/10/ubuntu-php2shell-emudhra-security-fixes",
+    "source": {
+      "id": "omgubuntu",
+      "name": "OMG! Ubuntu!",
+      "site_url": "https://www.omgubuntu.co.uk",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Joey Sneddon",
+    "published_at": "2026-10-21T22:19:00+00:00",
+    "fetched_at": "2026-10-28T05:36:09.755308+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Ubuntu rolls out php2shell, eMudhra certificate fixes",
+      "vi": "Ubuntu tung ra bản sửa lỗi php2shell, chứng chỉ eMudhra"
+    },
+    "summary": {
+      "en": "Ubuntu has released security updates for the php2shell PHP flaw that’s led to websites being taken offline, and a key compromise at the eMudhra certificate authority. Desktop Ubuntu isn’t directly affected by php2shell, since PHP isn’t installed by default. The certificate issue is more of a…",
+      "vi": "Ubuntu đã phát hành các bản cập nhật bảo mật cho lỗ hổng php2shell PHP dẫn đến việc các trang web bị ngoại tuyến và một sự xâm phạm nghiêm trọng tại cơ quan cấp chứng chỉ eMudhra. Ubuntu dành cho máy tính để bàn không bị ảnh hưởng trực tiếp bởi php2shell vì PHP không được cài đặt theo mặc định. Vấn đề về chứng chỉ…"
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.18,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false,
+    "slug": "ubuntu-tung-ra-ban-sua-loi-php2shell-chung-chi-emudhra-287908"
+  },
   "09c11f07e58f7e0b": {
     "id": "09c11f07e58f7e0b",
     "url": "https://www.omgubuntu.co.uk/2026/10/firefox-fixes-emudhra-secuity-issue",
@@ -13314,45 +13740,6 @@
     },
     "hidden": false,
     "slug": "firefox-15801-mang-den-ban-sua-loi-bao-mat-chung-chi-emudhra-09c11f"
-  },
-  "24667ebd409b6cab": {
-    "id": "24667ebd409b6cab",
-    "url": "https://www.omgubuntu.co.uk/2026/10/bleachbit-606-update-speed-boost",
-    "source": {
-      "id": "omgubuntu",
-      "name": "OMG! Ubuntu!",
-      "site_url": "https://www.omgubuntu.co.uk",
-      "kind": "tips",
-      "content_type": "article"
-    },
-    "author": "Joey Sneddon",
-    "published_at": "2026-10-19T23:57:44+00:00",
-    "fetched_at": "2026-10-28T05:36:09.755308+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "BleachBit 6.0.6 fixes admin cleaning on Linux",
-      "vi": "BleachBit 6.0.6 sửa lỗi dọn dẹp quản trị viên trên Linux"
-    },
-    "summary": {
-      "en": "BleachBit, the free, open-source and cross-platform system cleaning utility has a new maintenance release out – with support for Ubuntu 26.10. BleachBit 6.0.6 introduces cleaners for the Helium browser and Docker Desktop (including its AI assistant). This update also boosts app startup times, and…",
-      "vi": "BleachBit, tiện ích dọn dẹp hệ thống đa nền tảng, mã nguồn mở và miễn phí vừa ra mắt bản phát hành bảo trì mới – với sự hỗ trợ cho Ubuntu 26.10. BleachBit 6.0.6 giới thiệu các trình dọn dẹp cho trình duyệt Helium và Docker Desktop (bao gồm cả trợ lý AI của nó). Bản cập nhật này cũng tăng thời gian khởi động ứng dụng…"
-    },
-    "categories": [
-      "linux",
-      "ai"
-    ],
-    "tags": [
-      "docker"
-    ],
-    "difficulty": "advanced",
-    "score": 1.18,
-    "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    },
-    "hidden": false,
-    "slug": "bleachbit-606-sua-loi-don-dep-quan-tri-vien-tren-linux-24667e"
   },
   "77b89c255984c65f": {
     "id": "77b89c255984c65f",
@@ -13392,6 +13779,45 @@
     "translated": {
       "vi": "machine"
     }
+  },
+  "24667ebd409b6cab": {
+    "id": "24667ebd409b6cab",
+    "url": "https://www.omgubuntu.co.uk/2026/10/bleachbit-606-update-speed-boost",
+    "source": {
+      "id": "omgubuntu",
+      "name": "OMG! Ubuntu!",
+      "site_url": "https://www.omgubuntu.co.uk",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Joey Sneddon",
+    "published_at": "2026-10-19T23:57:44+00:00",
+    "fetched_at": "2026-10-28T05:36:09.755308+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "BleachBit 6.0.6 fixes admin cleaning on Linux",
+      "vi": "BleachBit 6.0.6 sửa lỗi dọn dẹp quản trị viên trên Linux"
+    },
+    "summary": {
+      "en": "BleachBit, the free, open-source and cross-platform system cleaning utility has a new maintenance release out – with support for Ubuntu 26.10. BleachBit 6.0.6 introduces cleaners for the Helium browser and Docker Desktop (including its AI assistant). This update also boosts app startup times, and…",
+      "vi": "BleachBit, tiện ích dọn dẹp hệ thống đa nền tảng, mã nguồn mở và miễn phí vừa ra mắt bản phát hành bảo trì mới – với sự hỗ trợ cho Ubuntu 26.10. BleachBit 6.0.6 giới thiệu các trình dọn dẹp cho trình duyệt Helium và Docker Desktop (bao gồm cả trợ lý AI của nó). Bản cập nhật này cũng tăng thời gian khởi động ứng dụng…"
+    },
+    "categories": [
+      "linux",
+      "ai"
+    ],
+    "tags": [
+      "docker"
+    ],
+    "difficulty": "advanced",
+    "score": 1.18,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false,
+    "slug": "bleachbit-606-sua-loi-don-dep-quan-tri-vien-tren-linux-24667e"
   },
   "75c0e099feca11c1": {
     "id": "75c0e099feca11c1",
@@ -13828,7 +14254,12 @@
     "score": 1.17,
     "howto": false,
     "reading_time_min": 1,
-    "translated": {}
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
   },
   "f58b4a23562d7cee": {
     "id": "f58b4a23562d7cee",
@@ -16982,6 +17413,47 @@
       "en": "machine"
     }
   },
+  "f9b95e78cb7b4e0c": {
+    "id": "f9b95e78cb7b4e0c",
+    "slug": "openais-gpt-63-astra-model-can-guess-a-smartphone-password-b-f9b95e",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openais-gpt-6-3-astra-model-can-guess-a-smartphone-password-by-watching-secret-video-input-successful-guess-achieved-in-four-out-of-five-tests-filmed-from-a-macbook-webcam",
+    "source": {
+      "id": "tomshardware",
+      "name": "Tom's Hardware",
+      "site_url": "https://www.tomshardware.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Andrew Heinzman",
+    "published_at": "2026-12-16T14:15:56+00:00",
+    "fetched_at": "2026-12-16T21:49:59.513089+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input",
+      "vi": "OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input"
+    },
+    "summary": {
+      "en": "The GPT-6.3 Astra model is guessing passwords and reassembling sensitive shredded documents just one week after its launch. Viral videos from researchers and hobbyists have raised concerns about 6.3 Astra's improved vision and audio capabilities, which appear to have unlocked…",
+      "vi": "The GPT-6.3 Astra model is guessing passwords and reassembling sensitive shredded documents just one week after its launch. Viral videos from researchers and hobbyists have raised concerns about 6.3 Astra's improved vision and audio capabilities, which appear to have unlocked…"
+    },
+    "categories": [
+      "security",
+      "ai"
+    ],
+    "tags": [
+      "password"
+    ],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
   "db85abacb121d037": {
     "id": "db85abacb121d037",
     "slug": "sanket-cho-phep-ban-thiet-ke-lai-menu-ngay-va-cai-dat-nhanh-db85ab",
@@ -19586,47 +20058,45 @@
       "vi": "machine"
     }
   },
-  "dfa52e89374f249c": {
-    "id": "dfa52e89374f249c",
-    "slug": "maintainers-dont-need-more-ai-bug-reports-they-need-fixes-dfa52e",
-    "url": "https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes",
+  "34aa939612f21014": {
+    "id": "34aa939612f21014",
+    "slug": "10-backup-hacks-every-mac-user-should-know-34aa93",
+    "url": "https://lifehacker.com/tech/10-backup-hacks-every-mac-user-should-know",
     "source": {
-      "id": "githubblog",
-      "name": "GitHub Blog",
-      "site_url": "https://github.blog",
+      "id": "lifehacker",
+      "name": "Lifehacker",
+      "site_url": "https://lifehacker.com",
       "kind": "news",
-      "content_type": "vendor"
+      "content_type": "article"
     },
-    "author": "Gregg Cochran",
-    "published_at": "2026-11-17T18:29:29+00:00",
-    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
+    "author": "Emily Long",
+    "published_at": "2026-12-16T17:00:00+00:00",
+    "fetched_at": "2026-12-16T21:49:59.513089+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Maintainers don’t need more AI bug reports. They need fixes.",
-      "vi": "Người bảo trì không cần thêm báo cáo lỗi AI. Họ cần sửa chữa."
+      "en": "10 Backup Hacks Every Mac User Should Know",
+      "vi": "10 Backup Hacks Every Mac User Should Know"
     },
     "summary": {
-      "en": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half.",
-      "vi": "Trong chương trình thí điểm Codename MDASH, GitHub và Microsoft đã biến hàng nghìn phát hiện AI thô thành 99 báo cáo riêng tư đã được kiểm tra với các bản sửa lỗi được đề xuất cho sáu dự án nguồn mở được sử dụng rộng rãi. Các nhà bảo trì đã sửa được hơn một nửa."
+      "en": "Make sure you're saving the data that are important to you.",
+      "vi": "Make sure you're saving the data that are important to you."
     },
     "categories": [
-      "ai",
       "windows"
     ],
-    "tags": [],
+    "tags": [
+      "backup"
+    ],
     "difficulty": "medium",
-    "score": 1.0,
+    "score": 1.01,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": "machine"
+      "vi": false
     },
-    "alsoFrom": [
-      {
-        "sourceName": "GitHub Blog",
-        "url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes"
-      }
-    ]
+    "translate_attempts": {
+      "vi": 1
+    }
   },
   "c298499b33f08c54": {
     "id": "c298499b33f08c54",
@@ -19698,40 +20168,47 @@
       "vi": "machine"
     }
   },
-  "ffbcd371e948ddd6": {
-    "id": "ffbcd371e948ddd6",
-    "slug": "rocket-report-a-weekend-of-ups-and-downs-stoke-celebrates-en-ffbcd3",
-    "url": "https://arstechnica.com/space/2026/11/rocket-report-a-weekend-of-ups-and-downs-stoke-celebrates-engine-milestone",
+  "dfa52e89374f249c": {
+    "id": "dfa52e89374f249c",
+    "slug": "maintainers-dont-need-more-ai-bug-reports-they-need-fixes-dfa52e",
+    "url": "https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes",
     "source": {
-      "id": "arstechnica",
-      "name": "Ars Technica",
-      "site_url": "https://arstechnica.com",
+      "id": "githubblog",
+      "name": "GitHub Blog",
+      "site_url": "https://github.blog",
       "kind": "news",
-      "content_type": "article"
+      "content_type": "vendor"
     },
-    "author": "Stephen Clark",
-    "published_at": "2026-11-20T13:35:45+00:00",
-    "fetched_at": "2026-11-20T21:16:19.029843+00:00",
+    "author": "Gregg Cochran",
+    "published_at": "2026-11-17T18:29:29+00:00",
+    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Rocket Report: A weekend of ups and downs; Stoke celebrates engine milestone",
-      "vi": "Rocket Report: Một ngày cuối tuần đầy thăng trầm; Stoke kỷ niệm cột mốc động cơ"
+      "en": "Maintainers don’t need more AI bug reports. They need fixes.",
+      "vi": "Người bảo trì không cần thêm báo cáo lỗi AI. Họ cần sửa chữa."
     },
     "summary": {
-      "en": "Russia launched a Soyuz rocket with satellites to help enable drone attacks over Ukraine.",
-      "vi": "Nga đã phóng tên lửa Soyuz mang theo vệ tinh để hỗ trợ các cuộc tấn công bằng máy bay không người lái ở Ukraine."
+      "en": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half.",
+      "vi": "Trong chương trình thí điểm Codename MDASH, GitHub và Microsoft đã biến hàng nghìn phát hiện AI thô thành 99 báo cáo riêng tư đã được kiểm tra với các bản sửa lỗi được đề xuất cho sáu dự án nguồn mở được sử dụng rộng rãi. Các nhà bảo trì đã sửa được hơn một nửa."
     },
     "categories": [
-      "linux"
+      "ai",
+      "windows"
     ],
     "tags": [],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "score": 1.0,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    }
+    },
+    "alsoFrom": [
+      {
+        "sourceName": "GitHub Blog",
+        "url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes"
+      }
+    ]
   },
   "d435c68cb7f1a2a9": {
     "id": "d435c68cb7f1a2a9",
@@ -19806,6 +20283,81 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "ffbcd371e948ddd6": {
+    "id": "ffbcd371e948ddd6",
+    "slug": "rocket-report-a-weekend-of-ups-and-downs-stoke-celebrates-en-ffbcd3",
+    "url": "https://arstechnica.com/space/2026/11/rocket-report-a-weekend-of-ups-and-downs-stoke-celebrates-engine-milestone",
+    "source": {
+      "id": "arstechnica",
+      "name": "Ars Technica",
+      "site_url": "https://arstechnica.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Stephen Clark",
+    "published_at": "2026-11-20T13:35:45+00:00",
+    "fetched_at": "2026-11-20T21:16:19.029843+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Rocket Report: A weekend of ups and downs; Stoke celebrates engine milestone",
+      "vi": "Rocket Report: Một ngày cuối tuần đầy thăng trầm; Stoke kỷ niệm cột mốc động cơ"
+    },
+    "summary": {
+      "en": "Russia launched a Soyuz rocket with satellites to help enable drone attacks over Ukraine.",
+      "vi": "Nga đã phóng tên lửa Soyuz mang theo vệ tinh để hỗ trợ các cuộc tấn công bằng máy bay không người lái ở Ukraine."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "87ffa23d50304dfd": {
+    "id": "87ffa23d50304dfd",
+    "slug": "you-can-now-force-gemini-for-home-to-give-shorter-more-conci-87ffa2",
+    "url": "https://www.androidauthority.com/google-home-smart-display-dec-update-3747361",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Ryan McNeal",
+    "published_at": "2026-12-16T20:10:50+00:00",
+    "fetched_at": "2026-12-16T21:49:59.513089+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "You can now force Gemini for Home to give shorter, more concise answers",
+      "vi": "You can now force Gemini for Home to give shorter, more concise answers"
+    },
+    "summary": {
+      "en": "The changes will be rolling out over the coming weeks.",
+      "vi": "The changes will be rolling out over the coming weeks."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [
+      "gemini"
+    ],
+    "difficulty": "medium",
+    "score": 1.01,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "95067d171bc4ab81": {
@@ -21026,43 +21578,43 @@
       "vi": "machine"
     }
   },
-  "d9c39429d489eec5": {
-    "id": "d9c39429d489eec5",
-    "url": "https://linuxhandbook.com/courses/tmux/tmux-essential-shortcuts",
+  "256448cb9680ed9a": {
+    "id": "256448cb9680ed9a",
+    "slug": "everyones-pivoting-to-military-spaceexcept-this-deep-space-s-256448",
+    "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup",
     "source": {
-      "id": "linuxhandbook",
-      "name": "Linux Handbook",
-      "site_url": "https://linuxhandbook.com",
-      "kind": "tips",
+      "id": "arstechnica",
+      "name": "Ars Technica",
+      "site_url": "https://arstechnica.com",
+      "kind": "news",
       "content_type": "article"
     },
-    "author": "Yash Kiran Patil",
-    "published_at": "2026-09-04T10:53:46+00:00",
-    "fetched_at": "2026-10-29T04:55:47.488469+00:00",
+    "author": "Eric Berger",
+    "published_at": "2026-12-16T14:43:16+00:00",
+    "fetched_at": "2026-12-16T21:49:59.513089+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Chapter 3: The Tmux Prefix Key & Essential Shortcuts",
-      "vi": "Chương 3: Khóa tiền tố Tmux và các phím tắt cần thiết"
+      "en": "Everyone's pivoting to military space—except this deep space startup",
+      "vi": "Everyone's pivoting to military space—except this deep space startup"
     },
     "summary": {
-      "en": "In the previous chapter, you started tmux and saw that it still feels like a normal terminal. You can run commands, work with files, and use your shell just as you normally would. Now you need a way to tell tmux: \"I want you to do something, not my",
-      "vi": "Trong chương trước, bạn đã khởi động tmux và thấy rằng nó vẫn giống như một thiết bị đầu cuối bình thường. Bạn có thể chạy lệnh, làm việc với các tệp và sử dụng shell của mình như bình thường. Bây giờ bạn cần một cách để nói với tmux: \"Tôi muốn bạn làm điều gì đó, không phải của tôi"
+      "en": "Can one build a profitable space company whose primary purpose is space exploration?",
+      "vi": "Can one build a profitable space company whose primary purpose is space exploration?"
     },
     "categories": [
-      "dev"
+      "linux"
     ],
-    "tags": [
-      "terminal"
-    ],
-    "difficulty": "advanced",
-    "score": 0.99,
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.0,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": "machine"
+      "vi": false
     },
-    "hidden": false,
-    "slug": "chuong-3-khoa-tien-to-tmux-va-cac-phim-tat-can-thiet-d9c394"
+    "translate_attempts": {
+      "vi": 1
+    }
   },
   "558a97608b7341b4": {
     "id": "558a97608b7341b4",
@@ -21132,6 +21684,121 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "d9c39429d489eec5": {
+    "id": "d9c39429d489eec5",
+    "url": "https://linuxhandbook.com/courses/tmux/tmux-essential-shortcuts",
+    "source": {
+      "id": "linuxhandbook",
+      "name": "Linux Handbook",
+      "site_url": "https://linuxhandbook.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Yash Kiran Patil",
+    "published_at": "2026-09-04T10:53:46+00:00",
+    "fetched_at": "2026-10-29T04:55:47.488469+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Chapter 3: The Tmux Prefix Key & Essential Shortcuts",
+      "vi": "Chương 3: Khóa tiền tố Tmux và các phím tắt cần thiết"
+    },
+    "summary": {
+      "en": "In the previous chapter, you started tmux and saw that it still feels like a normal terminal. You can run commands, work with files, and use your shell just as you normally would. Now you need a way to tell tmux: \"I want you to do something, not my",
+      "vi": "Trong chương trước, bạn đã khởi động tmux và thấy rằng nó vẫn giống như một thiết bị đầu cuối bình thường. Bạn có thể chạy lệnh, làm việc với các tệp và sử dụng shell của mình như bình thường. Bây giờ bạn cần một cách để nói với tmux: \"Tôi muốn bạn làm điều gì đó, không phải của tôi"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [
+      "terminal"
+    ],
+    "difficulty": "advanced",
+    "score": 0.99,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false,
+    "slug": "chuong-3-khoa-tien-to-tmux-va-cac-phim-tat-can-thiet-d9c394"
+  },
+  "e489e2d3e515117a": {
+    "id": "e489e2d3e515117a",
+    "slug": "developers-build-an-open-source-os-that-runs-ai-agents-insid-e489e2",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
+    "source": {
+      "id": "tomshardware",
+      "name": "Tom's Hardware",
+      "site_url": "https://www.tomshardware.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Shane Downing",
+    "published_at": "2026-12-16T15:00:00+00:00",
+    "fetched_at": "2026-12-16T21:49:59.513089+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
+      "vi": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU"
+    },
+    "summary": {
+      "en": "Generated Computers’ open-source GCPU runs AI agents, their tools, and their files inside an Nvidia GPU instead of on the CPU.",
+      "vi": "Generated Computers’ open-source GCPU runs AI agents, their tools, and their files inside an Nvidia GPU instead of on the CPU."
+    },
+    "categories": [
+      "hardware",
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "bb7640935a5d8e5b": {
+    "id": "bb7640935a5d8e5b",
+    "slug": "sk-hynix-eyes-up-to-31-billion-for-its-first-japanese-chip-p-bb7640",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns",
+    "source": {
+      "id": "tomshardware",
+      "name": "Tom's Hardware",
+      "site_url": "https://www.tomshardware.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Anton Shilov",
+    "published_at": "2026-12-16T13:10:00+00:00",
+    "fetched_at": "2026-12-16T21:49:59.513089+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "SK Hynix eyes up to $3.1 billion for its first Japanese chip packaging plant and R&D hub",
+      "vi": "SK Hynix eyes up to $3.1 billion for its first Japanese chip packaging plant and R&D hub"
+    },
+    "summary": {
+      "en": "SK hynix reportedly intends to build a back-end plant in Japan, perhaps to develop next-generation advanced memory packaging technologies.",
+      "vi": "SK hynix reportedly intends to build a back-end plant in Japan, perhaps to develop next-generation advanced memory packaging technologies."
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "513f9c14c838474f": {
@@ -30370,7 +31037,12 @@
     "score": 0.81,
     "howto": false,
     "reading_time_min": 1,
-    "translated": {}
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
   },
   "3dc4efcd06779d78": {
     "id": "3dc4efcd06779d78",
