@@ -3109,11 +3109,11 @@
     "original_lang": "en",
     "title": {
       "en": "Encrypted Linux on a USB Stick: Slax Gets Major Update Again",
-      "vi": "Encrypted Linux on a USB Stick: Slax Gets Major Update Again"
+      "vi": "Linux được mã hóa trên thẻ nhớ USB: Slax lại nhận được bản cập nhật lớn"
     },
     "summary": {
       "en": "Slax 2026.13 Build 3 can now encrypt the changes you save to its USB stick, from files to installed apps. It also adds a guest account and a sign-in screen in 37 languages.",
-      "vi": "Slax 2026.13 Build 3 can now encrypt the changes you save to its USB stick, from files to installed apps. It also adds a guest account and a sign-in screen in 37 languages."
+      "vi": "Slax 2026.13 Build 3 hiện có thể mã hóa các thay đổi bạn lưu vào thanh USB, từ tệp đến ứng dụng đã cài đặt. Nó cũng thêm tài khoản khách và màn hình đăng nhập bằng 37 ngôn ngữ."
     },
     "categories": [
       "linux"
@@ -3124,15 +3124,12 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 1
+      "vi": "machine"
     }
   },
   "233df8dd5e94527a": {
     "id": "233df8dd5e94527a",
-    "slug": "anthropic-97-ai-233df8",
+    "slug": "anthropic-97-tin-nhan-tren-cac-kenh-cong-cong-noi-bo-cua-con-233df8",
     "url": "https://www.ithome.com/1/042/555.htm",
     "source": {
       "id": "ithome-cn",
@@ -3147,13 +3144,13 @@
     "original_lang": "zh-CN",
     "title": {
       "zh-CN": "Anthropic：公司内部公共频道 97% 的消息由 AI 智能体发出",
-      "vi": "Anthropic：公司内部公共频道 97% 的消息由 AI 智能体发出",
-      "en": "Anthropic：公司内部公共频道 97% 的消息由 AI 智能体发出"
+      "vi": "Anthropic: 97% tin nhắn trên các kênh công cộng nội bộ của công ty được gửi bởi các đại lý AI",
+      "en": "Anthropic: 97% of messages on the company’s internal public channels are sent by AI agents"
     },
     "summary": {
       "zh-CN": "IT之家 12 月 16 日消息，当地时间本周二，Anthropic 探讨了 AI 智能体是如何改变这家前沿实验室日常工作的。他们披露，截至 10 月份，内部公共频道（Anthropic 使用的是 Slack）中 97% 的消息都是由智能体发出的，无论是发给人类还是其他智能体。与 3 月份相比这一比例大幅上升，当时由智能体撰写的消息仅占 41%。 智能体之间的消息增幅最为惊人 —— 从占公共频道消息的 3% 激增至 10 月份的 88%。 然而，如此庞大的沟通量并不总能带来更高效的工作。一位 Anthropic…",
-      "vi": "IT之家 12 月 16 日消息，当地时间本周二，Anthropic 探讨了 AI 智能体是如何改变这家前沿实验室日常工作的。他们披露，截至 10 月份，内部公共频道（Anthropic 使用的是 Slack）中 97% 的消息都是由智能体发出的，无论是发给人类还是其他智能体。与 3 月份相比这一比例大幅上升，当时由智能体撰写的消息仅占 41%。 智能体之间的消息增幅最为惊人 —— 从占公共频道消息的 3% 激增至 10 月份的 88%。 然而，如此庞大的沟通量并不总能带来更高效的工作。一位 Anthropic…",
-      "en": "IT之家 12 月 16 日消息，当地时间本周二，Anthropic 探讨了 AI 智能体是如何改变这家前沿实验室日常工作的。他们披露，截至 10 月份，内部公共频道（Anthropic 使用的是 Slack）中 97% 的消息都是由智能体发出的，无论是发给人类还是其他智能体。与 3 月份相比这一比例大幅上升，当时由智能体撰写的消息仅占 41%。 智能体之间的消息增幅最为惊人 —— 从占公共频道消息的 3% 激增至 10 月份的 88%。 然而，如此庞大的沟通量并不总能带来更高效的工作。一位 Anthropic…"
+      "vi": "IT House đưa tin vào ngày 16 tháng 12 rằng vào thứ Ba, giờ địa phương, Anthropic đã thảo luận về cách các tác nhân AI đang thay đổi công việc hàng ngày của phòng thí nghiệm tiên tiến này. Họ tiết lộ rằng tính đến tháng 10, 97% tin nhắn trên kênh công cộng nội bộ (Anthropic sử dụng Slack) được gửi bởi các đại lý, cho…",
+      "en": "IT House reported on December 16 that on Tuesday, local time, Anthropic discussed how AI agents are changing the daily work of this cutting-edge laboratory. They revealed that as of October, 97% of messages in the internal public channel (Anthropic uses Slack) were sent by agents, whether to humans or other agents.…"
     },
     "categories": [
       "ai"
@@ -3164,17 +3161,13 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false,
-      "en": false
-    },
-    "translate_attempts": {
-      "vi": 1,
-      "en": 1
+      "vi": "machine",
+      "en": "machine"
     }
   },
   "d9dbebd1c2447a4c": {
     "id": "d9dbebd1c2447a4c",
-    "slug": "35-287gb-ai-antigravityssd-d9dbeb",
+    "slug": "35-gio-de-ghi-287gb-google-sua-loi-cong-cu-lap-trinh-ai-anti-d9dbeb",
     "url": "https://www.ithome.com/1/042/552.htm",
     "source": {
       "id": "ithome-cn",
@@ -3189,13 +3182,13 @@
     "original_lang": "zh-CN",
     "title": {
       "zh-CN": "3.5 小时写入 287GB，谷歌修复 AI 编程工具 Antigravity“SSD 杀手”问题",
-      "vi": "3.5 小时写入 287GB，谷歌修复 AI 编程工具 Antigravity“SSD 杀手”问题",
-      "en": "3.5 小时写入 287GB，谷歌修复 AI 编程工具 Antigravity“SSD 杀手”问题"
+      "vi": "3,5 giờ để ghi 287GB, Google sửa lỗi công cụ lập trình AI Anti Gravity “sát thủ SSD”",
+      "en": "3.5 hours to write 287GB, Google fixes AI programming tool Antigravity “SSD killer” problem"
     },
     "summary": {
       "zh-CN": "IT之家 12 月 16 日消息，多位开发者证实，谷歌的 AI 集成开发环境（IDE）Antigravity 会因频繁的磁盘写入和重写操作，导致固态硬盘（SSD）出现不必要的磨损，该问题波及 Windows、Linux 和 macOS 平台。 目前，谷歌似乎已通过 Antigravity App v2.40.1 和 Antigravity CLI v1.5.31 版本更新解决了这一问题，因此用户应检查当前运行的版本，并在必要时进行手动更新。 IT之家注意到，此前有用户称，该工具在约三个半小时内写入了 287GB 数据；另有用户表示，该工具消耗了其…",
-      "vi": "IT之家 12 月 16 日消息，多位开发者证实，谷歌的 AI 集成开发环境（IDE）Antigravity 会因频繁的磁盘写入和重写操作，导致固态硬盘（SSD）出现不必要的磨损，该问题波及 Windows、Linux 和 macOS 平台。 目前，谷歌似乎已通过 Antigravity App v2.40.1 和 Antigravity CLI v1.5.31 版本更新解决了这一问题，因此用户应检查当前运行的版本，并在必要时进行手动更新。 IT之家注意到，此前有用户称，该工具在约三个半小时内写入了 287GB 数据；另有用户表示，该工具消耗了其…",
-      "en": "IT之家 12 月 16 日消息，多位开发者证实，谷歌的 AI 集成开发环境（IDE）Antigravity 会因频繁的磁盘写入和重写操作，导致固态硬盘（SSD）出现不必要的磨损，该问题波及 Windows、Linux 和 macOS 平台。 目前，谷歌似乎已通过 Antigravity App v2.40.1 和 Antigravity CLI v1.5.31 版本更新解决了这一问题，因此用户应检查当前运行的版本，并在必要时进行手动更新。 IT之家注意到，此前有用户称，该工具在约三个半小时内写入了 287GB 数据；另有用户表示，该工具消耗了其…"
+      "vi": "IT House đã báo cáo vào ngày 16 tháng 12 rằng nhiều nhà phát triển đã xác nhận rằng môi trường phát triển tích hợp AI (IDE) AntiGravity của Google sẽ gây ra sự hao mòn không cần thiết trên các ổ đĩa thể rắn (SSD) do hoạt động ghi và ghi lại đĩa thường xuyên. Sự cố này ảnh hưởng đến nền tảng Windows, Linux và macOS.…",
+      "en": "IT House reported on December 16 that multiple developers confirmed that Google’s AI integrated development environment (IDE) Antigravity will cause unnecessary wear and tear on solid-state drives (SSDs) due to frequent disk writing and rewriting operations. This problem affects Windows, Linux and macOS platforms.…"
     },
     "categories": [
       "ai",
@@ -3207,12 +3200,8 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false,
-      "en": false
-    },
-    "translate_attempts": {
-      "vi": 1,
-      "en": 1
+      "vi": "machine",
+      "en": "machine"
     }
   },
   "424b7071b68c9569": {
@@ -3232,11 +3221,11 @@
     "original_lang": "en",
     "title": {
       "en": "Android 18 Beta features get server-side rollouts: Lockscreen app shortcuts, notification badges",
-      "vi": "Android 18 Beta features get server-side rollouts: Lockscreen app shortcuts, notification badges"
+      "vi": "Các tính năng của Android 18 Beta được triển khai phía máy chủ: Phím tắt ứng dụng trên màn hình khóa, huy hiệu thông báo"
     },
     "summary": {
       "en": "With the Android 18 Beta , Google is leveraging feature flags to roll out new features, including app shortcuts on your lockscreen and notification number badges.",
-      "vi": "With the Android 18 Beta , Google is leveraging feature flags to roll out new features, including app shortcuts on your lockscreen and notification number badges."
+      "vi": "Với Android 18 Beta, Google đang tận dụng các cờ tính năng để triển khai các tính năng mới, bao gồm các phím tắt ứng dụng trên màn hình khóa và huy hiệu số thông báo."
     },
     "categories": [
       "android"
@@ -3247,15 +3236,12 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 1
+      "vi": "machine"
     }
   },
   "3d747b6c58008ff2": {
     "id": "3d747b6c58008ff2",
-    "slug": "ai-3d747b",
+    "slug": "microsoft-ra-mat-nhieu-mo-hinh-ai-nho-de-dat-duoc-kha-nang-s-3d747b",
     "url": "https://www.ithome.com/1/042/549.htm",
     "source": {
       "id": "ithome-cn",
@@ -3270,13 +3256,13 @@
     "original_lang": "zh-CN",
     "title": {
       "zh-CN": "微软推出多款小型 AI 模型，实现实时低清视频流本地超分辨率修复",
-      "vi": "微软推出多款小型 AI 模型，实现实时低清视频流本地超分辨率修复",
-      "en": "微软推出多款小型 AI 模型，实现实时低清视频流本地超分辨率修复"
+      "vi": "Microsoft ra mắt nhiều mô hình AI nhỏ để đạt được khả năng sửa chữa cục bộ siêu phân giải cho các luồng video độ phân giải thấp theo thời gian thực",
+      "en": "Microsoft launches multiple small AI models to achieve local super-resolution repair of real-time low-definition video streams"
     },
     "summary": {
       "zh-CN": "IT之家 12 月 16 日消息，在当地时间 12 月 14 日发布的一篇篇幅较长的 Command Line 博客文章中，微软详细解释了他们是如何打造一系列全新的小型 AI 模型来解决低质量视频流这一问题的。 据IT之家了解，这些模型不仅速度极快，能够完美跟上实时视频流的节奏，而且极其轻量，几乎可以在任何设备上完全依靠本地算力运行，无需依赖云端。 微软解释说，实时流媒体超分辨率之所以特别难以解决，是因为它受到多重因素的制约：帧预算（帧到达与显示之间的时间间隔可能短至 8.3…",
-      "vi": "IT之家 12 月 16 日消息，在当地时间 12 月 14 日发布的一篇篇幅较长的 Command Line 博客文章中，微软详细解释了他们是如何打造一系列全新的小型 AI 模型来解决低质量视频流这一问题的。 据IT之家了解，这些模型不仅速度极快，能够完美跟上实时视频流的节奏，而且极其轻量，几乎可以在任何设备上完全依靠本地算力运行，无需依赖云端。 微软解释说，实时流媒体超分辨率之所以特别难以解决，是因为它受到多重因素的制约：帧预算（帧到达与显示之间的时间间隔可能短至 8.3…",
-      "en": "IT之家 12 月 16 日消息，在当地时间 12 月 14 日发布的一篇篇幅较长的 Command Line 博客文章中，微软详细解释了他们是如何打造一系列全新的小型 AI 模型来解决低质量视频流这一问题的。 据IT之家了解，这些模型不仅速度极快，能够完美跟上实时视频流的节奏，而且极其轻量，几乎可以在任何设备上完全依靠本地算力运行，无需依赖云端。 微软解释说，实时流媒体超分辨率之所以特别难以解决，是因为它受到多重因素的制约：帧预算（帧到达与显示之间的时间间隔可能短至 8.3…"
+      "vi": "IT House đưa tin vào ngày 16 tháng 12 rằng trong một bài đăng dài trên blog Dòng lệnh được xuất bản vào ngày 14 tháng 12, giờ địa phương, Microsoft đã giải thích chi tiết cách họ tạo ra một loạt mô hình AI nhỏ mới để giải quyết vấn đề truyền phát video chất lượng thấp. Theo IT House, những mẫu máy này không chỉ cực kỳ…",
+      "en": "IT House reported on December 16 that in a lengthy Command Line blog post published on December 14, local time, Microsoft explained in detail how they created a series of new small AI models to solve the problem of low-quality video streaming. According to IT House, these models are not only extremely fast and can…"
     },
     "categories": [
       "windows",
@@ -3288,17 +3274,13 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false,
-      "en": false
-    },
-    "translate_attempts": {
-      "vi": 1,
-      "en": 1
+      "vi": "machine",
+      "en": "machine"
     }
   },
   "cf6e5f72136c46e3": {
     "id": "cf6e5f72136c46e3",
-    "slug": "ios-273-icloud-ip-cf6e5f",
+    "slug": "bao-cao-cho-biet-nhung-thay-doi-cua-apple-ios-273-gay-ra-lo-cf6e5f",
     "url": "https://www.ithome.com/1/042/540.htm",
     "source": {
       "id": "ithome-cn",
@@ -3313,13 +3295,13 @@
     "original_lang": "zh-CN",
     "title": {
       "zh-CN": "报告称苹果 iOS 27.3 改动触发旧漏洞，导致 iCloud 私有中继暴露 IP 地址",
-      "vi": "报告称苹果 iOS 27.3 改动触发旧漏洞，导致 iCloud 私有中继暴露 IP 地址",
-      "en": "报告称苹果 iOS 27.3 改动触发旧漏洞，导致 iCloud 私有中继暴露 IP 地址"
+      "vi": "Báo cáo cho biết những thay đổi của Apple iOS 27.3 gây ra lỗ hổng cũ, khiến chuyển tiếp riêng của iCloud để lộ địa chỉ IP",
+      "en": "Report says Apple iOS 27.3 changes trigger old vulnerability, causing iCloud private relay to expose IP address"
     },
     "summary": {
       "zh-CN": "IT之家 12 月 16 日消息，安全研究团队 @mysk_co 昨日（12 月 15 日）在 X 平台发布推文，指出 苹果 iOS 27.3 正式版更新存在 Bug ， 导致此前已修复的 iCloud 私有中继（Private Relay）漏洞重新出现。 IT之家附上相关截图如下： 安全研究团队 Mysk 披露，该漏洞会导致用户的真实 IP 地址在上网时泄露，苹果此前已经在 iOS 26.6.1 版本中修复。 问题出在 WebKit 中负责处理设备与网站连接的 WebTransport 组件。该组件本应通过 iCloud 私密中继转发流量，但在…",
-      "vi": "IT之家 12 月 16 日消息，安全研究团队 @mysk_co 昨日（12 月 15 日）在 X 平台发布推文，指出 苹果 iOS 27.3 正式版更新存在 Bug ， 导致此前已修复的 iCloud 私有中继（Private Relay）漏洞重新出现。 IT之家附上相关截图如下： 安全研究团队 Mysk 披露，该漏洞会导致用户的真实 IP 地址在上网时泄露，苹果此前已经在 iOS 26.6.1 版本中修复。 问题出在 WebKit 中负责处理设备与网站连接的 WebTransport 组件。该组件本应通过 iCloud 私密中继转发流量，但在…",
-      "en": "IT之家 12 月 16 日消息，安全研究团队 @mysk_co 昨日（12 月 15 日）在 X 平台发布推文，指出 苹果 iOS 27.3 正式版更新存在 Bug ， 导致此前已修复的 iCloud 私有中继（Private Relay）漏洞重新出现。 IT之家附上相关截图如下： 安全研究团队 Mysk 披露，该漏洞会导致用户的真实 IP 地址在上网时泄露，苹果此前已经在 iOS 26.6.1 版本中修复。 问题出在 WebKit 中负责处理设备与网站连接的 WebTransport 组件。该组件本应通过 iCloud 私密中继转发流量，但在…"
+      "vi": "IT House ngày 16/12 đưa tin nhóm nghiên cứu bảo mật @mysk_co đã đăng một tweet trên nền tảng X vào ngày hôm qua (15/12), chỉ ra rằng có một lỗi trong phiên bản chính thức của bản cập nhật iOS 27.3 của Apple, khiến lỗ hổng iCloud Private Relay (Private Relay) đã được sửa trước đó xuất hiện trở lại. IT Home đã đính kèm…",
+      "en": "IT House reported on December 16 that the security research team @mysk_co posted a tweet on the X platform yesterday (December 15), pointing out that there is a bug in the official version of Apple’s iOS 27.3 update, causing the previously fixed iCloud private relay (Private Relay) vulnerability to reappear. IT Home…"
     },
     "categories": [
       "ios",
@@ -3331,12 +3313,8 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false,
-      "en": false
-    },
-    "translate_attempts": {
-      "vi": 1,
-      "en": 1
+      "vi": "machine",
+      "en": "machine"
     }
   },
   "7e9b6fac46cc5b76": {
@@ -3356,11 +3334,11 @@
     "original_lang": "en",
     "title": {
       "en": "Seven Tips to Find Every Collectible in GTA 6 and 100% the Game",
-      "vi": "Seven Tips to Find Every Collectible in GTA 6 and 100% the Game"
+      "vi": "Bảy mẹo để tìm mọi thứ sưu tầm được trong GTA 6 và 100% trong trò chơi"
     },
     "summary": {
       "en": "It could take years to find everything, but maybe a little less with these tips.",
-      "vi": "It could take years to find everything, but maybe a little less with these tips."
+      "vi": "Có thể mất nhiều năm để tìm thấy mọi thứ, nhưng có thể ít hơn một chút với những mẹo này."
     },
     "categories": [
       "windows"
@@ -3371,10 +3349,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 1
+      "vi": "machine"
     }
   },
   "3c6568988a134253": {
@@ -3394,11 +3369,11 @@
     "original_lang": "en",
     "title": {
       "en": "My Best GTA 6 Driving Tips, From Stealing Cars to Flipping Off Other Drivers",
-      "vi": "My Best GTA 6 Driving Tips, From Stealing Cars to Flipping Off Other Drivers"
+      "vi": "Mẹo lái xe GTA 6 hay nhất của tôi, từ việc ăn trộm ô tô đến lật tẩy các tài xế khác"
     },
     "summary": {
       "en": "Being behind the wheel in a GTA game has never been more complicated.",
-      "vi": "Being behind the wheel in a GTA game has never been more complicated."
+      "vi": "Việc ngồi sau tay lái trong trò chơi GTA chưa bao giờ phức tạp hơn thế."
     },
     "categories": [
       "windows"
@@ -3409,10 +3384,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 1
+      "vi": "machine"
     }
   },
   "35382923e5c08b6e": {
@@ -3432,11 +3404,11 @@
     "original_lang": "en",
     "title": {
       "en": "Simplify and manage Google Antigravity usage for Google Workspace accounts and explore Google AI in the new AI discovery hub",
-      "vi": "Simplify and manage Google Antigravity usage for Google Workspace accounts and explore Google AI in the new AI discovery hub"
+      "vi": "Đơn giản hóa và quản lý việc sử dụng Google AntiGravity cho tài khoản Google Workspace và khám phá Google AI trong trung tâm khám phá AI mới"
     },
     "summary": {
       "en": "Eligible Google Workspace customers can now enable their teams to use Google Antigravity with their existing Workspace accounts with no separate Google Cloud project required. Antigravity, Google's agentic development platform, is built to help your technical teams code with AI…",
-      "vi": "Eligible Google Workspace customers can now enable their teams to use Google Antigravity with their existing Workspace accounts with no separate Google Cloud project required. Antigravity, Google's agentic development platform, is built to help your technical teams code with AI…"
+      "vi": "Giờ đây, những khách hàng đủ điều kiện của Google Workspace có thể cho phép nhóm của họ sử dụng Google AntiGravity bằng các tài khoản Workspace hiện có mà không cần có dự án Google Cloud riêng biệt. AntiGravity, nền tảng phát triển tác nhân của Google, được xây dựng để giúp nhóm kỹ thuật của bạn viết mã bằng AI…"
     },
     "categories": [
       "ai",
@@ -3448,10 +3420,80 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
+      "vi": "machine"
+    }
+  },
+  "f9e1770ce0e2a685": {
+    "id": "f9e1770ce0e2a685",
+    "slug": "day-la-nhung-dieu-ban-can-biet-ve-ma-hoa-hau-luong-tu-f9e177",
+    "url": "https://sspai.com/prime/story/post-quantum-migration-under-the-hood",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
     },
-    "translate_attempts": {
-      "vi": 1
+    "author": "广陵止息",
+    "published_at": "2026-12-16T07:23:01+00:00",
+    "fetched_at": "2026-12-16T12:34:58.794852+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "有关后量子加密，你值得了解的这些事",
+      "vi": "Đây là những điều bạn cần biết về mã hóa hậu lượng tử",
+      "en": "Here’s what you need to know about post-quantum encryption"
+    },
+    "summary": {
+      "zh-CN": "在此前的《向后量子密码学的提前迁移》中，我们介绍了最近AI在数学研究上的进展，如何打乱了密码学界原本为应对量子计算而制定的迁移计划。本文中，我们继续这个话题，从一次具体的上网经历出发，聊聊这些变化和你 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
+      "vi": "Trong bài viết trước \"Di chuyển sớm sang Mật mã lượng tử lạc hậu\", chúng tôi đã giới thiệu tiến bộ gần đây của AI trong nghiên cứu toán học đã phá vỡ kế hoạch di chuyển ban đầu của cộng đồng mật mã để giải quyết vấn đề điện toán lượng tử như thế nào. Trong bài viết này, chúng tôi tiếp tục chủ đề này, bắt đầu từ một…",
+      "en": "In the previous article \"Early Migration to Backward Quantum Cryptography\", we introduced how the recent progress of AI in mathematical research has disrupted the cryptography community's original migration plan to deal with quantum computing. In this article, we continue this topic, starting from a specific online…"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "0e36d264dcbdb780": {
+    "id": "0e36d264dcbdb780",
+    "slug": "making-your-ubuntu-scraper-proxy-aware-without-breaking-ever-0e36d2",
+    "url": "https://linuxhandbook.com/blog/ubuntu-scraper-proxy-aware",
+    "source": {
+      "id": "linuxhandbook",
+      "name": "Linux Handbook",
+      "site_url": "https://linuxhandbook.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "LHB Community",
+    "published_at": "2026-12-16T10:29:50+00:00",
+    "fetched_at": "2026-12-16T12:34:58.794852+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Making Your Ubuntu Scraper Proxy-Aware Without Breaking Everything",
+      "vi": "Làm cho Ubuntu Scraper Proxy của bạn nhận biết được mà không làm hỏng mọi thứ"
+    },
+    "summary": {
+      "en": "A few tips on how to use proxy configuration in your pipeline.",
+      "vi": "Một số mẹo về cách sử dụng cấu hình proxy trong quy trình của bạn."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
     }
   },
   "77e32da8e58573a6": {
@@ -3490,6 +3532,41 @@
     },
     "hidden": false
   },
+  "7b79f8be4c63a7e9": {
+    "id": "7b79f8be4c63a7e9",
+    "slug": "schedule-meetings-with-a-default-5-minute-buffer-in-google-c-7b79f8",
+    "url": "http://workspaceupdates.googleblog.com/2026/11/schedule-meetings-with-default-buffer-google-calendar.html",
+    "source": {
+      "id": "workspace-updates",
+      "name": "Google Workspace Updates",
+      "site_url": "https://workspaceupdates.googleblog.com",
+      "kind": "news",
+      "content_type": "vendor"
+    },
+    "author": "Dan C (noreply@blogger.com)",
+    "published_at": "2026-11-16T14:41:41+00:00",
+    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Schedule meetings with a default 5-minute buffer in Google Calendar",
+      "vi": "Lên lịch cuộc họp với khoảng thời gian đệm 5 phút mặc định trong Lịch Google"
+    },
+    "summary": {
+      "en": "Back-to-back meetings can leave no time for a break in your day. To help you build in short breaks, we’re expanding the “Speedy meetings” setting in Google Calendar into new, per-calendar Event duration & buffer settings. Previously, Speedy meetings was an account-level setting…",
+      "vi": "Những cuộc họp liên tiếp có thể khiến bạn không có thời gian để nghỉ ngơi trong ngày. Để giúp bạn xây dựng các khoảng thời gian nghỉ ngắn, chúng tôi đang mở rộng cài đặt “Cuộc họp nhanh” trong Lịch Google thành cài đặt thời gian đệm và thời lượng sự kiện mới theo lịch. Trước đây, Cuộc họp nhanh chóng là cài đặt cấp…"
+    },
+    "categories": [
+      "office"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.49,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "673a0004d679b424": {
     "id": "673a0004d679b424",
     "slug": "huong-dan-di-bo-duong-dai-ngoc-long-va-ho-khieu-hem-va-thien-673a00",
@@ -3526,41 +3603,6 @@
     "translated": {
       "vi": "machine",
       "en": "machine"
-    }
-  },
-  "7b79f8be4c63a7e9": {
-    "id": "7b79f8be4c63a7e9",
-    "slug": "schedule-meetings-with-a-default-5-minute-buffer-in-google-c-7b79f8",
-    "url": "http://workspaceupdates.googleblog.com/2026/11/schedule-meetings-with-default-buffer-google-calendar.html",
-    "source": {
-      "id": "workspace-updates",
-      "name": "Google Workspace Updates",
-      "site_url": "https://workspaceupdates.googleblog.com",
-      "kind": "news",
-      "content_type": "vendor"
-    },
-    "author": "Dan C (noreply@blogger.com)",
-    "published_at": "2026-11-16T14:41:41+00:00",
-    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Schedule meetings with a default 5-minute buffer in Google Calendar",
-      "vi": "Lên lịch cuộc họp với khoảng thời gian đệm 5 phút mặc định trong Lịch Google"
-    },
-    "summary": {
-      "en": "Back-to-back meetings can leave no time for a break in your day. To help you build in short breaks, we’re expanding the “Speedy meetings” setting in Google Calendar into new, per-calendar Event duration & buffer settings. Previously, Speedy meetings was an account-level setting…",
-      "vi": "Những cuộc họp liên tiếp có thể khiến bạn không có thời gian để nghỉ ngơi trong ngày. Để giúp bạn xây dựng các khoảng thời gian nghỉ ngắn, chúng tôi đang mở rộng cài đặt “Cuộc họp nhanh” trong Lịch Google thành cài đặt thời gian đệm và thời lượng sự kiện mới theo lịch. Trước đây, Cuộc họp nhanh chóng là cài đặt cấp…"
-    },
-    "categories": [
-      "office"
-    ],
-    "tags": [],
-    "difficulty": "easy",
-    "score": 1.49,
-    "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
     }
   },
   "b24b57126d519d21": {
@@ -6288,11 +6330,11 @@
     "original_lang": "en",
     "title": {
       "en": "You can now doodle your way through Apple’s SF Symbols library",
-      "vi": "You can now doodle your way through Apple’s SF Symbols library"
+      "vi": "Bây giờ bạn có thể vẽ nguệch ngoạc theo cách của mình thông qua thư viện Biểu tượng SF của Apple"
     },
     "summary": {
       "en": "While SF Symbols is a great resource for developers, finding the right icon among its nearly 7,500 options can get a bit tricky. With that in mind, Apple has introduced a few fun new ways to search the library.",
-      "vi": "While SF Symbols is a great resource for developers, finding the right icon among its nearly 7,500 options can get a bit tricky. With that in mind, Apple has introduced a few fun new ways to search the library."
+      "vi": "Mặc dù Biểu tượng SF là một nguồn tài nguyên tuyệt vời dành cho các nhà phát triển nhưng việc tìm kiếm biểu tượng phù hợp trong số gần 7.500 tùy chọn của nó có thể hơi khó khăn. Với ý nghĩ đó, Apple đã giới thiệu một số cách mới thú vị để tìm kiếm trong thư viện."
     },
     "categories": [
       "macos"
@@ -6303,10 +6345,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 1
+      "vi": "machine"
     }
   },
   "623fba5bfef8cbb4": {
@@ -6326,11 +6365,11 @@
     "original_lang": "en",
     "title": {
       "en": "How to Use Your Current Phone Number With Two iPhones",
-      "vi": "How to Use Your Current Phone Number With Two iPhones"
+      "vi": "Cách sử dụng số điện thoại hiện tại của bạn với hai iPhone"
     },
     "summary": {
       "en": "iPhone Handoff is now available for Verizon and T-Mobile customers.",
-      "vi": "iPhone Handoff is now available for Verizon and T-Mobile customers."
+      "vi": "iPhone Handoff hiện có sẵn cho khách hàng của Verizon và T-Mobile."
     },
     "categories": [
       "ios"
@@ -6341,10 +6380,78 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
+      "vi": "machine"
+    }
+  },
+  "ed1f81f48069f075": {
+    "id": "ed1f81f48069f075",
+    "slug": "microsoft-fixes-windows-hello-issues-caused-by-december-upda-ed1f81",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates",
+    "source": {
+      "id": "bleepingcomputer",
+      "name": "BleepingComputer",
+      "site_url": "https://www.bleepingcomputer.com",
+      "kind": "news",
+      "content_type": "article"
     },
-    "translate_attempts": {
-      "vi": 1
+    "author": "Sergiu Gatlan",
+    "published_at": "2026-12-16T10:54:04+00:00",
+    "fetched_at": "2026-12-16T12:34:58.794852+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Microsoft fixes Windows Hello issues caused by December updates",
+      "vi": "Microsoft khắc phục sự cố Windows Hello do bản cập nhật tháng 12 gây ra"
+    },
+    "summary": {
+      "en": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates.",
+      "vi": "Microsoft đã giải quyết sự cố đã biết gây ra sự cố đăng nhập Windows Hello sau khi cài đặt bản cập nhật bảo mật Windows tháng 12 năm 2026."
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "49dcec8d857afc44": {
+    "id": "49dcec8d857afc44",
+    "slug": "viral-test-claims-gpt-63-astra-can-guess-your-phones-pin-jus-49dcec",
+    "url": "https://www.androidauthority.com/viral-gpt-6-3-astra-type-guess-phone-password-3747103",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Adamya Sharma",
+    "published_at": "2026-12-16T10:00:31+00:00",
+    "fetched_at": "2026-12-16T12:34:58.794852+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Viral test claims GPT-6.3 Astra can guess your phone’s PIN just by watching you type",
+      "vi": "Kiểm tra vi-rút tuyên bố GPT-6.3 Astra có thể đoán mã PIN điện thoại của bạn chỉ bằng cách xem bạn nhập"
+    },
+    "summary": {
+      "en": "A startup says OpenAI's newest model guessed phone passwords from MacBook webcam videos with the screen hidden.",
+      "vi": "Một công ty khởi nghiệp cho biết mẫu máy mới nhất của OpenAI đã đoán được mật khẩu điện thoại từ video webcam MacBook với màn hình ẩn."
+    },
+    "categories": [
+      "hardware",
+      "macos"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
     }
   },
   "009d89703dd91abd": {
@@ -6750,6 +6857,44 @@
     },
     "categories": [
       "dev"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.3,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "4172076ff70f1373": {
+    "id": "4172076ff70f1373",
+    "slug": "buoc-dau-tien-de-su-dung-tot-ai-truoc-khi-loay-hoay-voi-nhun-417207",
+    "url": "https://sspai.com/post/118379",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "CG艺术实验室",
+    "published_at": "2026-12-16T03:08:23+00:00",
+    "fetched_at": "2026-12-16T12:34:58.794852+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
+      "vi": "Bước đầu tiên để sử dụng tốt AI: Trước khi loay hoay với những lời nhắc nhở, trước tiên hãy hiểu về bảo mật dữ liệu",
+      "en": "The first step to make good use of AI: Before tossing around with prompt words, first understand data security"
+    },
+    "summary": {
+      "zh-CN": "用任何 AI 工具之前，先弄清自己的数据从哪来、到哪去，我认为比先学什么技巧都更有长期价值。 查看全文",
+      "vi": "Trước khi sử dụng bất kỳ công cụ AI nào, trước tiên hãy tìm hiểu xem dữ liệu của bạn đến từ đâu và đi đâu. Tôi nghĩ nó có giá trị lâu dài hơn việc học bất kỳ kỹ năng nào trước tiên. Xem toàn văn",
+      "en": "Before using any AI tools, first figure out where your data comes from and where it goes. I think it has more long-term value than learning any skills first. View full text"
+    },
+    "categories": [
+      "ai"
     ],
     "tags": [],
     "difficulty": "medium",
@@ -8563,11 +8708,11 @@
     "original_lang": "en",
     "title": {
       "en": "Apple testing new AI search experience for Apple Music and App Store",
-      "vi": "Apple testing new AI search experience for Apple Music and App Store"
+      "vi": "Apple thử nghiệm trải nghiệm tìm kiếm AI mới cho Apple Music và App Store"
     },
     "summary": {
       "en": "As seen in the latest iOS 27.4 beta , Apple is testing a new search experience for Apple Music and the App Store. When the feature is enabled, the new Search tab — which Apple is testing with an A/B rollout experiment and not immediately available to all beta users — shows a…",
-      "vi": "As seen in the latest iOS 27.4 beta , Apple is testing a new search experience for Apple Music and the App Store. When the feature is enabled, the new Search tab — which Apple is testing with an A/B rollout experiment and not immediately available to all beta users — shows a…"
+      "vi": "Như đã thấy trong phiên bản iOS 27.4 beta mới nhất, Apple đang thử nghiệm trải nghiệm tìm kiếm mới cho Apple Music và App Store. Khi tính năng này được bật, tab Tìm kiếm mới - mà Apple đang thử nghiệm với thử nghiệm triển khai A/B và không có sẵn ngay lập tức cho tất cả người dùng beta - sẽ hiển thị…"
     },
     "categories": [
       "macos",
@@ -8579,10 +8724,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 1
+      "vi": "machine"
     }
   },
   "c1d14679a378a08f": {
@@ -8602,11 +8744,11 @@
     "original_lang": "en",
     "title": {
       "en": "Android Canary 2612 factory images start appearing on Google’s servers",
-      "vi": "Android Canary 2612 factory images start appearing on Google’s servers"
+      "vi": "Hình ảnh nhà máy Android Canary 2612 bắt đầu xuất hiện trên máy chủ của Google"
     },
     "summary": {
       "en": "Despite Android 18 Beta 1 dropping Pixel 6a support, Canary 2612 still appears to offer a build for the phone.",
-      "vi": "Despite Android 18 Beta 1 dropping Pixel 6a support, Canary 2612 still appears to offer a build for the phone."
+      "vi": "Mặc dù Android 18 Beta 1 không hỗ trợ Pixel 6a, Canary 2612 dường như vẫn cung cấp bản dựng cho điện thoại."
     },
     "categories": [
       "android"
@@ -8617,10 +8759,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 1
+      "vi": "machine"
     }
   },
   "cba18f080d71f899": {
@@ -8640,11 +8779,11 @@
     "original_lang": "en",
     "title": {
       "en": "Google Fi says Super Network is now widely available for eligible Pixel phones",
-      "vi": "Google Fi says Super Network is now widely available for eligible Pixel phones"
+      "vi": "Google Fi cho biết Super Network hiện đã có sẵn rộng rãi cho điện thoại Pixel đủ điều kiện"
     },
     "summary": {
       "en": "Provisioning will happen automatically for supported devices, no fiddling with settings required.",
-      "vi": "Provisioning will happen automatically for supported devices, no fiddling with settings required."
+      "vi": "Việc cung cấp sẽ tự động diễn ra đối với các thiết bị được hỗ trợ, không cần phải thực hiện các cài đặt cần thiết."
     },
     "categories": [
       "android"
@@ -8655,10 +8794,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 1
+      "vi": "machine"
     }
   },
   "2dd5a532cfe023b9": {
@@ -8678,11 +8814,11 @@
     "original_lang": "en",
     "title": {
       "en": "Bluesky gets an edit button",
-      "vi": "Bluesky gets an edit button"
+      "vi": "Bluesky có nút chỉnh sửa"
     },
     "summary": {
       "en": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings > Beta features. The edit tool gives you five minutes to edit a post after you publish it. You can only correct text in the post. While you aren't able to edit images",
-      "vi": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings > Beta features. The edit tool gives you five minutes to edit a post after you publish it. You can only correct text in the post. While you aren't able to edit images"
+      "vi": "Bluesky hiện đang thử nghiệm cách chỉnh sửa bài viết. Tính năng này hiện có ở phiên bản beta và bạn có thể truy cập tính năng này từ Cài đặt > tính năng Beta. Công cụ chỉnh sửa cho bạn năm phút để chỉnh sửa bài đăng sau khi xuất bản. Bạn chỉ có thể sửa văn bản trong bài viết. Mặc dù bạn không thể chỉnh sửa hình ảnh"
     },
     "categories": [
       "hardware"
@@ -8693,10 +8829,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 1
+      "vi": "machine"
     }
   },
   "73d60418285cd4ad": {
@@ -12279,7 +12412,7 @@
   },
   "6052bed3da327fa7": {
     "id": "6052bed3da327fa7",
-    "slug": "apple-iphone-duo-ios-273-6052be",
+    "slug": "jutou-dien-thoai-thong-minh-apple-cua-ngan-hang-quoc-gia-mo-6052be",
     "url": "https://sspai.com/post/120587",
     "source": {
       "id": "sspai-cn",
@@ -12294,13 +12427,13 @@
     "original_lang": "zh-CN",
     "title": {
       "zh-CN": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
-      "vi": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
-      "en": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性"
+      "vi": "Jutou | Điện thoại thông minh Apple của Ngân hàng Quốc gia, mở khóa bằng khuôn mặt iPhone Duo... iOS 27.3 những tính năng mới đáng chú ý",
+      "en": "Jutou | National Bank Apple smart phone, iPhone Duo face unlock... iOS 27.3 new features worth paying attention to"
     },
     "summary": {
       "zh-CN": "如果你一直在等国行Apple智能上线，那么今天凌晨推送的iOS27.3，可能是今年下半年最值得你关注的一次系统更新。除了国行Apple智能终于落地，在iOS27.2测试期间短暂露面又被撤回的新版健康A ... 查看全文",
-      "vi": "如果你一直在等国行Apple智能上线，那么今天凌晨推送的iOS27.3，可能是今年下半年最值得你关注的一次系统更新。除了国行Apple智能终于落地，在iOS27.2测试期间短暂露面又被撤回的新版健康A ... 查看全文",
-      "en": "如果你一直在等国行Apple智能上线，那么今天凌晨推送的iOS27.3，可能是今年下半年最值得你关注的一次系统更新。除了国行Apple智能终于落地，在iOS27.2测试期间短暂露面又被撤回的新版健康A ... 查看全文"
+      "vi": "Nếu bạn đã chờ đợi sự ra mắt của điện thoại thông minh quốc gia Apple, thì iOS27.3, được tung ra vào sáng sớm nay, có thể là phiên bản đáng để bạn chú ý nhất trong nửa cuối năm nay. Ngoài điện thoại thông minh Apple toàn quốc cuối cùng đã cập bến, phiên bản Health A mới xuất hiện một thời gian ngắn trong thời gian thử…",
+      "en": "If you have been waiting for the launch of the national Apple smart phone, then iOS27.3, which was pushed out early this morning, may be the most worthy of your attention in the second half of this year. In addition to the national Apple smart phone finally landing, the new version of Health A that briefly appeared…"
     },
     "categories": [
       "ios",
@@ -12312,12 +12445,8 @@
     "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": false,
-      "en": false
-    },
-    "translate_attempts": {
-      "vi": 1,
-      "en": 1
+      "vi": "machine",
+      "en": "machine"
     }
   },
   "59ce44e86243f0dd": {
@@ -12413,11 +12542,11 @@
     "original_lang": "en",
     "title": {
       "en": "Firefox makes it easier to switch to DEB from Snap on Ubuntu",
-      "vi": "Firefox makes it easier to switch to DEB from Snap on Ubuntu"
+      "vi": "Firefox giúp chuyển sang DEB từ Snap trên Ubuntu dễ dàng hơn"
     },
     "summary": {
       "en": "Mozilla’s new command line script it makes installing Firefox on Linux easier – including for Ubuntu users who want to run a DEB version, not Snap. The script is fetched via the command line using curl and runs on all major Linux distributions. It detects which package is the…",
-      "vi": "Mozilla’s new command line script it makes installing Firefox on Linux easier – including for Ubuntu users who want to run a DEB version, not Snap. The script is fetched via the command line using curl and runs on all major Linux distributions. It detects which package is the…"
+      "vi": "Tập lệnh dòng lệnh mới của Mozilla giúp việc cài đặt Firefox trên Linux dễ dàng hơn - kể cả đối với những người dùng Ubuntu muốn chạy phiên bản DEB chứ không phải Snap. Tập lệnh được tìm nạp thông qua dòng lệnh bằng cách sử dụng Curl và chạy trên tất cả các bản phân phối Linux chính. Nó phát hiện gói nào là…"
     },
     "categories": [
       "linux",
@@ -12431,10 +12560,43 @@
     "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
+      "vi": "machine"
+    }
+  },
+  "91394675a76ebfa9": {
+    "id": "91394675a76ebfa9",
+    "slug": "this-new-os-isnt-based-on-linux-and-you-can-try-it-in-your-b-913946",
+    "url": "https://feed.itsfoss.com/link/24361/17571011/rubyos",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
     },
-    "translate_attempts": {
-      "vi": 1
+    "author": "Sourav Rudra",
+    "published_at": "2026-12-16T09:34:22+00:00",
+    "fetched_at": "2026-12-16T12:34:58.794852+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "This New OS Isn't Based on Linux, and You Can Try It in Your Browser",
+      "vi": "Hệ điều hành mới này không dựa trên Linux và bạn có thể dùng thử nó trong trình duyệt của mình"
+    },
+    "summary": {
+      "en": "RubyOS is a small operating system with its own desktop and 15+ apps, written almost entirely in Ruby with no Linux underneath. You can try it in a browser tab or in a VM.",
+      "vi": "RubyOS là một hệ điều hành nhỏ có máy tính để bàn riêng và hơn 15 ứng dụng, được viết gần như hoàn toàn bằng Ruby mà không có Linux bên dưới. Bạn có thể thử nó trong tab trình duyệt hoặc trong VM."
+    },
+    "categories": [
+      "linux",
+      "browser"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
     }
   },
   "c80c5fcac2e3fe98": {
@@ -13061,11 +13223,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "Cách bật và sử dụng Siri AI tiếng Việt trên iOS 27.3",
-      "en": "Cách bật và sử dụng Siri AI tiếng Việt trên iOS 27.3"
+      "en": "How to enable and use Vietnamese Siri AI on iOS 27.3"
     },
     "summary": {
       "vi": "Để kích hoạt trợ lý Siri AI tiếng Việt, người dùng cần sở hữu iPhone hỗ trợ Apple Intelligence và thực hiện bốn bước thiết lập trong phần Cài đặt.",
-      "en": "Để kích hoạt trợ lý Siri AI tiếng Việt, người dùng cần sở hữu iPhone hỗ trợ Apple Intelligence và thực hiện bốn bước thiết lập trong phần Cài đặt."
+      "en": "To activate the Vietnamese Siri AI assistant, users need to own an iPhone that supports Apple Intelligence and perform four setup steps in Settings."
     },
     "categories": [
       "ios",
@@ -13077,10 +13239,42 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": false
+      "en": "machine"
+    }
+  },
+  "db6979923d64e6a3": {
+    "id": "db6979923d64e6a3",
+    "slug": "mot-cai-dat-nen-tat-de-giup-galaxy-s26-ultra-giam-loi-qua-nh-db6979",
+    "url": "https://thanhnien.vn/mot-cai-dat-nen-tat-de-giup-galaxy-s26-ultra-giam-loi-qua-nhiet-185261216094409381.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
     },
-    "translate_attempts": {
-      "en": 1
+    "author": null,
+    "published_at": "2026-12-16T03:42:00+00:00",
+    "fetched_at": "2026-12-16T12:34:58.794852+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Một cài đặt nên tắt để giúp Galaxy S26 Ultra giảm lỗi quá nhiệt",
+      "en": "A setting that should be turned off to help reduce overheating errors on the Galaxy S26 Ultra"
+    },
+    "summary": {
+      "vi": "Một tính năng tích hợp ít người để ý lại khiến thiết bị của Samsung tiêu tốn tài nguyên và nóng lên một cách bất ngờ.",
+      "en": "An integrated feature that few people notice causes Samsung devices to consume resources and heat up unexpectedly."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.19,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
     }
   },
   "09c11f07e58f7e0b": {
@@ -13899,6 +14093,42 @@
     },
     "hidden": false
   },
+  "36c4e3a57063e711": {
+    "id": "36c4e3a57063e711",
+    "slug": "i-figured-out-how-to-handle-cell-phones-in-my-classroom-36c4e3",
+    "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+    "source": {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "site_url": "https://news.ycombinator.com",
+      "kind": "news",
+      "content_type": "community"
+    },
+    "author": "SLHamlet",
+    "published_at": "2026-12-16T04:54:00+00:00",
+    "fetched_at": "2026-12-16T12:34:58.794852+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "I figured out how to handle cell phones in my classroom",
+      "vi": "Tôi đã tìm ra cách sử dụng điện thoại di động trong lớp học của mình"
+    },
+    "summary": {
+      "en": "Discussion on Hacker News (413 points, 326 comments).",
+      "vi": "Thảo luận về Hacker News (413 điểm, 326 bình luận)."
+    },
+    "categories": [
+      "security"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.13,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hn_points": 413
+  },
   "8c3d78a6b6f93782": {
     "id": "8c3d78a6b6f93782",
     "slug": "9-small-desktop-tools-to-build-that-will-teach-you-real-prog-8c3d78",
@@ -14152,41 +14382,6 @@
       "vi": "machine"
     }
   },
-  "00f3262e545e4404": {
-    "id": "00f3262e545e4404",
-    "slug": "run-any-pytorch-llm-natively-on-google-tpus-a-zero-to-hero-g-00f326",
-    "url": "https://dev.to/gde/run-any-pytorch-llm-natively-on-google-tpus-a-zero-to-hero-guide-to-torchtpu-part-1-3hj7",
-    "source": {
-      "id": "devto_tips",
-      "name": "Dev.to Tutorials",
-      "site_url": "https://dev.to",
-      "kind": "tips",
-      "content_type": "community"
-    },
-    "author": "Ahmed Elnaggar",
-    "published_at": "2026-12-04T13:39:33+00:00",
-    "fetched_at": "2026-12-04T19:14:27.826801+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Run Any PyTorch LLM Natively on Google TPUs: A Zero-to-Hero Guide to TorchTPU (Part 1)",
-      "vi": "Chạy bất kỳ PyTorch LLM nào nguyên bản trên Google TPU: Hướng dẫn Zero-to-Hero về TorchTPU (Phần 1)"
-    },
-    "summary": {
-      "en": "Run standard PyTorch and HuggingFace LLMs directly on Google Cloud TPUs using TorchTPU (torch.device('tpu')) with zero JAX wrappers. Includes execution mode benchmarks, MXU precision parity, bounded dynamism, and 36x faster StaticCache decoding on Colab TPU.",
-      "vi": "Chạy LLM PyTorch và HuggingFace tiêu chuẩn trực tiếp trên Google Cloud TPU bằng cách sử dụng TorchTPU (torch.device('tpu')) không có trình bao bọc JAX. Bao gồm các điểm chuẩn của chế độ thực thi, tính chẵn lẻ của độ chính xác MXU, tính năng động giới hạn và khả năng giải mã StaticCache nhanh hơn 36 lần trên Colab TPU."
-    },
-    "categories": [
-      "ai"
-    ],
-    "tags": [],
-    "difficulty": "medium",
-    "score": 1.1,
-    "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    }
-  },
   "2785fb43f3bcde20": {
     "id": "2785fb43f3bcde20",
     "slug": "android-17-breaks-ray-ban-meta-calls-on-some-phones-2785fb",
@@ -14274,11 +14469,11 @@
     "original_lang": "en",
     "title": {
       "en": "How to Find the Top Five Cars in GTA 6 (and How to Drive Some of Them in Real Life)",
-      "vi": "How to Find the Top Five Cars in GTA 6 (and How to Drive Some of Them in Real Life)"
+      "vi": "Cách tìm năm chiếc xe hàng đầu trong GTA 6 (và cách lái một số trong số chúng ngoài đời thực)"
     },
     "summary": {
       "en": "You know you want to drive that GTA 6 whip in real life.",
-      "vi": "You know you want to drive that GTA 6 whip in real life."
+      "vi": "Bạn biết bạn muốn lái chiếc roi GTA 6 đó ngoài đời thực."
     },
     "categories": [
       "windows"
@@ -14289,10 +14484,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 1
+      "vi": "machine"
     }
   },
   "1d9bedfcfd9107ff": {
@@ -14453,11 +14645,11 @@
     "original_lang": "en",
     "title": {
       "en": "Gemini desktop makes background automation free on Macs and adds new shortcut on Windows",
-      "vi": "Gemini desktop makes background automation free on Macs and adds new shortcut on Windows"
+      "vi": "Máy tính để bàn Gemini giúp tự động hóa nền miễn phí trên máy Mac và thêm lối tắt mới trên Windows"
     },
     "summary": {
       "en": "The update rolls out today.",
-      "vi": "The update rolls out today."
+      "vi": "Bản cập nhật được tung ra ngày hôm nay."
     },
     "categories": [
       "windows",
@@ -14472,10 +14664,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 1
+      "vi": "machine"
     }
   },
   "7bf34d5b42bc4beb": {
@@ -14513,6 +14702,76 @@
       "en": "machine"
     }
   },
+  "cf2631d887567a03": {
+    "id": "cf2631d887567a03",
+    "slug": "how-to-quickly-access-your-most-used-settings-on-an-android-cf2631",
+    "url": "https://www.androidauthority.com/quickly-access-most-used-settings-on-android-3745899",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Yash Wate",
+    "published_at": "2026-12-16T11:00:50+00:00",
+    "fetched_at": "2026-12-16T12:34:58.794852+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "How to quickly access your most-used settings on an Android phone",
+      "vi": "Cách truy cập nhanh các cài đặt được sử dụng nhiều nhất của bạn trên điện thoại Android"
+    },
+    "summary": {
+      "en": "Save yourself the time and hassle.",
+      "vi": "Tiết kiệm cho mình thời gian và rắc rối."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.1,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "188d669beb6a3aa1": {
+    "id": "188d669beb6a3aa1",
+    "slug": "nothings-latest-os-update-is-making-some-phones-lag-but-a-fi-188d66",
+    "url": "https://www.androidauthority.com/nothing-os-5-animation-lag-launcher-update-fix-3747076",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Hillary Keverenge",
+    "published_at": "2026-12-16T08:56:20+00:00",
+    "fetched_at": "2026-12-16T12:34:58.794852+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Nothing’s latest OS update is making some phones lag, but a fix is rolling out",
+      "vi": "Bản cập nhật hệ điều hành mới nhất không có gì khiến một số điện thoại bị lag, nhưng bản sửa lỗi đang được tung ra"
+    },
+    "summary": {
+      "en": "A Nothing Launcher update appears to fix the stuttering.",
+      "vi": "Bản cập nhật Nothing Launcher xuất hiện để khắc phục tình trạng nói lắp."
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.1,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "8c90d3066df4a2be": {
     "id": "8c90d3066df4a2be",
     "slug": "samsung-gay-to-mo-ve-thiet-ke-bi-an-tren-galaxy-s27-ultra-8c90d3",
@@ -14546,6 +14805,41 @@
     "reading_time_min": 1,
     "translated": {
       "en": "machine"
+    }
+  },
+  "00f3262e545e4404": {
+    "id": "00f3262e545e4404",
+    "slug": "run-any-pytorch-llm-natively-on-google-tpus-a-zero-to-hero-g-00f326",
+    "url": "https://dev.to/gde/run-any-pytorch-llm-natively-on-google-tpus-a-zero-to-hero-guide-to-torchtpu-part-1-3hj7",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "Ahmed Elnaggar",
+    "published_at": "2026-12-04T13:39:33+00:00",
+    "fetched_at": "2026-12-04T19:14:27.826801+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Run Any PyTorch LLM Natively on Google TPUs: A Zero-to-Hero Guide to TorchTPU (Part 1)",
+      "vi": "Chạy bất kỳ PyTorch LLM nào nguyên bản trên Google TPU: Hướng dẫn Zero-to-Hero về TorchTPU (Phần 1)"
+    },
+    "summary": {
+      "en": "Run standard PyTorch and HuggingFace LLMs directly on Google Cloud TPUs using TorchTPU (torch.device('tpu')) with zero JAX wrappers. Includes execution mode benchmarks, MXU precision parity, bounded dynamism, and 36x faster StaticCache decoding on Colab TPU.",
+      "vi": "Chạy LLM PyTorch và HuggingFace tiêu chuẩn trực tiếp trên Google Cloud TPU bằng cách sử dụng TorchTPU (torch.device('tpu')) không có trình bao bọc JAX. Bao gồm các điểm chuẩn của chế độ thực thi, tính chẵn lẻ của độ chính xác MXU, tính năng động giới hạn và khả năng giải mã StaticCache nhanh hơn 36 lần trên Colab TPU."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.1,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
     }
   },
   "8a3c70b7b080caca": {
@@ -16495,11 +16789,11 @@
     "original_lang": "en",
     "title": {
       "en": "The satellite launch market is broken—how might we fix it?",
-      "vi": "The satellite launch market is broken—how might we fix it?"
+      "vi": "Thị trường phóng vệ tinh đã bị phá vỡ – chúng ta có thể khắc phục nó bằng cách nào?"
     },
     "summary": {
       "en": "Despite a glut of satellites, no one is ready to step in for SpaceX.",
-      "vi": "Despite a glut of satellites, no one is ready to step in for SpaceX."
+      "vi": "Mặc dù có rất nhiều vệ tinh nhưng không ai sẵn sàng thay thế SpaceX."
     },
     "categories": [
       "linux"
@@ -16510,10 +16804,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 1
+      "vi": "machine"
     }
   },
   "9b575965084f38f9": {
@@ -16533,11 +16824,11 @@
     "original_lang": "en",
     "title": {
       "en": "Nvidia posts ‘en-VID-ee-uh’ pronunciation lesson after brutal grillings on Capitol Hill",
-      "vi": "Nvidia posts ‘en-VID-ee-uh’ pronunciation lesson after brutal grillings on Capitol Hill"
+      "vi": "Nvidia đăng bài học phát âm 'en-VID-ee-uh' sau vụ nướng thịt tàn bạo ở Capitol Hill"
     },
     "summary": {
       "en": "Nvidia decided to settle a debate about how to pronounce not just the company name, but also a controversial product name.",
-      "vi": "Nvidia decided to settle a debate about how to pronounce not just the company name, but also a controversial product name."
+      "vi": "Nvidia quyết định giải quyết cuộc tranh luận về cách phát âm không chỉ tên công ty mà còn cả tên sản phẩm gây tranh cãi."
     },
     "categories": [
       "hardware"
@@ -16548,10 +16839,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 1
+      "vi": "machine"
     }
   },
   "c56142a0a1901c20": {
@@ -16571,11 +16859,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "Một thư mục Windows 11 có thể chiếm hàng GB ổ cứng và cách xử lý",
-      "en": "Một thư mục Windows 11 có thể chiếm hàng GB ổ cứng và cách xử lý"
+      "en": "A Windows 11 folder can take up gigabytes of hard drive and how to handle it"
     },
     "summary": {
       "vi": "Windows 11 có thể giữ lại thư mục Windows.old sau nâng cấp, âm thầm chiếm hàng GB dung lượng ổ cứng của người dùng.",
-      "en": "Windows 11 có thể giữ lại thư mục Windows.old sau nâng cấp, âm thầm chiếm hàng GB dung lượng ổ cứng của người dùng."
+      "en": "Windows 11 can retain the Windows.old folder after the upgrade, silently taking up gigabytes of user hard drive space."
     },
     "categories": [
       "windows"
@@ -16586,10 +16874,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": false
-    },
-    "translate_attempts": {
-      "en": 1
+      "en": "machine"
     }
   },
   "082e266bc980067b": {
@@ -16609,11 +16894,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "Điện thoại 'Z Flex' bí ẩn của Samsung bất ngờ hé lộ",
-      "en": "Điện thoại 'Z Flex' bí ẩn của Samsung bất ngờ hé lộ"
+      "en": "Samsung's mysterious 'Z Flex' phone was suddenly revealed"
     },
     "summary": {
       "vi": "Hồ sơ bảo hộ tên gọi 'Z Flex' vừa xuất hiện tại nhiều thị trường lớn, làm dấy lên khả năng đây là tên thương mại về một mẫu Galaxy màn hình cuộn.",
-      "en": "Hồ sơ bảo hộ tên gọi 'Z Flex' vừa xuất hiện tại nhiều thị trường lớn, làm dấy lên khả năng đây là tên thương mại về một mẫu Galaxy màn hình cuộn."
+      "en": "Protection documents for the name 'Z Flex' have just appeared in many major markets, raising the possibility that this is the trade name for a roll-screen Galaxy model."
     },
     "categories": [
       "android"
@@ -16624,10 +16909,77 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": false
+      "en": "machine"
+    }
+  },
+  "1735fd30ba65b825": {
+    "id": "1735fd30ba65b825",
+    "slug": "phu-kien-du-lich-yeu-thich-esim-gohub-1735fd",
+    "url": "https://tinhte.vn/thread/phu-kien-du-lich-yeu-thich-esim-gohub.4196014",
+    "source": {
+      "id": "tinhte",
+      "name": "Tinh tế",
+      "site_url": "https://tinhte.vn",
+      "kind": "news",
+      "content_type": "article"
     },
-    "translate_attempts": {
-      "en": 1
+    "author": "Tinh tế Bình Chọn",
+    "published_at": "2026-12-16T11:51:41+00:00",
+    "fetched_at": "2026-12-16T12:34:58.794852+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Phụ kiện du lịch yêu thích: eSIM GoHub",
+      "en": "Favorite travel accessory: eSIM GoHub"
+    },
+    "summary": {
+      "vi": "Mod Tinh tế bình chọn eSIM GoHub cho danh hiệu Phụ kiện du lịch yêu thích bởi đây là cách có mạng ở nước ngoài vừa nhanh, vừa ổn định, lại cực kỳ tiện: mua online, tới nơi là dùng được ngay.",
+      "en": "Mod Delicate voted eSIM GoHub for the title of Favorite Travel Accessory because this is a way to have a network abroad that is both fast, stable, and extremely convenient: buy online, get there and use it immediately."
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "1daeb53dc03b4233": {
+    "id": "1daeb53dc03b4233",
+    "slug": "thu-nho-cong-nghe-ngoi-no-the-chien-ii-vao-vien-dan-30-mm-ca-1daeb5",
+    "url": "https://tinhte.vn/thread/thu-nho-cong-nghe-ngoi-no-the-chien-ii-vao-vien-dan-30-mm-cach-skyburst-tu-kich-no-khi-o-gan-drone.4199923",
+    "source": {
+      "id": "tinhte",
+      "name": "Tinh tế",
+      "site_url": "https://tinhte.vn",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Quocxi",
+    "published_at": "2026-12-16T08:12:03+00:00",
+    "fetched_at": "2026-12-16T12:34:58.794852+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Thu nhỏ công nghệ ngòi nổ Thế chiến II vào viên đạn 30 mm: cách SkyBurst tự kích nổ khi ở gần drone",
+      "en": "Miniaturizing World War II detonator technology into a 30mm bullet: how SkyBurst self-detonates when near a drone"
+    },
+    "summary": {
+      "vi": "Elbit Systems công bố ngày 30/11/2026 rằng hãng vừa trình diễn hệ thống phòng thủ nhiều lớp chống drone tại miền nam Israel, trong đó có loại đạn pháo mới mang tên SkyBurst. Điểm khác biệt của",
+      "en": "Elbit Systems announced on November 30, 2026 that it had just demonstrated a multi-layered anti-drone defense system in southern Israel, including a new artillery shell called SkyBurst. Difference of"
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
     }
   },
   "db85abacb121d037": {
@@ -18020,6 +18372,44 @@
     "categories": [
       "macos",
       "ios"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.05,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "56d97fb864068abe": {
+    "id": "56d97fb864068abe",
+    "slug": "mua-dong-lanh-an-to-bun-nong-56d97f",
+    "url": "https://sspai.com/post/94969",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "谷丰",
+    "published_at": "2026-12-16T06:47:30+00:00",
+    "fetched_at": "2026-12-16T12:34:58.794852+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "在寒冷的冬天，来一碗热乎乎的汤面吧",
+      "vi": "Mùa đông lạnh ăn tô bún nóng",
+      "en": "In the cold winter, have a bowl of hot noodle soup"
+    },
+    "summary": {
+      "zh-CN": "希望每一个忙碌的人，都能在这碗朴素的味道中找到一丝慰藉，找到属于自己的幸福滋味。 查看全文",
+      "vi": "Tôi mong rằng mỗi người bận rộn đều có thể tìm được chút an ủi trong bát hương vị giản dị này và tìm được hương vị hạnh phúc của riêng mình. Xem toàn văn",
+      "en": "I hope that every busy person can find a little solace in this bowl of simple taste and find his or her own taste of happiness. View full text"
+    },
+    "categories": [
+      "dev"
     ],
     "tags": [],
     "difficulty": null,
@@ -20618,11 +21008,11 @@
     "original_lang": "en",
     "title": {
       "en": "Superheat touts prototype AI server that creates home hot water by generating inference tokens with two RTX 4090s",
-      "vi": "Superheat touts prototype AI server that creates home hot water by generating inference tokens with two RTX 4090s"
+      "vi": "Superheat giới thiệu máy chủ AI nguyên mẫu tạo nước nóng tại nhà bằng cách tạo mã thông báo suy luận với hai RTX 4090"
     },
     "summary": {
       "en": "Superheat's I2C appliance uses waste heat generated from AI inference on two RTX 4090s to help create hot water for your home.",
-      "vi": "Superheat's I2C appliance uses waste heat generated from AI inference on two RTX 4090s to help create hot water for your home."
+      "vi": "Thiết bị I2C của Superheat sử dụng nhiệt thải được tạo ra từ suy luận AI trên hai chiếc RTX 4090 để giúp tạo ra nước nóng cho ngôi nhà của bạn."
     },
     "categories": [
       "ai"
@@ -20633,10 +21023,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 1
+      "vi": "machine"
     }
   },
   "d9c39429d489eec5": {
@@ -20694,11 +21081,11 @@
     "original_lang": "en",
     "title": {
       "en": "Epic Games COO blasted after claiming AI could build a GTA VI-scale game in ‘a few months’",
-      "vi": "Epic Games COO blasted after claiming AI could build a GTA VI-scale game in ‘a few months’"
+      "vi": "COO của Epic Games bị chỉ trích sau khi tuyên bố AI có thể xây dựng một trò chơi quy mô GTA VI trong ‘vài tháng’"
     },
     "summary": {
       "en": "Daniel Vogel says that OpenAI's Astra 6.3 is powerful enough to outpace Rockstar and build a game at the scale of GTA VI in just a few months.",
-      "vi": "Daniel Vogel says that OpenAI's Astra 6.3 is powerful enough to outpace Rockstar and build a game at the scale of GTA VI in just a few months."
+      "vi": "Daniel Vogel nói rằng Astra 6.3 của OpenAI đủ mạnh để vượt qua Rockstar và xây dựng một trò chơi ở quy mô GTA VI chỉ trong vài tháng."
     },
     "categories": [
       "ai"
@@ -20709,10 +21096,42 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
+      "vi": "machine"
+    }
+  },
+  "67a290627e59e005": {
+    "id": "67a290627e59e005",
+    "slug": "smartphone-makers-are-melting-used-ram-off-discarded-devices-67a290",
+    "url": "https://www.tomshardware.com/pc-components/dram/smartphone-makers-are-melting-used-ram-off-discarded-devices-to-build-over-50-million-new-phones-in-2027-reballed-memory-surges-150-percent-to-cover-4-9-percent-of-global-shipments",
+    "source": {
+      "id": "tomshardware",
+      "name": "Tom's Hardware",
+      "site_url": "https://www.tomshardware.com",
+      "kind": "news",
+      "content_type": "article"
     },
-    "translate_attempts": {
-      "vi": 1
+    "author": "Jowi Morales",
+    "published_at": "2026-12-16T11:55:00+00:00",
+    "fetched_at": "2026-12-16T12:34:58.794852+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Smartphone makers are melting used RAM off discarded devices to build over 50 million new phones in 2027",
+      "vi": "Các nhà sản xuất điện thoại thông minh đang nấu chảy RAM đã qua sử dụng khỏi các thiết bị bị loại bỏ để tạo ra hơn 50 triệu điện thoại mới vào năm 2027"
+    },
+    "summary": {
+      "en": "Some OEM manufacturers are putting used memory chips on new phones to save on costs, with more considering engaging in the practice for the first time.",
+      "vi": "Một số nhà sản xuất OEM đang đưa chip bộ nhớ đã qua sử dụng vào điện thoại mới để tiết kiệm chi phí, trong đó nhiều nhà sản xuất đang cân nhắc việc tham gia thực hành lần đầu tiên."
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
     }
   },
   "513f9c14c838474f": {
