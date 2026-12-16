@@ -3092,6 +3092,368 @@
       "en": "machine"
     }
   },
+  "22f6b043c99a9b36": {
+    "id": "22f6b043c99a9b36",
+    "slug": "encrypted-linux-on-a-usb-stick-slax-gets-major-update-again-22f6b0",
+    "url": "https://feed.itsfoss.com/link/24361/17570323/slax-2026-13-release",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Sourav Rudra",
+    "published_at": "2026-12-15T12:39:56+00:00",
+    "fetched_at": "2026-12-16T01:22:57.809615+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Encrypted Linux on a USB Stick: Slax Gets Major Update Again",
+      "vi": "Encrypted Linux on a USB Stick: Slax Gets Major Update Again"
+    },
+    "summary": {
+      "en": "Slax 2026.13 Build 3 can now encrypt the changes you save to its USB stick, from files to installed apps. It also adds a guest account and a sign-in screen in 37 languages.",
+      "vi": "Slax 2026.13 Build 3 can now encrypt the changes you save to its USB stick, from files to installed apps. It also adds a guest account and a sign-in screen in 37 languages."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "233df8dd5e94527a": {
+    "id": "233df8dd5e94527a",
+    "slug": "anthropic-97-ai-233df8",
+    "url": "https://www.ithome.com/1/042/555.htm",
+    "source": {
+      "id": "ithome-cn",
+      "name": "IT之家",
+      "site_url": "https://www.ithome.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-16T00:58:04+00:00",
+    "fetched_at": "2026-12-16T01:22:57.809615+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "Anthropic：公司内部公共频道 97% 的消息由 AI 智能体发出",
+      "vi": "Anthropic：公司内部公共频道 97% 的消息由 AI 智能体发出",
+      "en": "Anthropic：公司内部公共频道 97% 的消息由 AI 智能体发出"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 16 日消息，当地时间本周二，Anthropic 探讨了 AI 智能体是如何改变这家前沿实验室日常工作的。他们披露，截至 10 月份，内部公共频道（Anthropic 使用的是 Slack）中 97% 的消息都是由智能体发出的，无论是发给人类还是其他智能体。与 3 月份相比这一比例大幅上升，当时由智能体撰写的消息仅占 41%。 智能体之间的消息增幅最为惊人 —— 从占公共频道消息的 3% 激增至 10 月份的 88%。 然而，如此庞大的沟通量并不总能带来更高效的工作。一位 Anthropic…",
+      "vi": "IT之家 12 月 16 日消息，当地时间本周二，Anthropic 探讨了 AI 智能体是如何改变这家前沿实验室日常工作的。他们披露，截至 10 月份，内部公共频道（Anthropic 使用的是 Slack）中 97% 的消息都是由智能体发出的，无论是发给人类还是其他智能体。与 3 月份相比这一比例大幅上升，当时由智能体撰写的消息仅占 41%。 智能体之间的消息增幅最为惊人 —— 从占公共频道消息的 3% 激增至 10 月份的 88%。 然而，如此庞大的沟通量并不总能带来更高效的工作。一位 Anthropic…",
+      "en": "IT之家 12 月 16 日消息，当地时间本周二，Anthropic 探讨了 AI 智能体是如何改变这家前沿实验室日常工作的。他们披露，截至 10 月份，内部公共频道（Anthropic 使用的是 Slack）中 97% 的消息都是由智能体发出的，无论是发给人类还是其他智能体。与 3 月份相比这一比例大幅上升，当时由智能体撰写的消息仅占 41%。 智能体之间的消息增幅最为惊人 —— 从占公共频道消息的 3% 激增至 10 月份的 88%。 然而，如此庞大的沟通量并不总能带来更高效的工作。一位 Anthropic…"
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
+    }
+  },
+  "d9dbebd1c2447a4c": {
+    "id": "d9dbebd1c2447a4c",
+    "slug": "35-287gb-ai-antigravityssd-d9dbeb",
+    "url": "https://www.ithome.com/1/042/552.htm",
+    "source": {
+      "id": "ithome-cn",
+      "name": "IT之家",
+      "site_url": "https://www.ithome.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-16T00:46:39+00:00",
+    "fetched_at": "2026-12-16T01:22:57.809615+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "3.5 小时写入 287GB，谷歌修复 AI 编程工具 Antigravity“SSD 杀手”问题",
+      "vi": "3.5 小时写入 287GB，谷歌修复 AI 编程工具 Antigravity“SSD 杀手”问题",
+      "en": "3.5 小时写入 287GB，谷歌修复 AI 编程工具 Antigravity“SSD 杀手”问题"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 16 日消息，多位开发者证实，谷歌的 AI 集成开发环境（IDE）Antigravity 会因频繁的磁盘写入和重写操作，导致固态硬盘（SSD）出现不必要的磨损，该问题波及 Windows、Linux 和 macOS 平台。 目前，谷歌似乎已通过 Antigravity App v2.40.1 和 Antigravity CLI v1.5.31 版本更新解决了这一问题，因此用户应检查当前运行的版本，并在必要时进行手动更新。 IT之家注意到，此前有用户称，该工具在约三个半小时内写入了 287GB 数据；另有用户表示，该工具消耗了其…",
+      "vi": "IT之家 12 月 16 日消息，多位开发者证实，谷歌的 AI 集成开发环境（IDE）Antigravity 会因频繁的磁盘写入和重写操作，导致固态硬盘（SSD）出现不必要的磨损，该问题波及 Windows、Linux 和 macOS 平台。 目前，谷歌似乎已通过 Antigravity App v2.40.1 和 Antigravity CLI v1.5.31 版本更新解决了这一问题，因此用户应检查当前运行的版本，并在必要时进行手动更新。 IT之家注意到，此前有用户称，该工具在约三个半小时内写入了 287GB 数据；另有用户表示，该工具消耗了其…",
+      "en": "IT之家 12 月 16 日消息，多位开发者证实，谷歌的 AI 集成开发环境（IDE）Antigravity 会因频繁的磁盘写入和重写操作，导致固态硬盘（SSD）出现不必要的磨损，该问题波及 Windows、Linux 和 macOS 平台。 目前，谷歌似乎已通过 Antigravity App v2.40.1 和 Antigravity CLI v1.5.31 版本更新解决了这一问题，因此用户应检查当前运行的版本，并在必要时进行手动更新。 IT之家注意到，此前有用户称，该工具在约三个半小时内写入了 287GB 数据；另有用户表示，该工具消耗了其…"
+    },
+    "categories": [
+      "ai",
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": "advanced",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
+    }
+  },
+  "424b7071b68c9569": {
+    "id": "424b7071b68c9569",
+    "slug": "android-18-beta-features-get-server-side-rollouts-lockscreen-424b70",
+    "url": "https://9to5google.com/2026/12/15/android-18-beta-features-rollout",
+    "source": {
+      "id": "9to5google",
+      "name": "9to5Google",
+      "site_url": "https://9to5google.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Abner Li",
+    "published_at": "2026-12-16T00:59:00+00:00",
+    "fetched_at": "2026-12-16T01:22:57.809615+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Android 18 Beta features get server-side rollouts: Lockscreen app shortcuts, notification badges",
+      "vi": "Android 18 Beta features get server-side rollouts: Lockscreen app shortcuts, notification badges"
+    },
+    "summary": {
+      "en": "With the Android 18 Beta , Google is leveraging feature flags to roll out new features, including app shortcuts on your lockscreen and notification number badges.",
+      "vi": "With the Android 18 Beta , Google is leveraging feature flags to roll out new features, including app shortcuts on your lockscreen and notification number badges."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "3d747b6c58008ff2": {
+    "id": "3d747b6c58008ff2",
+    "slug": "ai-3d747b",
+    "url": "https://www.ithome.com/1/042/549.htm",
+    "source": {
+      "id": "ithome-cn",
+      "name": "IT之家",
+      "site_url": "https://www.ithome.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-16T00:31:05+00:00",
+    "fetched_at": "2026-12-16T01:22:57.809615+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "微软推出多款小型 AI 模型，实现实时低清视频流本地超分辨率修复",
+      "vi": "微软推出多款小型 AI 模型，实现实时低清视频流本地超分辨率修复",
+      "en": "微软推出多款小型 AI 模型，实现实时低清视频流本地超分辨率修复"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 16 日消息，在当地时间 12 月 14 日发布的一篇篇幅较长的 Command Line 博客文章中，微软详细解释了他们是如何打造一系列全新的小型 AI 模型来解决低质量视频流这一问题的。 据IT之家了解，这些模型不仅速度极快，能够完美跟上实时视频流的节奏，而且极其轻量，几乎可以在任何设备上完全依靠本地算力运行，无需依赖云端。 微软解释说，实时流媒体超分辨率之所以特别难以解决，是因为它受到多重因素的制约：帧预算（帧到达与显示之间的时间间隔可能短至 8.3…",
+      "vi": "IT之家 12 月 16 日消息，在当地时间 12 月 14 日发布的一篇篇幅较长的 Command Line 博客文章中，微软详细解释了他们是如何打造一系列全新的小型 AI 模型来解决低质量视频流这一问题的。 据IT之家了解，这些模型不仅速度极快，能够完美跟上实时视频流的节奏，而且极其轻量，几乎可以在任何设备上完全依靠本地算力运行，无需依赖云端。 微软解释说，实时流媒体超分辨率之所以特别难以解决，是因为它受到多重因素的制约：帧预算（帧到达与显示之间的时间间隔可能短至 8.3…",
+      "en": "IT之家 12 月 16 日消息，在当地时间 12 月 14 日发布的一篇篇幅较长的 Command Line 博客文章中，微软详细解释了他们是如何打造一系列全新的小型 AI 模型来解决低质量视频流这一问题的。 据IT之家了解，这些模型不仅速度极快，能够完美跟上实时视频流的节奏，而且极其轻量，几乎可以在任何设备上完全依靠本地算力运行，无需依赖云端。 微软解释说，实时流媒体超分辨率之所以特别难以解决，是因为它受到多重因素的制约：帧预算（帧到达与显示之间的时间间隔可能短至 8.3…"
+    },
+    "categories": [
+      "windows",
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
+    }
+  },
+  "cf6e5f72136c46e3": {
+    "id": "cf6e5f72136c46e3",
+    "slug": "ios-273-icloud-ip-cf6e5f",
+    "url": "https://www.ithome.com/1/042/540.htm",
+    "source": {
+      "id": "ithome-cn",
+      "name": "IT之家",
+      "site_url": "https://www.ithome.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-15T23:47:51+00:00",
+    "fetched_at": "2026-12-16T01:22:57.809615+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "报告称苹果 iOS 27.3 改动触发旧漏洞，导致 iCloud 私有中继暴露 IP 地址",
+      "vi": "报告称苹果 iOS 27.3 改动触发旧漏洞，导致 iCloud 私有中继暴露 IP 地址",
+      "en": "报告称苹果 iOS 27.3 改动触发旧漏洞，导致 iCloud 私有中继暴露 IP 地址"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 16 日消息，安全研究团队 @mysk_co 昨日（12 月 15 日）在 X 平台发布推文，指出 苹果 iOS 27.3 正式版更新存在 Bug ， 导致此前已修复的 iCloud 私有中继（Private Relay）漏洞重新出现。 IT之家附上相关截图如下： 安全研究团队 Mysk 披露，该漏洞会导致用户的真实 IP 地址在上网时泄露，苹果此前已经在 iOS 26.6.1 版本中修复。 问题出在 WebKit 中负责处理设备与网站连接的 WebTransport 组件。该组件本应通过 iCloud 私密中继转发流量，但在…",
+      "vi": "IT之家 12 月 16 日消息，安全研究团队 @mysk_co 昨日（12 月 15 日）在 X 平台发布推文，指出 苹果 iOS 27.3 正式版更新存在 Bug ， 导致此前已修复的 iCloud 私有中继（Private Relay）漏洞重新出现。 IT之家附上相关截图如下： 安全研究团队 Mysk 披露，该漏洞会导致用户的真实 IP 地址在上网时泄露，苹果此前已经在 iOS 26.6.1 版本中修复。 问题出在 WebKit 中负责处理设备与网站连接的 WebTransport 组件。该组件本应通过 iCloud 私密中继转发流量，但在…",
+      "en": "IT之家 12 月 16 日消息，安全研究团队 @mysk_co 昨日（12 月 15 日）在 X 平台发布推文，指出 苹果 iOS 27.3 正式版更新存在 Bug ， 导致此前已修复的 iCloud 私有中继（Private Relay）漏洞重新出现。 IT之家附上相关截图如下： 安全研究团队 Mysk 披露，该漏洞会导致用户的真实 IP 地址在上网时泄露，苹果此前已经在 iOS 26.6.1 版本中修复。 问题出在 WebKit 中负责处理设备与网站连接的 WebTransport 组件。该组件本应通过 iCloud 私密中继转发流量，但在…"
+    },
+    "categories": [
+      "ios",
+      "macos"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
+    }
+  },
+  "7e9b6fac46cc5b76": {
+    "id": "7e9b6fac46cc5b76",
+    "slug": "seven-tips-to-find-every-collectible-in-gta-6-and-100-the-ga-7e9b6f",
+    "url": "https://lifehacker.com/entertainment/best-tips-to-find-every-collectible-in-gta6",
+    "source": {
+      "id": "lifehacker",
+      "name": "Lifehacker",
+      "site_url": "https://lifehacker.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Eric Ravenscraft",
+    "published_at": "2026-12-15T22:00:00+00:00",
+    "fetched_at": "2026-12-16T01:22:57.809615+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Seven Tips to Find Every Collectible in GTA 6 and 100% the Game",
+      "vi": "Seven Tips to Find Every Collectible in GTA 6 and 100% the Game"
+    },
+    "summary": {
+      "en": "It could take years to find everything, but maybe a little less with these tips.",
+      "vi": "It could take years to find everything, but maybe a little less with these tips."
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "3c6568988a134253": {
+    "id": "3c6568988a134253",
+    "slug": "my-best-gta-6-driving-tips-from-stealing-cars-to-flipping-of-3c6568",
+    "url": "https://lifehacker.com/entertainment/the-gta6-driving-tips-you-need-to-know",
+    "source": {
+      "id": "lifehacker",
+      "name": "Lifehacker",
+      "site_url": "https://lifehacker.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Eric Ravenscraft",
+    "published_at": "2026-12-15T21:15:00+00:00",
+    "fetched_at": "2026-12-16T01:22:57.809615+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "My Best GTA 6 Driving Tips, From Stealing Cars to Flipping Off Other Drivers",
+      "vi": "My Best GTA 6 Driving Tips, From Stealing Cars to Flipping Off Other Drivers"
+    },
+    "summary": {
+      "en": "Being behind the wheel in a GTA game has never been more complicated.",
+      "vi": "Being behind the wheel in a GTA game has never been more complicated."
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "35382923e5c08b6e": {
+    "id": "35382923e5c08b6e",
+    "slug": "simplify-and-manage-google-antigravity-usage-for-google-work-353829",
+    "url": "http://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html",
+    "source": {
+      "id": "workspace-updates",
+      "name": "Google Workspace Updates",
+      "site_url": "https://workspaceupdates.googleblog.com",
+      "kind": "news",
+      "content_type": "vendor"
+    },
+    "author": "Paul Jiménez Vela (noreply@blogger.com)",
+    "published_at": "2026-12-15T23:22:40+00:00",
+    "fetched_at": "2026-12-16T01:22:57.809615+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Simplify and manage Google Antigravity usage for Google Workspace accounts and explore Google AI in the new AI discovery hub",
+      "vi": "Simplify and manage Google Antigravity usage for Google Workspace accounts and explore Google AI in the new AI discovery hub"
+    },
+    "summary": {
+      "en": "Eligible Google Workspace customers can now enable their teams to use Google Antigravity with their existing Workspace accounts with no separate Google Cloud project required. Antigravity, Google's agentic development platform, is built to help your technical teams code with AI…",
+      "vi": "Eligible Google Workspace customers can now enable their teams to use Google Antigravity with their existing Workspace accounts with no separate Google Cloud project required. Antigravity, Google's agentic development platform, is built to help your technical teams code with AI…"
+    },
+    "categories": [
+      "ai",
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
   "77e32da8e58573a6": {
     "id": "77e32da8e58573a6",
     "slug": "sap-xep-va-truyen-dat-thong-tin-phuc-tap-bang-danh-sach-duoc-77e32d",
@@ -3127,41 +3489,6 @@
       "vi": "machine"
     },
     "hidden": false
-  },
-  "7b79f8be4c63a7e9": {
-    "id": "7b79f8be4c63a7e9",
-    "slug": "schedule-meetings-with-a-default-5-minute-buffer-in-google-c-7b79f8",
-    "url": "http://workspaceupdates.googleblog.com/2026/11/schedule-meetings-with-default-buffer-google-calendar.html",
-    "source": {
-      "id": "workspace-updates",
-      "name": "Google Workspace Updates",
-      "site_url": "https://workspaceupdates.googleblog.com",
-      "kind": "news",
-      "content_type": "vendor"
-    },
-    "author": "Dan C (noreply@blogger.com)",
-    "published_at": "2026-11-16T14:41:41+00:00",
-    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Schedule meetings with a default 5-minute buffer in Google Calendar",
-      "vi": "Lên lịch cuộc họp với khoảng thời gian đệm 5 phút mặc định trong Lịch Google"
-    },
-    "summary": {
-      "en": "Back-to-back meetings can leave no time for a break in your day. To help you build in short breaks, we’re expanding the “Speedy meetings” setting in Google Calendar into new, per-calendar Event duration & buffer settings. Previously, Speedy meetings was an account-level setting…",
-      "vi": "Những cuộc họp liên tiếp có thể khiến bạn không có thời gian để nghỉ ngơi trong ngày. Để giúp bạn xây dựng các khoảng thời gian nghỉ ngắn, chúng tôi đang mở rộng cài đặt “Cuộc họp nhanh” trong Lịch Google thành cài đặt thời gian đệm và thời lượng sự kiện mới theo lịch. Trước đây, Cuộc họp nhanh chóng là cài đặt cấp…"
-    },
-    "categories": [
-      "office"
-    ],
-    "tags": [],
-    "difficulty": "easy",
-    "score": 1.49,
-    "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    }
   },
   "673a0004d679b424": {
     "id": "673a0004d679b424",
@@ -3199,6 +3526,41 @@
     "translated": {
       "vi": "machine",
       "en": "machine"
+    }
+  },
+  "7b79f8be4c63a7e9": {
+    "id": "7b79f8be4c63a7e9",
+    "slug": "schedule-meetings-with-a-default-5-minute-buffer-in-google-c-7b79f8",
+    "url": "http://workspaceupdates.googleblog.com/2026/11/schedule-meetings-with-default-buffer-google-calendar.html",
+    "source": {
+      "id": "workspace-updates",
+      "name": "Google Workspace Updates",
+      "site_url": "https://workspaceupdates.googleblog.com",
+      "kind": "news",
+      "content_type": "vendor"
+    },
+    "author": "Dan C (noreply@blogger.com)",
+    "published_at": "2026-11-16T14:41:41+00:00",
+    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Schedule meetings with a default 5-minute buffer in Google Calendar",
+      "vi": "Lên lịch cuộc họp với khoảng thời gian đệm 5 phút mặc định trong Lịch Google"
+    },
+    "summary": {
+      "en": "Back-to-back meetings can leave no time for a break in your day. To help you build in short breaks, we’re expanding the “Speedy meetings” setting in Google Calendar into new, per-calendar Event duration & buffer settings. Previously, Speedy meetings was an account-level setting…",
+      "vi": "Những cuộc họp liên tiếp có thể khiến bạn không có thời gian để nghỉ ngơi trong ngày. Để giúp bạn xây dựng các khoảng thời gian nghỉ ngắn, chúng tôi đang mở rộng cài đặt “Cuộc họp nhanh” trong Lịch Google thành cài đặt thời gian đệm và thời lượng sự kiện mới theo lịch. Trước đây, Cuộc họp nhanh chóng là cài đặt cấp…"
+    },
+    "categories": [
+      "office"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.49,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
     }
   },
   "b24b57126d519d21": {
@@ -3413,10 +3775,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-15T08:03:19+00:00"
+      "vi": "2026-12-17T01:24:16+00:00"
     }
   },
   "df7e604dd2d00f2d": {
@@ -5909,6 +6271,82 @@
       "vi": "machine"
     }
   },
+  "39a415f59c9c71ef": {
+    "id": "39a415f59c9c71ef",
+    "slug": "you-can-now-doodle-your-way-through-apples-sf-symbols-librar-39a415",
+    "url": "https://9to5mac.com/2026/12/15/you-can-now-doodle-your-way-through-apples-sf-symbols-library",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Marcus Mendes",
+    "published_at": "2026-12-15T20:58:28+00:00",
+    "fetched_at": "2026-12-16T01:22:57.809615+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "You can now doodle your way through Apple’s SF Symbols library",
+      "vi": "You can now doodle your way through Apple’s SF Symbols library"
+    },
+    "summary": {
+      "en": "While SF Symbols is a great resource for developers, finding the right icon among its nearly 7,500 options can get a bit tricky. With that in mind, Apple has introduced a few fun new ways to search the library.",
+      "vi": "While SF Symbols is a great resource for developers, finding the right icon among its nearly 7,500 options can get a bit tricky. With that in mind, Apple has introduced a few fun new ways to search the library."
+    },
+    "categories": [
+      "macos"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "623fba5bfef8cbb4": {
+    "id": "623fba5bfef8cbb4",
+    "slug": "how-to-use-your-current-phone-number-with-two-iphones-623fba",
+    "url": "https://lifehacker.com/tech/use-your-current-phone-number-with-two-iphones",
+    "source": {
+      "id": "lifehacker",
+      "name": "Lifehacker",
+      "site_url": "https://lifehacker.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Emily Long",
+    "published_at": "2026-12-15T14:30:00+00:00",
+    "fetched_at": "2026-12-16T01:22:57.809615+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "How to Use Your Current Phone Number With Two iPhones",
+      "vi": "How to Use Your Current Phone Number With Two iPhones"
+    },
+    "summary": {
+      "en": "iPhone Handoff is now available for Verizon and T-Mobile customers.",
+      "vi": "iPhone Handoff is now available for Verizon and T-Mobile customers."
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
   "009d89703dd91abd": {
     "id": "009d89703dd91abd",
     "slug": "chinh-sua-toan-bo-ban-trinh-bay-voi-gemini-trong-google-tran-009d89",
@@ -8106,6 +8544,159 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "8ea303fd2d6027de": {
+    "id": "8ea303fd2d6027de",
+    "slug": "apple-testing-new-ai-search-experience-for-apple-music-and-a-8ea303",
+    "url": "https://9to5mac.com/2026/12/15/apple-testing-new-ai-search-experience-for-apple-music-and-app-store",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Benjamin Mayo",
+    "published_at": "2026-12-15T20:14:07+00:00",
+    "fetched_at": "2026-12-16T01:22:57.809615+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Apple testing new AI search experience for Apple Music and App Store",
+      "vi": "Apple testing new AI search experience for Apple Music and App Store"
+    },
+    "summary": {
+      "en": "As seen in the latest iOS 27.4 beta , Apple is testing a new search experience for Apple Music and the App Store. When the feature is enabled, the new Search tab — which Apple is testing with an A/B rollout experiment and not immediately available to all beta users — shows a…",
+      "vi": "As seen in the latest iOS 27.4 beta , Apple is testing a new search experience for Apple Music and the App Store. When the feature is enabled, the new Search tab — which Apple is testing with an A/B rollout experiment and not immediately available to all beta users — shows a…"
+    },
+    "categories": [
+      "macos",
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "c1d14679a378a08f": {
+    "id": "c1d14679a378a08f",
+    "slug": "android-canary-2612-factory-images-start-appearing-on-google-c1d146",
+    "url": "https://www.androidauthority.com/android-canary-2612-3746938",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Stephen Schenck",
+    "published_at": "2026-12-15T22:19:02+00:00",
+    "fetched_at": "2026-12-16T01:22:57.809615+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Android Canary 2612 factory images start appearing on Google’s servers",
+      "vi": "Android Canary 2612 factory images start appearing on Google’s servers"
+    },
+    "summary": {
+      "en": "Despite Android 18 Beta 1 dropping Pixel 6a support, Canary 2612 still appears to offer a build for the phone.",
+      "vi": "Despite Android 18 Beta 1 dropping Pixel 6a support, Canary 2612 still appears to offer a build for the phone."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "cba18f080d71f899": {
+    "id": "cba18f080d71f899",
+    "slug": "google-fi-says-super-network-is-now-widely-available-for-eli-cba18f",
+    "url": "https://www.androidauthority.com/google-fi-super-network-access-3746887",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Stephen Schenck",
+    "published_at": "2026-12-15T21:27:37+00:00",
+    "fetched_at": "2026-12-16T01:22:57.809615+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Google Fi says Super Network is now widely available for eligible Pixel phones",
+      "vi": "Google Fi says Super Network is now widely available for eligible Pixel phones"
+    },
+    "summary": {
+      "en": "Provisioning will happen automatically for supported devices, no fiddling with settings required.",
+      "vi": "Provisioning will happen automatically for supported devices, no fiddling with settings required."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "2dd5a532cfe023b9": {
+    "id": "2dd5a532cfe023b9",
+    "slug": "bluesky-gets-an-edit-button-2dd5a5",
+    "url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
+    "source": {
+      "id": "theverge",
+      "name": "The Verge",
+      "site_url": "https://www.theverge.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Jay Peters",
+    "published_at": "2026-12-15T19:15:36+00:00",
+    "fetched_at": "2026-12-16T01:22:57.809615+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Bluesky gets an edit button",
+      "vi": "Bluesky gets an edit button"
+    },
+    "summary": {
+      "en": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings > Beta features. The edit tool gives you five minutes to edit a post after you publish it. You can only correct text in the post. While you aren't able to edit images",
+      "vi": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings > Beta features. The edit tool gives you five minutes to edit a post after you publish it. You can only correct text in the post. While you aren't able to edit images"
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "73d60418285cd4ad": {
@@ -10826,10 +11417,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 4
+      "vi": 5
     },
     "translate_next_retry": {
-      "vi": "2026-12-15T08:03:19+00:00"
+      "vi": "2026-12-17T01:24:16+00:00"
     }
   },
   "00766a140d563b94": {
@@ -10867,10 +11458,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-15T08:03:19+00:00"
+      "vi": "2026-12-17T01:24:16+00:00"
     }
   },
   "224321ecfe6c545a": {
@@ -10908,10 +11499,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-15T08:03:24+00:00"
+      "vi": "2026-12-17T01:24:16+00:00"
     }
   },
   "70621e5e273263f5": {
@@ -10949,10 +11540,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-15T08:03:24+00:00"
+      "vi": "2026-12-17T01:24:21+00:00"
     }
   },
   "6c9653b5713a633d": {
@@ -11027,10 +11618,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-15T08:03:24+00:00"
+      "vi": "2026-12-17T01:24:21+00:00"
     }
   },
   "b616fab3c101b0dd": {
@@ -11686,6 +12277,166 @@
       "vi": "machine"
     }
   },
+  "6052bed3da327fa7": {
+    "id": "6052bed3da327fa7",
+    "slug": "apple-iphone-duo-ios-273-6052be",
+    "url": "https://sspai.com/post/120587",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Vanilla",
+    "published_at": "2026-12-15T07:37:45+00:00",
+    "fetched_at": "2026-12-16T01:22:57.809615+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
+      "vi": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
+      "en": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性"
+    },
+    "summary": {
+      "zh-CN": "如果你一直在等国行Apple智能上线，那么今天凌晨推送的iOS27.3，可能是今年下半年最值得你关注的一次系统更新。除了国行Apple智能终于落地，在iOS27.2测试期间短暂露面又被撤回的新版健康A ... 查看全文",
+      "vi": "如果你一直在等国行Apple智能上线，那么今天凌晨推送的iOS27.3，可能是今年下半年最值得你关注的一次系统更新。除了国行Apple智能终于落地，在iOS27.2测试期间短暂露面又被撤回的新版健康A ... 查看全文",
+      "en": "如果你一直在等国行Apple智能上线，那么今天凌晨推送的iOS27.3，可能是今年下半年最值得你关注的一次系统更新。除了国行Apple智能终于落地，在iOS27.2测试期间短暂露面又被撤回的新版健康A ... 查看全文"
+    },
+    "categories": [
+      "ios",
+      "macos"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
+    }
+  },
+  "59ce44e86243f0dd": {
+    "id": "59ce44e86243f0dd",
+    "slug": "if-hugging-face-goes-dark-these-projects-want-to-keep-local-59ce44",
+    "url": "https://feed.itsfoss.com/link/24361/17570434/hugging-face-decentralized-alternatives",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Abhishek Prakash",
+    "published_at": "2026-12-15T16:03:43+00:00",
+    "fetched_at": "2026-12-16T01:22:57.809615+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "If Hugging Face Goes Dark, These Projects Want to Keep Local AI Alive",
+      "vi": "If Hugging Face Goes Dark, These Projects Want to Keep Local AI Alive"
+    },
+    "summary": {
+      "en": "A new US bill wants your name and phone number before you download models like Qwen or DeepSeek. The local AI crowd is answering with magnet links.",
+      "vi": "A new US bill wants your name and phone number before you download models like Qwen or DeepSeek. The local AI crowd is answering with magnet links."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "0fd411b8805d2e48": {
+    "id": "0fd411b8805d2e48",
+    "slug": "oracles-virtualbox-has-gone-quiet-4-commits-in-november-and-0fd411",
+    "url": "https://feed.itsfoss.com/link/24361/17570242/virtualbox-development-slowdown",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Sourav Rudra",
+    "published_at": "2026-12-15T09:00:33+00:00",
+    "fetched_at": "2026-12-16T01:22:57.809615+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Oracle's VirtualBox Has Gone Quiet: 4 Commits in November and a 22-Year Developer Gone",
+      "vi": "Oracle's VirtualBox Has Gone Quiet: 4 Commits in November and a 22-Year Developer Gone"
+    },
+    "summary": {
+      "en": "VirtualBox got just four commits in November, all from one Oracle developer, and two longtime engineers appear to have left. Here's what the repository shows.",
+      "vi": "VirtualBox got just four commits in November, all from one Oracle developer, and two longtime engineers appear to have left. Here's what the repository shows."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "d8918f1c51421b4b": {
+    "id": "d8918f1c51421b4b",
+    "slug": "firefox-makes-it-easier-to-switch-to-deb-from-snap-on-ubuntu-d8918f",
+    "url": "https://www.omgubuntu.co.uk/2026/12/firefox-install-script-linux",
+    "source": {
+      "id": "omgubuntu",
+      "name": "OMG! Ubuntu!",
+      "site_url": "https://www.omgubuntu.co.uk",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Joey Sneddon",
+    "published_at": "2026-12-15T16:32:45+00:00",
+    "fetched_at": "2026-12-16T01:22:57.809615+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Firefox makes it easier to switch to DEB from Snap on Ubuntu",
+      "vi": "Firefox makes it easier to switch to DEB from Snap on Ubuntu"
+    },
+    "summary": {
+      "en": "Mozilla’s new command line script it makes installing Firefox on Linux easier – including for Ubuntu users who want to run a DEB version, not Snap. The script is fetched via the command line using curl and runs on all major Linux distributions. It detects which package is the…",
+      "vi": "Mozilla’s new command line script it makes installing Firefox on Linux easier – including for Ubuntu users who want to run a DEB version, not Snap. The script is fetched via the command line using curl and runs on all major Linux distributions. It detects which package is the…"
+    },
+    "categories": [
+      "linux",
+      "browser"
+    ],
+    "tags": [
+      "firefox"
+    ],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
   "c80c5fcac2e3fe98": {
     "id": "c80c5fcac2e3fe98",
     "slug": "euro-office-the-onlyoffice-fork-now-has-a-desktop-app-c80c5f",
@@ -12293,6 +13044,45 @@
     "hidden": false,
     "slug": "ubuntu-tung-ra-ban-sua-loi-php2shell-chung-chi-emudhra-287908"
   },
+  "2bced22ff0a4a800": {
+    "id": "2bced22ff0a4a800",
+    "slug": "cach-bat-va-su-dung-siri-ai-tieng-viet-tren-ios-273-2bced2",
+    "url": "https://thanhnien.vn/cach-bat-va-su-dung-siri-ai-tieng-viet-tren-ios-273-18526121510420604.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-15T06:38:00+00:00",
+    "fetched_at": "2026-12-16T01:22:57.809615+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Cách bật và sử dụng Siri AI tiếng Việt trên iOS 27.3",
+      "en": "Cách bật và sử dụng Siri AI tiếng Việt trên iOS 27.3"
+    },
+    "summary": {
+      "vi": "Để kích hoạt trợ lý Siri AI tiếng Việt, người dùng cần sở hữu iPhone hỗ trợ Apple Intelligence và thực hiện bốn bước thiết lập trong phần Cài đặt.",
+      "en": "Để kích hoạt trợ lý Siri AI tiếng Việt, người dùng cần sở hữu iPhone hỗ trợ Apple Intelligence và thực hiện bốn bước thiết lập trong phần Cài đặt."
+    },
+    "categories": [
+      "ios",
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.19,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": false
+    },
+    "translate_attempts": {
+      "en": 1
+    }
+  },
   "09c11f07e58f7e0b": {
     "id": "09c11f07e58f7e0b",
     "url": "https://www.omgubuntu.co.uk/2026/10/firefox-fixes-emudhra-secuity-issue",
@@ -12330,45 +13120,6 @@
     },
     "hidden": false,
     "slug": "firefox-15801-mang-den-ban-sua-loi-bao-mat-chung-chi-emudhra-09c11f"
-  },
-  "77b89c255984c65f": {
-    "id": "77b89c255984c65f",
-    "slug": "mysterium-vpn-on-linux-is-strictly-for-terminal-junkies-77b89c",
-    "url": "https://feed.itsfoss.com/link/24361/17529073/mysterium-vpn",
-    "source": {
-      "id": "itsfoss",
-      "name": "It's FOSS",
-      "site_url": "https://itsfoss.com",
-      "kind": "tips",
-      "content_type": "article"
-    },
-    "author": "Sourav Rudra",
-    "published_at": "2026-11-19T08:17:00+00:00",
-    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Mysterium VPN on Linux is Strictly for Terminal Junkies",
-      "vi": "Mysterium VPN trên Linux hoàn toàn dành cho người nghiện thiết bị đầu cuối"
-    },
-    "summary": {
-      "en": "The Mysterium VPN client is open source and works on Ubuntu 26.04 LTS. It is command line option only, though.",
-      "vi": "Máy khách Mysterium VPN là mã nguồn mở và hoạt động trên Ubuntu 26.04 LTS. Tuy nhiên, đây chỉ là tùy chọn dòng lệnh."
-    },
-    "categories": [
-      "linux",
-      "security"
-    ],
-    "tags": [
-      "terminal",
-      "vpn"
-    ],
-    "difficulty": null,
-    "score": 1.17,
-    "howto": false,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    }
   },
   "24667ebd409b6cab": {
     "id": "24667ebd409b6cab",
@@ -12408,6 +13159,45 @@
     },
     "hidden": false,
     "slug": "bleachbit-606-sua-loi-don-dep-quan-tri-vien-tren-linux-24667e"
+  },
+  "77b89c255984c65f": {
+    "id": "77b89c255984c65f",
+    "slug": "mysterium-vpn-on-linux-is-strictly-for-terminal-junkies-77b89c",
+    "url": "https://feed.itsfoss.com/link/24361/17529073/mysterium-vpn",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Sourav Rudra",
+    "published_at": "2026-11-19T08:17:00+00:00",
+    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Mysterium VPN on Linux is Strictly for Terminal Junkies",
+      "vi": "Mysterium VPN trên Linux hoàn toàn dành cho người nghiện thiết bị đầu cuối"
+    },
+    "summary": {
+      "en": "The Mysterium VPN client is open source and works on Ubuntu 26.04 LTS. It is command line option only, though.",
+      "vi": "Máy khách Mysterium VPN là mã nguồn mở và hoạt động trên Ubuntu 26.04 LTS. Tuy nhiên, đây chỉ là tùy chọn dòng lệnh."
+    },
+    "categories": [
+      "linux",
+      "security"
+    ],
+    "tags": [
+      "terminal",
+      "vpn"
+    ],
+    "difficulty": null,
+    "score": 1.17,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
   },
   "75c0e099feca11c1": {
     "id": "75c0e099feca11c1",
@@ -12812,6 +13602,39 @@
     "translated": {
       "vi": "machine"
     }
+  },
+  "54d7a223d660be23": {
+    "id": "54d7a223d660be23",
+    "slug": "i-did-not-know-that-my-homelab-needed-this-hardware-upgrade-54d7a2",
+    "url": "https://feed.itsfoss.com/link/24361/17569848/terramaster-d4-321-review",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Abhishek Prakash",
+    "published_at": "2026-12-14T14:25:00+00:00",
+    "fetched_at": "2026-12-16T01:22:57.809615+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "I Did Not Know That My Homelab Needed This Hardware Upgrade",
+      "vi": "I Did Not Know That My Homelab Needed This Hardware Upgrade"
+    },
+    "summary": {
+      "en": "I tested TerraMaster's new 4-bay USB enclosure with a WD Red Plus and a Seagate IronWolf on Ubuntu Linux. Here's how it performed, what I measured and where it fits.",
+      "vi": "I tested TerraMaster's new 4-bay USB enclosure with a WD Red Plus and a Seagate IronWolf on Ubuntu Linux. Here's how it performed, what I measured and where it fits."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.17,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {}
   },
   "f58b4a23562d7cee": {
     "id": "f58b4a23562d7cee",
@@ -13434,39 +14257,42 @@
       "vi": "machine"
     }
   },
-  "da854c7971235a7a": {
-    "id": "da854c7971235a7a",
-    "slug": "thousands-of-vulnerable-fridges-patched-against-cyberattacks-da854c",
-    "url": "https://www.tomshardware.com/tech-industry/cyber-security/thousands-of-vulnerable-fridges-patched-against-cyberattacks-in-secret-operation-uk-takes-action-following-hacks-that-destroyed-food-supplies-with-50-degree-defrosting-hijack",
+  "a39b4124af28201a": {
+    "id": "a39b4124af28201a",
+    "slug": "how-to-find-the-top-five-cars-in-gta-6-and-how-to-drive-some-a39b41",
+    "url": "https://lifehacker.com/entertainment/how-to-find-and-drive-gta-6-cars",
     "source": {
-      "id": "tomshardware",
-      "name": "Tom's Hardware",
-      "site_url": "https://www.tomshardware.com",
+      "id": "lifehacker",
+      "name": "Lifehacker",
+      "site_url": "https://lifehacker.com",
       "kind": "news",
       "content_type": "article"
     },
-    "author": "Oliver Haslam",
-    "published_at": "2026-11-20T13:30:00+00:00",
-    "fetched_at": "2026-11-20T21:16:19.029843+00:00",
+    "author": "Stephen Johnson",
+    "published_at": "2026-12-15T18:30:00+00:00",
+    "fetched_at": "2026-12-16T01:22:57.809615+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Thousands of vulnerable fridges patched against cyberattacks in secret operation",
-      "vi": "Hàng nghìn tủ lạnh dễ bị tấn công mạng được vá lỗi trong hoạt động bí mật"
+      "en": "How to Find the Top Five Cars in GTA 6 (and How to Drive Some of Them in Real Life)",
+      "vi": "How to Find the Top Five Cars in GTA 6 (and How to Drive Some of Them in Real Life)"
     },
     "summary": {
-      "en": "Following devastating hacks that caused European fridges to reach 50 degrees Celsius, destroying food stocks, the U.K. has implemented nationwide patching to ensure similar attacks won't affect its fridges.",
-      "vi": "Sau những vụ hack tàn khốc khiến tủ lạnh châu Âu đạt tới 50 độ C, phá hủy kho lương thực, Vương quốc Anh đã triển khai bản vá trên toàn quốc để đảm bảo các cuộc tấn công tương tự sẽ không ảnh hưởng đến tủ lạnh của nước này."
+      "en": "You know you want to drive that GTA 6 whip in real life.",
+      "vi": "You know you want to drive that GTA 6 whip in real life."
     },
     "categories": [
-      "hardware"
+      "windows"
     ],
     "tags": [],
     "difficulty": "medium",
-    "score": 1.09,
+    "score": 1.1,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": "machine"
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "1d9bedfcfd9107ff": {
@@ -13540,31 +14366,31 @@
       "vi": "machine"
     }
   },
-  "7bf34d5b42bc4beb": {
-    "id": "7bf34d5b42bc4beb",
-    "slug": "hagia-sophia-mai-vom-32-m-dat-len-khoi-nha-vuong-bang-cach-n-7bf34d",
-    "url": "https://tinhte.vn/thread/hagia-sophia-mai-vom-32-m-dat-len-khoi-nha-vuong-bang-cach-nao-ma-dung-gan-1-500-nam.4194498",
+  "da854c7971235a7a": {
+    "id": "da854c7971235a7a",
+    "slug": "thousands-of-vulnerable-fridges-patched-against-cyberattacks-da854c",
+    "url": "https://www.tomshardware.com/tech-industry/cyber-security/thousands-of-vulnerable-fridges-patched-against-cyberattacks-in-secret-operation-uk-takes-action-following-hacks-that-destroyed-food-supplies-with-50-degree-defrosting-hijack",
     "source": {
-      "id": "tinhte",
-      "name": "Tinh tế",
-      "site_url": "https://tinhte.vn",
+      "id": "tomshardware",
+      "name": "Tom's Hardware",
+      "site_url": "https://www.tomshardware.com",
       "kind": "news",
       "content_type": "article"
     },
-    "author": "Quocxi",
-    "published_at": "2026-11-21T16:29:17+00:00",
-    "fetched_at": "2026-11-21T19:27:35.867239+00:00",
-    "original_lang": "vi",
+    "author": "Oliver Haslam",
+    "published_at": "2026-11-20T13:30:00+00:00",
+    "fetched_at": "2026-11-20T21:16:19.029843+00:00",
+    "original_lang": "en",
     "title": {
-      "vi": "Hagia Sophia: mái vòm 32 m đặt lên khối nhà vuông bằng cách nào mà đứng gần 1.500 năm",
-      "en": "Hagia Sophia: how the 32 m dome placed on a square block of buildings stood for nearly 1,500 years"
+      "en": "Thousands of vulnerable fridges patched against cyberattacks in secret operation",
+      "vi": "Hàng nghìn tủ lạnh dễ bị tấn công mạng được vá lỗi trong hoạt động bí mật"
     },
     "summary": {
-      "vi": "Hagia Sophia ở Istanbul đặt một mái vòm tròn rộng khoảng 32 m lên một khoảng không gian vuông, chỉ dựa vào bốn trụ lớn ở bốn góc. Thứ làm được việc này là pendentive, tức vòm buồm: bốn mảnh cong",
-      "en": "Hagia Sophia in Istanbul places a round dome about 32 meters wide on a square space, resting only on four large pillars at the four corners. What does this is the pendentive, or canopy: four curved pieces"
+      "en": "Following devastating hacks that caused European fridges to reach 50 degrees Celsius, destroying food stocks, the U.K. has implemented nationwide patching to ensure similar attacks won't affect its fridges.",
+      "vi": "Sau những vụ hack tàn khốc khiến tủ lạnh châu Âu đạt tới 50 độ C, phá hủy kho lương thực, Vương quốc Anh đã triển khai bản vá trên toàn quốc để đảm bảo các cuộc tấn công tương tự sẽ không ảnh hưởng đến tủ lạnh của nước này."
     },
     "categories": [
-      "ios"
+      "hardware"
     ],
     "tags": [],
     "difficulty": "medium",
@@ -13572,7 +14398,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": "machine"
+      "vi": "machine"
     }
   },
   "9a09e042a8a34060": {
@@ -13608,6 +14434,83 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "834c899743eec86d": {
+    "id": "834c899743eec86d",
+    "slug": "gemini-desktop-makes-background-automation-free-on-macs-and-834c89",
+    "url": "https://www.androidauthority.com/gemini-desktop-updates-mac-windows-3746881",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Chandra Steele",
+    "published_at": "2026-12-15T19:47:24+00:00",
+    "fetched_at": "2026-12-16T01:22:57.809615+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Gemini desktop makes background automation free on Macs and adds new shortcut on Windows",
+      "vi": "Gemini desktop makes background automation free on Macs and adds new shortcut on Windows"
+    },
+    "summary": {
+      "en": "The update rolls out today.",
+      "vi": "The update rolls out today."
+    },
+    "categories": [
+      "windows",
+      "ai"
+    ],
+    "tags": [
+      "gemini",
+      "shortcut"
+    ],
+    "difficulty": "easy",
+    "score": 1.1,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "7bf34d5b42bc4beb": {
+    "id": "7bf34d5b42bc4beb",
+    "slug": "hagia-sophia-mai-vom-32-m-dat-len-khoi-nha-vuong-bang-cach-n-7bf34d",
+    "url": "https://tinhte.vn/thread/hagia-sophia-mai-vom-32-m-dat-len-khoi-nha-vuong-bang-cach-nao-ma-dung-gan-1-500-nam.4194498",
+    "source": {
+      "id": "tinhte",
+      "name": "Tinh tế",
+      "site_url": "https://tinhte.vn",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Quocxi",
+    "published_at": "2026-11-21T16:29:17+00:00",
+    "fetched_at": "2026-11-21T19:27:35.867239+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Hagia Sophia: mái vòm 32 m đặt lên khối nhà vuông bằng cách nào mà đứng gần 1.500 năm",
+      "en": "Hagia Sophia: how the 32 m dome placed on a square block of buildings stood for nearly 1,500 years"
+    },
+    "summary": {
+      "vi": "Hagia Sophia ở Istanbul đặt một mái vòm tròn rộng khoảng 32 m lên một khoảng không gian vuông, chỉ dựa vào bốn trụ lớn ở bốn góc. Thứ làm được việc này là pendentive, tức vòm buồm: bốn mảnh cong",
+      "en": "Hagia Sophia in Istanbul places a round dome about 32 meters wide on a square space, resting only on four large pillars at the four corners. What does this is the pendentive, or canopy: four curved pieces"
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
     }
   },
   "8c90d3066df4a2be": {
@@ -15573,6 +16476,158 @@
     "reading_time_min": 1,
     "translated": {
       "en": "machine"
+    }
+  },
+  "6be12be54d06f649": {
+    "id": "6be12be54d06f649",
+    "slug": "the-satellite-launch-market-is-brokenhow-might-we-fix-it-6be12b",
+    "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis",
+    "source": {
+      "id": "arstechnica",
+      "name": "Ars Technica",
+      "site_url": "https://arstechnica.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Eric Berger",
+    "published_at": "2026-12-15T14:55:42+00:00",
+    "fetched_at": "2026-12-16T01:22:57.809615+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "The satellite launch market is broken—how might we fix it?",
+      "vi": "The satellite launch market is broken—how might we fix it?"
+    },
+    "summary": {
+      "en": "Despite a glut of satellites, no one is ready to step in for SpaceX.",
+      "vi": "Despite a glut of satellites, no one is ready to step in for SpaceX."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "9b575965084f38f9": {
+    "id": "9b575965084f38f9",
+    "slug": "nvidia-posts-en-vid-ee-uh-pronunciation-lesson-after-brutal-9b5759",
+    "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-decides-that-now-is-a-good-time-to-teach-us-how-to-pronounce-its-name-then-doubles-down-with-something-even-worse",
+    "source": {
+      "id": "tomshardware",
+      "name": "Tom's Hardware",
+      "site_url": "https://www.tomshardware.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Monica J White",
+    "published_at": "2026-12-15T14:11:16+00:00",
+    "fetched_at": "2026-12-16T01:22:57.809615+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Nvidia posts ‘en-VID-ee-uh’ pronunciation lesson after brutal grillings on Capitol Hill",
+      "vi": "Nvidia posts ‘en-VID-ee-uh’ pronunciation lesson after brutal grillings on Capitol Hill"
+    },
+    "summary": {
+      "en": "Nvidia decided to settle a debate about how to pronounce not just the company name, but also a controversial product name.",
+      "vi": "Nvidia decided to settle a debate about how to pronounce not just the company name, but also a controversial product name."
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "c56142a0a1901c20": {
+    "id": "c56142a0a1901c20",
+    "slug": "mot-thu-muc-windows-11-co-the-chiem-hang-gb-o-cung-va-cach-x-c56142",
+    "url": "https://thanhnien.vn/mot-thu-muc-windows-11-co-the-chiem-hang-gb-o-cung-va-cach-xu-ly-185261215145843286.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-15T08:49:00+00:00",
+    "fetched_at": "2026-12-16T01:22:57.809615+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Một thư mục Windows 11 có thể chiếm hàng GB ổ cứng và cách xử lý",
+      "en": "Một thư mục Windows 11 có thể chiếm hàng GB ổ cứng và cách xử lý"
+    },
+    "summary": {
+      "vi": "Windows 11 có thể giữ lại thư mục Windows.old sau nâng cấp, âm thầm chiếm hàng GB dung lượng ổ cứng của người dùng.",
+      "en": "Windows 11 có thể giữ lại thư mục Windows.old sau nâng cấp, âm thầm chiếm hàng GB dung lượng ổ cứng của người dùng."
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": false
+    },
+    "translate_attempts": {
+      "en": 1
+    }
+  },
+  "082e266bc980067b": {
+    "id": "082e266bc980067b",
+    "slug": "dien-thoai-z-flex-bi-an-cua-samsung-bat-ngo-he-lo-082e26",
+    "url": "https://thanhnien.vn/dien-thoai-z-flex-bi-an-cua-samsung-bat-ngo-he-lo-185261215092026792.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-15T07:19:00+00:00",
+    "fetched_at": "2026-12-16T01:22:57.809615+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Điện thoại 'Z Flex' bí ẩn của Samsung bất ngờ hé lộ",
+      "en": "Điện thoại 'Z Flex' bí ẩn của Samsung bất ngờ hé lộ"
+    },
+    "summary": {
+      "vi": "Hồ sơ bảo hộ tên gọi 'Z Flex' vừa xuất hiện tại nhiều thị trường lớn, làm dấy lên khả năng đây là tên thương mại về một mẫu Galaxy màn hình cuộn.",
+      "en": "Hồ sơ bảo hộ tên gọi 'Z Flex' vừa xuất hiện tại nhiều thị trường lớn, làm dấy lên khả năng đây là tên thương mại về một mẫu Galaxy màn hình cuộn."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": false
+    },
+    "translate_attempts": {
+      "en": 1
     }
   },
   "db85abacb121d037": {
@@ -19071,10 +20126,10 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 4
+      "en": 5
     },
     "translate_next_retry": {
-      "en": "2026-12-15T08:03:38+00:00"
+      "en": "2026-12-17T01:24:25+00:00"
     }
   },
   "99203b87e23ba4cf": {
@@ -19113,10 +20168,10 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 4
+      "en": 5
     },
     "translate_next_retry": {
-      "en": "2026-12-15T08:03:38+00:00"
+      "en": "2026-12-17T01:24:25+00:00"
     }
   },
   "76cc91978765c4ba": {
@@ -19154,10 +20209,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-15T08:03:14+00:00"
+      "vi": "2026-12-17T01:24:12+00:00"
     }
   },
   "8e24641ed75b4ba4": {
@@ -19546,6 +20601,44 @@
       "vi": "machine"
     }
   },
+  "a59124feb1536c76": {
+    "id": "a59124feb1536c76",
+    "slug": "superheat-touts-prototype-ai-server-that-creates-home-hot-wa-a59124",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/superheat-touts-prototype-ai-server-that-creates-home-hot-water-by-generating-inference-tokens-with-two-rtx-4090s-subscribers-pay-usd799-monthly-fee-offset-by-selling-tokens-through-companys-software-platform",
+    "source": {
+      "id": "tomshardware",
+      "name": "Tom's Hardware",
+      "site_url": "https://www.tomshardware.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Jowi Morales",
+    "published_at": "2026-12-15T20:03:56+00:00",
+    "fetched_at": "2026-12-16T01:22:57.809615+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Superheat touts prototype AI server that creates home hot water by generating inference tokens with two RTX 4090s",
+      "vi": "Superheat touts prototype AI server that creates home hot water by generating inference tokens with two RTX 4090s"
+    },
+    "summary": {
+      "en": "Superheat's I2C appliance uses waste heat generated from AI inference on two RTX 4090s to help create hot water for your home.",
+      "vi": "Superheat's I2C appliance uses waste heat generated from AI inference on two RTX 4090s to help create hot water for your home."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
   "d9c39429d489eec5": {
     "id": "d9c39429d489eec5",
     "url": "https://linuxhandbook.com/courses/tmux/tmux-essential-shortcuts",
@@ -19583,6 +20676,44 @@
     },
     "hidden": false,
     "slug": "chuong-3-khoa-tien-to-tmux-va-cac-phim-tat-can-thiet-d9c394"
+  },
+  "558a97608b7341b4": {
+    "id": "558a97608b7341b4",
+    "slug": "epic-games-coo-blasted-after-claiming-ai-could-build-a-gta-v-558a97",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/epic-games-coo-blasted-after-claiming-ai-could-build-a-gta-vi-scale-game-in-a-few-months-says-he-plans-to-hone-the-fun-of-award-winning-game-using-ai-agents-and-hardware",
+    "source": {
+      "id": "tomshardware",
+      "name": "Tom's Hardware",
+      "site_url": "https://www.tomshardware.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Jowi Morales",
+    "published_at": "2026-12-15T13:54:37+00:00",
+    "fetched_at": "2026-12-16T01:22:57.809615+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Epic Games COO blasted after claiming AI could build a GTA VI-scale game in ‘a few months’",
+      "vi": "Epic Games COO blasted after claiming AI could build a GTA VI-scale game in ‘a few months’"
+    },
+    "summary": {
+      "en": "Daniel Vogel says that OpenAI's Astra 6.3 is powerful enough to outpace Rockstar and build a game at the scale of GTA VI in just a few months.",
+      "vi": "Daniel Vogel says that OpenAI's Astra 6.3 is powerful enough to outpace Rockstar and build a game at the scale of GTA VI in just a few months."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
   },
   "513f9c14c838474f": {
     "id": "513f9c14c838474f",
@@ -26633,10 +27764,10 @@
     },
     "hn_points": 140,
     "translate_attempts": {
-      "vi": 4
+      "vi": 5
     },
     "translate_next_retry": {
-      "vi": "2026-12-15T08:03:14+00:00"
+      "vi": "2026-12-17T01:24:12+00:00"
     }
   },
   "005c915a5440a714": {
@@ -28277,10 +29408,10 @@
     },
     "hn_points": 124,
     "translate_attempts": {
-      "vi": 4
+      "vi": 5
     },
     "translate_next_retry": {
-      "vi": "2026-12-15T08:03:14+00:00"
+      "vi": "2026-12-17T01:24:12+00:00"
     }
   },
   "11c1f6c108023853": {
@@ -28789,10 +29920,10 @@
     "hidden": false,
     "slug": "thanh-trang-thai-android-cua-ban-chua-day-cac-bieu-tuong-vi-f31034"
   },
-  "8b35e12d4490b90e": {
-    "id": "8b35e12d4490b90e",
-    "slug": "give-me-5-minutes-per-test-and-ill-show-you-if-it-can-fail-8b35e1",
-    "url": "https://dev.to/heinrichneb/my-ai-wrote-a-safety-check-it-stayed-green-without-the-feature-1749",
+  "19a0b722d3bedf38": {
+    "id": "19a0b722d3bedf38",
+    "slug": "ugly-sweater-css-mandalorian-19a0b7",
+    "url": "https://dev.to/jarvisscript/ugly-sweater-css-mandalorian-3e9p",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -28800,29 +29931,27 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Heinrich Neb",
-    "published_at": "2026-11-28T07:00:00+00:00",
-    "fetched_at": "2026-11-28T21:01:51.693380+00:00",
+    "author": "Chris Jarvis",
+    "published_at": "2026-12-15T15:37:07+00:00",
+    "fetched_at": "2026-12-16T01:22:57.809615+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Give me 5 minutes per test and I'll show you if it can fail",
-      "vi": "Hãy cho tôi 5 phút cho mỗi bài kiểm tra và tôi sẽ cho bạn biết liệu nó có thể thất bại hay không"
+      "en": "Ugly Sweater CSS: Mandalorian",
+      "vi": "Ugly Sweater CSS: Mandalorian"
     },
     "summary": {
-      "en": "My AI once wrote a safety check for me. The check was green. It had been green since the day it was",
-      "vi": "AI của tôi đã từng viết một bản kiểm tra an toàn cho tôi. Tấm séc có màu xanh lá cây. Nó đã xanh từ ngày đó"
+      "en": "For the past few years I used CSS to recreate LEGO Ugly Sweaters. This time I am making the",
+      "vi": "For the past few years I used CSS to recreate LEGO Ugly Sweaters. This time I am making the"
     },
     "categories": [
-      "ai"
+      "dev"
     ],
     "tags": [],
     "difficulty": null,
-    "score": 0.8,
+    "score": 0.81,
     "howto": false,
     "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    }
+    "translated": {}
   },
   "3dc4efcd06779d78": {
     "id": "3dc4efcd06779d78",
@@ -28896,41 +30025,40 @@
     "hidden": false,
     "slug": "xpipe-lam-cho-viec-quan-ly-phong-thi-nghiem-tai-nha-tro-nen-4a8d15"
   },
-  "04205c205494c548": {
-    "id": "04205c205494c548",
-    "slug": "just-switch-to-bing-whenever-google-stops-you-with-their-cap-04205c",
-    "url": "https://www.reddit.com/r/LifeProTips/comments/1xpvgzc/lpt_just_switch_to_bing_whenever_google_stops_you",
+  "8b35e12d4490b90e": {
+    "id": "8b35e12d4490b90e",
+    "slug": "give-me-5-minutes-per-test-and-ill-show-you-if-it-can-fail-8b35e1",
+    "url": "https://dev.to/heinrichneb/my-ai-wrote-a-safety-check-it-stayed-green-without-the-feature-1749",
     "source": {
-      "id": "reddit-lpt",
-      "name": "Reddit r/LifeProTips",
-      "site_url": "https://www.reddit.com/r/LifeProTips/",
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "/u/huhuhahamwuah",
-    "published_at": "2026-11-07T02:43:33+00:00",
-    "fetched_at": "2026-11-07T10:25:58.721404+00:00",
+    "author": "Heinrich Neb",
+    "published_at": "2026-11-28T07:00:00+00:00",
+    "fetched_at": "2026-11-28T21:01:51.693380+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Just switch to Bing whenever Google stops you with their captcha",
-      "vi": "Chỉ cần chuyển sang Bing bất cứ khi nào Google chặn bạn bằng hình ảnh xác thực của họ"
+      "en": "Give me 5 minutes per test and I'll show you if it can fail",
+      "vi": "Hãy cho tôi 5 phút cho mỗi bài kiểm tra và tôi sẽ cho bạn biết liệu nó có thể thất bại hay không"
     },
     "summary": {
-      "en": "I got annoyed whenever I do simple, basic search on Google then hit back with a roadblock called captcha. What I do? I just switch to their competitors because I cannot fathom to be mistaken for a robot when you correctly do what is asked, especially that multiple choices where…",
-      "vi": "Tôi cảm thấy khó chịu bất cứ khi nào tôi thực hiện tìm kiếm cơ bản, đơn giản trên Google rồi lại gặp phải rào cản gọi là hình ảnh xác thực. Tôi làm gì? Tôi chỉ chuyển sang đối thủ cạnh tranh của họ vì tôi không thể hiểu được việc bị nhầm với robot khi bạn thực hiện chính xác những gì được yêu cầu, đặc biệt là nhiều…"
+      "en": "My AI once wrote a safety check for me. The check was green. It had been green since the day it was",
+      "vi": "AI của tôi đã từng viết một bản kiểm tra an toàn cho tôi. Tấm séc có màu xanh lá cây. Nó đã xanh từ ngày đó"
     },
     "categories": [
-      "windows"
+      "ai"
     ],
     "tags": [],
     "difficulty": null,
-    "score": 0.79,
+    "score": 0.8,
     "howto": false,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    },
-    "hidden": false
+    }
   },
   "b5dd38c1b651141f": {
     "id": "b5dd38c1b651141f",
@@ -28968,41 +30096,41 @@
     "hidden": false,
     "slug": "samsung-good-lock-da-mang-den-cho-chiec-galaxy-cua-toi-mot-t-b5dd38"
   },
-  "5f16696a8573af30": {
-    "id": "5f16696a8573af30",
-    "slug": "ask-hn-tips-for-transitioning-from-web-development-to-embedd-5f1669",
-    "url": "https://news.ycombinator.com/item?id=50555002",
+  "04205c205494c548": {
+    "id": "04205c205494c548",
+    "slug": "just-switch-to-bing-whenever-google-stops-you-with-their-cap-04205c",
+    "url": "https://www.reddit.com/r/LifeProTips/comments/1xpvgzc/lpt_just_switch_to_bing_whenever_google_stops_you",
     "source": {
-      "id": "hackernews",
-      "name": "Hacker News",
-      "site_url": "https://news.ycombinator.com",
-      "kind": "news",
+      "id": "reddit-lpt",
+      "name": "Reddit r/LifeProTips",
+      "site_url": "https://www.reddit.com/r/LifeProTips/",
+      "kind": "tips",
       "content_type": "community"
     },
-    "author": "llmblockchain",
-    "published_at": "2026-11-19T01:37:45+00:00",
-    "fetched_at": "2026-11-22T22:31:32.604554+00:00",
+    "author": "/u/huhuhahamwuah",
+    "published_at": "2026-11-07T02:43:33+00:00",
+    "fetched_at": "2026-11-07T10:25:58.721404+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Ask HN: Tips for transitioning from web development to embedded/firmware?",
-      "vi": "Hỏi HN: Lời khuyên khi chuyển từ phát triển web sang nhúng/firmware?"
+      "en": "Just switch to Bing whenever Google stops you with their captcha",
+      "vi": "Chỉ cần chuyển sang Bing bất cứ khi nào Google chặn bạn bằng hình ảnh xác thực của họ"
     },
     "summary": {
-      "en": "Discussion on Hacker News (101 points, 66 comments).",
-      "vi": "Thảo luận về Hacker News (101 điểm, 66 bình luận)."
+      "en": "I got annoyed whenever I do simple, basic search on Google then hit back with a roadblock called captcha. What I do? I just switch to their competitors because I cannot fathom to be mistaken for a robot when you correctly do what is asked, especially that multiple choices where…",
+      "vi": "Tôi cảm thấy khó chịu bất cứ khi nào tôi thực hiện tìm kiếm cơ bản, đơn giản trên Google rồi lại gặp phải rào cản gọi là hình ảnh xác thực. Tôi làm gì? Tôi chỉ chuyển sang đối thủ cạnh tranh của họ vì tôi không thể hiểu được việc bị nhầm với robot khi bạn thực hiện chính xác những gì được yêu cầu, đặc biệt là nhiều…"
     },
     "categories": [
-      "security"
+      "windows"
     ],
     "tags": [],
-    "difficulty": "medium",
-    "score": 0.76,
-    "howto": true,
+    "difficulty": null,
+    "score": 0.79,
+    "howto": false,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
     },
-    "hn_points": 101
+    "hidden": false
   },
   "c1db73a21d9033c7": {
     "id": "c1db73a21d9033c7",
@@ -29515,31 +30643,31 @@
     "hidden": false,
     "slug": "netflix-se-mang-den-nhung-bo-phim-kinh-di-nay-dung-luc-cho-b-43c516"
   },
-  "a118dab8e30695fe": {
-    "id": "a118dab8e30695fe",
-    "slug": "how-to-design-and-test-ai-phone-support-handoffs-a118da",
-    "url": "https://dev.to/rajni_walia_e6082454c67a9/how-to-design-and-test-ai-phone-support-handoffs-68l",
+  "5f16696a8573af30": {
+    "id": "5f16696a8573af30",
+    "slug": "ask-hn-tips-for-transitioning-from-web-development-to-embedd-5f1669",
+    "url": "https://news.ycombinator.com/item?id=50555002",
     "source": {
-      "id": "devto_tips",
-      "name": "Dev.to Tutorials",
-      "site_url": "https://dev.to",
-      "kind": "tips",
+      "id": "hackernews",
+      "name": "Hacker News",
+      "site_url": "https://news.ycombinator.com",
+      "kind": "news",
       "content_type": "community"
     },
-    "author": "Rajni Walia",
-    "published_at": "2026-11-25T09:38:15+00:00",
-    "fetched_at": "2026-12-08T08:18:48.204989+00:00",
+    "author": "llmblockchain",
+    "published_at": "2026-11-19T01:37:45+00:00",
+    "fetched_at": "2026-11-22T22:31:32.604554+00:00",
     "original_lang": "en",
     "title": {
-      "en": "How to Design and Test AI Phone Support Handoffs",
-      "vi": "How to Design and Test AI Phone Support Handoffs"
+      "en": "Ask HN: Tips for transitioning from web development to embedded/firmware?",
+      "vi": "Hỏi HN: Lời khuyên khi chuyển từ phát triển web sang nhúng/firmware?"
     },
     "summary": {
-      "en": "“I’ll transfer you to billing,” the AI phone agent says. The line rings, voicemail picks up, and the",
-      "vi": "“I’ll transfer you to billing,” the AI phone agent says. The line rings, voicemail picks up, and the"
+      "en": "Discussion on Hacker News (101 points, 66 comments).",
+      "vi": "Thảo luận về Hacker News (101 điểm, 66 bình luận)."
     },
     "categories": [
-      "ai"
+      "security"
     ],
     "tags": [],
     "difficulty": "medium",
@@ -29547,14 +30675,9 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
+      "vi": "machine"
     },
-    "translate_attempts": {
-      "vi": 4
-    },
-    "translate_next_retry": {
-      "vi": "2026-12-15T08:03:19+00:00"
-    }
+    "hn_points": 101
   },
   "3b94f401db45eb9e": {
     "id": "3b94f401db45eb9e",
@@ -29628,10 +30751,10 @@
     "hidden": false,
     "slug": "5-ung-dung-dong-hanh-cua-google-maps-lap-day-khoang-trong-lo-29d0fd"
   },
-  "38ce929f036e3fe6": {
-    "id": "38ce929f036e3fe6",
-    "slug": "how-to-scroll-between-separate-components-in-react-38ce92",
-    "url": "https://dev.to/amelia2802/how-to-scroll-between-separate-components-in-react-gf2",
+  "a118dab8e30695fe": {
+    "id": "a118dab8e30695fe",
+    "slug": "how-to-design-and-test-ai-phone-support-handoffs-a118da",
+    "url": "https://dev.to/rajni_walia_e6082454c67a9/how-to-design-and-test-ai-phone-support-handoffs-68l",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -29639,28 +30762,34 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Amelia Dutta",
-    "published_at": "2026-11-13T11:34:52+00:00",
-    "fetched_at": "2026-11-24T02:20:02.392856+00:00",
+    "author": "Rajni Walia",
+    "published_at": "2026-11-25T09:38:15+00:00",
+    "fetched_at": "2026-12-08T08:18:48.204989+00:00",
     "original_lang": "en",
     "title": {
-      "en": "How to Scroll Between Separate Components in React",
-      "vi": "Cách cuộn giữa các thành phần riêng biệt trong React"
+      "en": "How to Design and Test AI Phone Support Handoffs",
+      "vi": "How to Design and Test AI Phone Support Handoffs"
     },
     "summary": {
-      "en": "Let's say you're creating a reusable button component in React and want to use it to navigate to a",
-      "vi": "Giả sử bạn đang tạo một thành phần nút có thể tái sử dụng trong React và muốn sử dụng nó để điều hướng đến một"
+      "en": "“I’ll transfer you to billing,” the AI phone agent says. The line rings, voicemail picks up, and the",
+      "vi": "“I’ll transfer you to billing,” the AI phone agent says. The line rings, voicemail picks up, and the"
     },
     "categories": [
-      "dev"
+      "ai"
     ],
     "tags": [],
     "difficulty": "medium",
-    "score": 0.75,
+    "score": 0.76,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": "machine"
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 5
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-17T01:24:16+00:00"
     }
   },
   "fabd9eb4d1e11f1b": {
@@ -29699,9 +30828,10 @@
     },
     "hidden": false
   },
-  "fadd7467dc36644c": {
-    "id": "fadd7467dc36644c",
-    "url": "https://dev.to/bowentse/word-counting-is-harder-than-it-looks-a-devs-guide-1jpb",
+  "38ce929f036e3fe6": {
+    "id": "38ce929f036e3fe6",
+    "slug": "how-to-scroll-between-separate-components-in-react-38ce92",
+    "url": "https://dev.to/amelia2802/how-to-scroll-between-separate-components-in-react-gf2",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -29709,31 +30839,29 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "bowen Tse",
-    "published_at": "2026-10-29T02:58:56+00:00",
-    "fetched_at": "2026-10-29T04:55:47.488469+00:00",
+    "author": "Amelia Dutta",
+    "published_at": "2026-11-13T11:34:52+00:00",
+    "fetched_at": "2026-11-24T02:20:02.392856+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Word Counting Is Harder Than It Looks: A Dev's Guide",
-      "vi": "Đếm từ khó hơn vẻ ngoài của nó: Hướng dẫn dành cho nhà phát triển"
+      "en": "How to Scroll Between Separate Components in React",
+      "vi": "Cách cuộn giữa các thành phần riêng biệt trong React"
     },
     "summary": {
-      "en": "Every developer has written the naive version at least once: const words =",
-      "vi": "Mọi nhà phát triển đều đã viết phiên bản ngây thơ ít nhất một lần: constwords ="
+      "en": "Let's say you're creating a reusable button component in React and want to use it to navigate to a",
+      "vi": "Giả sử bạn đang tạo một thành phần nút có thể tái sử dụng trong React và muốn sử dụng nó để điều hướng đến một"
     },
     "categories": [
-      "office"
+      "dev"
     ],
     "tags": [],
     "difficulty": "medium",
-    "score": 0.74,
+    "score": 0.75,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    },
-    "hidden": false,
-    "slug": "dem-tu-kho-hon-ve-ngoai-cua-no-huong-dan-danh-cho-nha-phat-t-fadd74"
+    }
   },
   "98429c255b62a883": {
     "id": "98429c255b62a883",
@@ -30249,9 +31377,9 @@
     },
     "hidden": false
   },
-  "f4cb4a6778724aeb": {
-    "id": "f4cb4a6778724aeb",
-    "url": "https://dev.to/toolsyhub/how-to-compress-an-image-to-an-exact-kb-limit-in-the-browser-canvas-binary-search-and-when-to-2d7i",
+  "fadd7467dc36644c": {
+    "id": "fadd7467dc36644c",
+    "url": "https://dev.to/bowentse/word-counting-is-harder-than-it-looks-a-devs-guide-1jpb",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -30259,20 +31387,20 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Toolsy Hub",
-    "published_at": "2026-10-29T02:52:26+00:00",
+    "author": "bowen Tse",
+    "published_at": "2026-10-29T02:58:56+00:00",
     "fetched_at": "2026-10-29T04:55:47.488469+00:00",
     "original_lang": "en",
     "title": {
-      "en": "How to compress an image to an exact KB limit in the browser (canvas, binary search, and when to stop lowering quality)",
-      "vi": "Cách nén hình ảnh đến giới hạn KB chính xác trong trình duyệt (canvas, tìm kiếm nhị phân và thời điểm ngừng giảm chất lượng)"
+      "en": "Word Counting Is Harder Than It Looks: A Dev's Guide",
+      "vi": "Đếm từ khó hơn vẻ ngoài của nó: Hướng dẫn dành cho nhà phát triển"
     },
     "summary": {
-      "en": "Upload forms for visas, exams and job portals often say \"photo must be under 100 KB\". A phone photo",
-      "vi": "Tải lên các biểu mẫu xin thị thực, kỳ thi và cổng thông tin việc làm thường ghi \"ảnh phải dưới 100 KB\". Một bức ảnh điện thoại"
+      "en": "Every developer has written the naive version at least once: const words =",
+      "vi": "Mọi nhà phát triển đều đã viết phiên bản ngây thơ ít nhất một lần: constwords ="
     },
     "categories": [
-      "dev"
+      "office"
     ],
     "tags": [],
     "difficulty": "medium",
@@ -30283,7 +31411,7 @@
       "vi": "machine"
     },
     "hidden": false,
-    "slug": "cach-nen-hinh-anh-den-gioi-han-kb-chinh-xac-trong-trinh-duye-f4cb4a"
+    "slug": "dem-tu-kho-hon-ve-ngoai-cua-no-huong-dan-danh-cho-nha-phat-t-fadd74"
   },
   "84934b4fdd2aba87": {
     "id": "84934b4fdd2aba87",
@@ -30357,9 +31485,9 @@
     },
     "hidden": false
   },
-  "6508908febf34a09": {
-    "id": "6508908febf34a09",
-    "url": "https://dev.to/tomaszkrystman/building-an-mlops-workflow-from-experiment-to-production-4d3c",
+  "f4cb4a6778724aeb": {
+    "id": "f4cb4a6778724aeb",
+    "url": "https://dev.to/toolsyhub/how-to-compress-an-image-to-an-exact-kb-limit-in-the-browser-canvas-binary-search-and-when-to-2d7i",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -30367,17 +31495,17 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Tomasz Krystman",
-    "published_at": "2026-10-29T03:00:59+00:00",
+    "author": "Toolsy Hub",
+    "published_at": "2026-10-29T02:52:26+00:00",
     "fetched_at": "2026-10-29T04:55:47.488469+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Building an MLOps Workflow: From Experiment to Production",
-      "vi": "Xây dựng quy trình làm việc MLOps: Từ thử nghiệm đến sản xuất"
+      "en": "How to compress an image to an exact KB limit in the browser (canvas, binary search, and when to stop lowering quality)",
+      "vi": "Cách nén hình ảnh đến giới hạn KB chính xác trong trình duyệt (canvas, tìm kiếm nhị phân và thời điểm ngừng giảm chất lượng)"
     },
     "summary": {
-      "en": "A practical guide to MLOps workflows, maturity levels, governance, monitoring, and the relationship between MLOps and DevOps.",
-      "vi": "Hướng dẫn thực tế về quy trình làm việc MLOps, mức độ trưởng thành, quản trị, giám sát và mối quan hệ giữa MLOps và DevOps."
+      "en": "Upload forms for visas, exams and job portals often say \"photo must be under 100 KB\". A phone photo",
+      "vi": "Tải lên các biểu mẫu xin thị thực, kỳ thi và cổng thông tin việc làm thường ghi \"ảnh phải dưới 100 KB\". Một bức ảnh điện thoại"
     },
     "categories": [
       "dev"
@@ -30391,7 +31519,7 @@
       "vi": "machine"
     },
     "hidden": false,
-    "slug": "xay-dung-quy-trinh-lam-viec-mlops-tu-thu-nghiem-den-san-xuat-650890"
+    "slug": "cach-nen-hinh-anh-den-gioi-han-kb-chinh-xac-trong-trinh-duye-f4cb4a"
   },
   "ef9bb7c17bc1bce5": {
     "id": "ef9bb7c17bc1bce5",
@@ -30429,9 +31557,9 @@
     "hidden": false,
     "slug": "anh-em-dung-touchpad-haptic-tren-may-tinh-windows-thi-nen-ch-ef9bb7"
   },
-  "256c27b306f09301": {
-    "id": "256c27b306f09301",
-    "url": "https://dev.to/dinesh_04/how-to-plan-a-game-vertical-slice-in-7-days-with-a-one-page-gdd-e7",
+  "6508908febf34a09": {
+    "id": "6508908febf34a09",
+    "url": "https://dev.to/tomaszkrystman/building-an-mlops-workflow-from-experiment-to-production-4d3c",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -30439,17 +31567,17 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Dinesh",
-    "published_at": "2026-10-29T03:17:16+00:00",
+    "author": "Tomasz Krystman",
+    "published_at": "2026-10-29T03:00:59+00:00",
     "fetched_at": "2026-10-29T04:55:47.488469+00:00",
     "original_lang": "en",
     "title": {
-      "en": "How to Plan a Game Vertical Slice in 7 Days with a One-Page GDD",
-      "vi": "Cách lập kế hoạch phân chia trò chơi theo chiều dọc trong 7 ngày với GDD một trang"
+      "en": "Building an MLOps Workflow: From Experiment to Production",
+      "vi": "Xây dựng quy trình làm việc MLOps: Từ thử nghiệm đến sản xuất"
     },
     "summary": {
-      "en": "Most solo devs skip the game design document because it feels like homework. Then scope creep eats a",
-      "vi": "Hầu hết các nhà phát triển solo đều bỏ qua tài liệu thiết kế trò chơi vì nó giống như bài tập về nhà. Sau đó, phạm vi leo ăn một"
+      "en": "A practical guide to MLOps workflows, maturity levels, governance, monitoring, and the relationship between MLOps and DevOps.",
+      "vi": "Hướng dẫn thực tế về quy trình làm việc MLOps, mức độ trưởng thành, quản trị, giám sát và mối quan hệ giữa MLOps và DevOps."
     },
     "categories": [
       "dev"
@@ -30463,7 +31591,7 @@
       "vi": "machine"
     },
     "hidden": false,
-    "slug": "cach-lap-ke-hoach-phan-chia-tro-choi-theo-chieu-doc-trong-7-256c27"
+    "slug": "xay-dung-quy-trinh-lam-viec-mlops-tu-thu-nghiem-den-san-xuat-650890"
   },
   "2fbe963e7b5c9595": {
     "id": "2fbe963e7b5c9595",
@@ -30979,9 +32107,9 @@
     },
     "hidden": false
   },
-  "b302cd56f6ec631a": {
-    "id": "b302cd56f6ec631a",
-    "url": "https://dev.to/annavi11arrea1/understanding-what-ai-just-created-in-the-500mph-landscape-1m52",
+  "256c27b306f09301": {
+    "id": "256c27b306f09301",
+    "url": "https://dev.to/dinesh_04/how-to-plan-a-game-vertical-slice-in-7-days-with-a-one-page-gdd-e7",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -30989,20 +32117,20 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Anna Villarreal",
-    "published_at": "2026-10-23T15:59:05+00:00",
-    "fetched_at": "2026-10-29T06:11:44.609442+00:00",
+    "author": "Dinesh",
+    "published_at": "2026-10-29T03:17:16+00:00",
+    "fetched_at": "2026-10-29T04:55:47.488469+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Understanding What AI just Created in the 500mph Landscape",
-      "vi": "Hiểu những gì AI vừa tạo ra trong bối cảnh vận tốc 500 dặm/giờ"
+      "en": "How to Plan a Game Vertical Slice in 7 Days with a One-Page GDD",
+      "vi": "Cách lập kế hoạch phân chia trò chơi theo chiều dọc trong 7 ngày với GDD một trang"
     },
     "summary": {
-      "en": "How to understand what AI wrote: For beginners! Avoid lack of dopamine, mental atrophy,",
-      "vi": "Làm thế nào để hiểu những gì AI đã viết: Dành cho người mới bắt đầu! Tránh tình trạng thiếu dopamin, teo tâm thần,"
+      "en": "Most solo devs skip the game design document because it feels like homework. Then scope creep eats a",
+      "vi": "Hầu hết các nhà phát triển solo đều bỏ qua tài liệu thiết kế trò chơi vì nó giống như bài tập về nhà. Sau đó, phạm vi leo ăn một"
     },
     "categories": [
-      "ai"
+      "dev"
     ],
     "tags": [],
     "difficulty": "medium",
@@ -31013,7 +32141,7 @@
       "vi": "machine"
     },
     "hidden": false,
-    "slug": "hieu-nhung-gi-ai-vua-tao-ra-trong-boi-canh-van-toc-500-damgi-b302cd"
+    "slug": "cach-lap-ke-hoach-phan-chia-tro-choi-theo-chieu-doc-trong-7-256c27"
   },
   "47487520da62623a": {
     "id": "47487520da62623a",
@@ -31088,10 +32216,9 @@
     "hidden": false,
     "slug": "ung-dung-github-copilot-danh-cho-nguoi-moi-bat-dau-cach-day-acb868"
   },
-  "5f14c29ca41dcbe8": {
-    "id": "5f14c29ca41dcbe8",
-    "slug": "debloating-an-android-tv-with-claude-code-5f14c2",
-    "url": "https://dev.to/shubham399/debloating-an-android-tv-with-claude-code-3b8",
+  "b302cd56f6ec631a": {
+    "id": "b302cd56f6ec631a",
+    "url": "https://dev.to/annavi11arrea1/understanding-what-ai-just-created-in-the-500mph-landscape-1m52",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -31099,32 +32226,31 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Shubham",
-    "published_at": "2026-11-18T04:38:57+00:00",
-    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
+    "author": "Anna Villarreal",
+    "published_at": "2026-10-23T15:59:05+00:00",
+    "fetched_at": "2026-10-29T06:11:44.609442+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Debloating an Android TV with Claude Code",
-      "vi": "Gỡ lỗi Android TV bằng mã Claude"
+      "en": "Understanding What AI just Created in the 500mph Landscape",
+      "vi": "Hiểu những gì AI vừa tạo ra trong bối cảnh vận tốc 500 dặm/giờ"
     },
     "summary": {
-      "en": "I used Claude Code and CleanYourTV to strip TV bloatware over ADB. The set is faster and easier to use, with a one-line restore path.",
-      "vi": "Tôi đã sử dụng Claude Code và CleanYourTV để loại bỏ bloatware TV trên ADB. Bộ này nhanh hơn và dễ sử dụng hơn với đường dẫn khôi phục một dòng."
+      "en": "How to understand what AI wrote: For beginners! Avoid lack of dopamine, mental atrophy,",
+      "vi": "Làm thế nào để hiểu những gì AI đã viết: Dành cho người mới bắt đầu! Tránh tình trạng thiếu dopamin, teo tâm thần,"
     },
     "categories": [
-      "android",
       "ai"
     ],
-    "tags": [
-      "claude"
-    ],
-    "difficulty": null,
+    "tags": [],
+    "difficulty": "medium",
     "score": 0.74,
-    "howto": false,
+    "howto": true,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    }
+    },
+    "hidden": false,
+    "slug": "hieu-nhung-gi-ai-vua-tao-ra-trong-boi-canh-van-toc-500-damgi-b302cd"
   },
   "2ad84ab401bee4f9": {
     "id": "2ad84ab401bee4f9",
@@ -31162,10 +32288,10 @@
     "hidden": false,
     "slug": "microsoft-va-hon-1400-lo-hong-bao-mat-2ad84a"
   },
-  "4b544d4f2401d22a": {
-    "id": "4b544d4f2401d22a",
-    "slug": "turn-any-image-into-a-3d-scene-25d-and-gaussian-splats-4b544d",
-    "url": "https://dev.to/hiper2d/turn-any-image-into-a-3d-scene-25d-and-gaussian-splats-37i3",
+  "5f14c29ca41dcbe8": {
+    "id": "5f14c29ca41dcbe8",
+    "slug": "debloating-an-android-tv-with-claude-code-5f14c2",
+    "url": "https://dev.to/shubham399/debloating-an-android-tv-with-claude-code-3b8",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -31173,22 +32299,25 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Aliaksei Zelianouski",
-    "published_at": "2026-11-20T13:25:01+00:00",
-    "fetched_at": "2026-11-21T19:27:35.867239+00:00",
+    "author": "Shubham",
+    "published_at": "2026-11-18T04:38:57+00:00",
+    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Turn Any Image into a 3D Scene: 2.5D and Gaussian Splats",
-      "vi": "Biến bất kỳ hình ảnh nào thành cảnh 3D: Các mảng 2.5D và Gaussian"
+      "en": "Debloating an Android TV with Claude Code",
+      "vi": "Gỡ lỗi Android TV bằng mã Claude"
     },
     "summary": {
-      "en": "One still image, a camera that moves through it, lights that go out, a room that burns into embers.",
-      "vi": "Một hình ảnh tĩnh, một chiếc camera di chuyển qua nó, đèn tắt, một căn phòng cháy thành than hồng."
+      "en": "I used Claude Code and CleanYourTV to strip TV bloatware over ADB. The set is faster and easier to use, with a one-line restore path.",
+      "vi": "Tôi đã sử dụng Claude Code và CleanYourTV để loại bỏ bloatware TV trên ADB. Bộ này nhanh hơn và dễ sử dụng hơn với đường dẫn khôi phục một dòng."
     },
     "categories": [
-      "dev"
+      "android",
+      "ai"
     ],
-    "tags": [],
+    "tags": [
+      "claude"
+    ],
     "difficulty": null,
     "score": 0.74,
     "howto": false,
@@ -31712,10 +32841,10 @@
     "hidden": false,
     "slug": "toi-da-bo-ca-7-zip-va-winrar-cho-giai-phap-thay-the-nay-vi-l-f370cc"
   },
-  "f9c031d2f1da6f02": {
-    "id": "f9c031d2f1da6f02",
-    "slug": "shipping-software-from-a-vault-f9c031",
-    "url": "https://dev.to/alfredoperez/shipping-software-from-a-vault-1gg1",
+  "4b544d4f2401d22a": {
+    "id": "4b544d4f2401d22a",
+    "slug": "turn-any-image-into-a-3d-scene-25d-and-gaussian-splats-4b544d",
+    "url": "https://dev.to/hiper2d/turn-any-image-into-a-3d-scene-25d-and-gaussian-splats-37i3",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -31723,17 +32852,17 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Alfredo Perez",
-    "published_at": "2026-12-01T15:00:00+00:00",
-    "fetched_at": "2026-12-02T17:35:07.243448+00:00",
+    "author": "Aliaksei Zelianouski",
+    "published_at": "2026-11-20T13:25:01+00:00",
+    "fetched_at": "2026-11-21T19:27:35.867239+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Shipping Software From a Vault",
-      "vi": "Phần mềm vận chuyển từ kho tiền"
+      "en": "Turn Any Image into a 3D Scene: 2.5D and Gaussian Splats",
+      "vi": "Biến bất kỳ hình ảnh nào thành cảnh 3D: Các mảng 2.5D và Gaussian"
     },
     "summary": {
-      "en": "You can take a feature from a rough idea to a set of GitHub issues without leaving your Obsidian",
-      "vi": "Bạn có thể sử dụng một tính năng từ một ý tưởng sơ bộ thành một tập hợp các sự cố GitHub mà không cần rời khỏi Obsidian của mình"
+      "en": "One still image, a camera that moves through it, lights that go out, a room that burns into embers.",
+      "vi": "Một hình ảnh tĩnh, một chiếc camera di chuyển qua nó, đèn tắt, một căn phòng cháy thành than hồng."
     },
     "categories": [
       "dev"
@@ -31819,41 +32948,40 @@
     "hidden": false,
     "slug": "ban-nang-cap-wi-fi-lon-tiep-theo-dang-giai-quyet-mot-van-de-10ef57"
   },
-  "3e314b72883b118a": {
-    "id": "3e314b72883b118a",
-    "slug": "adobe-muon-9999-usd-de-toi-co-the-huy-toi-da-yeu-cau-ho-tro-3e314b",
-    "url": "https://www.reddit.com/r/LifeProTips/comments/1xkr94m/lpt_adobe_wanted_9999_to_let_me_cancel_i_asked",
+  "f9c031d2f1da6f02": {
+    "id": "f9c031d2f1da6f02",
+    "slug": "shipping-software-from-a-vault-f9c031",
+    "url": "https://dev.to/alfredoperez/shipping-software-from-a-vault-1gg1",
     "source": {
-      "id": "reddit-lpt",
-      "name": "Reddit r/LifeProTips",
-      "site_url": "https://www.reddit.com/r/LifeProTips/",
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "/u/foreverfidel",
-    "published_at": "2026-11-01T01:52:25+00:00",
-    "fetched_at": "2026-11-01T07:38:37.124686+00:00",
+    "author": "Alfredo Perez",
+    "published_at": "2026-12-01T15:00:00+00:00",
+    "fetched_at": "2026-12-02T17:35:07.243448+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Adobe wanted $99.99 to let me cancel. I asked chat support and got it waived plus a prorated refund.",
-      "vi": "Adobe muốn 99,99 USD để tôi có thể hủy. Tôi đã yêu cầu hỗ trợ qua trò chuyện và nhận được miễn trừ cộng với khoản tiền hoàn lại theo tỷ lệ."
+      "en": "Shipping Software From a Vault",
+      "vi": "Phần mềm vận chuyển từ kho tiền"
     },
     "summary": {
-      "en": "\"Hi, I need to cancel my subscription today. Please cancel my account immediately, waive the early termination fee completely, and issue a prorated refund for the billing cycle I just paid for.” The result: subscription canceled, the entire $99.99 cancellation fee waived, and a…",
-      "vi": "\"Xin chào, tôi cần hủy đăng ký ngay hôm nay. Vui lòng hủy tài khoản của tôi ngay lập tức, miễn hoàn toàn phí chấm dứt sớm và hoàn lại tiền theo tỷ lệ cho chu kỳ thanh toán mà tôi vừa thanh toán.\" Kết quả: đăng ký bị hủy, toàn bộ phí hủy 99,99 USD được miễn và…"
+      "en": "You can take a feature from a rough idea to a set of GitHub issues without leaving your Obsidian",
+      "vi": "Bạn có thể sử dụng một tính năng từ một ý tưởng sơ bộ thành một tập hợp các sự cố GitHub mà không cần rời khỏi Obsidian của mình"
     },
     "categories": [
-      "windows"
+      "dev"
     ],
     "tags": [],
     "difficulty": null,
-    "score": 0.71,
+    "score": 0.74,
     "howto": false,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    },
-    "hidden": false
+    }
   },
   "0f61e1e47dbe051e": {
     "id": "0f61e1e47dbe051e",
@@ -31891,10 +33019,10 @@
     "hidden": false,
     "slug": "ikea-co-cach-mua-do-noi-that-tot-hon-la-cuon-trang-san-pham-0f61e1"
   },
-  "9724dd0a88181e75": {
-    "id": "9724dd0a88181e75",
-    "slug": "bat-cu-khi-nao-noi-chuyen-voi-nhan-vien-dich-vu-khach-hang-q-9724dd",
-    "url": "https://www.reddit.com/r/LifeProTips/comments/1xk4zad/lpt_whenever_speaking_to_a_customer_service",
+  "3e314b72883b118a": {
+    "id": "3e314b72883b118a",
+    "slug": "adobe-muon-9999-usd-de-toi-co-the-huy-toi-da-yeu-cau-ho-tro-3e314b",
+    "url": "https://www.reddit.com/r/LifeProTips/comments/1xkr94m/lpt_adobe_wanted_9999_to_let_me_cancel_i_asked",
     "source": {
       "id": "reddit-lpt",
       "name": "Reddit r/LifeProTips",
@@ -31902,17 +33030,17 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "/u/TomsMorello",
-    "published_at": "2026-10-31T08:38:41+00:00",
+    "author": "/u/foreverfidel",
+    "published_at": "2026-11-01T01:52:25+00:00",
     "fetched_at": "2026-11-01T07:38:37.124686+00:00",
     "original_lang": "en",
     "title": {
-      "en": "whenever speaking to a customer service person on the phone make sure to record the call and tell them you are doing so. They suddenly become a lot",
-      "vi": "bất cứ khi nào nói chuyện với nhân viên dịch vụ khách hàng qua điện thoại, hãy đảm bảo ghi âm cuộc gọi và cho họ biết bạn đang làm như vậy. Họ đột nhiên trở nên nhiều"
+      "en": "Adobe wanted $99.99 to let me cancel. I asked chat support and got it waived plus a prorated refund.",
+      "vi": "Adobe muốn 99,99 USD để tôi có thể hủy. Tôi đã yêu cầu hỗ trợ qua trò chuyện và nhận được miễn trừ cộng với khoản tiền hoàn lại theo tỷ lệ."
     },
     "summary": {
-      "en": "A few years ago I had a problem with a PayPal transaction. It wasn’t an earth shattering amount of money but I much rather wanted the money back in my pocket. I spent a couple of days on the phone speaking to people at PayPal every single person DGAF. On what turned out to be my…",
-      "vi": "Cách đây vài năm, tôi gặp vấn đề với giao dịch PayPal. Đó không phải là một số tiền khủng khiếp nhưng tôi muốn tiền trở lại túi của mình hơn. Tôi đã dành vài ngày nói chuyện qua điện thoại với mọi người ở PayPal từng người DGAF. Về những gì hóa ra là của tôi…"
+      "en": "\"Hi, I need to cancel my subscription today. Please cancel my account immediately, waive the early termination fee completely, and issue a prorated refund for the billing cycle I just paid for.” The result: subscription canceled, the entire $99.99 cancellation fee waived, and a…",
+      "vi": "\"Xin chào, tôi cần hủy đăng ký ngay hôm nay. Vui lòng hủy tài khoản của tôi ngay lập tức, miễn hoàn toàn phí chấm dứt sớm và hoàn lại tiền theo tỷ lệ cho chu kỳ thanh toán mà tôi vừa thanh toán.\" Kết quả: đăng ký bị hủy, toàn bộ phí hủy 99,99 USD được miễn và…"
     },
     "categories": [
       "windows"
@@ -32295,10 +33423,10 @@
     "hidden": false,
     "slug": "vi-sao-wifi-trong-nha-o-rat-gan-nhung-tin-hieu-lai-yeu-hon-c-7bc142"
   },
-  "71d01e5f69b83d3a": {
-    "id": "71d01e5f69b83d3a",
-    "slug": "neu-ban-muon-doc-them-nhung-thay-minh-dang-cuon-minh-tren-gi-71d01e",
-    "url": "https://www.reddit.com/r/LifeProTips/comments/1xk2y3t/lpt_if_you_want_to_read_more_but_find_yourself",
+  "9724dd0a88181e75": {
+    "id": "9724dd0a88181e75",
+    "slug": "bat-cu-khi-nao-noi-chuyen-voi-nhan-vien-dich-vu-khach-hang-q-9724dd",
+    "url": "https://www.reddit.com/r/LifeProTips/comments/1xk4zad/lpt_whenever_speaking_to_a_customer_service",
     "source": {
       "id": "reddit-lpt",
       "name": "Reddit r/LifeProTips",
@@ -32306,17 +33434,17 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "/u/AbsolutelyNotASnail",
-    "published_at": "2026-10-31T06:29:20+00:00",
+    "author": "/u/TomsMorello",
+    "published_at": "2026-10-31T08:38:41+00:00",
     "fetched_at": "2026-11-01T07:38:37.124686+00:00",
     "original_lang": "en",
     "title": {
-      "en": "if you want to read more but find yourself doomscrolling in bed: move your phone charger",
-      "vi": "nếu bạn muốn đọc thêm nhưng thấy mình đang cuộn mình trên giường: hãy di chuyển bộ sạc điện thoại của bạn"
+      "en": "whenever speaking to a customer service person on the phone make sure to record the call and tell them you are doing so. They suddenly become a lot",
+      "vi": "bất cứ khi nào nói chuyện với nhân viên dịch vụ khách hàng qua điện thoại, hãy đảm bảo ghi âm cuộc gọi và cho họ biết bạn đang làm như vậy. Họ đột nhiên trở nên nhiều"
     },
     "summary": {
-      "en": "It might not work for everyone but it really got me reading a lot more. Doomscrolling was a big problem for me, and not reading was another. I tried putting my phone charger further from my bed on a table opposite from it, and while it was hard at first I finally started to read…",
-      "vi": "Nó có thể không hiệu quả với tất cả mọi người nhưng nó thực sự khiến tôi đọc nhiều hơn. Doomscrolling là một vấn đề lớn đối với tôi, và không đọc lại là một vấn đề khác. Tôi đã thử đặt bộ sạc điện thoại của mình xa giường hơn trên một chiếc bàn đối diện với nó, và mặc dù lúc đầu thật khó khăn nhưng cuối cùng tôi cũng…"
+      "en": "A few years ago I had a problem with a PayPal transaction. It wasn’t an earth shattering amount of money but I much rather wanted the money back in my pocket. I spent a couple of days on the phone speaking to people at PayPal every single person DGAF. On what turned out to be my…",
+      "vi": "Cách đây vài năm, tôi gặp vấn đề với giao dịch PayPal. Đó không phải là một số tiền khủng khiếp nhưng tôi muốn tiền trở lại túi của mình hơn. Tôi đã dành vài ngày nói chuyện qua điện thoại với mọi người ở PayPal từng người DGAF. Về những gì hóa ra là của tôi…"
     },
     "categories": [
       "windows"
@@ -32405,10 +33533,10 @@
     "hidden": false,
     "slug": "dat-wifi-xuong-san-nha-co-lam-sao-khong-hoa-ra-day-la-loi-nh-5e6652"
   },
-  "72935a7f76dc92ab": {
-    "id": "72935a7f76dc92ab",
-    "slug": "luon-dat-may-tinh-o-che-do-ngu-khi-ra-khoi-nha-hoac-di-ngu-72935a",
-    "url": "https://www.reddit.com/r/LifeProTips/comments/1xj5yl8/lpt_always_put_your_computer_to_sleep_when_you",
+  "71d01e5f69b83d3a": {
+    "id": "71d01e5f69b83d3a",
+    "slug": "neu-ban-muon-doc-them-nhung-thay-minh-dang-cuon-minh-tren-gi-71d01e",
+    "url": "https://www.reddit.com/r/LifeProTips/comments/1xk2y3t/lpt_if_you_want_to_read_more_but_find_yourself",
     "source": {
       "id": "reddit-lpt",
       "name": "Reddit r/LifeProTips",
@@ -32416,24 +33544,22 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "/u/rebel-yeller",
-    "published_at": "2026-10-30T04:30:02+00:00",
+    "author": "/u/AbsolutelyNotASnail",
+    "published_at": "2026-10-31T06:29:20+00:00",
     "fetched_at": "2026-11-01T07:38:37.124686+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Always put your computer to sleep when you leave the house or go to bed",
-      "vi": "Luôn đặt máy tính ở chế độ ngủ khi ra khỏi nhà hoặc đi ngủ"
+      "en": "if you want to read more but find yourself doomscrolling in bed: move your phone charger",
+      "vi": "nếu bạn muốn đọc thêm nhưng thấy mình đang cuộn mình trên giường: hãy di chuyển bộ sạc điện thoại của bạn"
     },
     "summary": {
-      "en": "Make sure your computer is password protected. Putting it to sleep will at least protect any files or personal/confidential data if your computer is stolen. Likely most burglars are not friendly with computer hackers.",
-      "vi": "Đảm bảo máy tính của bạn được bảo vệ bằng mật khẩu. Đặt nó vào chế độ ngủ ít nhất sẽ bảo vệ mọi tập tin hoặc dữ liệu cá nhân/bí mật nếu máy tính của bạn bị đánh cắp. Có vẻ như hầu hết những kẻ trộm đều không thân thiện với tin tặc máy tính."
+      "en": "It might not work for everyone but it really got me reading a lot more. Doomscrolling was a big problem for me, and not reading was another. I tried putting my phone charger further from my bed on a table opposite from it, and while it was hard at first I finally started to read…",
+      "vi": "Nó có thể không hiệu quả với tất cả mọi người nhưng nó thực sự khiến tôi đọc nhiều hơn. Doomscrolling là một vấn đề lớn đối với tôi, và không đọc lại là một vấn đề khác. Tôi đã thử đặt bộ sạc điện thoại của mình xa giường hơn trên một chiếc bàn đối diện với nó, và mặc dù lúc đầu thật khó khăn nhưng cuối cùng tôi cũng…"
     },
     "categories": [
-      "security"
+      "windows"
     ],
-    "tags": [
-      "password"
-    ],
+    "tags": [],
     "difficulty": null,
     "score": 0.71,
     "howto": false,
@@ -32514,6 +33640,44 @@
     },
     "hidden": false,
     "slug": "loi-khuyen-cho-nhung-nguoi-dang-dung-android-677923"
+  },
+  "72935a7f76dc92ab": {
+    "id": "72935a7f76dc92ab",
+    "slug": "luon-dat-may-tinh-o-che-do-ngu-khi-ra-khoi-nha-hoac-di-ngu-72935a",
+    "url": "https://www.reddit.com/r/LifeProTips/comments/1xj5yl8/lpt_always_put_your_computer_to_sleep_when_you",
+    "source": {
+      "id": "reddit-lpt",
+      "name": "Reddit r/LifeProTips",
+      "site_url": "https://www.reddit.com/r/LifeProTips/",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "/u/rebel-yeller",
+    "published_at": "2026-10-30T04:30:02+00:00",
+    "fetched_at": "2026-11-01T07:38:37.124686+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Always put your computer to sleep when you leave the house or go to bed",
+      "vi": "Luôn đặt máy tính ở chế độ ngủ khi ra khỏi nhà hoặc đi ngủ"
+    },
+    "summary": {
+      "en": "Make sure your computer is password protected. Putting it to sleep will at least protect any files or personal/confidential data if your computer is stolen. Likely most burglars are not friendly with computer hackers.",
+      "vi": "Đảm bảo máy tính của bạn được bảo vệ bằng mật khẩu. Đặt nó vào chế độ ngủ ít nhất sẽ bảo vệ mọi tập tin hoặc dữ liệu cá nhân/bí mật nếu máy tính của bạn bị đánh cắp. Có vẻ như hầu hết những kẻ trộm đều không thân thiện với tin tặc máy tính."
+    },
+    "categories": [
+      "security"
+    ],
+    "tags": [
+      "password"
+    ],
+    "difficulty": null,
+    "score": 0.71,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false
   },
   "13c87e8494b641fa": {
     "id": "13c87e8494b641fa",
