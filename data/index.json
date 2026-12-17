@@ -3540,7 +3540,7 @@
   },
   "c894645ca91e6baa": {
     "id": "c894645ca91e6baa",
-    "slug": "edge-15-175-mb-c89464",
+    "slug": "microsoft-cac-tab-trinh-duyet-edge-gio-ngu-sau-15-phut-khong-c89464",
     "url": "https://www.ithome.com/1/043/227.htm",
     "source": {
       "id": "ithome-cn",
@@ -3555,13 +3555,13 @@
     "original_lang": "zh-CN",
     "title": {
       "zh-CN": "微软：Edge 浏览器标签页现在闲置 15 分钟便“休眠”，一年为用户节省 17.5 万亿 MB 内存",
-      "vi": "微软：Edge 浏览器标签页现在闲置 15 分钟便“休眠”，一年为用户节省 17.5 万亿 MB 内存",
-      "en": "微软：Edge 浏览器标签页现在闲置 15 分钟便“休眠”，一年为用户节省 17.5 万亿 MB 内存"
+      "vi": "Microsoft: Các tab trình duyệt Edge giờ “ngủ” sau 15 phút không hoạt động, tiết kiệm cho người dùng 17,5 nghìn tỷ MB bộ nhớ mỗi năm",
+      "en": "Microsoft: Edge browser tabs now “sleep” after 15 minutes of inactivity, saving users 17.5 trillion MB of memory a year"
     },
     "summary": {
       "zh-CN": "IT之家 12 月 17 日消息，当地时间 12 月 16 日，微软在其官网上发布博文称，自 2020 年推出以来，睡眠标签页（Sleeping tabs）功能一直在 Microsoft Edge 中默默为用户节省内存。借助全新的优化，现在该功能默认能释放更多内存，从而为其他任务腾出系统资源。 据IT之家了解，睡眠标签页能够释放用户长时间未查看的标签页所占用的内存。当 Microsoft Edge…",
-      "vi": "IT之家 12 月 17 日消息，当地时间 12 月 16 日，微软在其官网上发布博文称，自 2020 年推出以来，睡眠标签页（Sleeping tabs）功能一直在 Microsoft Edge 中默默为用户节省内存。借助全新的优化，现在该功能默认能释放更多内存，从而为其他任务腾出系统资源。 据IT之家了解，睡眠标签页能够释放用户长时间未查看的标签页所占用的内存。当 Microsoft Edge…",
-      "en": "IT之家 12 月 17 日消息，当地时间 12 月 16 日，微软在其官网上发布博文称，自 2020 年推出以来，睡眠标签页（Sleeping tabs）功能一直在 Microsoft Edge 中默默为用户节省内存。借助全新的优化，现在该功能默认能释放更多内存，从而为其他任务腾出系统资源。 据IT之家了解，睡眠标签页能够释放用户长时间未查看的标签页所占用的内存。当 Microsoft Edge…"
+      "vi": "IT House đưa tin vào ngày 17 tháng 12 rằng vào ngày 16 tháng 12, giờ địa phương, Microsoft đã xuất bản một bài đăng blog trên trang web chính thức của mình cho biết rằng kể từ khi ra mắt vào năm 2020, chức năng tab Ngủ đã âm thầm tiết kiệm bộ nhớ cho người dùng trong Microsoft Edge. Với những tối ưu hóa mới, tính năng…",
+      "en": "IT House reported on December 17 that on December 16, local time, Microsoft published a blog post on its official website stating that since its launch in 2020, the Sleeping tabs function has been silently saving memory for users in Microsoft Edge. With new optimizations, this feature now frees up more memory by…"
     },
     "categories": [
       "browser",
@@ -3575,12 +3575,8 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false,
-      "en": false
-    },
-    "translate_attempts": {
-      "vi": 2,
-      "en": 2
+      "vi": "machine",
+      "en": "machine"
     }
   },
   "2888a80609d7d63c": {
@@ -3600,11 +3596,11 @@
     "original_lang": "en",
     "title": {
       "en": "First look: Spotify is working on a cleaner settings page with customizable shortcuts",
-      "vi": "First look: Spotify is working on a cleaner settings page with customizable shortcuts"
+      "vi": "Cái nhìn đầu tiên: Spotify đang làm việc trên một trang cài đặt rõ ràng hơn với các phím tắt có thể tùy chỉnh"
     },
     "summary": {
       "en": "Spotify's settings page is finally getting some much-needed organization.",
-      "vi": "Spotify's settings page is finally getting some much-needed organization."
+      "vi": "Trang cài đặt của Spotify cuối cùng cũng có một số tổ chức rất cần thiết."
     },
     "categories": [
       "hardware"
@@ -3615,10 +3611,153 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
+      "vi": "machine"
+    }
+  },
+  "a81550aa02dc7ea1": {
+    "id": "a81550aa02dc7ea1",
+    "slug": "php-861-va-5-phien-ban-chinh-khac-duoc-cap-nhat-dong-thoi-nh-a81550",
+    "url": "https://www.ithome.com/1/043/786.htm",
+    "source": {
+      "id": "ithome-cn",
+      "name": "IT之家",
+      "site_url": "https://www.ithome.com",
+      "kind": "news",
+      "content_type": "article"
     },
-    "translate_attempts": {
-      "vi": 1
+    "author": null,
+    "published_at": "2026-12-17T16:10:39+00:00",
+    "fetched_at": "2026-12-17T16:41:32.756298+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "PHP 8.6.1 等五大版本同步更新：修复多个高危漏洞",
+      "vi": "PHP 8.6.1 và 5 phiên bản chính khác được cập nhật đồng thời: nhiều lỗ hổng nguy cơ cao được vá",
+      "en": "PHP 8.6.1 and other five major versions are updated simultaneously: multiple high-risk vulnerabilities are fixed"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 18 日消息，PHP 团队于 12 月 17 日发布多项安全更新，包括 PHP 8.2.37、8.3.38、8.4.29、8.5.14 和 8.6.1，涉及目前受支持的多个 PHP 分支。 本次更新主要修复安全漏洞，官方建议所有相关版本用户尽快升级。 根据 PHP 官方公告，此次更新属于安全版本发布，共修复 15 个 CVE 安全漏洞，其中包含多个被评定为严重（Critical）等级的问题。其中，严重级别漏洞涉及多个关键组件： Apache 模块…",
+      "vi": "IT House đã báo cáo vào ngày 18 tháng 12 rằng nhóm PHP đã phát hành nhiều bản cập nhật bảo mật vào ngày 17 tháng 12, bao gồm PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 và 8.6.1, liên quan đến nhiều nhánh PHP hiện được hỗ trợ. Bản cập nhật này chủ yếu sửa các lỗ hổng bảo mật. Các quan chức khuyến nghị người dùng tất cả các…",
+      "en": "IT House reported on December 18 that the PHP team released multiple security updates on December 17, including PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1, involving multiple currently supported PHP branches. This update mainly fixes security vulnerabilities. Officials recommend that users of all relevant versions…"
+    },
+    "categories": [
+      "security"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "3ce058d5ead7f6b6": {
+    "id": "3ce058d5ead7f6b6",
+    "slug": "hideo-kojima-tro-choi-od-sap-buoc-vao-giai-doan-danh-bong-va-3ce058",
+    "url": "https://www.ithome.com/1/043/773.htm",
+    "source": {
+      "id": "ithome-cn",
+      "name": "IT之家",
+      "site_url": "https://www.ithome.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-17T14:55:41+00:00",
+    "fetched_at": "2026-12-17T16:41:32.756298+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "小岛秀夫：《OD》游戏即将进入打磨和完善阶段",
+      "vi": "Hideo Kojima: Trò chơi \"OD\" sắp bước vào giai đoạn đánh bóng và hoàn thiện",
+      "en": "Hideo Kojima: The \"OD\" game is about to enter the polishing and improvement stage"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 17 日消息，小岛秀夫昨日接受日本杂志《anan》采访时透露：“ 《OD》即将进入打磨和完善阶段 …… 虽然我还不知道最终效果会如何，但我觉得这款游戏可能会让人们害怕敲门声。” 从目前的公开信息来看，《OD》似乎并不是一款传统意义的恐怖游戏，而是融合了电影叙事、互动体验及心理恐怖。 据IT之家此前报道 ，小岛秀夫称《OD》会“让玩家吓到失禁”，自己正考虑为《OD》游戏特别版附赠尿布…",
+      "vi": "IT House đưa tin vào ngày 17 tháng 12 rằng Hideo Kojima đã tiết lộ trong một cuộc phỏng vấn với tạp chí \"anan\" của Nhật Bản ngày hôm qua: \"\"OD\" sắp bước vào giai đoạn đánh bóng và hoàn thiện... Dù không biết tác dụng cuối cùng sẽ ra sao nhưng tôi nghĩ trò chơi này có thể khiến mọi người sợ hãi khi gõ cửa.\" Đánh giá từ…",
+      "en": "IT House reported on December 17 that Hideo Kojima revealed in an interview with the Japanese magazine \"anan\" yesterday: \"\"OD\" is about to enter the polishing and perfection stage... Although I don't know what the final effect will be, I think this game may make people afraid of knocking on the door.\" Judging from the…"
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "2a684c1ab0237f32": {
+    "id": "2a684c1ab0237f32",
+    "slug": "php-fixes-two-critical-rce-flaws-in-apache-modphp-2a684c",
+    "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php",
+    "source": {
+      "id": "bleepingcomputer",
+      "name": "BleepingComputer",
+      "site_url": "https://www.bleepingcomputer.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Lawrence Abrams",
+    "published_at": "2026-12-17T16:38:25+00:00",
+    "fetched_at": "2026-12-17T16:41:32.756298+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "PHP fixes two critical RCE flaws in Apache mod_php",
+      "vi": "PHP sửa hai lỗi RCE nghiêm trọng trong Apache mod_php"
+    },
+    "summary": {
+      "en": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers.",
+      "vi": "Nhóm phát triển PHP đã phát hành bản cập nhật bảo mật cho nhiều lỗ hổng, bao gồm hai lỗ hổng nghiêm trọng có thể cho phép kẻ tấn công không được xác thực thực thi mã từ xa trên máy chủ web Apache."
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "07bf2fe1f6ac2ada": {
+    "id": "07bf2fe1f6ac2ada",
+    "slug": "how-to-unlock-dark-mode-in-three-popular-iphone-apps-07bf2f",
+    "url": "https://9to5mac.com/2026/12/17/iphone-dark-mode-amazon-facebook-linkedin",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Zac Hall",
+    "published_at": "2026-12-17T14:00:00+00:00",
+    "fetched_at": "2026-12-17T16:41:32.756298+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "How to unlock dark mode in three popular iPhone apps",
+      "vi": "Cách mở khóa chế độ tối trong ba ứng dụng iPhone phổ biến"
+    },
+    "summary": {
+      "en": "If you use dark mode on your iPhone, you’d be forgiven for thinking Amazon, Facebook, and LinkedIn don’t support it. It turns out each has support, but the toggle is hidden.",
+      "vi": "Nếu bạn sử dụng chế độ tối trên iPhone, bạn sẽ được tha thứ khi nghĩ rằng Amazon, Facebook và LinkedIn không hỗ trợ nó. Hóa ra mỗi cái đều có hỗ trợ, nhưng nút chuyển đổi bị ẩn."
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
     }
   },
   "77e32da8e58573a6": {
@@ -6719,11 +6858,11 @@
     "original_lang": "en",
     "title": {
       "en": "Android 17 QPR3 Beta adds Proactive Assistance privacy toggle",
-      "vi": "Android 17 QPR3 Beta adds Proactive Assistance privacy toggle"
+      "vi": "Android 17 QPR3 Beta bổ sung tính năng chuyển đổi quyền riêng tư Hỗ trợ chủ động"
     },
     "summary": {
       "en": "Google rolled out Android 17 QPR3 Beta 6 today with a handful of fixes, while introducing a new Proactive Assistance privacy toggle.",
-      "vi": "Google rolled out Android 17 QPR3 Beta 6 today with a handful of fixes, while introducing a new Proactive Assistance privacy toggle."
+      "vi": "Hôm nay, Google đã tung ra Android 17 QPR3 Beta 6 với một số bản sửa lỗi, đồng thời giới thiệu nút chuyển đổi quyền riêng tư Hỗ trợ chủ động mới."
     },
     "categories": [
       "android",
@@ -6737,10 +6876,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 2
+      "vi": "machine"
     }
   },
   "2217e0259bad714e": {
@@ -6760,11 +6896,11 @@
     "original_lang": "en",
     "title": {
       "en": "Link to Windows could get a more convenient, Bluetooth-first setup flow for Android",
-      "vi": "Link to Windows could get a more convenient, Bluetooth-first setup flow for Android"
+      "vi": "Liên kết với Windows có thể mang lại quy trình thiết lập ưu tiên Bluetooth, thuận tiện hơn cho Android"
     },
     "summary": {
       "en": "It could simplify things for people who dislike having to set up Bluetooth pairing separately.",
-      "vi": "It could simplify things for people who dislike having to set up Bluetooth pairing separately."
+      "vi": "Nó có thể đơn giản hóa mọi thứ đối với những người không thích phải thiết lập ghép nối Bluetooth riêng biệt."
     },
     "categories": [
       "hardware",
@@ -6776,10 +6912,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 1
+      "vi": "machine"
     }
   },
   "741ef91325537ff4": {
@@ -6799,11 +6932,11 @@
     "original_lang": "en",
     "title": {
       "en": "GrapheneOS gets a useful update with Bluetooth fixes and better privacy controls",
-      "vi": "GrapheneOS gets a useful update with Bluetooth fixes and better privacy controls"
+      "vi": "GrapheneOS nhận được bản cập nhật hữu ích với các bản sửa lỗi Bluetooth và kiểm soát quyền riêng tư tốt hơn"
     },
     "summary": {
       "en": "GrapheneOS version 2026121600 is rolling out, but Pixel 11 users are still stuck with experimental builds.",
-      "vi": "GrapheneOS version 2026121600 is rolling out, but Pixel 11 users are still stuck with experimental builds."
+      "vi": "Phiên bản GrapheneOS 2026121600 sắp ra mắt nhưng người dùng Pixel 11 vẫn đang mắc kẹt với các bản dựng thử nghiệm."
     },
     "categories": [
       "security",
@@ -6817,10 +6950,112 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
+      "vi": "machine"
+    }
+  },
+  "2f542cb8e7729779": {
+    "id": "2f542cb8e7729779",
+    "slug": "microsoft-users-may-need-to-reinstall-windows-to-fix-update-2f542c",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall",
+    "source": {
+      "id": "bleepingcomputer",
+      "name": "BleepingComputer",
+      "site_url": "https://www.bleepingcomputer.com",
+      "kind": "news",
+      "content_type": "article"
     },
-    "translate_attempts": {
-      "vi": 1
+    "author": "Sergiu Gatlan",
+    "published_at": "2026-12-17T12:21:42+00:00",
+    "fetched_at": "2026-12-17T16:41:32.756298+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Microsoft: Users may need to reinstall Windows to fix update failures",
+      "vi": "Microsoft: Người dùng có thể cần phải cài đặt lại Windows để khắc phục lỗi cập nhật"
+    },
+    "summary": {
+      "en": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update.",
+      "vi": "Microsoft cho biết người dùng có thể cần phải cài đặt lại Windows để giải quyết một sự cố đã biết gây ra lỗi khi cài đặt bản cập nhật bảo mật tháng 12 năm 2026."
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "7baa64bd4f242c6a": {
+    "id": "7baa64bd4f242c6a",
+    "slug": "we-got-new-details-about-gpt-63-astras-viral-phone-pin-guess-7baa64",
+    "url": "https://www.androidauthority.com/gpt-6-3-astra-phone-pin-guessing-intelligence-interview-3747449",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Adamya Sharma",
+    "published_at": "2026-12-17T03:57:28+00:00",
+    "fetched_at": "2026-12-17T10:05:02.843219+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "We got new details about GPT-6.3 Astra’s viral phone PIN-guessing trick",
+      "vi": "Chúng tôi có thông tin chi tiết mới về thủ thuật đoán mã PIN trên điện thoại lan truyền của GPT-6.3 Astra"
+    },
+    "summary": {
+      "en": "We now know how GPT-6.3 Astra's phone PIN-guessing test was conducted",
+      "vi": "Bây giờ chúng ta đã biết thử nghiệm đoán mã PIN trên điện thoại của GPT-6.3 Astra được tiến hành như thế nào"
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "9cd6fd4e0db63ed7": {
+    "id": "9cd6fd4e0db63ed7",
+    "slug": "your-guide-to-finding-every-single-animal-in-gta-6-9cd6fd",
+    "url": "https://lifehacker.com/entertainment/guide-to-finding-every-animal-in-gta-6",
+    "source": {
+      "id": "lifehacker",
+      "name": "Lifehacker",
+      "site_url": "https://lifehacker.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Eric Ravenscraft",
+    "published_at": "2026-12-17T14:00:00+00:00",
+    "fetched_at": "2026-12-17T16:41:32.756298+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Your Guide to Finding Every Single Animal in GTA 6",
+      "vi": "Hướng dẫn tìm từng con vật trong GTA 6"
+    },
+    "summary": {
+      "en": "With 170+ species of birds, cats, dogs, reptiles, and fish in the game, you'll need all the help you can get.",
+      "vi": "Với hơn 170 loài chim, mèo, chó, bò sát và cá trong trò chơi, bạn sẽ cần mọi sự trợ giúp có thể."
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
     }
   },
   "009d89703dd91abd": {
@@ -6860,44 +7095,6 @@
       "vi": "machine"
     },
     "hidden": false
-  },
-  "7baa64bd4f242c6a": {
-    "id": "7baa64bd4f242c6a",
-    "slug": "we-got-new-details-about-gpt-63-astras-viral-phone-pin-guess-7baa64",
-    "url": "https://www.androidauthority.com/gpt-6-3-astra-phone-pin-guessing-intelligence-interview-3747449",
-    "source": {
-      "id": "androidauthority",
-      "name": "Android Authority",
-      "site_url": "https://www.androidauthority.com",
-      "kind": "news",
-      "content_type": "article"
-    },
-    "author": "Adamya Sharma",
-    "published_at": "2026-12-17T03:57:28+00:00",
-    "fetched_at": "2026-12-17T10:05:02.843219+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "We got new details about GPT-6.3 Astra’s viral phone PIN-guessing trick",
-      "vi": "We got new details about GPT-6.3 Astra’s viral phone PIN-guessing trick"
-    },
-    "summary": {
-      "en": "We now know how GPT-6.3 Astra's phone PIN-guessing test was conducted",
-      "vi": "We now know how GPT-6.3 Astra's phone PIN-guessing test was conducted"
-    },
-    "categories": [
-      "hardware"
-    ],
-    "tags": [],
-    "difficulty": "medium",
-    "score": 1.41,
-    "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 1
-    }
   },
   "f518388722c49905": {
     "id": "f518388722c49905",
@@ -7346,6 +7543,45 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "ee6314c5e43cc3fc": {
+    "id": "ee6314c5e43cc3fc",
+    "slug": "quyen-rieng-tu-cua-ban-la-cua-ban-meo-bao-ve-quyen-rieng-tu-ee6314",
+    "url": "https://sspai.com/post/99910",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Tp",
+    "published_at": "2026-12-17T09:18:05+00:00",
+    "fetched_at": "2026-12-17T16:41:32.756298+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧",
+      "vi": "Quyền riêng tư của bạn là của bạn, mẹo bảo vệ quyền riêng tư trên iPhone mọi người nên biết",
+      "en": "Your privacy is yours, iPhone privacy protection tips everyone should know"
+    },
+    "summary": {
+      "zh-CN": "这篇文章整理了一些能够让你更好地保护 iPhone 数据和隐私安全的技巧，希望能对你有所帮助。 查看全文",
+      "vi": "Bài viết này đã tổng hợp một số mẹo có thể giúp bạn bảo vệ dữ liệu iPhone và bảo mật quyền riêng tư tốt hơn. Tôi hy vọng nó sẽ hữu ích cho bạn. Xem toàn văn",
+      "en": "This article has compiled some tips that can help you better protect your iPhone data and privacy security. I hope it will be helpful to you. View full text"
+    },
+    "categories": [
+      "security",
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.3,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
     }
   },
   "579463838a59802d": {
@@ -9444,6 +9680,44 @@
       "vi": "machine"
     },
     "hidden": false
+  },
+  "09839dcb89c08c3b": {
+    "id": "09839dcb89c08c3b",
+    "slug": "i-used-claude-to-build-the-iphone-widgets-ive-always-wanted-09839d",
+    "url": "https://lifehacker.com/tech/i-used-claude-to-build-the-iphone-widgets-ive-always-wanted",
+    "source": {
+      "id": "lifehacker",
+      "name": "Lifehacker",
+      "site_url": "https://lifehacker.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Khamosh Pathak",
+    "published_at": "2026-12-17T14:30:00+00:00",
+    "fetched_at": "2026-12-17T16:41:32.756298+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "I Used Claude to Build the iPhone Widgets I've Always Wanted",
+      "vi": "Tôi đã sử dụng Claude để xây dựng các widget iPhone mà tôi luôn mong muốn"
+    },
+    "summary": {
+      "en": "Claude lets you create custom iPhone and Android widgets without coding.",
+      "vi": "Claude cho phép bạn tạo các tiện ích iPhone và Android tùy chỉnh mà không cần mã hóa."
+    },
+    "categories": [
+      "ios",
+      "ai"
+    ],
+    "tags": [
+      "claude"
+    ],
+    "difficulty": "medium",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
   },
   "be95f9fb4c07ff2c": {
     "id": "be95f9fb4c07ff2c",
@@ -13266,7 +13540,7 @@
   },
   "d78a85e30b9d963d": {
     "id": "d78a85e30b9d963d",
-    "slug": "tip-d78a85",
+    "slug": "tan-dung-thoi-gian-cuoi-nam-chung-toi-da-lam-mot-so-thiet-bi-d78a85",
     "url": "https://sspai.com/post/120850",
     "source": {
       "id": "sspai-cn",
@@ -13281,13 +13555,13 @@
     "original_lang": "zh-CN",
     "title": {
       "zh-CN": "趁着年底，我们把几款复古周边做成了盲盒",
-      "vi": "趁着年底，我们把几款复古周边做成了盲盒",
-      "en": "趁着年底，我们把几款复古周边做成了盲盒"
+      "vi": "Tận dụng thời gian cuối năm, chúng tôi đã làm một số thiết bị ngoại vi cổ điển thành hộp mù",
+      "en": "Taking advantage of the end of the year, we made several retro peripherals into blind boxes"
     },
     "summary": {
       "zh-CN": "如果你经常逛少数派的商城，或许会发现，我们对上个世纪的电子产品有些偏爱。过去几年里，我们陆续把初代Macintosh做成了充电器，把BB机做成了移动电源，今年又和飞傲一起，做了一台能放在桌上听唱片的C ... 查看全文",
-      "vi": "如果你经常逛少数派的商城，或许会发现，我们对上个世纪的电子产品有些偏爱。过去几年里，我们陆续把初代Macintosh做成了充电器，把BB机做成了移动电源，今年又和飞傲一起，做了一台能放在桌上听唱片的C ... 查看全文",
-      "en": "如果你经常逛少数派的商城，或许会发现，我们对上个世纪的电子产品有些偏爱。过去几年里，我们陆续把初代Macintosh做成了充电器，把BB机做成了移动电源，今年又和飞傲一起，做了一台能放在桌上听唱片的C ... 查看全文"
+      "vi": "Nếu bạn thường ghé thăm các trung tâm mua sắm của người thiểu số, bạn có thể thấy rằng chúng ta có một số ưu tiên dành cho các sản phẩm điện tử từ thế kỷ trước. Trong vài năm qua, chúng tôi đã liên tục biến Macintosh thế hệ đầu tiên thành bộ sạc và máy BB thành bộ nguồn di động. Năm nay, cùng với FiiO, chúng tôi đã…",
+      "en": "If you often visit minority malls, you may find that we have some preference for electronic products from the last century. In the past few years, we have successively made the first-generation Macintosh into a charger, and the BB machine into a mobile power supply. This year, together with FiiO, we made a C... View…"
     },
     "categories": [
       "dev"
@@ -13298,17 +13572,13 @@
     "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": false,
-      "en": false
-    },
-    "translate_attempts": {
-      "vi": 1,
-      "en": 1
+      "vi": "machine",
+      "en": "machine"
     }
   },
   "e4467943b9b2374a": {
     "id": "e4467943b9b2374a",
-    "slug": "app-e44679",
+    "slug": "su-phuc-hung-cua-ung-dung-nhat-ky-nhat-ky-ky-thuat-so-co-the-e44679",
     "url": "https://sspai.com/post/120537",
     "source": {
       "id": "sspai-cn",
@@ -13323,13 +13593,13 @@
     "original_lang": "zh-CN",
     "title": {
       "zh-CN": "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账",
-      "vi": "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账",
-      "en": "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账"
+      "vi": "Sự phục hưng của ứng dụng nhật ký: Nhật ký kỹ thuật số có thể lật, xúc giác",
+      "en": "The Renaissance of Diary Apps: A tactile, flippable digital diary"
     },
     "summary": {
       "zh-CN": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
-      "vi": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
-      "en": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文"
+      "vi": "Được đề xuất trên trang chủ Matrix Matrix là một cộng đồng viết lách thiểu số. Chúng tôi chủ trương chia sẻ trải nghiệm thực tế về sản phẩm, kinh nghiệm và suy nghĩ thực tế. Đôi khi, chúng tôi sẽ chọn những bài viết chất lượng cao nhất của Matrix để giới thiệu những trải nghiệm và ý kiến ​​xác thực nhất từ ​​người…",
+      "en": "Recommended on Matrix home page Matrix is ​​a minority writing community. We advocate sharing real product experiences, practical experiences and thoughts. We will occasionally select Matrix's highest-quality articles to showcase the most authentic experiences and opinions from users. The article represents the…"
     },
     "categories": [
       "dev"
@@ -13340,12 +13610,44 @@
     "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": false,
-      "en": false
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "a3b66accc0c49116": {
+    "id": "a3b66accc0c49116",
+    "slug": "this-new-linux-distro-solved-the-malicious-aur-packages-prob-a3b66a",
+    "url": "https://feed.itsfoss.com/link/24361/17571641/vaur-aur-alternative",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
     },
-    "translate_attempts": {
-      "vi": 1,
-      "en": 1
+    "author": "Sourav Rudra",
+    "published_at": "2026-12-17T10:32:15+00:00",
+    "fetched_at": "2026-12-17T16:41:32.756298+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "This New Linux Distro \"Solved\" The Malicious AUR Packages Problem With AI",
+      "vi": "Bản phân phối Linux mới này đã \"giải quyết\" vấn đề về gói AUR độc hại với AI"
+    },
+    "summary": {
+      "en": "Arch's AUR was hit by 1,500+ malicious packages in June. Now the makers of Pond have launched VAUR, a drop-in replacement where AI models review packages before you install them. You can use it on any other Arch-based distro.",
+      "vi": "AUR của Arch đã bị tấn công bởi hơn 1.500 gói độc hại trong tháng 6. Giờ đây, các nhà sản xuất Pond đã tung ra VAUR, một giải pháp thay thế có sẵn trong đó các mô hình AI xem xét các gói trước khi bạn cài đặt chúng. Bạn có thể sử dụng nó trên bất kỳ bản phân phối dựa trên Arch nào khác."
+    },
+    "categories": [
+      "linux",
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
     }
   },
   "c80c5fcac2e3fe98": {
@@ -14085,11 +14387,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "Cẩn thận khi sử dụng tính năng ghi âm cuộc gọi trên điện thoại Samsung Galaxy",
-      "en": "Cẩn thận khi sử dụng tính năng ghi âm cuộc gọi trên điện thoại Samsung Galaxy"
+      "en": "Be careful when using the call recording feature on Samsung Galaxy phones"
     },
     "summary": {
       "vi": "Tính năng AI trên điện thoại Samsung giúp ghi âm và tóm tắt cuộc gọi, nhưng cách xử lý dữ liệu có thể khiến người dùng bất ngờ.",
-      "en": "Tính năng AI trên điện thoại Samsung giúp ghi âm và tóm tắt cuộc gọi, nhưng cách xử lý dữ liệu có thể khiến người dùng bất ngờ."
+      "en": "The AI ​​feature on Samsung phones helps record and summarize calls, but the way the data is processed may surprise users."
     },
     "categories": [
       "android",
@@ -14101,10 +14403,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": false
-    },
-    "translate_attempts": {
-      "en": 1
+      "en": "machine"
     }
   },
   "09c11f07e58f7e0b": {
@@ -14724,11 +15023,11 @@
     "original_lang": "en",
     "title": {
       "en": "How to Make ANY Free Chatbot Work With Your Multi-File Codebase",
-      "vi": "How to Make ANY Free Chatbot Work With Your Multi-File Codebase"
+      "vi": "Cách làm cho BẤT KỲ Chatbot miễn phí nào hoạt động với cơ sở mã nhiều tệp của bạn"
     },
     "summary": {
       "en": "Every developer using free-tier chatbots runs into the same problem. You open ChatGPT, Claude, or",
-      "vi": "Every developer using free-tier chatbots runs into the same problem. You open ChatGPT, Claude, or"
+      "vi": "Mọi nhà phát triển sử dụng chatbot miễn phí đều gặp phải vấn đề tương tự. Bạn mở ChatGPT, Claude, hoặc"
     },
     "categories": [
       "ai"
@@ -14742,10 +15041,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 1
+      "vi": "machine"
     }
   },
   "7df5534c95f3f7f5": {
@@ -17922,11 +18218,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "Micro cho streamer và creator yêu thích: Razer Seiren V3 Pro",
-      "en": "Micro cho streamer và creator yêu thích: Razer Seiren V3 Pro"
+      "en": "Favorite microphone for streamers and creators: Razer Seiren V3 Pro"
     },
     "summary": {
       "vi": "Mod Tinhte bình chọn Razer Seiren V3 Pro cho giải thưởng Micro cho streamer và creator yêu thích, bởi chiếc micro này rút ngắn khoảng cách giữa sự tiện dụng khi cắm dùng hằng ngày với chất âm",
-      "en": "Mod Tinhte bình chọn Razer Seiren V3 Pro cho giải thưởng Micro cho streamer và creator yêu thích, bởi chiếc micro này rút ngắn khoảng cách giữa sự tiện dụng khi cắm dùng hằng ngày với chất âm"
+      "en": "Mod Tinhte voted Razer Seiren V3 Pro for the Microphone award for favorite streamers and creators, because this microphone shortens the gap between convenience when plugged in for daily use and sound quality."
     },
     "categories": [
       "ios"
@@ -17937,10 +18233,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": false
-    },
-    "translate_attempts": {
-      "en": 2
+      "en": "machine"
     }
   },
   "e89719e0f2a3a598": {
@@ -17960,11 +18253,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "Hướng dẫn làm tool nhặt bụi trên hình không cần AI, 1 giây làm sạch 1 hình, sướng đời cameraman",
-      "en": "Hướng dẫn làm tool nhặt bụi trên hình không cần AI, 1 giây làm sạch 1 hình, sướng đời cameraman"
+      "en": "Instructions on how to make a tool to pick up dust on photos without AI, clean 1 photo in 1 second, happy cameraman life"
     },
     "summary": {
       "vi": "Mình chấm bụi cảm biến cho ảnh trong Lightroom đã hơn 20 năm. Việc này thì ai chụp nhiều cũng biết: mở ảnh lên, bật công cụ Spot Removal, phóng to 100% rồi tìm từng đốm nhỏ trên nền phẳng và bấm",
-      "en": "Mình chấm bụi cảm biến cho ảnh trong Lightroom đã hơn 20 năm. Việc này thì ai chụp nhiều cũng biết: mở ảnh lên, bật công cụ Spot Removal, phóng to 100% rồi tìm từng đốm nhỏ trên nền phẳng và bấm"
+      "en": "I have been dusting sensors for photos in Lightroom for more than 20 years. Anyone who takes a lot of photos knows this: open the photo, turn on the Spot Removal tool, zoom in 100%, then find every small spot on the flat background and click."
     },
     "categories": [
       "ai"
@@ -17975,10 +18268,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": false
-    },
-    "translate_attempts": {
-      "en": 1
+      "en": "machine"
     }
   },
   "db85abacb121d037": {
@@ -19460,7 +19750,7 @@
   },
   "1d906e22c06eebab": {
     "id": "1d906e22c06eebab",
-    "slug": "ai-1d906e",
+    "slug": "sau-khi-mo-cua-hang-taobao-duoc-hon-hai-nam-toi-bat-dau-su-d-1d906e",
     "url": "https://sspai.com/post/120090",
     "source": {
       "id": "sspai-cn",
@@ -19475,13 +19765,13 @@
     "original_lang": "zh-CN",
     "title": {
       "zh-CN": "淘宝开店两年多，我开始用 AI 打理自己的生意",
-      "vi": "淘宝开店两年多，我开始用 AI 打理自己的生意",
-      "en": "淘宝开店两年多，我开始用 AI 打理自己的生意"
+      "vi": "Sau khi mở cửa hàng Taobao được hơn hai năm, tôi bắt đầu sử dụng AI để quản lý công việc kinh doanh của riêng mình.",
+      "en": "After opening a Taobao store for more than two years, I started to use AI to manage my own business."
     },
     "summary": {
       "zh-CN": "夫妻兼职开店的第三年，我们不仅对经营有了更成熟的理解，也开始借助 AI 更从容地应对各种困难。 查看全文",
-      "vi": "夫妻兼职开店的第三年，我们不仅对经营有了更成熟的理解，也开始借助 AI 更从容地应对各种困难。 查看全文",
-      "en": "夫妻兼职开店的第三年，我们不仅对经营有了更成熟的理解，也开始借助 AI 更从容地应对各种困难。 查看全文"
+      "vi": "Trong năm thứ ba điều hành một cửa hàng với tư cách là một cặp vợ chồng bán thời gian, chúng tôi không chỉ hiểu biết chín chắn hơn về hoạt động kinh doanh mà còn bắt đầu sử dụng AI để giải quyết nhiều khó khăn một cách bình tĩnh hơn. Xem toàn văn",
+      "en": "In the third year of running a store as a part-time couple, we not only have a more mature understanding of business operations, but we have also begun to use AI to deal with various difficulties more calmly. View full text"
     },
     "categories": [
       "ai"
@@ -19492,12 +19782,8 @@
     "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": false,
-      "en": false
-    },
-    "translate_attempts": {
-      "vi": 1,
-      "en": 1
+      "vi": "machine",
+      "en": "machine"
     }
   },
   "ee15c5b8f713bdb5": {
@@ -20935,6 +21221,41 @@
       "vi": "2026-12-18T10:05:56+00:00"
     }
   },
+  "4088e190bcd67fe9": {
+    "id": "4088e190bcd67fe9",
+    "slug": "some-samsung-galaxy-phones-are-crashing-when-users-try-to-in-4088e1",
+    "url": "https://www.androidauthority.com/samsung-galaxy-app-install-crash-3747709",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Karandeep Singh Oberoi",
+    "published_at": "2026-12-17T15:57:20+00:00",
+    "fetched_at": "2026-12-17T16:41:32.756298+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Some Samsung Galaxy phones are crashing when users try to install apps from the Play Store",
+      "vi": "Một số điện thoại Samsung Galaxy gặp sự cố khi người dùng cố gắng cài đặt ứng dụng từ Play Store"
+    },
+    "summary": {
+      "en": "Alternative app stores seem to work just fine.",
+      "vi": "Các cửa hàng ứng dụng thay thế dường như hoạt động tốt."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.01,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "95067d171bc4ab81": {
     "id": "95067d171bc4ab81",
     "slug": "trump-wants-to-ban-us-companies-from-building-overseas-data-95067d",
@@ -22281,11 +22602,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "Thiết lập trên Windows 11 có thể khiến tai nghe Bluetooth nghe dở hơn",
-      "en": "Thiết lập trên Windows 11 có thể khiến tai nghe Bluetooth nghe dở hơn"
+      "en": "Settings on Windows 11 can make Bluetooth headphones sound worse"
     },
     "summary": {
       "vi": "Người dùng tai nghe Bluetooth trên Windows 11 sắp được cải thiện chất lượng âm thanh, ngay cả khi micro tích hợp đang hoạt động.",
-      "en": "Người dùng tai nghe Bluetooth trên Windows 11 sắp được cải thiện chất lượng âm thanh, ngay cả khi micro tích hợp đang hoạt động."
+      "en": "Bluetooth headset users on Windows 11 are about to see improved sound quality, even when the built-in microphone is active."
     },
     "categories": [
       "windows",
@@ -22297,10 +22618,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": false
-    },
-    "translate_attempts": {
-      "en": 1
+      "en": "machine"
     }
   },
   "e489e2d3e515117a": {
@@ -22384,6 +22702,43 @@
     },
     "translate_next_retry": {
       "vi": "2026-12-18T10:06:00+00:00"
+    }
+  },
+  "626f84de06aea27b": {
+    "id": "626f84de06aea27b",
+    "slug": "tinhtelookback-nhung-ly-do-khien-vinfast-kinet-tro-thanh-mau-626f84",
+    "url": "https://tinhte.vn/thread/tinhtelookback-nhung-ly-do-khien-vinfast-kinet-tro-thanh-mau-xe-may-dien-noi-bat-trong-nam.4201578",
+    "source": {
+      "id": "tinhte",
+      "name": "Tinh tế",
+      "site_url": "https://tinhte.vn",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Trung Dt",
+    "published_at": "2026-12-16T08:43:59+00:00",
+    "fetched_at": "2026-12-17T16:41:32.756298+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Tinhtelookback: Những lý do khiến VinFast Kinet trở thành mẫu xe máy điện nổi bật trong năm",
+      "en": "Tinhtelookback: The reasons why VinFast Kinet became the outstanding electric motorbike model of the year"
+    },
+    "summary": {
+      "vi": "VinFast Kinet ghi dấu ấn trong năm 2026 với hiệu năng vận hành tốt, trải nghiệm lái được tinh chỉnh, khả năng sử dụng hai pin linh hoạt và mức giá dễ tiếp cận. [MEDIA] VinFast Kinet là một trong",
+      "en": "VinFast Kinet makes its mark in 2026 with good performance, refined driving experience, flexible dual-battery usage and accessible price. [MEDIA] VinFast Kinet is one"
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [
+      "tinh chỉnh"
+    ],
+    "difficulty": "easy",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
     }
   },
   "d9c39429d489eec5": {
@@ -24365,11 +24720,11 @@
     "original_lang": "en",
     "title": {
       "en": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
-      "vi": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'"
+      "vi": "PgBouncer 1.26.2 sửa 10 CVE, trong đó có đăng nhập bằng mật khẩu “MD5”"
     },
     "summary": {
       "en": "Discussion on Hacker News (191 points, 37 comments).",
-      "vi": "Discussion on Hacker News (191 points, 37 comments)."
+      "vi": "Thảo luận về Hacker News (191 điểm, 37 bình luận)."
     },
     "categories": [
       "security"
@@ -24382,12 +24737,9 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
+      "vi": "machine"
     },
-    "hn_points": 191,
-    "translate_attempts": {
-      "vi": 1
-    }
+    "hn_points": 191
   },
   "1ce9d49b2793cc51": {
     "id": "1ce9d49b2793cc51",
@@ -34209,11 +34561,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "Dịch vụ gọi xe công nghệ yêu thích - Green SM",
-      "en": "Dịch vụ gọi xe công nghệ yêu thích - Green SM"
+      "en": "Favorite technology ride-hailing service - Green SM"
     },
     "summary": {
       "vi": "Green SM (Xanh SM) tiếp tục dẫn đầu với 31,3%, tạo khoảng cách 8,1 điểm phần trăm so với Grab (23,2%). be đứng thứ ba với 18,5%. Thứ tự ba thương hiệu dẫn đầu không thay đổi so với năm 2025. Bên",
-      "en": "Green SM (Xanh SM) tiếp tục dẫn đầu với 31,3%, tạo khoảng cách 8,1 điểm phần trăm so với Grab (23,2%). be đứng thứ ba với 18,5%. Thứ tự ba thương hiệu dẫn đầu không thay đổi so với năm 2025. Bên"
+      "en": "Green SM (Green SM) continues to lead with 31.3%, creating a gap of 8.1 percentage points compared to Grab (23.2%). be ranked third with 18.5%. The order of the three leading brands remains unchanged compared to 2025. Side"
     },
     "categories": [
       "ios"
@@ -34224,10 +34576,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": false
-    },
-    "translate_attempts": {
-      "en": 2
+      "en": "machine"
     }
   },
   "46afcd007da1946c": {
@@ -34247,11 +34596,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "Thương hiệu hệ thống streaming yêu thích - Logitech",
-      "en": "Thương hiệu hệ thống streaming yêu thích - Logitech"
+      "en": "Favorite streaming system brand - Logitech"
     },
     "summary": {
       "vi": "Logitech tạo ra cách biệt rõ rệt khi dẫn đầu hạng mục Thương hiệu hệ thống streaming yêu thích tại TTBC26 với 18.3% bình chọn, bỏ xa vị trí thứ hai là Corsair (14.8%) tới 3.5 điểm phần trăm. Ngay",
-      "en": "Logitech tạo ra cách biệt rõ rệt khi dẫn đầu hạng mục Thương hiệu hệ thống streaming yêu thích tại TTBC26 với 18.3% bình chọn, bỏ xa vị trí thứ hai là Corsair (14.8%) tới 3.5 điểm phần trăm. Ngay"
+      "en": "Logitech created a clear gap when leading the category of Favorite Streaming System Brand at TTBC26 with 18.3% of votes, far ahead of second place Corsair (14.8%) by 3.5 percentage points. Right"
     },
     "categories": [
       "ios"
@@ -34262,10 +34611,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": false
-    },
-    "translate_attempts": {
-      "en": 1
+      "en": "machine"
     }
   },
   "6353f89322ac67ed": {
