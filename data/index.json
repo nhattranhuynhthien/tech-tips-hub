@@ -3760,6 +3760,153 @@
       "vi": "machine"
     }
   },
+  "d72d8889f94b3440": {
+    "id": "d72d8889f94b3440",
+    "slug": "three-apple-watch-tips-that-made-health-tracking-more-useful-d72d88",
+    "url": "https://9to5mac.com/2026/12/17/apple-watch-tips-daylight-sleep-heart-rate",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Zac Hall",
+    "published_at": "2026-12-17T20:31:03+00:00",
+    "fetched_at": "2026-12-17T21:19:59.323118+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Three Apple Watch tips that made health tracking more useful for me",
+      "vi": "Ba mẹo của Apple Watch giúp việc theo dõi sức khỏe của tôi trở nên hữu ích hơn"
+    },
+    "summary": {
+      "en": "Apple Watch ( from $179, reg. $249 ) lets you capture health data throughout the day and while you sleep. Here’s how to check three key metrics that I find the most useful.",
+      "vi": "Apple Watch (từ $179, đăng ký $249) cho phép bạn thu thập dữ liệu sức khỏe suốt cả ngày và trong khi bạn ngủ. Dưới đây là cách kiểm tra ba số liệu chính mà tôi thấy hữu ích nhất."
+    },
+    "categories": [
+      "macos"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "4691eac7eb2196c7": {
+    "id": "4691eac7eb2196c7",
+    "slug": "turn-google-docs-and-pdfs-into-higher-quality-customizable-v-4691ea",
+    "url": "http://workspaceupdates.googleblog.com/2026/12/turn-google-docs-and-pdfs-into-higher-quality-customizable-videos-with-Google-Vids.html",
+    "source": {
+      "id": "workspace-updates",
+      "name": "Google Workspace Updates",
+      "site_url": "https://workspaceupdates.googleblog.com",
+      "kind": "news",
+      "content_type": "vendor"
+    },
+    "author": "Paul Jiménez Vela (noreply@blogger.com)",
+    "published_at": "2026-12-17T16:51:58+00:00",
+    "fetched_at": "2026-12-17T21:19:59.323118+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Turn Google Docs and PDFs into higher-quality, customizable videos with Google Vids",
+      "vi": "Biến Google Tài liệu và PDF thành video có chất lượng cao hơn, có thể tùy chỉnh bằng Google Vids"
+    },
+    "summary": {
+      "en": "We're upgrading how you turn a Google Doc or PDF into a video with Google Vids . You now have more control over the type of video you create, its duration, and how it looks. Vids also pulls images from your document straight into the video, so the result looks more like your…",
+      "vi": "Chúng tôi đang nâng cấp cách bạn biến Google Tài liệu hoặc PDF thành video bằng Google Vids . Giờ đây, bạn có nhiều quyền kiểm soát hơn đối với loại video bạn tạo, thời lượng và giao diện của video. Vids cũng kéo hình ảnh từ tài liệu của bạn thẳng vào video nên kết quả trông giống…"
+    },
+    "categories": [
+      "office"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "bc13095d301ebc23": {
+    "id": "bc13095d301ebc23",
+    "slug": "ios-274-public-beta-1-is-out-heres-whats-new-and-how-to-inst-bc1309",
+    "url": "https://9to5mac.com/2026/12/17/apple-releases-first-ios-27-4-public-beta-with-image-search-in-safari-and-more",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Zac Hall",
+    "published_at": "2026-12-17T18:32:39+00:00",
+    "fetched_at": "2026-12-17T21:19:59.323118+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "iOS 27.4 public beta 1 is out, here’s what’s new and how to install it",
+      "vi": "iOS 27.4 public beta 1 đã ra mắt, đây là tính năng mới và cách cài đặt"
+    },
+    "summary": {
+      "en": "Apple has released the first iOS 27.4 public beta for iPhone. The update adds a new way to search Google from Safari and lets more iPhone users customize how Siri AI sounds.",
+      "vi": "Apple đã phát hành bản beta công khai iOS 27.4 đầu tiên cho iPhone. Bản cập nhật bổ sung một cách mới để tìm kiếm Google từ Safari và cho phép nhiều người dùng iPhone hơn tùy chỉnh cách Siri AI phát ra âm thanh."
+    },
+    "categories": [
+      "ios",
+      "macos"
+    ],
+    "tags": [
+      "safari"
+    ],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "1443cfa85341274d": {
+    "id": "1443cfa85341274d",
+    "slug": "ios-273-has-hidden-new-privacy-feature-heres-how-to-enable-i-1443cf",
+    "url": "https://9to5mac.com/2026/12/17/ios-27-3-has-hidden-new-privacy-feature-heres-how-to-enable-it",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Ryan Christoffel",
+    "published_at": "2026-12-17T16:54:25+00:00",
+    "fetched_at": "2026-12-17T21:19:59.323118+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "iOS 27.3 has hidden new privacy feature, here’s how to enable it",
+      "vi": "iOS 27.3 ẩn tính năng bảo mật mới, đây là cách kích hoạt tính năng này"
+    },
+    "summary": {
+      "en": "iOS 27.3 launched this week with many features for iPhone users, including one change that’s easy to miss: a new privacy feature for Safari that’s off by default. Here’s how to enable it.",
+      "vi": "iOS 27.3 ra mắt trong tuần này với nhiều tính năng dành cho người dùng iPhone, bao gồm một thay đổi rất dễ bỏ lỡ: tính năng bảo mật mới cho Safari bị tắt theo mặc định. Đây là cách kích hoạt nó."
+    },
+    "categories": [
+      "ios",
+      "security"
+    ],
+    "tags": [
+      "safari",
+      "privacy"
+    ],
+    "difficulty": "easy",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "77e32da8e58573a6": {
     "id": "77e32da8e58573a6",
     "slug": "sap-xep-va-truyen-dat-thong-tin-phuc-tap-bang-danh-sach-duoc-77e32d",
@@ -7050,6 +7197,80 @@
       "windows"
     ],
     "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "3b9a20bc452aa824": {
+    "id": "3b9a20bc452aa824",
+    "slug": "ios-2731-could-launch-soon-as-next-iphone-update-3b9a20",
+    "url": "https://9to5mac.com/2026/12/17/ios-27-3-1-could-launch-soon-as-next-iphone-update",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Ryan Christoffel",
+    "published_at": "2026-12-17T17:19:06+00:00",
+    "fetched_at": "2026-12-17T21:19:59.323118+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "iOS 27.3.1 could launch soon as next iPhone update",
+      "vi": "iOS 27.3.1 có thể ra mắt sớm khi có bản cập nhật iPhone tiếp theo"
+    },
+    "summary": {
+      "en": "Apple shipped iOS 27.3 to all users earlier this week , but a bug fix iOS 27.3.1 update could be on the way soon too.",
+      "vi": "Apple đã phát hành iOS 27.3 cho tất cả người dùng vào đầu tuần này, nhưng bản cập nhật sửa lỗi iOS 27.3.1 cũng có thể sớm được tung ra thị trường."
+    },
+    "categories": [
+      "ios",
+      "macos"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "33862944ff90b08d": {
+    "id": "33862944ff90b08d",
+    "slug": "you-can-now-speed-up-or-slow-down-gemini-lives-voice-on-andr-338629",
+    "url": "https://9to5google.com/2026/12/17/gemini-live-voice-speed",
+    "source": {
+      "id": "9to5google",
+      "name": "9to5Google",
+      "site_url": "https://9to5google.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Abner Li",
+    "published_at": "2026-12-17T19:41:43+00:00",
+    "fetched_at": "2026-12-17T21:19:59.323118+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "You can now speed up or slow down Gemini Live’s voice on Android, iOS",
+      "vi": "Giờ đây bạn có thể tăng tốc hoặc làm chậm giọng nói của Gemini Live trên Android, iOS"
+    },
+    "summary": {
+      "en": "The Gemini app updates continue this week with Google adding the ability to speed up the Gemini Live voice on Android and iOS.",
+      "vi": "Các bản cập nhật ứng dụng Gemini tiếp tục trong tuần này với việc Google bổ sung khả năng tăng tốc giọng nói của Gemini Live trên Android và iOS."
+    },
+    "categories": [
+      "ai",
+      "android"
+    ],
+    "tags": [
+      "gemini"
+    ],
     "difficulty": "medium",
     "score": 1.41,
     "howto": true,
@@ -13640,6 +13861,41 @@
     "categories": [
       "linux",
       "ai"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "9d546ea57d746353": {
+    "id": "9d546ea57d746353",
+    "slug": "zorin-os-donates-over-10k-to-gnome-and-14-other-projects-9d546e",
+    "url": "https://www.omgubuntu.co.uk/2026/12/zorin-os-donates-10k-to-foss",
+    "source": {
+      "id": "omgubuntu",
+      "name": "OMG! Ubuntu!",
+      "site_url": "https://www.omgubuntu.co.uk",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Joey Sneddon",
+    "published_at": "2026-12-17T17:00:00+00:00",
+    "fetched_at": "2026-12-17T21:19:59.323118+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Zorin OS donates over $10k to GNOME and 14 other projects",
+      "vi": "Zorin OS quyên góp hơn 10 nghìn đô la cho Gnome và 14 dự án khác"
+    },
+    "summary": {
+      "en": "'Tis the season for giving, and Zorin OS has announced it's giving over $10,000 to 15 FOSS projects, most of which make software the distro uses or ships. You're reading Zorin OS donates over $10k to GNOME and 14 other projects , a blog post from OMG! Ubuntu . Do not reproduce…",
+      "vi": "'Đây là mùa trao tặng, và Zorin OS đã công bố họ sẽ trao hơn 10.000 USD cho 15 dự án FOSS, hầu hết trong số đó tạo ra phần mềm mà bản phân phối sử dụng hoặc vận chuyển. Bạn đang đọc Zorin OS quyên góp hơn 10 nghìn đô la cho Gnome và 14 dự án khác, một bài đăng trên blog từ OMG! Ubuntu . Đừng tái hiện…"
+    },
+    "categories": [
+      "linux"
     ],
     "tags": [],
     "difficulty": null,
