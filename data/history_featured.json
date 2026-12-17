@@ -1,11 +1,5 @@
 [
   {
-    "id": "3d6e39e4cc596457",
-    "title": "Từ \"Lưu\" đến \"Chạy\": Làm cách nào để sử dụng bàn làm việc thẻ AI để khôi phục các ghi chú cũ của bạn?",
-    "featured_at": "2026-12-02T17:36:49.799102+00:00",
-    "date": "2026-12-02"
-  },
-  {
     "id": "b43c7a7f9ad42223",
     "title": "Xây dựng trang web hoặc ứng dụng của riêng bạn trong vài phút với AI Builder của Puter",
     "featured_at": "2026-12-03T19:42:17.837959+00:00",
@@ -88,5 +82,11 @@
     "title": "Fimi ra mắt máy bay không người lái FIMI X8T V2027: hỗ trợ định vị ở độ cao centimet và bay ổn định, được trang bị chức năng tránh chướng ngại vật điều hướng trực quan VIO",
     "featured_at": "2026-12-16T01:24:25.450056+00:00",
     "date": "2026-12-16"
+  },
+  {
+    "id": "22f6b043c99a9b36",
+    "title": "Linux được mã hóa trên thẻ nhớ USB: Slax lại nhận được bản cập nhật lớn",
+    "featured_at": "2026-12-17T02:34:07.107512+00:00",
+    "date": "2026-12-17"
   }
 ]

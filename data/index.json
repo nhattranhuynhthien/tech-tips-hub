@@ -3532,7 +3532,52 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
+    }
+  },
+  "c894645ca91e6baa": {
+    "id": "c894645ca91e6baa",
+    "slug": "edge-15-175-mb-c89464",
+    "url": "https://www.ithome.com/1/043/227.htm",
+    "source": {
+      "id": "ithome-cn",
+      "name": "IT之家",
+      "site_url": "https://www.ithome.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-17T01:48:31+00:00",
+    "fetched_at": "2026-12-17T02:32:45.312673+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "微软：Edge 浏览器标签页现在闲置 15 分钟便“休眠”，一年为用户节省 17.5 万亿 MB 内存",
+      "vi": "微软：Edge 浏览器标签页现在闲置 15 分钟便“休眠”，一年为用户节省 17.5 万亿 MB 内存",
+      "en": "微软：Edge 浏览器标签页现在闲置 15 分钟便“休眠”，一年为用户节省 17.5 万亿 MB 内存"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 17 日消息，当地时间 12 月 16 日，微软在其官网上发布博文称，自 2020 年推出以来，睡眠标签页（Sleeping tabs）功能一直在 Microsoft Edge 中默默为用户节省内存。借助全新的优化，现在该功能默认能释放更多内存，从而为其他任务腾出系统资源。 据IT之家了解，睡眠标签页能够释放用户长时间未查看的标签页所占用的内存。当 Microsoft Edge…",
+      "vi": "IT之家 12 月 17 日消息，当地时间 12 月 16 日，微软在其官网上发布博文称，自 2020 年推出以来，睡眠标签页（Sleeping tabs）功能一直在 Microsoft Edge 中默默为用户节省内存。借助全新的优化，现在该功能默认能释放更多内存，从而为其他任务腾出系统资源。 据IT之家了解，睡眠标签页能够释放用户长时间未查看的标签页所占用的内存。当 Microsoft Edge…",
+      "en": "IT之家 12 月 17 日消息，当地时间 12 月 16 日，微软在其官网上发布博文称，自 2020 年推出以来，睡眠标签页（Sleeping tabs）功能一直在 Microsoft Edge 中默默为用户节省内存。借助全新的优化，现在该功能默认能释放更多内存，从而为其他任务腾出系统资源。 据IT之家了解，睡眠标签页能够释放用户长时间未查看的标签页所占用的内存。当 Microsoft Edge…"
+    },
+    "categories": [
+      "browser",
+      "windows"
+    ],
+    "tags": [
+      "edge"
+    ],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
     }
   },
   "77e32da8e58573a6": {
@@ -3571,6 +3616,41 @@
     },
     "hidden": false
   },
+  "7b79f8be4c63a7e9": {
+    "id": "7b79f8be4c63a7e9",
+    "slug": "schedule-meetings-with-a-default-5-minute-buffer-in-google-c-7b79f8",
+    "url": "http://workspaceupdates.googleblog.com/2026/11/schedule-meetings-with-default-buffer-google-calendar.html",
+    "source": {
+      "id": "workspace-updates",
+      "name": "Google Workspace Updates",
+      "site_url": "https://workspaceupdates.googleblog.com",
+      "kind": "news",
+      "content_type": "vendor"
+    },
+    "author": "Dan C (noreply@blogger.com)",
+    "published_at": "2026-11-16T14:41:41+00:00",
+    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Schedule meetings with a default 5-minute buffer in Google Calendar",
+      "vi": "Lên lịch cuộc họp với khoảng thời gian đệm 5 phút mặc định trong Lịch Google"
+    },
+    "summary": {
+      "en": "Back-to-back meetings can leave no time for a break in your day. To help you build in short breaks, we’re expanding the “Speedy meetings” setting in Google Calendar into new, per-calendar Event duration & buffer settings. Previously, Speedy meetings was an account-level setting…",
+      "vi": "Những cuộc họp liên tiếp có thể khiến bạn không có thời gian để nghỉ ngơi trong ngày. Để giúp bạn xây dựng các khoảng thời gian nghỉ ngắn, chúng tôi đang mở rộng cài đặt “Cuộc họp nhanh” trong Lịch Google thành cài đặt thời gian đệm và thời lượng sự kiện mới theo lịch. Trước đây, Cuộc họp nhanh chóng là cài đặt cấp…"
+    },
+    "categories": [
+      "office"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.49,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "673a0004d679b424": {
     "id": "673a0004d679b424",
     "slug": "huong-dan-di-bo-duong-dai-ngoc-long-va-ho-khieu-hem-va-thien-673a00",
@@ -3607,41 +3687,6 @@
     "translated": {
       "vi": "machine",
       "en": "machine"
-    }
-  },
-  "7b79f8be4c63a7e9": {
-    "id": "7b79f8be4c63a7e9",
-    "slug": "schedule-meetings-with-a-default-5-minute-buffer-in-google-c-7b79f8",
-    "url": "http://workspaceupdates.googleblog.com/2026/11/schedule-meetings-with-default-buffer-google-calendar.html",
-    "source": {
-      "id": "workspace-updates",
-      "name": "Google Workspace Updates",
-      "site_url": "https://workspaceupdates.googleblog.com",
-      "kind": "news",
-      "content_type": "vendor"
-    },
-    "author": "Dan C (noreply@blogger.com)",
-    "published_at": "2026-11-16T14:41:41+00:00",
-    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Schedule meetings with a default 5-minute buffer in Google Calendar",
-      "vi": "Lên lịch cuộc họp với khoảng thời gian đệm 5 phút mặc định trong Lịch Google"
-    },
-    "summary": {
-      "en": "Back-to-back meetings can leave no time for a break in your day. To help you build in short breaks, we’re expanding the “Speedy meetings” setting in Google Calendar into new, per-calendar Event duration & buffer settings. Previously, Speedy meetings was an account-level setting…",
-      "vi": "Những cuộc họp liên tiếp có thể khiến bạn không có thời gian để nghỉ ngơi trong ngày. Để giúp bạn xây dựng các khoảng thời gian nghỉ ngắn, chúng tôi đang mở rộng cài đặt “Cuộc họp nhanh” trong Lịch Google thành cài đặt thời gian đệm và thời lượng sự kiện mới theo lịch. Trước đây, Cuộc họp nhanh chóng là cài đặt cấp…"
-    },
-    "categories": [
-      "office"
-    ],
-    "tags": [],
-    "difficulty": "easy",
-    "score": 1.49,
-    "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
     }
   },
   "b24b57126d519d21": {
@@ -3856,10 +3901,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 4
+      "vi": 5
     },
     "translate_next_retry": {
-      "vi": "2026-12-17T01:24:16+00:00"
+      "vi": "2026-12-18T02:33:57+00:00"
     }
   },
   "df7e604dd2d00f2d": {
@@ -6528,7 +6573,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "636e088b9d0d3304": {
@@ -6566,7 +6611,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "7bfef3730cedc106": {
@@ -6597,6 +6642,47 @@
     ],
     "tags": [],
     "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 2
+    }
+  },
+  "97dd75e3e62ad043": {
+    "id": "97dd75e3e62ad043",
+    "slug": "android-17-qpr3-beta-adds-proactive-assistance-privacy-toggl-97dd75",
+    "url": "https://9to5google.com/2026/12/16/android-17-qpr3-proactive-assistance",
+    "source": {
+      "id": "9to5google",
+      "name": "9to5Google",
+      "site_url": "https://9to5google.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Abner Li",
+    "published_at": "2026-12-16T22:58:59+00:00",
+    "fetched_at": "2026-12-17T02:32:45.312673+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Android 17 QPR3 Beta adds Proactive Assistance privacy toggle",
+      "vi": "Android 17 QPR3 Beta adds Proactive Assistance privacy toggle"
+    },
+    "summary": {
+      "en": "Google rolled out Android 17 QPR3 Beta 6 today with a handful of fixes, while introducing a new Proactive Assistance privacy toggle.",
+      "vi": "Google rolled out Android 17 QPR3 Beta 6 today with a handful of fixes, while introducing a new Proactive Assistance privacy toggle."
+    },
+    "categories": [
+      "android",
+      "security"
+    ],
+    "tags": [
+      "privacy"
+    ],
+    "difficulty": "easy",
     "score": 1.41,
     "howto": true,
     "reading_time_min": 1,
@@ -9020,7 +9106,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "fb35ad3c330ae658": {
@@ -9060,7 +9146,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "e74b7f3dfabf3496": {
@@ -9100,7 +9186,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "c71c608d4c65d5af": {
@@ -9138,7 +9224,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "73d60418285cd4ad": {
@@ -11859,10 +11945,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 5
+      "vi": 6
     },
     "translate_next_retry": {
-      "vi": "2026-12-17T01:24:16+00:00"
+      "vi": "2026-12-18T02:33:57+00:00"
     }
   },
   "00766a140d563b94": {
@@ -11900,10 +11986,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 4
+      "vi": 5
     },
     "translate_next_retry": {
-      "vi": "2026-12-17T01:24:16+00:00"
+      "vi": "2026-12-18T02:33:57+00:00"
     }
   },
   "224321ecfe6c545a": {
@@ -11941,10 +12027,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 4
+      "vi": 5
     },
     "translate_next_retry": {
-      "vi": "2026-12-17T01:24:16+00:00"
+      "vi": "2026-12-18T02:33:57+00:00"
     }
   },
   "70621e5e273263f5": {
@@ -11982,10 +12068,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 4
+      "vi": 5
     },
     "translate_next_retry": {
-      "vi": "2026-12-17T01:24:21+00:00"
+      "vi": "2026-12-18T02:33:57+00:00"
     }
   },
   "6c9653b5713a633d": {
@@ -12060,10 +12146,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 4
+      "vi": 5
     },
     "translate_next_retry": {
-      "vi": "2026-12-17T01:24:21+00:00"
+      "vi": "2026-12-18T02:34:01+00:00"
     }
   },
   "b616fab3c101b0dd": {
@@ -12793,7 +12879,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-18T02:34:01+00:00"
     }
   },
   "0fd411b8805d2e48": {
@@ -12831,7 +12920,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-18T02:34:01+00:00"
     }
   },
   "d8918f1c51421b4b": {
@@ -12944,7 +13036,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "35d15ce49e32ac79": {
@@ -12983,7 +13075,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "c80c5fcac2e3fe98": {
@@ -13375,7 +13467,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "aab59505e3bb3ce7": {
@@ -14258,7 +14350,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "f58b4a23562d7cee": {
@@ -17451,7 +17543,45 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
+    }
+  },
+  "350435255cd726f0": {
+    "id": "350435255cd726f0",
+    "slug": "micro-cho-streamer-va-creator-yeu-thich-razer-seiren-v3-pro-350435",
+    "url": "https://tinhte.vn/thread/micro-cho-streamer-va-creator-yeu-thich-razer-seiren-v3-pro.4197949",
+    "source": {
+      "id": "tinhte",
+      "name": "Tinh tế",
+      "site_url": "https://tinhte.vn",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Tinh tế Bình Chọn",
+    "published_at": "2026-12-17T01:51:50+00:00",
+    "fetched_at": "2026-12-17T02:32:45.312673+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Micro cho streamer và creator yêu thích: Razer Seiren V3 Pro",
+      "en": "Micro cho streamer và creator yêu thích: Razer Seiren V3 Pro"
+    },
+    "summary": {
+      "vi": "Mod Tinhte bình chọn Razer Seiren V3 Pro cho giải thưởng Micro cho streamer và creator yêu thích, bởi chiếc micro này rút ngắn khoảng cách giữa sự tiện dụng khi cắm dùng hằng ngày với chất âm",
+      "en": "Mod Tinhte bình chọn Razer Seiren V3 Pro cho giải thưởng Micro cho streamer và creator yêu thích, bởi chiếc micro này rút ngắn khoảng cách giữa sự tiện dụng khi cắm dùng hằng ngày với chất âm"
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": false
+    },
+    "translate_attempts": {
+      "en": 1
     }
   },
   "db85abacb121d037": {
@@ -20095,7 +20225,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "c298499b33f08c54": {
@@ -20357,7 +20487,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "95067d171bc4ab81": {
@@ -21068,10 +21198,10 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 5
+      "en": 6
     },
     "translate_next_retry": {
-      "en": "2026-12-17T01:24:25+00:00"
+      "en": "2026-12-18T02:34:07+00:00"
     }
   },
   "99203b87e23ba4cf": {
@@ -21110,10 +21240,10 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 5
+      "en": 6
     },
     "translate_next_retry": {
-      "en": "2026-12-17T01:24:25+00:00"
+      "en": "2026-12-18T02:34:07+00:00"
     }
   },
   "76cc91978765c4ba": {
@@ -21151,10 +21281,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 4
+      "vi": 5
     },
     "translate_next_retry": {
-      "vi": "2026-12-17T01:24:12+00:00"
+      "vi": "2026-12-18T02:33:48+00:00"
     }
   },
   "8e24641ed75b4ba4": {
@@ -21613,7 +21743,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "558a97608b7341b4": {
@@ -21760,7 +21890,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "bb7640935a5d8e5b": {
@@ -21798,7 +21928,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "513f9c14c838474f": {
@@ -28850,10 +28980,10 @@
     },
     "hn_points": 140,
     "translate_attempts": {
-      "vi": 5
+      "vi": 6
     },
     "translate_next_retry": {
-      "vi": "2026-12-17T01:24:12+00:00"
+      "vi": "2026-12-18T02:33:52+00:00"
     }
   },
   "005c915a5440a714": {
@@ -30494,10 +30624,10 @@
     },
     "hn_points": 124,
     "translate_attempts": {
-      "vi": 5
+      "vi": 6
     },
     "translate_next_retry": {
-      "vi": "2026-12-17T01:24:12+00:00"
+      "vi": "2026-12-18T02:33:52+00:00"
     }
   },
   "11c1f6c108023853": {
@@ -31041,7 +31171,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "3dc4efcd06779d78": {
@@ -31877,10 +32007,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 5
+      "vi": 6
     },
     "translate_next_retry": {
-      "vi": "2026-12-17T01:24:16+00:00"
+      "vi": "2026-12-18T02:33:52+00:00"
     }
   },
   "fabd9eb4d1e11f1b": {
@@ -33525,6 +33655,44 @@
     "hidden": false,
     "slug": "cmc-hay-nhan-viec-lon-de-gop-suc-dua-viet-nam-vao-ky-nguyen-d216bb"
   },
+  "452c8ca7df2d3e70": {
+    "id": "452c8ca7df2d3e70",
+    "slug": "dich-vu-goi-xe-cong-nghe-yeu-thich-green-sm-452c8c",
+    "url": "https://tinhte.vn/thread/dich-vu-goi-xe-cong-nghe-yeu-thich-green-sm.4192514",
+    "source": {
+      "id": "tinhte",
+      "name": "Tinh tế",
+      "site_url": "https://tinhte.vn",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Tinh tế Bình Chọn",
+    "published_at": "2026-11-14T12:12:49+00:00",
+    "fetched_at": "2026-12-17T02:32:45.312673+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Dịch vụ gọi xe công nghệ yêu thích - Green SM",
+      "en": "Dịch vụ gọi xe công nghệ yêu thích - Green SM"
+    },
+    "summary": {
+      "vi": "Green SM (Xanh SM) tiếp tục dẫn đầu với 31,3%, tạo khoảng cách 8,1 điểm phần trăm so với Grab (23,2%). be đứng thứ ba với 18,5%. Thứ tự ba thương hiệu dẫn đầu không thay đổi so với năm 2025. Bên",
+      "en": "Green SM (Xanh SM) tiếp tục dẫn đầu với 31,3%, tạo khoảng cách 8,1 điểm phần trăm so với Grab (23,2%). be đứng thứ ba với 18,5%. Thứ tự ba thương hiệu dẫn đầu không thay đổi so với năm 2025. Bên"
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 0.57,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": false
+    },
+    "translate_attempts": {
+      "en": 1
+    }
+  },
   "6353f89322ac67ed": {
     "id": "6353f89322ac67ed",
     "url": "https://www.makeuseof.com/wireless-headphones-expiration-logitech-zone-vibe-pro",
@@ -33896,6 +34064,41 @@
     },
     "hidden": false
   },
+  "4b544d4f2401d22a": {
+    "id": "4b544d4f2401d22a",
+    "slug": "turn-any-image-into-a-3d-scene-25d-and-gaussian-splats-4b544d",
+    "url": "https://dev.to/hiper2d/turn-any-image-into-a-3d-scene-25d-and-gaussian-splats-37i3",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "Aliaksei Zelianouski",
+    "published_at": "2026-11-20T13:25:01+00:00",
+    "fetched_at": "2026-11-21T19:27:35.867239+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Turn Any Image into a 3D Scene: 2.5D and Gaussian Splats",
+      "vi": "Biến bất kỳ hình ảnh nào thành cảnh 3D: Các mảng 2.5D và Gaussian"
+    },
+    "summary": {
+      "en": "One still image, a camera that moves through it, lights that go out, a room that burns into embers.",
+      "vi": "Một hình ảnh tĩnh, một chiếc camera di chuyển qua nó, đèn tắt, một căn phòng cháy thành than hồng."
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 0.74,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "f370cc54cb497e18": {
     "id": "f370cc54cb497e18",
     "url": "https://www.makeuseof.com/replace-7-zip-winrar-with-nanazip",
@@ -33931,41 +34134,6 @@
     },
     "hidden": false,
     "slug": "toi-da-bo-ca-7-zip-va-winrar-cho-giai-phap-thay-the-nay-vi-l-f370cc"
-  },
-  "4b544d4f2401d22a": {
-    "id": "4b544d4f2401d22a",
-    "slug": "turn-any-image-into-a-3d-scene-25d-and-gaussian-splats-4b544d",
-    "url": "https://dev.to/hiper2d/turn-any-image-into-a-3d-scene-25d-and-gaussian-splats-37i3",
-    "source": {
-      "id": "devto_tips",
-      "name": "Dev.to Tutorials",
-      "site_url": "https://dev.to",
-      "kind": "tips",
-      "content_type": "community"
-    },
-    "author": "Aliaksei Zelianouski",
-    "published_at": "2026-11-20T13:25:01+00:00",
-    "fetched_at": "2026-11-21T19:27:35.867239+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Turn Any Image into a 3D Scene: 2.5D and Gaussian Splats",
-      "vi": "Biến bất kỳ hình ảnh nào thành cảnh 3D: Các mảng 2.5D và Gaussian"
-    },
-    "summary": {
-      "en": "One still image, a camera that moves through it, lights that go out, a room that burns into embers.",
-      "vi": "Một hình ảnh tĩnh, một chiếc camera di chuyển qua nó, đèn tắt, một căn phòng cháy thành than hồng."
-    },
-    "categories": [
-      "dev"
-    ],
-    "tags": [],
-    "difficulty": null,
-    "score": 0.74,
-    "howto": false,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    }
   },
   "024e8db1df02dbee": {
     "id": "024e8db1df02dbee",
@@ -34003,6 +34171,41 @@
     "hidden": false,
     "slug": "toi-da-xay-dung-thu-vien-nhac-lossless-khong-can-dang-ky-ban-024e8d"
   },
+  "f9c031d2f1da6f02": {
+    "id": "f9c031d2f1da6f02",
+    "slug": "shipping-software-from-a-vault-f9c031",
+    "url": "https://dev.to/alfredoperez/shipping-software-from-a-vault-1gg1",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "Alfredo Perez",
+    "published_at": "2026-12-01T15:00:00+00:00",
+    "fetched_at": "2026-12-02T17:35:07.243448+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Shipping Software From a Vault",
+      "vi": "Phần mềm vận chuyển từ kho tiền"
+    },
+    "summary": {
+      "en": "You can take a feature from a rough idea to a set of GitHub issues without leaving your Obsidian",
+      "vi": "Bạn có thể sử dụng một tính năng từ một ý tưởng sơ bộ thành một tập hợp các sự cố GitHub mà không cần rời khỏi Obsidian của mình"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 0.74,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "10ef57b720dca9c5": {
     "id": "10ef57b720dca9c5",
     "url": "https://www.makeuseof.com/the-next-big-wi-fi-upgrade-is-tackling-something-more-important-than-speed",
@@ -34039,40 +34242,41 @@
     "hidden": false,
     "slug": "ban-nang-cap-wi-fi-lon-tiep-theo-dang-giai-quyet-mot-van-de-10ef57"
   },
-  "f9c031d2f1da6f02": {
-    "id": "f9c031d2f1da6f02",
-    "slug": "shipping-software-from-a-vault-f9c031",
-    "url": "https://dev.to/alfredoperez/shipping-software-from-a-vault-1gg1",
+  "3e314b72883b118a": {
+    "id": "3e314b72883b118a",
+    "slug": "adobe-muon-9999-usd-de-toi-co-the-huy-toi-da-yeu-cau-ho-tro-3e314b",
+    "url": "https://www.reddit.com/r/LifeProTips/comments/1xkr94m/lpt_adobe_wanted_9999_to_let_me_cancel_i_asked",
     "source": {
-      "id": "devto_tips",
-      "name": "Dev.to Tutorials",
-      "site_url": "https://dev.to",
+      "id": "reddit-lpt",
+      "name": "Reddit r/LifeProTips",
+      "site_url": "https://www.reddit.com/r/LifeProTips/",
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Alfredo Perez",
-    "published_at": "2026-12-01T15:00:00+00:00",
-    "fetched_at": "2026-12-02T17:35:07.243448+00:00",
+    "author": "/u/foreverfidel",
+    "published_at": "2026-11-01T01:52:25+00:00",
+    "fetched_at": "2026-11-01T07:38:37.124686+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Shipping Software From a Vault",
-      "vi": "Phần mềm vận chuyển từ kho tiền"
+      "en": "Adobe wanted $99.99 to let me cancel. I asked chat support and got it waived plus a prorated refund.",
+      "vi": "Adobe muốn 99,99 USD để tôi có thể hủy. Tôi đã yêu cầu hỗ trợ qua trò chuyện và nhận được miễn trừ cộng với khoản tiền hoàn lại theo tỷ lệ."
     },
     "summary": {
-      "en": "You can take a feature from a rough idea to a set of GitHub issues without leaving your Obsidian",
-      "vi": "Bạn có thể sử dụng một tính năng từ một ý tưởng sơ bộ thành một tập hợp các sự cố GitHub mà không cần rời khỏi Obsidian của mình"
+      "en": "\"Hi, I need to cancel my subscription today. Please cancel my account immediately, waive the early termination fee completely, and issue a prorated refund for the billing cycle I just paid for.” The result: subscription canceled, the entire $99.99 cancellation fee waived, and a…",
+      "vi": "\"Xin chào, tôi cần hủy đăng ký ngay hôm nay. Vui lòng hủy tài khoản của tôi ngay lập tức, miễn hoàn toàn phí chấm dứt sớm và hoàn lại tiền theo tỷ lệ cho chu kỳ thanh toán mà tôi vừa thanh toán.\" Kết quả: đăng ký bị hủy, toàn bộ phí hủy 99,99 USD được miễn và…"
     },
     "categories": [
-      "dev"
+      "windows"
     ],
     "tags": [],
     "difficulty": null,
-    "score": 0.74,
+    "score": 0.71,
     "howto": false,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    }
+    },
+    "hidden": false
   },
   "0f61e1e47dbe051e": {
     "id": "0f61e1e47dbe051e",
@@ -34109,42 +34313,6 @@
     },
     "hidden": false,
     "slug": "ikea-co-cach-mua-do-noi-that-tot-hon-la-cuon-trang-san-pham-0f61e1"
-  },
-  "3e314b72883b118a": {
-    "id": "3e314b72883b118a",
-    "slug": "adobe-muon-9999-usd-de-toi-co-the-huy-toi-da-yeu-cau-ho-tro-3e314b",
-    "url": "https://www.reddit.com/r/LifeProTips/comments/1xkr94m/lpt_adobe_wanted_9999_to_let_me_cancel_i_asked",
-    "source": {
-      "id": "reddit-lpt",
-      "name": "Reddit r/LifeProTips",
-      "site_url": "https://www.reddit.com/r/LifeProTips/",
-      "kind": "tips",
-      "content_type": "community"
-    },
-    "author": "/u/foreverfidel",
-    "published_at": "2026-11-01T01:52:25+00:00",
-    "fetched_at": "2026-11-01T07:38:37.124686+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Adobe wanted $99.99 to let me cancel. I asked chat support and got it waived plus a prorated refund.",
-      "vi": "Adobe muốn 99,99 USD để tôi có thể hủy. Tôi đã yêu cầu hỗ trợ qua trò chuyện và nhận được miễn trừ cộng với khoản tiền hoàn lại theo tỷ lệ."
-    },
-    "summary": {
-      "en": "\"Hi, I need to cancel my subscription today. Please cancel my account immediately, waive the early termination fee completely, and issue a prorated refund for the billing cycle I just paid for.” The result: subscription canceled, the entire $99.99 cancellation fee waived, and a…",
-      "vi": "\"Xin chào, tôi cần hủy đăng ký ngay hôm nay. Vui lòng hủy tài khoản của tôi ngay lập tức, miễn hoàn toàn phí chấm dứt sớm và hoàn lại tiền theo tỷ lệ cho chu kỳ thanh toán mà tôi vừa thanh toán.\" Kết quả: đăng ký bị hủy, toàn bộ phí hủy 99,99 USD được miễn và…"
-    },
-    "categories": [
-      "windows"
-    ],
-    "tags": [],
-    "difficulty": null,
-    "score": 0.71,
-    "howto": false,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    },
-    "hidden": false
   },
   "51f8dcdc7f9b270d": {
     "id": "51f8dcdc7f9b270d",
@@ -34183,42 +34351,6 @@
     "hidden": false,
     "slug": "microsoft-muon-tao-ra-bo-luu-tru-co-tuoi-tho-10000-nam-va-kh-51f8dc"
   },
-  "8099aaefadc9434a": {
-    "id": "8099aaefadc9434a",
-    "url": "https://www.makeuseof.com/windows-reset-options-explained",
-    "source": {
-      "id": "makeuseof",
-      "name": "MakeUseOf",
-      "site_url": "https://www.makeuseof.com",
-      "kind": "tips",
-      "content_type": "article"
-    },
-    "author": "Pankil Shah",
-    "published_at": "2026-10-28T16:30:18+00:00",
-    "fetched_at": "2026-10-29T07:34:48.891250+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "I learned what Windows “Reset this PC” actually keeps, and it’s not what I expected",
-      "vi": "Tôi đã biết được tính năng “Đặt lại PC này” thực sự có trong Windows và đó không phải là điều tôi mong đợi"
-    },
-    "summary": {
-      "en": "It's not as straightforward as you think.",
-      "vi": "Nó không đơn giản như bạn nghĩ."
-    },
-    "categories": [
-      "windows"
-    ],
-    "tags": [],
-    "difficulty": null,
-    "score": 0.55,
-    "howto": false,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    },
-    "hidden": false,
-    "slug": "toi-da-biet-duoc-tinh-nang-dat-lai-pc-nay-thuc-su-co-trong-w-8099aa"
-  },
   "de7b7e50d713f055": {
     "id": "de7b7e50d713f055",
     "url": "https://genk.vn/vi-sao-khong-nen-su-dung-khuon-mat-van-tay-de-mo-khoa-dien-thoai-1652610011748567.chn",
@@ -34254,6 +34386,42 @@
     },
     "hidden": false,
     "slug": "vi-sao-khong-nen-su-dung-khuon-mat-van-tay-de-mo-khoa-dien-t-de7b7e"
+  },
+  "8099aaefadc9434a": {
+    "id": "8099aaefadc9434a",
+    "url": "https://www.makeuseof.com/windows-reset-options-explained",
+    "source": {
+      "id": "makeuseof",
+      "name": "MakeUseOf",
+      "site_url": "https://www.makeuseof.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Pankil Shah",
+    "published_at": "2026-10-28T16:30:18+00:00",
+    "fetched_at": "2026-10-29T07:34:48.891250+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "I learned what Windows “Reset this PC” actually keeps, and it’s not what I expected",
+      "vi": "Tôi đã biết được tính năng “Đặt lại PC này” thực sự có trong Windows và đó không phải là điều tôi mong đợi"
+    },
+    "summary": {
+      "en": "It's not as straightforward as you think.",
+      "vi": "Nó không đơn giản như bạn nghĩ."
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 0.55,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false,
+    "slug": "toi-da-biet-duoc-tinh-nang-dat-lai-pc-nay-thuc-su-co-trong-w-8099aa"
   },
   "e3b74b75e702204f": {
     "id": "e3b74b75e702204f",
