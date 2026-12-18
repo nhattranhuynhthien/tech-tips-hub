@@ -15616,5 +15616,122 @@
     "translated": {
       "en": "machine"
     }
+  },
+  "7a57817de9643129": {
+    "title": {
+      "en": "watchOS 27’s new Siri AI is an upgrade, but I changed this one setting",
+      "vi": "Siri AI mới của watchOS 27 là một bản nâng cấp, nhưng tôi đã thay đổi cài đặt này"
+    },
+    "summary": {
+      "en": "watchOS 27 launched this fall with Siri AI as a major tentpole feature. But for some Apple Watch users, myself included, the update came with one downside: Siri’s voice was on even in Silent Mode. Here’s how to fix that.",
+      "vi": "watchOS 27 ra mắt vào mùa thu năm nay với Siri AI là một tính năng chính. Nhưng đối với một số người dùng Apple Watch, bao gồm cả tôi, bản cập nhật có một nhược điểm: Giọng nói của Siri vẫn bật ngay cả ở Chế độ im lặng. Đây là cách khắc phục điều đó."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "2d3c5c212c6bd806": {
+    "title": {
+      "en": "Your Spoiler-Free Guide to Uncovering All of GTA 6's Weirdest Mysteries",
+      "vi": "Hướng dẫn không có spoiler để khám phá tất cả những bí ẩn kỳ lạ nhất của GTA 6"
+    },
+    "summary": {
+      "en": "Unpack the haunted lore and delve into the hidden underworld of Grand Theft Auto 6.",
+      "vi": "Giải nén truyền thuyết ma ám và đi sâu vào thế giới ngầm ẩn giấu của Grand Theft Auto 6."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "9465fc4f3ffa6fb8": {
+    "title": {
+      "en": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "vi": "Chatbots là tiền tuyến và là rủi ro lớn nhất của bạn"
+    },
+    "summary": {
+      "en": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot…",
+      "vi": "Chatbot AI có thể vi phạm chính sách của công ty, tiết lộ thông tin nhạy cảm và tạo ra rủi ro pháp lý ngay cả khi tương tác với những người dùng có thiện chí. Anaconda giải thích lý do tại sao các tổ chức cần kiểm tra bảo mật tự động và các biện pháp bảo vệ được cập nhật liên tục để quản lý chatbot…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "3a1e3cdc09f929f8": {
+    "title": {
+      "en": "RapidWeaver for Mac lets you add features to built-in components without writing code",
+      "vi": "RapidWeaver cho Mac cho phép bạn thêm tính năng vào các thành phần tích hợp mà không cần viết mã"
+    },
+    "summary": {
+      "en": "RapidWeaver Elements 4 is out this week with a clever use for AI. You can now ask Claude or Codex to add a feature to any of the Mac website builder’s built-in components.",
+      "vi": "RapidWeaver Elements 4 sẽ ra mắt trong tuần này với cách sử dụng AI thông minh. Giờ đây, bạn có thể yêu cầu Claude hoặc Codex thêm tính năng vào bất kỳ thành phần tích hợp nào của trình tạo trang web trên máy Mac."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "87e8e1831380be06": {
+    "title": {
+      "en": "10 Hacks Every Todoist User Should Know",
+      "vi": "10 thủ thuật mà người dùng Todoist nên biết"
+    },
+    "summary": {
+      "en": "There's a surprisingly powerful productivity system hiding underneath your simple to-do list.",
+      "vi": "Có một hệ thống năng suất mạnh mẽ đáng ngạc nhiên ẩn bên dưới danh sách việc cần làm đơn giản của bạn."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "73873f474fc528a2": {
+    "title": {
+      "en": "Adding custom CodeQL queries to Code Scanning",
+      "vi": "Thêm truy vấn CodeQL tùy chỉnh vào Quét mã"
+    },
+    "summary": {
+      "en": "Learn how to configure options in the advanced setup and add custom CodeQL queries.",
+      "vi": "Tìm hiểu cách định cấu hình các tùy chọn trong thiết lập nâng cao và thêm truy vấn CodeQL tùy chỉnh."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "455f762b88f4aa58": {
+    "title": {
+      "en": "Strix Halo and Gorgon Halo are still scoring new design wins, but extra RAM can’t fix AMD’s compute gap",
+      "vi": "Strix Halo và Gorgon Halo vẫn đang giành được chiến thắng về thiết kế mới, nhưng RAM bổ sung không thể khắc phục được khoảng cách tính toán của AMD"
+    },
+    "summary": {
+      "en": "Strix Halo’s widespread availability hasn’t translated to dominance among local AI trailblazers. The ongoing problem for AMD’s local AI ambitions isn't the adoption of its hardware. The problem runs deeper: the fundamental platform performance of Strix and Gorgon Halo just isn't…",
+      "vi": "Tính khả dụng rộng rãi của Strix Halo không chuyển thành sự thống trị trong số những người tiên phong về AI tại địa phương. Vấn đề đang diễn ra đối với tham vọng AI địa phương của AMD không phải là việc áp dụng phần cứng của họ. Vấn đề còn sâu xa hơn: hiệu suất nền tảng cơ bản của Strix và Gorgon Halo không…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "1457c3fc88acd788": {
+    "title": {
+      "en": "Building a Software Factory: Full Tutorial",
+      "vi": "Xây dựng một nhà máy phần mềm: Hướng dẫn đầy đủ"
+    },
+    "summary": {
+      "en": "An AI software factory is a setup where several AI coding agents work through a queue of tickets at",
+      "vi": "Nhà máy phần mềm AI là một cơ sở trong đó một số tác nhân mã hóa AI làm việc thông qua một hàng phiếu tại"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "504f133dd2a7e7f9": {
+    "title": {
+      "en": "7 Things I Love in Linux Mint 27 (And 3 Things I Hate)",
+      "vi": "7 điều tôi yêu thích trong Linux Mint 27 (Và 3 điều tôi ghét)"
+    },
+    "summary": {
+      "en": "Linux Mint 27 brings plenty of small, thoughtful additions. It also drops a few things I used regularly on Linux Mint 22.3. Here's what I like in Mint 27 and what I miss from 22.3.",
+      "vi": "Linux Mint 27 mang đến nhiều bổ sung nhỏ và chu đáo. Nó cũng loại bỏ một số thứ tôi thường sử dụng trên Linux Mint 22.3. Đây là những gì tôi thích ở Mint 27 và những gì tôi nhớ ở 22.3."
+    },
+    "translated": {
+      "vi": "machine"
+    }
   }
 }

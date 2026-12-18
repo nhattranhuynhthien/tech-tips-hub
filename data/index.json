@@ -3977,6 +3977,77 @@
       "vi": "machine"
     }
   },
+  "7a57817de9643129": {
+    "id": "7a57817de9643129",
+    "slug": "watchos-27s-new-siri-ai-is-an-upgrade-but-i-changed-this-one-7a5781",
+    "url": "https://9to5mac.com/2026/12/18/watchos-27s-new-siri-ai-is-an-upgrade-but-i-changed-this-one-setting",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Ryan Christoffel",
+    "published_at": "2026-12-18T15:37:47+00:00",
+    "fetched_at": "2026-12-18T19:00:25.398298+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "watchOS 27’s new Siri AI is an upgrade, but I changed this one setting",
+      "vi": "Siri AI mới của watchOS 27 là một bản nâng cấp, nhưng tôi đã thay đổi cài đặt này"
+    },
+    "summary": {
+      "en": "watchOS 27 launched this fall with Siri AI as a major tentpole feature. But for some Apple Watch users, myself included, the update came with one downside: Siri’s voice was on even in Silent Mode. Here’s how to fix that.",
+      "vi": "watchOS 27 ra mắt vào mùa thu năm nay với Siri AI là một tính năng chính. Nhưng đối với một số người dùng Apple Watch, bao gồm cả tôi, bản cập nhật có một nhược điểm: Giọng nói của Siri vẫn bật ngay cả ở Chế độ im lặng. Đây là cách khắc phục điều đó."
+    },
+    "categories": [
+      "ios",
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "2d3c5c212c6bd806": {
+    "id": "2d3c5c212c6bd806",
+    "slug": "your-spoiler-free-guide-to-uncovering-all-of-gta-6s-weirdest-2d3c5c",
+    "url": "https://lifehacker.com/entertainment/how-to-uncover-gta-6s-weirdest-paranormal-mysteries",
+    "source": {
+      "id": "lifehacker",
+      "name": "Lifehacker",
+      "site_url": "https://lifehacker.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Stephen Johnson",
+    "published_at": "2026-12-18T18:00:28+00:00",
+    "fetched_at": "2026-12-18T19:00:25.398298+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Your Spoiler-Free Guide to Uncovering All of GTA 6's Weirdest Mysteries",
+      "vi": "Hướng dẫn không có spoiler để khám phá tất cả những bí ẩn kỳ lạ nhất của GTA 6"
+    },
+    "summary": {
+      "en": "Unpack the haunted lore and delve into the hidden underworld of Grand Theft Auto 6.",
+      "vi": "Giải nén truyền thuyết ma ám và đi sâu vào thế giới ngầm ẩn giấu của Grand Theft Auto 6."
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "77e32da8e58573a6": {
     "id": "77e32da8e58573a6",
     "slug": "sap-xep-va-truyen-dat-thong-tin-phuc-tap-bang-danh-sach-duoc-77e32d",
@@ -10216,6 +10287,114 @@
       "vi": "machine"
     }
   },
+  "9465fc4f3ffa6fb8": {
+    "id": "9465fc4f3ffa6fb8",
+    "slug": "chatbots-are-your-frontline-and-your-biggest-risk-9465fc",
+    "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk",
+    "source": {
+      "id": "bleepingcomputer",
+      "name": "BleepingComputer",
+      "site_url": "https://www.bleepingcomputer.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Sponsored by Anaconda",
+    "published_at": "2026-12-18T15:00:10+00:00",
+    "fetched_at": "2026-12-18T19:00:25.398298+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "vi": "Chatbots là tiền tuyến và là rủi ro lớn nhất của bạn"
+    },
+    "summary": {
+      "en": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot…",
+      "vi": "Chatbot AI có thể vi phạm chính sách của công ty, tiết lộ thông tin nhạy cảm và tạo ra rủi ro pháp lý ngay cả khi tương tác với những người dùng có thiện chí. Anaconda giải thích lý do tại sao các tổ chức cần kiểm tra bảo mật tự động và các biện pháp bảo vệ được cập nhật liên tục để quản lý chatbot…"
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "3a1e3cdc09f929f8": {
+    "id": "3a1e3cdc09f929f8",
+    "slug": "rapidweaver-for-mac-lets-you-add-features-to-built-in-compon-3a1e3c",
+    "url": "https://9to5mac.com/2026/12/18/rapidweaver-elements-4-mac-ai-remixes",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Zac Hall",
+    "published_at": "2026-12-18T14:10:41+00:00",
+    "fetched_at": "2026-12-18T19:00:25.398298+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "RapidWeaver for Mac lets you add features to built-in components without writing code",
+      "vi": "RapidWeaver cho Mac cho phép bạn thêm tính năng vào các thành phần tích hợp mà không cần viết mã"
+    },
+    "summary": {
+      "en": "RapidWeaver Elements 4 is out this week with a clever use for AI. You can now ask Claude or Codex to add a feature to any of the Mac website builder’s built-in components.",
+      "vi": "RapidWeaver Elements 4 sẽ ra mắt trong tuần này với cách sử dụng AI thông minh. Giờ đây, bạn có thể yêu cầu Claude hoặc Codex thêm tính năng vào bất kỳ thành phần tích hợp nào của trình tạo trang web trên máy Mac."
+    },
+    "categories": [
+      "ai",
+      "dev"
+    ],
+    "tags": [
+      "claude"
+    ],
+    "difficulty": "medium",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "87e8e1831380be06": {
+    "id": "87e8e1831380be06",
+    "slug": "10-hacks-every-todoist-user-should-know-87e8e1",
+    "url": "https://lifehacker.com/tech/10-hacks-every-todoist-user-should-know",
+    "source": {
+      "id": "lifehacker",
+      "name": "Lifehacker",
+      "site_url": "https://lifehacker.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Khamosh Pathak",
+    "published_at": "2026-12-18T16:00:00+00:00",
+    "fetched_at": "2026-12-18T19:00:25.398298+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "10 Hacks Every Todoist User Should Know",
+      "vi": "10 thủ thuật mà người dùng Todoist nên biết"
+    },
+    "summary": {
+      "en": "There's a surprisingly powerful productivity system hiding underneath your simple to-do list.",
+      "vi": "Có một hệ thống năng suất mạnh mẽ đáng ngạc nhiên ẩn bên dưới danh sách việc cần làm đơn giản của bạn."
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "73d60418285cd4ad": {
     "id": "73d60418285cd4ad",
     "slug": "firefox-has-a-hidden-snake-game-heres-how-to-play-it-73d604",
@@ -14354,6 +14533,41 @@
       "vi": "machine"
     }
   },
+  "504f133dd2a7e7f9": {
+    "id": "504f133dd2a7e7f9",
+    "slug": "7-things-i-love-in-linux-mint-27-and-3-things-i-hate-504f13",
+    "url": "https://feed.itsfoss.com/link/24361/17572424/mint-27-features-love-miss",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Sreenath",
+    "published_at": "2026-12-18T14:07:22+00:00",
+    "fetched_at": "2026-12-18T19:00:25.398298+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "7 Things I Love in Linux Mint 27 (And 3 Things I Hate)",
+      "vi": "7 điều tôi yêu thích trong Linux Mint 27 (Và 3 điều tôi ghét)"
+    },
+    "summary": {
+      "en": "Linux Mint 27 brings plenty of small, thoughtful additions. It also drops a few things I used regularly on Linux Mint 22.3. Here's what I like in Mint 27 and what I miss from 22.3.",
+      "vi": "Linux Mint 27 mang đến nhiều bổ sung nhỏ và chu đáo. Nó cũng loại bỏ một số thứ tôi thường sử dụng trên Linux Mint 22.3. Đây là những gì tôi thích ở Mint 27 và những gì tôi nhớ ở 22.3."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "c80c5fcac2e3fe98": {
     "id": "c80c5fcac2e3fe98",
     "slug": "euro-office-the-onlyoffice-fork-now-has-a-desktop-app-c80c5f",
@@ -14925,42 +15139,40 @@
       "en": "machine"
     }
   },
-  "8304ef5f4f46473a": {
-    "id": "8304ef5f4f46473a",
-    "slug": "ubuntu-users-blast-canonical-for-slow-kernel-security-fix-8304ef",
-    "url": "https://www.omgubuntu.co.uk/2026/11/ubuntu-fix-tcp-bug-criticism",
+  "73873f474fc528a2": {
+    "id": "73873f474fc528a2",
+    "slug": "adding-custom-codeql-queries-to-code-scanning-73873f",
+    "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
     "source": {
-      "id": "omgubuntu",
-      "name": "OMG! Ubuntu!",
-      "site_url": "https://www.omgubuntu.co.uk",
-      "kind": "tips",
-      "content_type": "article"
+      "id": "githubblog",
+      "name": "GitHub Blog",
+      "site_url": "https://github.blog",
+      "kind": "news",
+      "content_type": "vendor"
     },
-    "author": "Joey Sneddon",
-    "published_at": "2026-11-04T23:47:18+00:00",
-    "fetched_at": "2026-11-07T10:25:58.721404+00:00",
+    "author": "Sylwia Budzynska",
+    "published_at": "2026-12-18T16:00:00+00:00",
+    "fetched_at": "2026-12-18T19:00:25.398298+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Ubuntu users blast Canonical for slow kernel security fix",
-      "vi": "Người dùng Ubuntu phản đối Canonical để sửa lỗi bảo mật kernel chậm"
+      "en": "Adding custom CodeQL queries to Code Scanning",
+      "vi": "Thêm truy vấn CodeQL tùy chỉnh vào Quét mã"
     },
     "summary": {
-      "en": "Canonical is fixing a critical Linux kernel flaw in Ubuntu, weeks after Debian and other distros did – and users aren’t happy about the wait. As of 3 November, patched kernels for CVE-2026-98432 are in testing for Ubuntu 22.04, 24.04 and 26.04 LTS, but are yet to hit the stable…",
-      "vi": "Canonical đang sửa một lỗ hổng nghiêm trọng trong nhân Linux trong Ubuntu, vài tuần sau khi Debian và các bản phân phối khác sửa lỗi – và người dùng không hài lòng về việc phải chờ đợi. Kể từ ngày 3 tháng 11, các nhân được vá cho CVE-2026-98432 đang được thử nghiệm cho Ubuntu 22.04, 24.04 và 26.04 LTS, nhưng vẫn chưa…"
+      "en": "Learn how to configure options in the advanced setup and add custom CodeQL queries.",
+      "vi": "Tìm hiểu cách định cấu hình các tùy chọn trong thiết lập nâng cao và thêm truy vấn CodeQL tùy chỉnh."
     },
     "categories": [
-      "linux",
-      "security"
+      "dev"
     ],
     "tags": [],
-    "difficulty": "advanced",
-    "score": 1.18,
+    "difficulty": "medium",
+    "score": 1.19,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    },
-    "hidden": false
+    }
   },
   "2bced22ff0a4a800": {
     "id": "2bced22ff0a4a800",
@@ -15033,41 +15245,42 @@
       "en": "machine"
     }
   },
-  "d5d383be6d2d90ea": {
-    "id": "d5d383be6d2d90ea",
-    "url": "https://feed.itsfoss.com/link/24361/17502832/beamfs-linux-filesystem-proposal",
+  "8304ef5f4f46473a": {
+    "id": "8304ef5f4f46473a",
+    "slug": "ubuntu-users-blast-canonical-for-slow-kernel-security-fix-8304ef",
+    "url": "https://www.omgubuntu.co.uk/2026/11/ubuntu-fix-tcp-bug-criticism",
     "source": {
-      "id": "itsfoss",
-      "name": "It's FOSS",
-      "site_url": "https://itsfoss.com",
+      "id": "omgubuntu",
+      "name": "OMG! Ubuntu!",
+      "site_url": "https://www.omgubuntu.co.uk",
       "kind": "tips",
       "content_type": "article"
     },
-    "author": "Sourav Rudra",
-    "published_at": "2026-10-22T14:39:35+00:00",
-    "fetched_at": "2026-10-29T04:55:47.488469+00:00",
+    "author": "Joey Sneddon",
+    "published_at": "2026-11-04T23:47:18+00:00",
+    "fetched_at": "2026-11-07T10:25:58.721404+00:00",
     "original_lang": "en",
     "title": {
-      "en": "This Newly Proposed Linux Filesystem Can Fix Corrupted Data",
-      "vi": "Hệ thống tập tin Linux mới được đề xuất này có thể sửa dữ liệu bị hỏng"
+      "en": "Ubuntu users blast Canonical for slow kernel security fix",
+      "vi": "Người dùng Ubuntu phản đối Canonical để sửa lỗi bảo mật kernel chậm"
     },
     "summary": {
-      "en": "Aimed at hardware exposed to radiation, like satellites, BeamFS can repair data without keeping a second copy.",
-      "vi": "Nhắm vào phần cứng tiếp xúc với bức xạ, như vệ tinh, BeamFS có thể sửa chữa dữ liệu mà không cần giữ bản sao thứ hai."
+      "en": "Canonical is fixing a critical Linux kernel flaw in Ubuntu, weeks after Debian and other distros did – and users aren’t happy about the wait. As of 3 November, patched kernels for CVE-2026-98432 are in testing for Ubuntu 22.04, 24.04 and 26.04 LTS, but are yet to hit the stable…",
+      "vi": "Canonical đang sửa một lỗ hổng nghiêm trọng trong nhân Linux trong Ubuntu, vài tuần sau khi Debian và các bản phân phối khác sửa lỗi – và người dùng không hài lòng về việc phải chờ đợi. Kể từ ngày 3 tháng 11, các nhân được vá cho CVE-2026-98432 đang được thử nghiệm cho Ubuntu 22.04, 24.04 và 26.04 LTS, nhưng vẫn chưa…"
     },
     "categories": [
-      "linux"
+      "linux",
+      "security"
     ],
     "tags": [],
-    "difficulty": "medium",
+    "difficulty": "advanced",
     "score": 1.18,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
     },
-    "hidden": false,
-    "slug": "he-thong-tap-tin-linux-moi-duoc-de-xuat-nay-co-the-sua-du-li-d5d383"
+    "hidden": false
   },
   "d560c138658f3f87": {
     "id": "d560c138658f3f87",
@@ -15104,6 +15317,42 @@
     "translated": {
       "en": "machine"
     }
+  },
+  "d5d383be6d2d90ea": {
+    "id": "d5d383be6d2d90ea",
+    "url": "https://feed.itsfoss.com/link/24361/17502832/beamfs-linux-filesystem-proposal",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Sourav Rudra",
+    "published_at": "2026-10-22T14:39:35+00:00",
+    "fetched_at": "2026-10-29T04:55:47.488469+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "This Newly Proposed Linux Filesystem Can Fix Corrupted Data",
+      "vi": "Hệ thống tập tin Linux mới được đề xuất này có thể sửa dữ liệu bị hỏng"
+    },
+    "summary": {
+      "en": "Aimed at hardware exposed to radiation, like satellites, BeamFS can repair data without keeping a second copy.",
+      "vi": "Nhắm vào phần cứng tiếp xúc với bức xạ, như vệ tinh, BeamFS có thể sửa chữa dữ liệu mà không cần giữ bản sao thứ hai."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.18,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false,
+    "slug": "he-thong-tap-tin-linux-moi-duoc-de-xuat-nay-co-the-sua-du-li-d5d383"
   },
   "287908b3e087f501": {
     "id": "287908b3e087f501",
@@ -19124,6 +19373,42 @@
     },
     "categories": [
       "linux"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "455f762b88f4aa58": {
+    "id": "455f762b88f4aa58",
+    "slug": "strix-halo-and-gorgon-halo-are-still-scoring-new-design-wins-455f76",
+    "url": "https://www.tomshardware.com/desktops/mini-pcs/strix-halo-and-gorgon-halo-are-still-scoring-new-design-wins-but-extra-ram-cant-fix-amds-compute-gap-nvidias-gb10-and-apple-silicon-squeeze-amds-uma-socs-on-performance-despite-early-start",
+    "source": {
+      "id": "tomshardware",
+      "name": "Tom's Hardware",
+      "site_url": "https://www.tomshardware.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Jeffrey Kampman",
+    "published_at": "2026-12-18T15:15:59+00:00",
+    "fetched_at": "2026-12-18T19:00:25.398298+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Strix Halo and Gorgon Halo are still scoring new design wins, but extra RAM can’t fix AMD’s compute gap",
+      "vi": "Strix Halo và Gorgon Halo vẫn đang giành được chiến thắng về thiết kế mới, nhưng RAM bổ sung không thể khắc phục được khoảng cách tính toán của AMD"
+    },
+    "summary": {
+      "en": "Strix Halo’s widespread availability hasn’t translated to dominance among local AI trailblazers. The ongoing problem for AMD’s local AI ambitions isn't the adoption of its hardware. The problem runs deeper: the fundamental platform performance of Strix and Gorgon Halo just isn't…",
+      "vi": "Tính khả dụng rộng rãi của Strix Halo không chuyển thành sự thống trị trong số những người tiên phong về AI tại địa phương. Vấn đề đang diễn ra đối với tham vọng AI địa phương của AMD không phải là việc áp dụng phần cứng của họ. Vấn đề còn sâu xa hơn: hiệu suất nền tảng cơ bản của Strix và Gorgon Halo không…"
+    },
+    "categories": [
+      "ai",
+      "hardware"
     ],
     "tags": [],
     "difficulty": "medium",
@@ -24156,6 +24441,41 @@
       "vi": "machine"
     },
     "hn_points": 215
+  },
+  "1457c3fc88acd788": {
+    "id": "1457c3fc88acd788",
+    "slug": "building-a-software-factory-full-tutorial-1457c3",
+    "url": "https://dev.to/studio1hq/building-a-software-factory-full-tutorial-36kd",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "Shivam Katare",
+    "published_at": "2026-12-15T14:26:35+00:00",
+    "fetched_at": "2026-12-18T19:00:25.398298+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Building a Software Factory: Full Tutorial",
+      "vi": "Xây dựng một nhà máy phần mềm: Hướng dẫn đầy đủ"
+    },
+    "summary": {
+      "en": "An AI software factory is a setup where several AI coding agents work through a queue of tickets at",
+      "vi": "Nhà máy phần mềm AI là một cơ sở trong đó một số tác nhân mã hóa AI làm việc thông qua một hàng phiếu tại"
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 0.97,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
   },
   "494dec1bba8b15b8": {
     "id": "494dec1bba8b15b8",
