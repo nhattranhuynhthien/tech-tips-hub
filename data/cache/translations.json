@@ -15168,5 +15168,453 @@
     "translated": {
       "en": "machine"
     }
+  },
+  "820901662f629197": {
+    "title": {
+      "zh-CN": "具透 Plus：近期你可能感兴趣的小众硬件和外设",
+      "vi": "JuTou Plus: Phần cứng và thiết bị ngoại vi thích hợp có thể bạn quan tâm trong tương lai gần",
+      "en": "JuTou Plus: Niche hardware and peripherals that may interest you in the near future"
+    },
+    "summary": {
+      "zh-CN": "iPhone13mini，现（拟）以Android提供考验小屏手机党诚意的时刻（又）到了。2022年，因为找不到合适的屏幕供应商，Pebble创始人EricMigicovsky提出的SmallAndr ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
+      "vi": "iPhone13mini hiện được lên kế hoạch cung cấp bởi Android. Thời điểm kiểm tra độ chân thực của bữa tiệc điện thoại màn hình nhỏ lại đến. Năm 2022, do không tìm được nhà cung cấp màn hình phù hợp nên người sáng lập Pebble Eric Migicovsky đã đề xuất SmallAndr... Xem toàn văn Bài viết này là một bài viết thành viên, từ…",
+      "en": "iPhone13mini is now planned to be provided by Android. The time to test the sincerity of the small-screen mobile phone party has come again. In 2022, because they could not find a suitable screen supplier, Pebble founder Eric Migicovsky proposed SmallAndr... View full text This article is a member article, from…"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "6fa364a0d6aba247": {
+    "title": {
+      "zh-CN": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
+      "vi": "Chán nản với việc phải lựa chọn giữa quyền riêng tư và cảm giác, tôi đã tạo phương thức nhập liệu iOS của riêng mình: Lokey",
+      "en": "Fed up with having to choose between privacy and feel, I made my own iOS input method: Lokey"
+    },
+    "summary": {
+      "zh-CN": "Lokey 是一款主打离线输入的 iOS 中文输入法，在尽可能还原原生键盘手感的同时，支持自定义词库、本地纠错和多种拼音输入方案。 查看全文",
+      "vi": "Lokey là một phương thức nhập liệu tiếng Trung trên iOS tập trung vào tính năng nhập ngoại tuyến. Trong khi khôi phục lại cảm giác của bàn phím gốc nhiều nhất có thể, bàn phím này cũng hỗ trợ từ vựng tùy chỉnh, sửa lỗi cục bộ và nhiều giải pháp nhập bính âm. Xem toàn văn",
+      "en": "Lokey is an iOS Chinese input method that focuses on offline input. While restoring the feel of the native keyboard as much as possible, it also supports custom vocabulary, local error correction, and multiple pinyin input solutions. View full text"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "ce95da526b7f1484": {
+    "title": {
+      "en": "AI agents in Google Chat now support message streaming and sessions for an improved experience",
+      "vi": "Nhân viên hỗ trợ AI trong Google Chat hiện hỗ trợ truyền phát tin nhắn và phiên để cải thiện trải nghiệm"
+    },
+    "summary": {
+      "en": "With enhancements to the Google Chat API, developers can now build AI agents in Google Chat using real-time message streaming and conversation sessions to provide responsive, multi-turn agent experiences across web, Android, and iOS. Organize conversations into sessions Turning…",
+      "vi": "Với những cải tiến đối với API Google Chat, giờ đây các nhà phát triển có thể xây dựng các tác nhân AI trong Google Chat bằng cách sử dụng các phiên trò chuyện và truyền phát tin nhắn theo thời gian thực để cung cấp trải nghiệm tác nhân đa chiều, phản hồi trên web, Android và iOS. Sắp xếp các cuộc trò chuyện thành các…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "507a19ab9a588904": {
+    "title": {
+      "en": "Pager Duty",
+      "vi": "Nhiệm vụ của máy nhắn tin"
+    },
+    "summary": {
+      "en": "Ten on-call outages to fix on real Linux services, from a stuck port to a broken PostgreSQL restore. Free, no account needed, runs in Docker on your computer.",
+      "vi": "Mười lần ngừng hoạt động theo yêu cầu để khắc phục trên các dịch vụ Linux thực, từ cổng bị kẹt cho đến khôi phục PostgreSQL bị hỏng. Miễn phí, không cần tài khoản, chạy trong Docker trên máy tính của bạn."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "c48bd5621c87703b": {
+    "title": {
+      "en": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+      "vi": "Lỗ hổng cơ sở dữ liệu Oracle24Shell 24 tuổi cho phép tin tặc từ xa chạy lệnh"
+    },
+    "summary": {
+      "en": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges.",
+      "vi": "Lỗ hổng thực thi mã từ xa xác thực trước (RCE) nghiêm trọng được ẩn giấu trong 24 năm trong cấu hình mặc định của Cơ sở dữ liệu Oracle có thể cho phép kẻ tấn công thực thi các lệnh với đặc quyền hệ thống."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "636e088b9d0d3304": {
+    "title": {
+      "en": "Amazon’s iPhone app adds dark mode, here’s how to enable it",
+      "vi": "Ứng dụng iPhone của Amazon thêm chế độ tối, đây là cách kích hoạt nó"
+    },
+    "summary": {
+      "en": "Amazon’s iPhone app has long been one of the most popular apps that doesn’t support dark mode. But that’s finally changed, with a new dark appearance available in beta. Here’s how to enable it.",
+      "vi": "Ứng dụng iPhone của Amazon từ lâu đã là một trong những ứng dụng phổ biến nhất không hỗ trợ chế độ tối. Nhưng điều đó cuối cùng đã thay đổi, với giao diện tối mới có sẵn trong phiên bản beta. Đây là cách kích hoạt nó."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "7bfef3730cedc106": {
+    "title": {
+      "en": "How to Delete Your Amazon Browsing History When Shopping for Gifts",
+      "vi": "Cách xóa lịch sử duyệt web Amazon của bạn khi mua quà tặng"
+    },
+    "summary": {
+      "en": "Pause or delete your browsing history so you don't spoil the surprise.",
+      "vi": "Tạm dừng hoặc xóa lịch sử duyệt web của bạn để không làm mất đi sự ngạc nhiên."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "2d9de40b59387e5c": {
+    "title": {
+      "en": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "vi": "Lỗ hổng Barracuda ESG mới bị khai thác trong các cuộc tấn công zero-day"
+    },
+    "summary": {
+      "en": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks.",
+      "vi": "Barracuda Networks đã phát hành các bản vá bảo mật để khắc phục lỗ hổng Email Security Gateway (ESG) bị khai thác trong các cuộc tấn công tiêm lệnh."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "ebbe3de838a49481": {
+    "title": {
+      "en": "Apple Watch keeps getting better with these four new AI apps",
+      "vi": "Apple Watch ngày càng tốt hơn với bốn ứng dụng AI mới này"
+    },
+    "summary": {
+      "en": "Apple Watch ( from $179, reg. $249 ) has picked up four new AI apps in less than six weeks. Here’s what each one can do, plus a tip for the AI app built into watchOS 27.",
+      "vi": "Apple Watch (từ $179, đăng ký $249) đã có bốn ứng dụng AI mới trong vòng chưa đầy sáu tuần. Sau đây là những gì mỗi người có thể làm, cùng với mẹo dành cho ứng dụng AI được tích hợp trong watchOS 27."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "162e53d3bb3be1ae": {
+    "title": {
+      "en": "The best Android file manager isn’t on the Play Store. Here’s how to install it",
+      "vi": "Trình quản lý tệp Android tốt nhất không có trên Cửa hàng Play. Đây là cách cài đặt nó"
+    },
+    "summary": {
+      "en": "From NAS access to PDF editing, Prism File Explorer Plus packs plenty of functionality into one free Android app.",
+      "vi": "Từ quyền truy cập NAS đến chỉnh sửa PDF, Prism File Explorer Plus tích hợp nhiều chức năng vào một ứng dụng Android miễn phí."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "81323618cb419a39": {
+    "title": {
+      "en": "Android 18 could let your stylus do a barrel roll, just like the Apple Pencil Pro",
+      "vi": "Android 18 có thể cho phép bút stylus của bạn cuộn tròn, giống như Apple Pencil Pro"
+    },
+    "summary": {
+      "en": "Drawing on Android tablets could be far better with this trick.",
+      "vi": "Vẽ trên máy tính bảng Android có thể tốt hơn nhiều với thủ thuật này."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "4ff11eefc114d186": {
+    "title": {
+      "en": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "vi": "Tin tặc khai thác lỗ hổng nghiêm trọng của FortiWeb để tạo tài khoản quản trị viên lừa đảo"
+    },
+    "summary": {
+      "en": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications.",
+      "vi": "Tin tặc đang khai thác lỗ hổng vượt qua xác thực Fortinet FortiWeb quan trọng để tạo tài khoản quản trị viên cửa hậu, đánh cắp cấu hình thiết bị và giành quyền truy cập vào các ứng dụng nội bộ."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "fb35ad3c330ae658": {
+    "title": {
+      "en": "Discord users, today is the day to check on those scary new privacy settings",
+      "vi": "Người dùng Discord, hôm nay là ngày để kiểm tra các cài đặt quyền riêng tư mới đáng sợ đó"
+    },
+    "summary": {
+      "en": "Discord made sweeping changes to its privacy policy and in-app data collection that you need to know about.",
+      "vi": "Discord đã thực hiện những thay đổi sâu rộng đối với chính sách quyền riêng tư và việc thu thập dữ liệu trong ứng dụng mà bạn cần biết."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "e74b7f3dfabf3496": {
+    "title": {
+      "en": "I Tried Claude's New AI Agent, and It's Surprisingly Useful (but Pricey)",
+      "vi": "Tôi đã thử Tác nhân AI mới của Claude và nó hữu ích một cách đáng ngạc nhiên (nhưng đắt tiền)"
+    },
+    "summary": {
+      "en": "Anthropic's proactive AI assistant finds things to do without being asked, but all that enthusiasm comes at a cost.",
+      "vi": "Trợ lý AI chủ động của Anthropic tìm việc cần làm mà không cần yêu cầu, nhưng tất cả sự nhiệt tình đó đều phải trả giá."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "c71c608d4c65d5af": {
+    "title": {
+      "en": "These DeWalt Tools Are at Their Lowest Prices of the Year Right Now",
+      "vi": "Những công cụ DeWalt này hiện đang ở mức giá thấp nhất trong năm"
+    },
+    "summary": {
+      "en": "It's a great time to save on gifts or build your own DIY tool library.",
+      "vi": "Đây là thời điểm tuyệt vời để tiết kiệm quà tặng hoặc xây dựng thư viện công cụ DIY của riêng bạn."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "cb594fe6f0b78045": {
+    "title": {
+      "en": "Android 18’s screen recorder could soon remember your last-used settings",
+      "vi": "Trình ghi màn hình của Android 18 có thể sớm ghi nhớ các cài đặt được sử dụng gần đây nhất của bạn"
+    },
+    "summary": {
+      "en": "Love filming reaction videos? Then you won't have to constantly enable the selfie camera with this change.",
+      "vi": "Thích quay video phản ứng? Khi đó bạn sẽ không phải liên tục kích hoạt camera selfie với thay đổi này."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "43c0f01b1d2e1843": {
+    "title": {
+      "en": "How to use evals to make GitHub Copilot more effective",
+      "vi": "Cách sử dụng evals để GitHub Copilot hiệu quả hơn"
+    },
+    "summary": {
+      "en": "This step-by-step guide will help you make and improve the skills you use every day.",
+      "vi": "Hướng dẫn từng bước này sẽ giúp bạn thực hiện và cải thiện các kỹ năng bạn sử dụng hàng ngày."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "39f4360b34e60568": {
+    "title": {
+      "en": "Galaxy S26 series gets One UI 9.5 Beta 3 hotfix for broken video calls",
+      "vi": "Dòng Galaxy S26 nhận hotfix One UI 9.5 Beta 3 cho các cuộc gọi video bị hỏng"
+    },
+    "summary": {
+      "en": "The fix arrives just three days after the third beta.",
+      "vi": "Bản sửa lỗi đến chỉ ba ngày sau phiên bản beta thứ ba."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "f9b95e78cb7b4e0c": {
+    "title": {
+      "en": "OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input",
+      "vi": "Mẫu GPT-6.3 Astra của OpenAI có thể đoán mật khẩu điện thoại thông minh bằng cách xem đầu vào video bí mật"
+    },
+    "summary": {
+      "en": "The GPT-6.3 Astra model is guessing passwords and reassembling sensitive shredded documents just one week after its launch. Viral videos from researchers and hobbyists have raised concerns about 6.3 Astra's improved vision and audio capabilities, which appear to have unlocked…",
+      "vi": "Mô hình GPT-6.3 Astra đoán mật khẩu và tập hợp lại các tài liệu nhạy cảm bị cắt nhỏ chỉ một tuần sau khi ra mắt. Các video lan truyền từ các nhà nghiên cứu và những người có sở thích đã làm dấy lên mối lo ngại về khả năng âm thanh và thị giác được cải thiện của 6.3 Astra, dường như đã mở khóa…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "8ec29fe79e9ff9a9": {
+    "title": {
+      "en": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+      "vi": "Báo cáo tên lửa: Kế hoạch tái sử dụng của châu Âu tiếp tục thất bại, Chúng ta có thể khắc phục cuộc khủng hoảng phóng không?"
+    },
+    "summary": {
+      "en": "\"Could there be a spot that could do that without putting the population at risk?\"",
+      "vi": "“Liệu có nơi nào có thể làm được điều đó mà không gây nguy hiểm cho người dân không?”"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "34aa939612f21014": {
+    "title": {
+      "en": "10 Backup Hacks Every Mac User Should Know",
+      "vi": "10 thủ thuật sao lưu mọi người dùng Mac nên biết"
+    },
+    "summary": {
+      "en": "Make sure you're saving the data that are important to you.",
+      "vi": "Đảm bảo bạn đang lưu dữ liệu quan trọng đối với mình."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "87ffa23d50304dfd": {
+    "title": {
+      "en": "You can now force Gemini for Home to give shorter, more concise answers",
+      "vi": "Bây giờ bạn có thể buộc Song Tử ở nhà đưa ra những câu trả lời ngắn gọn hơn, súc tích hơn"
+    },
+    "summary": {
+      "en": "The changes will be rolling out over the coming weeks.",
+      "vi": "Những thay đổi sẽ được triển khai trong vài tuần tới."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "256448cb9680ed9a": {
+    "title": {
+      "en": "Everyone's pivoting to military space—except this deep space startup",
+      "vi": "Mọi người đều hướng tới không gian quân sự—ngoại trừ công ty khởi nghiệp về không gian sâu này"
+    },
+    "summary": {
+      "en": "Can one build a profitable space company whose primary purpose is space exploration?",
+      "vi": "Liệu người ta có thể xây dựng một công ty vũ trụ sinh lời với mục đích chính là khám phá không gian không?"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "e489e2d3e515117a": {
+    "title": {
+      "en": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
+      "vi": "Các nhà phát triển xây dựng một hệ điều hành nguồn mở chạy các tác nhân AI bên trong GPU Nvidia"
+    },
+    "summary": {
+      "en": "Generated Computers’ open-source GCPU runs AI agents, their tools, and their files inside an Nvidia GPU instead of on the CPU.",
+      "vi": "GCPU mã nguồn mở của Máy tính được tạo chạy các tác nhân AI, công cụ và tệp của chúng bên trong GPU Nvidia thay vì trên CPU."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "bb7640935a5d8e5b": {
+    "title": {
+      "en": "SK Hynix eyes up to $3.1 billion for its first Japanese chip packaging plant and R&D hub",
+      "vi": "SK Hynix nhắm tới 3,1 tỷ USD cho nhà máy đóng gói chip và trung tâm R&D đầu tiên của Nhật Bản"
+    },
+    "summary": {
+      "en": "SK hynix reportedly intends to build a back-end plant in Japan, perhaps to develop next-generation advanced memory packaging technologies.",
+      "vi": "SK hynix được cho là có ý định xây dựng một nhà máy phụ trợ ở Nhật Bản, có lẽ để phát triển các công nghệ đóng gói bộ nhớ tiên tiến thế hệ tiếp theo."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "78a5dcc7b0736453": {
+    "title": {
+      "en": "Which Local AI Model Can Your Computer Run?",
+      "vi": "Máy tính của bạn có thể chạy mô hình AI cục bộ nào?"
+    },
+    "summary": {
+      "en": "How do you know which LLMs you can run locally on your Linux system? There are tools for this task but they have their own limitations.",
+      "vi": "Làm thế nào để bạn biết LLM nào bạn có thể chạy cục bộ trên hệ thống Linux của mình? Có những công cụ cho nhiệm vụ này nhưng chúng có những hạn chế riêng."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "35d15ce49e32ac79": {
+    "title": {
+      "en": "Polo, a Wayland compositor for MATE, moves to the official GitHub",
+      "vi": "Polo, nhà soạn nhạc Wayland cho MATE, chuyển sang GitHub chính thức"
+    },
+    "summary": {
+      "en": "Polo, a community-built Wayland compositor for the MATE desktop, is now being developed under the MATE umbrella. Created by Kerem Söke, Polo wants to keep MATE under Wayland working as ‘closely as possible’ to how it does on X11. This avoids duct-taping add-ons and compromises…",
+      "vi": "Polo, một bộ tổng hợp Wayland do cộng đồng xây dựng cho máy tính để bàn MATE, hiện đang được phát triển dưới sự bảo trợ của MATE. Được tạo bởi Kerem Söke, Polo muốn giữ MATE dưới Wayland hoạt động ‘gần nhất có thể’ với cách nó hoạt động trên X11. Điều này tránh được các tiện ích bổ sung và sự thỏa hiệp về băng keo…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "ff15f18d0b6147f9": {
+    "title": {
+      "en": "Linux Mint 27 is Here, But Do You Have to Upgrade?",
+      "vi": "Linux Mint 27 đã có mặt, nhưng bạn có phải nâng cấp không?"
+    },
+    "summary": {
+      "en": "I say that because the earlier release is supported until 2029.",
+      "vi": "Tôi nói vậy vì bản phát hành trước đó được hỗ trợ cho đến năm 2029."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "54d7a223d660be23": {
+    "title": {
+      "en": "I Did Not Know That My Homelab Needed This Hardware Upgrade",
+      "vi": "Tôi không biết rằng Homelab của tôi cần nâng cấp phần cứng này"
+    },
+    "summary": {
+      "en": "I tested TerraMaster's new 4-bay USB enclosure with a WD Red Plus and a Seagate IronWolf on Ubuntu Linux. Here's how it performed, what I measured and where it fits.",
+      "vi": "Tôi đã thử nghiệm hộp USB 4 khoang mới của TerraMaster với WD Red Plus và Seagate IronWolf trên Ubuntu Linux. Đây là cách nó hoạt động, những gì tôi đo được và vị trí phù hợp."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "d807f90528f7dff2": {
+    "title": {
+      "en": "LHB Linux Digest #26.23: Troubleshoot All The Way",
+      "vi": "LHB Linux Digest #26.23: Khắc phục sự cố bằng mọi cách"
+    },
+    "summary": {
+      "en": "When the services go down, how do you troubleshoot?",
+      "vi": "Khi dịch vụ ngừng hoạt động, bạn khắc phục sự cố như thế nào?"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "e791c47aa7ccabfe": {
+    "title": {
+      "en": "Frontend JavaScript: Hello World",
+      "vi": "Giao diện người dùng JavaScript: Hello World"
+    },
+    "summary": {
+      "en": "We need at least one html file to run JavaScript in browser. Because, HTML file is the file browser",
+      "vi": "Chúng tôi cần ít nhất một tệp html để chạy JavaScript trong trình duyệt. Bởi vì, file HTML là trình duyệt file"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "19a0b722d3bedf38": {
+    "title": {
+      "en": "Ugly Sweater CSS: Mandalorian",
+      "vi": "CSS áo len xấu xí: Mandalorian"
+    },
+    "summary": {
+      "en": "For the past few years I used CSS to recreate LEGO Ugly Sweaters. This time I am making the",
+      "vi": "Trong vài năm qua, tôi đã sử dụng CSS để tạo lại LEGO Ugly Sweaters. Lần này tôi đang thực hiện"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "fa7a23d90a6efecf": {
+    "title": {
+      "en": "The Main Challenges in Evaluating AI Agent Performance",
+      "vi": "Những thách thức chính trong việc đánh giá hiệu suất của tác nhân AI"
+    },
+    "summary": {
+      "en": "A benchmark score is not a",
+      "vi": "Điểm chuẩn không phải là một"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "645972df6f8996ad": {
+    "title": {
+      "vi": "Rò rỉ chip Snapdragon trên Galaxy S27 Ultra có xung nhịp 5,1 GHz, cao hơn bản tiêu chuẩn",
+      "en": "Leaked Snapdragon chip on Galaxy S27 Ultra has a clock speed of 5.1 GHz, higher than the standard version"
+    },
+    "summary": {
+      "vi": "Galaxy S27 Ultra nhiều khả năng sẽ tiếp tục dùng phiên bản chip Qualcomm tinh chỉnh riêng mang tên Snapdragon 8 Elite Extreme Gen 6 for Galaxy. Nguồn tin quen thuộc Ice Universe vừa chia sẻ rằng",
+      "en": "The Galaxy S27 Ultra will likely continue to use its own tweaked version of the Qualcomm chip called Snapdragon 8 Elite Extreme Gen 6 for Galaxy. Familiar source Ice Universe just shared that"
+    },
+    "translated": {
+      "en": "machine"
+    }
   }
 }
