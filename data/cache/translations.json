@@ -15733,5 +15733,18 @@
     "translated": {
       "vi": "machine"
     }
+  },
+  "7c44fc1afde52b90": {
+    "title": {
+      "en": "Nintendo patent filing details AI trick for shrinking game files without losing quality",
+      "vi": "Chi tiết nộp bằng sáng chế của Nintendo Thủ thuật AI để thu nhỏ tệp trò chơi mà không làm giảm chất lượng"
+    },
+    "summary": {
+      "en": "Nintendo patent application US 2026/0406103 describes an AI-powered lossless compression method that can be applied to shrink future game downloads.",
+      "vi": "Đơn xin cấp bằng sáng chế của Nintendo US 2026/0406103 mô tả phương pháp nén không mất dữ liệu được hỗ trợ bởi AI có thể được áp dụng để thu nhỏ lượt tải xuống trò chơi trong tương lai."
+    },
+    "translated": {
+      "vi": "machine"
+    }
   }
 }

@@ -19419,6 +19419,41 @@
       "vi": "machine"
     }
   },
+  "7c44fc1afde52b90": {
+    "id": "7c44fc1afde52b90",
+    "slug": "nintendo-patent-filing-details-ai-trick-for-shrinking-game-f-7c44fc",
+    "url": "https://www.tomshardware.com/video-games/nintendo/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality-tech-aims-to-skirt-cartridge-storage-and-cut-loading-times",
+    "source": {
+      "id": "tomshardware",
+      "name": "Tom's Hardware",
+      "site_url": "https://www.tomshardware.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Zhiye Liu",
+    "published_at": "2026-12-18T20:30:00+00:00",
+    "fetched_at": "2026-12-18T22:53:07.129803+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Nintendo patent filing details AI trick for shrinking game files without losing quality",
+      "vi": "Chi tiết nộp bằng sáng chế của Nintendo Thủ thuật AI để thu nhỏ tệp trò chơi mà không làm giảm chất lượng"
+    },
+    "summary": {
+      "en": "Nintendo patent application US 2026/0406103 describes an AI-powered lossless compression method that can be applied to shrink future game downloads.",
+      "vi": "Đơn xin cấp bằng sáng chế của Nintendo US 2026/0406103 mô tả phương pháp nén không mất dữ liệu được hỗ trợ bởi AI có thể được áp dụng để thu nhỏ lượt tải xuống trò chơi trong tương lai."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "db85abacb121d037": {
     "id": "db85abacb121d037",
     "slug": "sanket-cho-phep-ban-thiet-ke-lai-menu-ngay-va-cai-dat-nhanh-db85ab",
