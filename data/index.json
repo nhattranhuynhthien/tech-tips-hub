@@ -3907,6 +3907,48 @@
       "vi": "machine"
     }
   },
+  "d6d6d483f43b45a9": {
+    "id": "d6d6d483f43b45a9",
+    "slug": "valve-steamos-3910-beta-steam-deck-d6d6d4",
+    "url": "https://www.ithome.com/1/043/815.htm",
+    "source": {
+      "id": "ithome-cn",
+      "name": "IT之家",
+      "site_url": "https://www.ithome.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-18T00:30:33+00:00",
+    "fetched_at": "2026-12-18T00:47:52.796428+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "Valve 发布 SteamOS 3.9.10 Beta 更新：修复 Steam Deck 掌机误报充电速度过慢问题",
+      "vi": "Valve 发布 SteamOS 3.9.10 Beta 更新：修复 Steam Deck 掌机误报充电速度过慢问题",
+      "en": "Valve 发布 SteamOS 3.9.10 Beta 更新：修复 Steam Deck 掌机误报充电速度过慢问题"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 18 日消息，Valve 今天面向 SteamOS Beta 测试通道推送了版本号为 3.9.10 的系统更新，本次更新重点修复了 Steam Deck 在部分充电场景下误报「慢充电器」的问题，并附带安全与稳定性修复。IT之家附 Steam 官方公告链接（ https://store.steampowered.com/news/app/1675200 ）。 根据 Valve 发布的更新日志，SteamOS 3.9.10 的核心变更如下： SteamOS 3.9.10 新增内容…",
+      "vi": "IT之家 12 月 18 日消息，Valve 今天面向 SteamOS Beta 测试通道推送了版本号为 3.9.10 的系统更新，本次更新重点修复了 Steam Deck 在部分充电场景下误报「慢充电器」的问题，并附带安全与稳定性修复。IT之家附 Steam 官方公告链接（ https://store.steampowered.com/news/app/1675200 ）。 根据 Valve 发布的更新日志，SteamOS 3.9.10 的核心变更如下： SteamOS 3.9.10 新增内容…",
+      "en": "IT之家 12 月 18 日消息，Valve 今天面向 SteamOS Beta 测试通道推送了版本号为 3.9.10 的系统更新，本次更新重点修复了 Steam Deck 在部分充电场景下误报「慢充电器」的问题，并附带安全与稳定性修复。IT之家附 Steam 官方公告链接（ https://store.steampowered.com/news/app/1675200 ）。 根据 Valve 发布的更新日志，SteamOS 3.9.10 的核心变更如下： SteamOS 3.9.10 新增内容…"
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
+    }
+  },
   "77e32da8e58573a6": {
     "id": "77e32da8e58573a6",
     "slug": "sap-xep-va-truyen-dat-thong-tin-phuc-tap-bang-danh-sach-duoc-77e32d",
@@ -9864,43 +9906,43 @@
       "vi": "2026-12-18T10:05:51+00:00"
     }
   },
-  "73d60418285cd4ad": {
-    "id": "73d60418285cd4ad",
-    "slug": "firefox-has-a-hidden-snake-game-heres-how-to-play-it-73d604",
-    "url": "https://www.omgubuntu.co.uk/2026/11/firefox-snake-game-easter-egg",
+  "be49dd82e30a62d0": {
+    "id": "be49dd82e30a62d0",
+    "slug": "googlebooks-get-an-experimental-linux-app-store-with-over-10-be49dd",
+    "url": "https://www.androidauthority.com/googlebooks-apps-lab-linux-3747898",
     "source": {
-      "id": "omgubuntu",
-      "name": "OMG! Ubuntu!",
-      "site_url": "https://www.omgubuntu.co.uk",
-      "kind": "tips",
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
       "content_type": "article"
     },
-    "author": "Joey Sneddon",
-    "published_at": "2026-11-06T03:57:00+00:00",
-    "fetched_at": "2026-11-07T10:25:58.721404+00:00",
+    "author": "Matt Horne",
+    "published_at": "2026-12-17T22:39:10+00:00",
+    "fetched_at": "2026-12-18T00:47:52.796428+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Firefox has a hidden snake game, here’s how to play it",
-      "vi": "Firefox có game rắn ẩn, đây là cách chơi"
+      "en": "Googlebooks get an experimental Linux app store with over 100 apps ready to install",
+      "vi": "Googlebooks get an experimental Linux app store with over 100 apps ready to install"
     },
     "summary": {
-      "en": "If you get bored and fancy a quick game of something, you can play one in Firefox’s address bar – once you know how. Mozilla’s browser boasts an easter-egg, as spotted by Soeren Hentzschel, that is only triggered when using the address bar’s calculator feature. Normally, the sum…",
-      "vi": "Nếu bạn cảm thấy nhàm chán và thích chơi một trò chơi nhanh về một thứ gì đó, bạn có thể chơi một trò chơi trên thanh địa chỉ của Firefox - một khi bạn biết cách. Trình duyệt của Mozilla tự hào có một quả trứng Phục sinh, được phát hiện bởi Soeren Hentzschel, nó chỉ được kích hoạt khi sử dụng tính năng máy tính của…"
+      "en": "You don't need to know much about Linux to get started with Apps Lab.",
+      "vi": "You don't need to know much about Linux to get started with Apps Lab."
     },
     "categories": [
-      "browser"
+      "linux"
     ],
-    "tags": [
-      "firefox"
-    ],
+    "tags": [],
     "difficulty": "medium",
-    "score": 1.28,
+    "score": 1.29,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": "machine"
+      "vi": false
     },
-    "hidden": false
+    "translate_attempts": {
+      "vi": 1
+    }
   },
   "09839dcb89c08c3b": {
     "id": "09839dcb89c08c3b",
@@ -9939,6 +9981,44 @@
     "translated": {
       "vi": "machine"
     }
+  },
+  "73d60418285cd4ad": {
+    "id": "73d60418285cd4ad",
+    "slug": "firefox-has-a-hidden-snake-game-heres-how-to-play-it-73d604",
+    "url": "https://www.omgubuntu.co.uk/2026/11/firefox-snake-game-easter-egg",
+    "source": {
+      "id": "omgubuntu",
+      "name": "OMG! Ubuntu!",
+      "site_url": "https://www.omgubuntu.co.uk",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Joey Sneddon",
+    "published_at": "2026-11-06T03:57:00+00:00",
+    "fetched_at": "2026-11-07T10:25:58.721404+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Firefox has a hidden snake game, here’s how to play it",
+      "vi": "Firefox có game rắn ẩn, đây là cách chơi"
+    },
+    "summary": {
+      "en": "If you get bored and fancy a quick game of something, you can play one in Firefox’s address bar – once you know how. Mozilla’s browser boasts an easter-egg, as spotted by Soeren Hentzschel, that is only triggered when using the address bar’s calculator feature. Normally, the sum…",
+      "vi": "Nếu bạn cảm thấy nhàm chán và thích chơi một trò chơi nhanh về một thứ gì đó, bạn có thể chơi một trò chơi trên thanh địa chỉ của Firefox - một khi bạn biết cách. Trình duyệt của Mozilla tự hào có một quả trứng Phục sinh, được phát hiện bởi Soeren Hentzschel, nó chỉ được kích hoạt khi sử dụng tính năng máy tính của…"
+    },
+    "categories": [
+      "browser"
+    ],
+    "tags": [
+      "firefox"
+    ],
+    "difficulty": "medium",
+    "score": 1.28,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false
   },
   "be95f9fb4c07ff2c": {
     "id": "be95f9fb4c07ff2c",
