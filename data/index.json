@@ -4086,6 +4086,44 @@
       "en": "machine"
     }
   },
+  "bb4735b68a2d5054": {
+    "id": "bb4735b68a2d5054",
+    "slug": "just-saw-avengers-doomsday-heres-how-to-read-secret-wars-on-bb4735",
+    "url": "https://9to5mac.com/2026/12/18/avengers-doomsday-read-secret-wars-iphone-ipad",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Zac Hall",
+    "published_at": "2026-12-19T04:00:00+00:00",
+    "fetched_at": "2026-12-19T08:06:02.786650+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Just saw Avengers: Doomsday? Here’s how to read Secret Wars on iPhone and iPad",
+      "vi": "Just saw Avengers: Doomsday? Here’s how to read Secret Wars on iPhone and iPad"
+    },
+    "summary": {
+      "en": "If you’ve seen Avengers: Doomsday and want to get into the comics, Marvel’s 2015 Secret Wars series is a good place to start. You can read all nine issues on iPhone and iPad, and your library card may let you read them for free.",
+      "vi": "If you’ve seen Avengers: Doomsday and want to get into the comics, Marvel’s 2015 Secret Wars series is a good place to start. You can read all nine issues on iPhone and iPad, and your library card may let you read them for free."
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
   "77e32da8e58573a6": {
     "id": "77e32da8e58573a6",
     "slug": "sap-xep-va-truyen-dat-thong-tin-phuc-tap-bang-danh-sach-duoc-77e32d",
@@ -14755,6 +14793,44 @@
       "vi": "machine"
     }
   },
+  "e3d02a2f842b1cae": {
+    "id": "e3d02a2f842b1cae",
+    "slug": "mdzip-file-format-is-here-to-solve-the-markdown-image-proble-e3d02a",
+    "url": "https://feed.itsfoss.com/link/24361/17572731/mdzip-markdown-document-format",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Sourav Rudra",
+    "published_at": "2026-12-19T05:32:00+00:00",
+    "fetched_at": "2026-12-19T08:06:02.786650+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "MDZip File Format is Here to Solve the Markdown Image Problem",
+      "vi": "MDZip File Format is Here to Solve the Markdown Image Problem"
+    },
+    "summary": {
+      "en": "It is a young project, but the idea is simple. Markdown text and images go together, in a single archive which is slightly different than plain zip.",
+      "vi": "It is a young project, but the idea is simple. Markdown text and images go together, in a single archive which is slightly different than plain zip."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
   "cbfa72c74089ca49": {
     "id": "cbfa72c74089ca49",
     "slug": "cach-khac-phuc-dien-thoai-samsung-chay-cham-sau-khi-len-one-cbfa72",
@@ -19641,6 +19717,82 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "4c983f277521a68e": {
+    "id": "4c983f277521a68e",
+    "slug": "nha-mang-di-dong-yeu-thich-viettel-telecom-4c983f",
+    "url": "https://tinhte.vn/thread/nha-mang-di-dong-yeu-thich-viettel-telecom.4192556",
+    "source": {
+      "id": "tinhte",
+      "name": "Tinh tế",
+      "site_url": "https://tinhte.vn",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Tinh tế Bình Chọn",
+    "published_at": "2026-12-19T04:22:04+00:00",
+    "fetched_at": "2026-12-19T08:06:02.786650+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Nhà mạng di động yêu thích - Viettel Telecom",
+      "en": "Nhà mạng di động yêu thích - Viettel Telecom"
+    },
+    "summary": {
+      "vi": "Viettel tiếp tục là nhà mạng di động được yêu thích nhất với 34,2%, tạo khoảng cách 6,7 điểm phần trăm so với VinaPhone (27,5%). MobiFone đứng ngay sau với 27,2%, trong khi Vietnamobile đạt 22,3%.",
+      "en": "Viettel tiếp tục là nhà mạng di động được yêu thích nhất với 34,2%, tạo khoảng cách 6,7 điểm phần trăm so với VinaPhone (27,5%). MobiFone đứng ngay sau với 27,2%, trong khi Vietnamobile đạt 22,3%."
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": false
+    },
+    "translate_attempts": {
+      "en": 1
+    }
+  },
+  "5de087d0131615ff": {
+    "id": "5de087d0131615ff",
+    "slug": "cach-dang-ky-nguoi-phu-thuoc-tren-etax-mobile-de-duoc-giam-t-5de087",
+    "url": "https://thanhnien.vn/cach-dang-ky-nguoi-phu-thuoc-tren-etax-mobile-de-duoc-giam-tru-gia-canh-nam-2026-1852612190958591.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-19T03:35:00+00:00",
+    "fetched_at": "2026-12-19T08:06:02.786650+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Cách đăng ký người phụ thuộc trên eTax Mobile để được giảm trừ gia cảnh năm 2026",
+      "en": "Cách đăng ký người phụ thuộc trên eTax Mobile để được giảm trừ gia cảnh năm 2026"
+    },
+    "summary": {
+      "vi": "Người nộp thuế cần đăng ký người phụ thuộc trước ngày 31.12 để được giảm trừ gia cảnh năm 2026, có thể làm ngay trên ứng dụng eTax Mobile.",
+      "en": "Người nộp thuế cần đăng ký người phụ thuộc trước ngày 31.12 để được giảm trừ gia cảnh năm 2026, có thể làm ngay trên ứng dụng eTax Mobile."
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": false
+    },
+    "translate_attempts": {
+      "en": 1
     }
   },
   "db85abacb121d037": {
@@ -32682,6 +32834,45 @@
       "vi": "machine"
     }
   },
+  "bc48144ccc75dae5": {
+    "id": "bc48144ccc75dae5",
+    "slug": "comfyui-moi-giup-radeon-ai-pro-r9700-tao-video-ai-nhanh-hon-bc4814",
+    "url": "https://tinhte.vn/thread/comfyui-moi-giup-radeon-ai-pro-r9700-tao-video-ai-nhanh-hon-toi-84.4200381",
+    "source": {
+      "id": "tinhte",
+      "name": "Tinh tế",
+      "site_url": "https://tinhte.vn",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Pnghuy",
+    "published_at": "2026-12-12T02:21:43+00:00",
+    "fetched_at": "2026-12-19T08:06:02.786650+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "ComfyUI mới giúp Radeon AI PRO R9700 tạo video AI nhanh hơn tới 84%",
+      "en": "ComfyUI mới giúp Radeon AI PRO R9700 tạo video AI nhanh hơn tới 84%"
+    },
+    "summary": {
+      "vi": "AMD cho biết bản ComfyUI mới giúp card đồ họa Radeon AI PRO R9700 tạo video AI nhanh hơn tới 84%. Đây là kết quả tối ưu phần mềm trên cùng một card 32GB, không phải thay đổi phần cứng. AMD phối",
+      "en": "AMD cho biết bản ComfyUI mới giúp card đồ họa Radeon AI PRO R9700 tạo video AI nhanh hơn tới 84%. Đây là kết quả tối ưu phần mềm trên cùng một card 32GB, không phải thay đổi phần cứng. AMD phối"
+    },
+    "categories": [
+      "ai",
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 0.74,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": false
+    },
+    "translate_attempts": {
+      "en": 1
+    }
+  },
   "c83e4a34493e1229": {
     "id": "c83e4a34493e1229",
     "url": "https://genk.vn/loi-khuyen-danh-cho-tat-ca-nhung-ai-hay-dung-google-maps-de-tra-duong-165261010112912055.chn",
@@ -32717,6 +32908,41 @@
     },
     "hidden": false,
     "slug": "loi-khuyen-danh-cho-tat-ca-nhung-ai-hay-dung-google-maps-de-c83e4a"
+  },
+  "24276bc070884eb5": {
+    "id": "24276bc070884eb5",
+    "slug": "flashattention-on-tpus-splashsdpa-custom-verified-pallas-ker-24276b",
+    "url": "https://dev.to/gde/flashattention-on-tpus-splashsdpa-custom-verified-pallas-kernels-xprof-in-torchtpu-part-4-44ki",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "Ahmed Elnaggar",
+    "published_at": "2026-12-04T13:43:15+00:00",
+    "fetched_at": "2026-12-04T19:14:27.826801+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "FlashAttention on TPUs (splash_sdpa), Custom Verified Pallas Kernels & XProf in TorchTPU (Part 4)",
+      "vi": "FlashAttention trên TPU (splash_sdpa), Hạt nhân Pallas đã được xác minh tùy chỉnh & XProf trong TorchTPU (Phần 4)"
+    },
+    "summary": {
+      "en": "Eliminate O(S^2) attention HBM bottlenecks on Google TPUs with torch.tpu.ops.splash_sdpa (6.39x faster at 4K, 1.2 GiB vs OOM at 8K), author custom differentiable Pallas kernels verified with pallas.verifier.verify, control 6-pass MXU float32 precision, and capture XProf hardware…",
+      "vi": "Loại bỏ tắc nghẽn HBM chú ý O(S^2) trên Google TPU bằng torch.tpu.ops.splash_sdpa (nhanh hơn 6,39 lần ở 4K, 1,2 GiB so với OOM ở 8K), hạt nhân Pallas có thể phân biệt tùy chỉnh của tác giả đã được xác minh bằng pallas.verifier.verify, kiểm soát độ chính xác MXU float32 6 lượt và nắm bắt phần cứng XProf…"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 0.81,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
   },
   "df7f2e84081d3bfb": {
     "id": "df7f2e84081d3bfb",
@@ -32756,10 +32982,10 @@
     "hidden": false,
     "slug": "loi-khuyen-cho-nhung-gia-dinh-hay-tat-wifi-bang-cach-rut-phi-df7f2e"
   },
-  "24276bc070884eb5": {
-    "id": "24276bc070884eb5",
-    "slug": "flashattention-on-tpus-splashsdpa-custom-verified-pallas-ker-24276b",
-    "url": "https://dev.to/gde/flashattention-on-tpus-splashsdpa-custom-verified-pallas-kernels-xprof-in-torchtpu-part-4-44ki",
+  "c29ba2218c0a34de": {
+    "id": "c29ba2218c0a34de",
+    "slug": "post-training-alignment-dpo-live-online-grpo-reinforcement-l-c29ba2",
+    "url": "https://dev.to/gde/post-training-alignment-dpo-live-online-grpo-reinforcement-learning-on-tpus-with-torchtpu-part-p27",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -32768,16 +32994,16 @@
       "content_type": "community"
     },
     "author": "Ahmed Elnaggar",
-    "published_at": "2026-12-04T13:43:15+00:00",
+    "published_at": "2026-12-04T13:42:15+00:00",
     "fetched_at": "2026-12-04T19:14:27.826801+00:00",
     "original_lang": "en",
     "title": {
-      "en": "FlashAttention on TPUs (splash_sdpa), Custom Verified Pallas Kernels & XProf in TorchTPU (Part 4)",
-      "vi": "FlashAttention trên TPU (splash_sdpa), Hạt nhân Pallas đã được xác minh tùy chỉnh & XProf trong TorchTPU (Phần 4)"
+      "en": "Post-Training Alignment (DPO) & Live Online GRPO Reinforcement Learning on TPUs with TorchTPU (Part 3)",
+      "vi": "Điều chỉnh sau đào tạo (DPO) & Học tăng cường GRPO trực tuyến trực tiếp trên TPU với TorchTPU (Phần 3)"
     },
     "summary": {
-      "en": "Eliminate O(S^2) attention HBM bottlenecks on Google TPUs with torch.tpu.ops.splash_sdpa (6.39x faster at 4K, 1.2 GiB vs OOM at 8K), author custom differentiable Pallas kernels verified with pallas.verifier.verify, control 6-pass MXU float32 precision, and capture XProf hardware…",
-      "vi": "Loại bỏ tắc nghẽn HBM chú ý O(S^2) trên Google TPU bằng torch.tpu.ops.splash_sdpa (nhanh hơn 6,39 lần ở 4K, 1,2 GiB so với OOM ở 8K), hạt nhân Pallas có thể phân biệt tùy chỉnh của tác giả đã được xác minh bằng pallas.verifier.verify, kiểm soát độ chính xác MXU float32 6 lượt và nắm bắt phần cứng XProf…"
+      "en": "Run static-shape compiled Direct Preference Optimization (DPO) and live online Group Relative Policy Optimization (GRPO) RL on a single 16 GiB Colab TPU (0.0% -> 96.9% math accuracy, 0 recompiles), plus Disaggregated TPU Pod RL with VeRL + vllm-torchtpu + TorchTitan.",
+      "vi": "Chạy Tối ưu hóa tùy chọn trực tiếp (DPO) được biên dịch dạng tĩnh và Tối ưu hóa chính sách tương đối nhóm (GRPO) RL trực tuyến trực tuyến trên một TPU Colab 16 GiB duy nhất (độ chính xác toán học 0,0% -> 96,9%, 0 lần biên dịch lại), cộng với TPU Pod RL phân tách với VeRL + vllm-torchtpu + TorchTitan."
     },
     "categories": [
       "dev"
@@ -32826,41 +33052,6 @@
     },
     "hidden": false,
     "slug": "thong-tin-quan-trong-den-tat-ca-nguoi-dung-iphone-7a82ad"
-  },
-  "c29ba2218c0a34de": {
-    "id": "c29ba2218c0a34de",
-    "slug": "post-training-alignment-dpo-live-online-grpo-reinforcement-l-c29ba2",
-    "url": "https://dev.to/gde/post-training-alignment-dpo-live-online-grpo-reinforcement-learning-on-tpus-with-torchtpu-part-p27",
-    "source": {
-      "id": "devto_tips",
-      "name": "Dev.to Tutorials",
-      "site_url": "https://dev.to",
-      "kind": "tips",
-      "content_type": "community"
-    },
-    "author": "Ahmed Elnaggar",
-    "published_at": "2026-12-04T13:42:15+00:00",
-    "fetched_at": "2026-12-04T19:14:27.826801+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Post-Training Alignment (DPO) & Live Online GRPO Reinforcement Learning on TPUs with TorchTPU (Part 3)",
-      "vi": "Điều chỉnh sau đào tạo (DPO) & Học tăng cường GRPO trực tuyến trực tiếp trên TPU với TorchTPU (Phần 3)"
-    },
-    "summary": {
-      "en": "Run static-shape compiled Direct Preference Optimization (DPO) and live online Group Relative Policy Optimization (GRPO) RL on a single 16 GiB Colab TPU (0.0% -> 96.9% math accuracy, 0 recompiles), plus Disaggregated TPU Pod RL with VeRL + vllm-torchtpu + TorchTitan.",
-      "vi": "Chạy Tối ưu hóa tùy chọn trực tiếp (DPO) được biên dịch dạng tĩnh và Tối ưu hóa chính sách tương đối nhóm (GRPO) RL trực tuyến trực tuyến trên một TPU Colab 16 GiB duy nhất (độ chính xác toán học 0,0% -> 96,9%, 0 lần biên dịch lại), cộng với TPU Pod RL phân tách với VeRL + vllm-torchtpu + TorchTitan."
-    },
-    "categories": [
-      "dev"
-    ],
-    "tags": [],
-    "difficulty": null,
-    "score": 0.81,
-    "howto": false,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    }
   },
   "11c1f6c108023853": {
     "id": "11c1f6c108023853",
@@ -33331,6 +33522,42 @@
     },
     "hidden": false
   },
+  "080241bb61dfb215": {
+    "id": "080241bb61dfb215",
+    "slug": "show-hn-german-enigma-machine-walkthrough-080241",
+    "url": "https://raemond.com/enigma",
+    "source": {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "site_url": "https://news.ycombinator.com",
+      "kind": "news",
+      "content_type": "community"
+    },
+    "author": "stingrae",
+    "published_at": "2026-12-06T21:36:50+00:00",
+    "fetched_at": "2026-12-07T08:39:05.345831+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Show HN: German Enigma Machine Walkthrough",
+      "vi": "Hiển thị HN: Hướng dẫn sử dụng máy Enigma của Đức"
+    },
+    "summary": {
+      "en": "Discussion on Hacker News (124 points, 10 comments).",
+      "vi": "Thảo luận về Hacker News (124 điểm, 10 bình luận)."
+    },
+    "categories": [
+      "security"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 0.81,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hn_points": 124
+  },
   "f31034dae2dd9dde": {
     "id": "f31034dae2dd9dde",
     "url": "https://www.howtogeek.com/your-android-status-bar-is-cluttered-with-icons-so-remove-them",
@@ -33368,42 +33595,6 @@
     "hidden": false,
     "slug": "thanh-trang-thai-android-cua-ban-chua-day-cac-bieu-tuong-vi-f31034"
   },
-  "080241bb61dfb215": {
-    "id": "080241bb61dfb215",
-    "slug": "show-hn-german-enigma-machine-walkthrough-080241",
-    "url": "https://raemond.com/enigma",
-    "source": {
-      "id": "hackernews",
-      "name": "Hacker News",
-      "site_url": "https://news.ycombinator.com",
-      "kind": "news",
-      "content_type": "community"
-    },
-    "author": "stingrae",
-    "published_at": "2026-12-06T21:36:50+00:00",
-    "fetched_at": "2026-12-07T08:39:05.345831+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Show HN: German Enigma Machine Walkthrough",
-      "vi": "Hiển thị HN: Hướng dẫn sử dụng máy Enigma của Đức"
-    },
-    "summary": {
-      "en": "Discussion on Hacker News (124 points, 10 comments).",
-      "vi": "Thảo luận về Hacker News (124 điểm, 10 bình luận)."
-    },
-    "categories": [
-      "security"
-    ],
-    "tags": [],
-    "difficulty": "medium",
-    "score": 0.81,
-    "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    },
-    "hn_points": 124
-  },
   "3dc4efcd06779d78": {
     "id": "3dc4efcd06779d78",
     "slug": "google-dat-ngay-ket-thuc-tren-moi-chromebook-va-mot-so-se-kh-3dc4ef",
@@ -33439,6 +33630,41 @@
       "vi": "machine"
     },
     "hidden": false
+  },
+  "19a0b722d3bedf38": {
+    "id": "19a0b722d3bedf38",
+    "slug": "ugly-sweater-css-mandalorian-19a0b7",
+    "url": "https://dev.to/jarvisscript/ugly-sweater-css-mandalorian-3e9p",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "Chris Jarvis",
+    "published_at": "2026-12-15T15:37:07+00:00",
+    "fetched_at": "2026-12-16T01:22:57.809615+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Ugly Sweater CSS: Mandalorian",
+      "vi": "CSS áo len xấu xí: Mandalorian"
+    },
+    "summary": {
+      "en": "For the past few years I used CSS to recreate LEGO Ugly Sweaters. This time I am making the",
+      "vi": "Trong vài năm qua, tôi đã sử dụng CSS để tạo lại LEGO Ugly Sweaters. Lần này tôi đang thực hiện"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 0.81,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
   },
   "4a8d15ba801ad04d": {
     "id": "4a8d15ba801ad04d",
@@ -33476,10 +33702,10 @@
     "hidden": false,
     "slug": "xpipe-lam-cho-viec-quan-ly-phong-thi-nghiem-tai-nha-tro-nen-4a8d15"
   },
-  "19a0b722d3bedf38": {
-    "id": "19a0b722d3bedf38",
-    "slug": "ugly-sweater-css-mandalorian-19a0b7",
-    "url": "https://dev.to/jarvisscript/ugly-sweater-css-mandalorian-3e9p",
+  "8b35e12d4490b90e": {
+    "id": "8b35e12d4490b90e",
+    "slug": "give-me-5-minutes-per-test-and-ill-show-you-if-it-can-fail-8b35e1",
+    "url": "https://dev.to/heinrichneb/my-ai-wrote-a-safety-check-it-stayed-green-without-the-feature-1749",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -33487,24 +33713,24 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Chris Jarvis",
-    "published_at": "2026-12-15T15:37:07+00:00",
-    "fetched_at": "2026-12-16T01:22:57.809615+00:00",
+    "author": "Heinrich Neb",
+    "published_at": "2026-11-28T07:00:00+00:00",
+    "fetched_at": "2026-11-28T21:01:51.693380+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Ugly Sweater CSS: Mandalorian",
-      "vi": "CSS áo len xấu xí: Mandalorian"
+      "en": "Give me 5 minutes per test and I'll show you if it can fail",
+      "vi": "Hãy cho tôi 5 phút cho mỗi bài kiểm tra và tôi sẽ cho bạn biết liệu nó có thể thất bại hay không"
     },
     "summary": {
-      "en": "For the past few years I used CSS to recreate LEGO Ugly Sweaters. This time I am making the",
-      "vi": "Trong vài năm qua, tôi đã sử dụng CSS để tạo lại LEGO Ugly Sweaters. Lần này tôi đang thực hiện"
+      "en": "My AI once wrote a safety check for me. The check was green. It had been green since the day it was",
+      "vi": "AI của tôi đã từng viết một bản kiểm tra an toàn cho tôi. Tấm séc có màu xanh lá cây. Nó đã xanh từ ngày đó"
     },
     "categories": [
-      "dev"
+      "ai"
     ],
     "tags": [],
     "difficulty": null,
-    "score": 0.81,
+    "score": 0.8,
     "howto": false,
     "reading_time_min": 1,
     "translated": {
@@ -33546,41 +33772,6 @@
     },
     "hidden": false,
     "slug": "samsung-good-lock-da-mang-den-cho-chiec-galaxy-cua-toi-mot-t-b5dd38"
-  },
-  "8b35e12d4490b90e": {
-    "id": "8b35e12d4490b90e",
-    "slug": "give-me-5-minutes-per-test-and-ill-show-you-if-it-can-fail-8b35e1",
-    "url": "https://dev.to/heinrichneb/my-ai-wrote-a-safety-check-it-stayed-green-without-the-feature-1749",
-    "source": {
-      "id": "devto_tips",
-      "name": "Dev.to Tutorials",
-      "site_url": "https://dev.to",
-      "kind": "tips",
-      "content_type": "community"
-    },
-    "author": "Heinrich Neb",
-    "published_at": "2026-11-28T07:00:00+00:00",
-    "fetched_at": "2026-11-28T21:01:51.693380+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Give me 5 minutes per test and I'll show you if it can fail",
-      "vi": "Hãy cho tôi 5 phút cho mỗi bài kiểm tra và tôi sẽ cho bạn biết liệu nó có thể thất bại hay không"
-    },
-    "summary": {
-      "en": "My AI once wrote a safety check for me. The check was green. It had been green since the day it was",
-      "vi": "AI của tôi đã từng viết một bản kiểm tra an toàn cho tôi. Tấm séc có màu xanh lá cây. Nó đã xanh từ ngày đó"
-    },
-    "categories": [
-      "ai"
-    ],
-    "tags": [],
-    "difficulty": null,
-    "score": 0.8,
-    "howto": false,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    }
   },
   "c1db73a21d9033c7": {
     "id": "c1db73a21d9033c7",
@@ -34057,42 +34248,6 @@
     },
     "hidden": false
   },
-  "43c5160c744f7d57": {
-    "id": "43c5160c744f7d57",
-    "url": "https://www.howtogeek.com/netflix-horror-movies-to-stream-for-halloween-watch-party",
-    "source": {
-      "id": "howtogeek",
-      "name": "How-To Geek",
-      "site_url": "https://www.howtogeek.com",
-      "kind": "tips",
-      "content_type": "article"
-    },
-    "author": "T.M. Amrita",
-    "published_at": "2026-10-28T22:00:15+00:00",
-    "fetched_at": "2026-10-29T07:34:48.891250+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Netflix is bringing these horror movies right in time for your Halloween watch party",
-      "vi": "Netflix sẽ mang đến những bộ phim kinh dị này đúng lúc cho bữa tiệc xem Halloween của bạn"
-    },
-    "summary": {
-      "en": "Keep the horror alive with these titles.",
-      "vi": "Giữ nỗi kinh hoàng sống động với những tựa game này."
-    },
-    "categories": [
-      "windows"
-    ],
-    "tags": [],
-    "difficulty": null,
-    "score": 0.71,
-    "howto": false,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    },
-    "hidden": false,
-    "slug": "netflix-se-mang-den-nhung-bo-phim-kinh-di-nay-dung-luc-cho-b-43c516"
-  },
   "04205c205494c548": {
     "id": "04205c205494c548",
     "slug": "just-switch-to-bing-whenever-google-stops-you-with-their-cap-04205c",
@@ -34128,6 +34283,42 @@
       "vi": "machine"
     },
     "hidden": false
+  },
+  "43c5160c744f7d57": {
+    "id": "43c5160c744f7d57",
+    "url": "https://www.howtogeek.com/netflix-horror-movies-to-stream-for-halloween-watch-party",
+    "source": {
+      "id": "howtogeek",
+      "name": "How-To Geek",
+      "site_url": "https://www.howtogeek.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "T.M. Amrita",
+    "published_at": "2026-10-28T22:00:15+00:00",
+    "fetched_at": "2026-10-29T07:34:48.891250+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Netflix is bringing these horror movies right in time for your Halloween watch party",
+      "vi": "Netflix sẽ mang đến những bộ phim kinh dị này đúng lúc cho bữa tiệc xem Halloween của bạn"
+    },
+    "summary": {
+      "en": "Keep the horror alive with these titles.",
+      "vi": "Giữ nỗi kinh hoàng sống động với những tựa game này."
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 0.71,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false,
+    "slug": "netflix-se-mang-den-nhung-bo-phim-kinh-di-nay-dung-luc-cho-b-43c516"
   },
   "3b94f401db45eb9e": {
     "id": "3b94f401db45eb9e",
@@ -34165,42 +34356,6 @@
     "hidden": false,
     "slug": "4-plugin-photoshop-rat-can-thiet-nen-duoc-tich-hop-san-3b94f4"
   },
-  "29d0fd5470988252": {
-    "id": "29d0fd5470988252",
-    "url": "https://www.howtogeek.com/google-maps-companion-apps-that-fill-its-biggest-gaps",
-    "source": {
-      "id": "howtogeek",
-      "name": "How-To Geek",
-      "site_url": "https://www.howtogeek.com",
-      "kind": "tips",
-      "content_type": "article"
-    },
-    "author": "Sanya Shah",
-    "published_at": "2026-10-28T20:30:15+00:00",
-    "fetched_at": "2026-10-29T07:34:48.891250+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "5 Google Maps companion apps that fill its biggest gaps",
-      "vi": "5 ứng dụng đồng hành của Google Maps lấp đầy khoảng trống lớn nhất của nó"
-    },
-    "summary": {
-      "en": "Why settle for basic maps?",
-      "vi": "Tại sao giải quyết cho các bản đồ cơ bản?"
-    },
-    "categories": [
-      "windows"
-    ],
-    "tags": [],
-    "difficulty": null,
-    "score": 0.71,
-    "howto": false,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    },
-    "hidden": false,
-    "slug": "5-ung-dung-dong-hanh-cua-google-maps-lap-day-khoang-trong-lo-29d0fd"
-  },
   "5f16696a8573af30": {
     "id": "5f16696a8573af30",
     "slug": "ask-hn-tips-for-transitioning-from-web-development-to-embedd-5f1669",
@@ -34237,41 +34392,41 @@
     },
     "hn_points": 101
   },
-  "fabd9eb4d1e11f1b": {
-    "id": "fabd9eb4d1e11f1b",
-    "slug": "10-thu-thuat-moi-nguoi-dung-icloud-nen-biet-fabd9e",
-    "url": "https://lifehacker.com/tech/best-icloud-hacks",
+  "29d0fd5470988252": {
+    "id": "29d0fd5470988252",
+    "url": "https://www.howtogeek.com/google-maps-companion-apps-that-fill-its-biggest-gaps",
     "source": {
-      "id": "lifehacker",
-      "name": "Lifehacker",
-      "site_url": "https://lifehacker.com",
-      "kind": "news",
+      "id": "howtogeek",
+      "name": "How-To Geek",
+      "site_url": "https://www.howtogeek.com",
+      "kind": "tips",
       "content_type": "article"
     },
-    "author": "Emily Long",
-    "published_at": "2026-10-29T12:30:00+00:00",
-    "fetched_at": "2026-10-30T10:48:57.185065+00:00",
+    "author": "Sanya Shah",
+    "published_at": "2026-10-28T20:30:15+00:00",
+    "fetched_at": "2026-10-29T07:34:48.891250+00:00",
     "original_lang": "en",
     "title": {
-      "en": "10 Hacks Every iCloud User Should Know",
-      "vi": "10 thủ thuật mọi người dùng iCloud nên biết"
+      "en": "5 Google Maps companion apps that fill its biggest gaps",
+      "vi": "5 ứng dụng đồng hành của Google Maps lấp đầy khoảng trống lớn nhất của nó"
     },
     "summary": {
-      "en": "iCloud is more than just cloud storage.",
-      "vi": "iCloud không chỉ là lưu trữ đám mây."
+      "en": "Why settle for basic maps?",
+      "vi": "Tại sao giải quyết cho các bản đồ cơ bản?"
     },
     "categories": [
-      "ios"
+      "windows"
     ],
     "tags": [],
-    "difficulty": "medium",
-    "score": 0.69,
-    "howto": true,
+    "difficulty": null,
+    "score": 0.71,
+    "howto": false,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
     },
-    "hidden": false
+    "hidden": false,
+    "slug": "5-ung-dung-dong-hanh-cua-google-maps-lap-day-khoang-trong-lo-29d0fd"
   },
   "a118dab8e30695fe": {
     "id": "a118dab8e30695fe",
@@ -34307,6 +34462,42 @@
     "translated": {
       "vi": "machine"
     }
+  },
+  "fabd9eb4d1e11f1b": {
+    "id": "fabd9eb4d1e11f1b",
+    "slug": "10-thu-thuat-moi-nguoi-dung-icloud-nen-biet-fabd9e",
+    "url": "https://lifehacker.com/tech/best-icloud-hacks",
+    "source": {
+      "id": "lifehacker",
+      "name": "Lifehacker",
+      "site_url": "https://lifehacker.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Emily Long",
+    "published_at": "2026-10-29T12:30:00+00:00",
+    "fetched_at": "2026-10-30T10:48:57.185065+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "10 Hacks Every iCloud User Should Know",
+      "vi": "10 thủ thuật mọi người dùng iCloud nên biết"
+    },
+    "summary": {
+      "en": "iCloud is more than just cloud storage.",
+      "vi": "iCloud không chỉ là lưu trữ đám mây."
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 0.69,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false
   },
   "98429c255b62a883": {
     "id": "98429c255b62a883",
@@ -34785,6 +34976,41 @@
     },
     "hidden": false
   },
+  "38ce929f036e3fe6": {
+    "id": "38ce929f036e3fe6",
+    "slug": "how-to-scroll-between-separate-components-in-react-38ce92",
+    "url": "https://dev.to/amelia2802/how-to-scroll-between-separate-components-in-react-gf2",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "Amelia Dutta",
+    "published_at": "2026-11-13T11:34:52+00:00",
+    "fetched_at": "2026-11-24T02:20:02.392856+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "How to Scroll Between Separate Components in React",
+      "vi": "Cách cuộn giữa các thành phần riêng biệt trong React"
+    },
+    "summary": {
+      "en": "Let's say you're creating a reusable button component in React and want to use it to navigate to a",
+      "vi": "Giả sử bạn đang tạo một thành phần nút có thể tái sử dụng trong React và muốn sử dụng nó để điều hướng đến một"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 0.75,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "797472f5891e711e": {
     "id": "797472f5891e711e",
     "slug": "vi-sao-dien-thoai-tu-ngat-wi-fi-de-chuyen-sang-4g5g-797472",
@@ -34822,41 +35048,6 @@
     },
     "hidden": false
   },
-  "38ce929f036e3fe6": {
-    "id": "38ce929f036e3fe6",
-    "slug": "how-to-scroll-between-separate-components-in-react-38ce92",
-    "url": "https://dev.to/amelia2802/how-to-scroll-between-separate-components-in-react-gf2",
-    "source": {
-      "id": "devto_tips",
-      "name": "Dev.to Tutorials",
-      "site_url": "https://dev.to",
-      "kind": "tips",
-      "content_type": "community"
-    },
-    "author": "Amelia Dutta",
-    "published_at": "2026-11-13T11:34:52+00:00",
-    "fetched_at": "2026-11-24T02:20:02.392856+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "How to Scroll Between Separate Components in React",
-      "vi": "Cách cuộn giữa các thành phần riêng biệt trong React"
-    },
-    "summary": {
-      "en": "Let's say you're creating a reusable button component in React and want to use it to navigate to a",
-      "vi": "Giả sử bạn đang tạo một thành phần nút có thể tái sử dụng trong React và muốn sử dụng nó để điều hướng đến một"
-    },
-    "categories": [
-      "dev"
-    ],
-    "tags": [],
-    "difficulty": "medium",
-    "score": 0.75,
-    "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    }
-  },
   "84934b4fdd2aba87": {
     "id": "84934b4fdd2aba87",
     "slug": "elon-musk-wants-to-build-a-s-24-billion-gas-powered-ai-super-84934b",
@@ -34879,42 +35070,6 @@
     "summary": {
       "en": "The city of Starbase, Texas, is set to vote on a proposed $24 billion data center to be built within its limits, but the SpaceX company town may not provide the friendly regulatory environment that owner Elon Musk might have hoped for.",
       "vi": "Thành phố Starbase, Texas, chuẩn bị bỏ phiếu về một trung tâm dữ liệu trị giá 24 tỷ USD được đề xuất xây dựng trong giới hạn của nó, nhưng thị trấn công ty SpaceX có thể không cung cấp môi trường pháp lý thân thiện mà chủ sở hữu Elon Musk có thể hy vọng."
-    },
-    "categories": [
-      "ai"
-    ],
-    "tags": [],
-    "difficulty": "medium",
-    "score": 0.68,
-    "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    },
-    "hidden": false
-  },
-  "f6ce9f0cc130556c": {
-    "id": "f6ce9f0cc130556c",
-    "slug": "ukrainian-drone-operations-squeezed-by-fiber-optic-cable-sho-f6ce9f",
-    "url": "https://www.tomshardware.com/tech-industry/drones/data-center-demand-for-fiber-optics-squeezes-ukrainian-drone-operations-supply-crunch-has-incurred-6x-10x-cost-increase-for-critical-cabling",
-    "source": {
-      "id": "tomshardware",
-      "name": "Tom's Hardware",
-      "site_url": "https://www.tomshardware.com",
-      "kind": "news",
-      "content_type": "article"
-    },
-    "author": "Jowi Morales",
-    "published_at": "2026-11-11T11:00:00+00:00",
-    "fetched_at": "2026-11-11T22:47:17.796215+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Ukrainian drone operations squeezed by fiber optic cable shortage triggered by AI data center buildouts",
-      "vi": "Hoạt động của máy bay không người lái Ukraine bị hạn chế do thiếu cáp quang do xây dựng trung tâm dữ liệu AI"
-    },
-    "summary": {
-      "en": "Ukrainian drone manufacturer BlueBird Tech says that limited fiber optic supplies are making it harder to build jam-proof fiber optic drones.",
-      "vi": "Nhà sản xuất máy bay không người lái Ukraine BlueBird Tech cho biết nguồn cung cáp quang hạn chế đang khiến việc chế tạo máy bay không người lái bằng cáp quang chống kẹt trở nên khó khăn hơn."
     },
     "categories": [
       "ai"
@@ -34965,30 +35120,31 @@
     "hidden": false,
     "slug": "dem-tu-kho-hon-ve-ngoai-cua-no-huong-dan-danh-cho-nha-phat-t-fadd74"
   },
-  "ef9bb7c17bc1bce5": {
-    "id": "ef9bb7c17bc1bce5",
-    "url": "https://tinhte.vn/thread/anh-em-dung-touchpad-haptic-tren-may-tinh-windows-thi-nen-chinh-lai-mot-chut-cho-ngon.4187788",
+  "f6ce9f0cc130556c": {
+    "id": "f6ce9f0cc130556c",
+    "slug": "ukrainian-drone-operations-squeezed-by-fiber-optic-cable-sho-f6ce9f",
+    "url": "https://www.tomshardware.com/tech-industry/drones/data-center-demand-for-fiber-optics-squeezes-ukrainian-drone-operations-supply-crunch-has-incurred-6x-10x-cost-increase-for-critical-cabling",
     "source": {
-      "id": "tinhte",
-      "name": "Tinh tế",
-      "site_url": "https://tinhte.vn",
+      "id": "tomshardware",
+      "name": "Tom's Hardware",
+      "site_url": "https://www.tomshardware.com",
       "kind": "news",
       "content_type": "article"
     },
-    "author": "Pnghuy",
-    "published_at": "2026-10-29T03:25:43+00:00",
-    "fetched_at": "2026-10-29T04:55:47.488469+00:00",
-    "original_lang": "vi",
+    "author": "Jowi Morales",
+    "published_at": "2026-11-11T11:00:00+00:00",
+    "fetched_at": "2026-11-11T22:47:17.796215+00:00",
+    "original_lang": "en",
     "title": {
-      "vi": "Anh em dùng touchpad haptic trên máy tính Windows thì nên chỉnh lại một chút cho ngon",
-      "en": "If you use a haptic touchpad on a Windows computer, you should adjust it a bit to make it better"
+      "en": "Ukrainian drone operations squeezed by fiber optic cable shortage triggered by AI data center buildouts",
+      "vi": "Hoạt động của máy bay không người lái Ukraine bị hạn chế do thiếu cáp quang do xây dựng trung tâm dữ liệu AI"
     },
     "summary": {
-      "vi": "So với touchpad cơ học truyền thống, touchpad haptic feedback cho trải nghiệm tốt hơn rất nhiều, nhưng để",
-      "en": "Compared to traditional mechanical touchpads, haptic feedback touchpads give a much better experience, but to"
+      "en": "Ukrainian drone manufacturer BlueBird Tech says that limited fiber optic supplies are making it harder to build jam-proof fiber optic drones.",
+      "vi": "Nhà sản xuất máy bay không người lái Ukraine BlueBird Tech cho biết nguồn cung cáp quang hạn chế đang khiến việc chế tạo máy bay không người lái bằng cáp quang chống kẹt trở nên khó khăn hơn."
     },
     "categories": [
-      "windows"
+      "ai"
     ],
     "tags": [],
     "difficulty": "medium",
@@ -34996,10 +35152,9 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": "machine"
+      "vi": "machine"
     },
-    "hidden": false,
-    "slug": "anh-em-dung-touchpad-haptic-tren-may-tinh-windows-thi-nen-ch-ef9bb7"
+    "hidden": false
   },
   "f4cb4a6778724aeb": {
     "id": "f4cb4a6778724aeb",
@@ -35036,6 +35191,42 @@
     },
     "hidden": false,
     "slug": "cach-nen-hinh-anh-den-gioi-han-kb-chinh-xac-trong-trinh-duye-f4cb4a"
+  },
+  "ef9bb7c17bc1bce5": {
+    "id": "ef9bb7c17bc1bce5",
+    "url": "https://tinhte.vn/thread/anh-em-dung-touchpad-haptic-tren-may-tinh-windows-thi-nen-chinh-lai-mot-chut-cho-ngon.4187788",
+    "source": {
+      "id": "tinhte",
+      "name": "Tinh tế",
+      "site_url": "https://tinhte.vn",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Pnghuy",
+    "published_at": "2026-10-29T03:25:43+00:00",
+    "fetched_at": "2026-10-29T04:55:47.488469+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Anh em dùng touchpad haptic trên máy tính Windows thì nên chỉnh lại một chút cho ngon",
+      "en": "If you use a haptic touchpad on a Windows computer, you should adjust it a bit to make it better"
+    },
+    "summary": {
+      "vi": "So với touchpad cơ học truyền thống, touchpad haptic feedback cho trải nghiệm tốt hơn rất nhiều, nhưng để",
+      "en": "Compared to traditional mechanical touchpads, haptic feedback touchpads give a much better experience, but to"
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 0.68,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
+    },
+    "hidden": false,
+    "slug": "anh-em-dung-touchpad-haptic-tren-may-tinh-windows-thi-nen-ch-ef9bb7"
   },
   "2fbe963e7b5c9595": {
     "id": "2fbe963e7b5c9595",
@@ -35515,42 +35706,6 @@
     "hidden": false,
     "slug": "loi-khuyen-cho-tat-ca-nguoi-dung-android-pin-dien-thoai-co-t-f92547"
   },
-  "8e4bd3d9e1e92b58": {
-    "id": "8e4bd3d9e1e92b58",
-    "slug": "ring-cuoi-cung-da-khac-phuc-duoc-van-de-lon-nhat-voi-o-khoa-8e4bd3",
-    "url": "https://www.makeuseof.com/ring-smart-lock-fixes-problem",
-    "source": {
-      "id": "makeuseof",
-      "name": "MakeUseOf",
-      "site_url": "https://www.makeuseof.com",
-      "kind": "tips",
-      "content_type": "article"
-    },
-    "author": "Chris Hachey",
-    "published_at": "2026-10-29T16:31:18+00:00",
-    "fetched_at": "2026-10-29T20:42:13.630789+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Ring finally fixed the biggest problem with smart locks, and the solution is surprisingly simple",
-      "vi": "Ring cuối cùng đã khắc phục được vấn đề lớn nhất với ổ khóa thông minh và giải pháp đơn giản đến không ngờ"
-    },
-    "summary": {
-      "en": "No key? No problem.",
-      "vi": "Không có chìa khóa? Không có gì."
-    },
-    "categories": [
-      "windows"
-    ],
-    "tags": [],
-    "difficulty": null,
-    "score": 0.62,
-    "howto": false,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    },
-    "hidden": false
-  },
   "6508908febf34a09": {
     "id": "6508908febf34a09",
     "url": "https://dev.to/tomaszkrystman/building-an-mlops-workflow-from-experiment-to-production-4d3c",
@@ -35587,6 +35742,42 @@
     "hidden": false,
     "slug": "xay-dung-quy-trinh-lam-viec-mlops-tu-thu-nghiem-den-san-xuat-650890"
   },
+  "8e4bd3d9e1e92b58": {
+    "id": "8e4bd3d9e1e92b58",
+    "slug": "ring-cuoi-cung-da-khac-phuc-duoc-van-de-lon-nhat-voi-o-khoa-8e4bd3",
+    "url": "https://www.makeuseof.com/ring-smart-lock-fixes-problem",
+    "source": {
+      "id": "makeuseof",
+      "name": "MakeUseOf",
+      "site_url": "https://www.makeuseof.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Chris Hachey",
+    "published_at": "2026-10-29T16:31:18+00:00",
+    "fetched_at": "2026-10-29T20:42:13.630789+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Ring finally fixed the biggest problem with smart locks, and the solution is surprisingly simple",
+      "vi": "Ring cuối cùng đã khắc phục được vấn đề lớn nhất với ổ khóa thông minh và giải pháp đơn giản đến không ngờ"
+    },
+    "summary": {
+      "en": "No key? No problem.",
+      "vi": "Không có chìa khóa? Không có gì."
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 0.62,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false
+  },
   "47487520da62623a": {
     "id": "47487520da62623a",
     "url": "https://genk.vn/thong-tin-quan-trong-tren-vneid-tat-ca-nguoi-dan-di-may-bay-can-biet-165260829141738442.chn",
@@ -35622,6 +35813,42 @@
     },
     "hidden": false,
     "slug": "thong-tin-quan-trong-tren-vneid-tat-ca-nguoi-dan-di-may-bay-474875"
+  },
+  "256c27b306f09301": {
+    "id": "256c27b306f09301",
+    "url": "https://dev.to/dinesh_04/how-to-plan-a-game-vertical-slice-in-7-days-with-a-one-page-gdd-e7",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "Dinesh",
+    "published_at": "2026-10-29T03:17:16+00:00",
+    "fetched_at": "2026-10-29T04:55:47.488469+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "How to Plan a Game Vertical Slice in 7 Days with a One-Page GDD",
+      "vi": "Cách lập kế hoạch phân chia trò chơi theo chiều dọc trong 7 ngày với GDD một trang"
+    },
+    "summary": {
+      "en": "Most solo devs skip the game design document because it feels like homework. Then scope creep eats a",
+      "vi": "Hầu hết các nhà phát triển solo đều bỏ qua tài liệu thiết kế trò chơi vì nó giống như bài tập về nhà. Sau đó, phạm vi leo ăn một"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 0.74,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false,
+    "slug": "cach-lap-ke-hoach-phan-chia-tro-choi-theo-chieu-doc-trong-7-256c27"
   },
   "acb868617334bc3b": {
     "id": "acb868617334bc3b",
@@ -35660,9 +35887,9 @@
     "hidden": false,
     "slug": "ung-dung-github-copilot-danh-cho-nguoi-moi-bat-dau-cach-day-acb868"
   },
-  "256c27b306f09301": {
-    "id": "256c27b306f09301",
-    "url": "https://dev.to/dinesh_04/how-to-plan-a-game-vertical-slice-in-7-days-with-a-one-page-gdd-e7",
+  "b302cd56f6ec631a": {
+    "id": "b302cd56f6ec631a",
+    "url": "https://dev.to/annavi11arrea1/understanding-what-ai-just-created-in-the-500mph-landscape-1m52",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -35670,20 +35897,20 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Dinesh",
-    "published_at": "2026-10-29T03:17:16+00:00",
-    "fetched_at": "2026-10-29T04:55:47.488469+00:00",
+    "author": "Anna Villarreal",
+    "published_at": "2026-10-23T15:59:05+00:00",
+    "fetched_at": "2026-10-29T06:11:44.609442+00:00",
     "original_lang": "en",
     "title": {
-      "en": "How to Plan a Game Vertical Slice in 7 Days with a One-Page GDD",
-      "vi": "Cách lập kế hoạch phân chia trò chơi theo chiều dọc trong 7 ngày với GDD một trang"
+      "en": "Understanding What AI just Created in the 500mph Landscape",
+      "vi": "Hiểu những gì AI vừa tạo ra trong bối cảnh vận tốc 500 dặm/giờ"
     },
     "summary": {
-      "en": "Most solo devs skip the game design document because it feels like homework. Then scope creep eats a",
-      "vi": "Hầu hết các nhà phát triển solo đều bỏ qua tài liệu thiết kế trò chơi vì nó giống như bài tập về nhà. Sau đó, phạm vi leo ăn một"
+      "en": "How to understand what AI wrote: For beginners! Avoid lack of dopamine, mental atrophy,",
+      "vi": "Làm thế nào để hiểu những gì AI đã viết: Dành cho người mới bắt đầu! Tránh tình trạng thiếu dopamin, teo tâm thần,"
     },
     "categories": [
-      "dev"
+      "ai"
     ],
     "tags": [],
     "difficulty": "medium",
@@ -35694,7 +35921,7 @@
       "vi": "machine"
     },
     "hidden": false,
-    "slug": "cach-lap-ke-hoach-phan-chia-tro-choi-theo-chieu-doc-trong-7-256c27"
+    "slug": "hieu-nhung-gi-ai-vua-tao-ra-trong-boi-canh-van-toc-500-damgi-b302cd"
   },
   "2ad84ab401bee4f9": {
     "id": "2ad84ab401bee4f9",
@@ -35731,42 +35958,6 @@
     },
     "hidden": false,
     "slug": "microsoft-va-hon-1400-lo-hong-bao-mat-2ad84a"
-  },
-  "b302cd56f6ec631a": {
-    "id": "b302cd56f6ec631a",
-    "url": "https://dev.to/annavi11arrea1/understanding-what-ai-just-created-in-the-500mph-landscape-1m52",
-    "source": {
-      "id": "devto_tips",
-      "name": "Dev.to Tutorials",
-      "site_url": "https://dev.to",
-      "kind": "tips",
-      "content_type": "community"
-    },
-    "author": "Anna Villarreal",
-    "published_at": "2026-10-23T15:59:05+00:00",
-    "fetched_at": "2026-10-29T06:11:44.609442+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Understanding What AI just Created in the 500mph Landscape",
-      "vi": "Hiểu những gì AI vừa tạo ra trong bối cảnh vận tốc 500 dặm/giờ"
-    },
-    "summary": {
-      "en": "How to understand what AI wrote: For beginners! Avoid lack of dopamine, mental atrophy,",
-      "vi": "Làm thế nào để hiểu những gì AI đã viết: Dành cho người mới bắt đầu! Tránh tình trạng thiếu dopamin, teo tâm thần,"
-    },
-    "categories": [
-      "ai"
-    ],
-    "tags": [],
-    "difficulty": "medium",
-    "score": 0.74,
-    "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    },
-    "hidden": false,
-    "slug": "hieu-nhung-gi-ai-vua-tao-ra-trong-boi-canh-van-toc-500-damgi-b302cd"
   },
   "b62740fe7dece39d": {
     "id": "b62740fe7dece39d",
@@ -36244,42 +36435,6 @@
     },
     "hidden": false
   },
-  "a3aec8177249f1ba": {
-    "id": "a3aec8177249f1ba",
-    "url": "https://genk.vn/loi-khuyen-quan-trong-ma-nhung-nguoi-dung-google-maps-ngoai-tuyen-nen-biet-165261005110833462.chn",
-    "source": {
-      "id": "genk",
-      "name": "GenK Thủ Thuật",
-      "site_url": "https://genk.vn",
-      "kind": "tips",
-      "content_type": "article"
-    },
-    "author": null,
-    "published_at": "2026-10-05T04:18:00+00:00",
-    "fetched_at": "2026-10-29T06:55:21.278157+00:00",
-    "original_lang": "vi",
-    "title": {
-      "vi": "Lời khuyên quan trọng mà những người dùng Google Maps ngoại tuyến nên biết",
-      "en": "Important tips that offline Google Maps users should know"
-    },
-    "summary": {
-      "vi": "Google Maps ngoại tuyến không phải là một phiên bản hoàn hảo.",
-      "en": "Offline Google Maps is not a perfect version."
-    },
-    "categories": [
-      "windows"
-    ],
-    "tags": [],
-    "difficulty": null,
-    "score": 0.54,
-    "howto": false,
-    "reading_time_min": 1,
-    "translated": {
-      "en": "machine"
-    },
-    "hidden": false,
-    "slug": "loi-khuyen-quan-trong-ma-nhung-nguoi-dung-google-maps-ngoai-a3aec8"
-  },
   "5f14c29ca41dcbe8": {
     "id": "5f14c29ca41dcbe8",
     "slug": "debloating-an-android-tv-with-claude-code-5f14c2",
@@ -36569,9 +36724,9 @@
     "hidden": false,
     "slug": "ikea-co-cach-mua-do-noi-that-tot-hon-la-cuon-trang-san-pham-0f61e1"
   },
-  "de7b7e50d713f055": {
-    "id": "de7b7e50d713f055",
-    "url": "https://genk.vn/vi-sao-khong-nen-su-dung-khuon-mat-van-tay-de-mo-khoa-dien-thoai-1652610011748567.chn",
+  "a3aec8177249f1ba": {
+    "id": "a3aec8177249f1ba",
+    "url": "https://genk.vn/loi-khuyen-quan-trong-ma-nhung-nguoi-dung-google-maps-ngoai-tuyen-nen-biet-165261005110833462.chn",
     "source": {
       "id": "genk",
       "name": "GenK Thủ Thuật",
@@ -36580,16 +36735,16 @@
       "content_type": "article"
     },
     "author": null,
-    "published_at": "2026-10-01T12:36:00+00:00",
+    "published_at": "2026-10-05T04:18:00+00:00",
     "fetched_at": "2026-10-29T06:55:21.278157+00:00",
     "original_lang": "vi",
     "title": {
-      "vi": "Vì sao không nên sử dụng khuôn mặt, vân tay để mở khóa điện thoại?",
-      "en": "Why shouldn't you use your face or fingerprint to unlock your phone?"
+      "vi": "Lời khuyên quan trọng mà những người dùng Google Maps ngoại tuyến nên biết",
+      "en": "Important tips that offline Google Maps users should know"
     },
     "summary": {
-      "vi": "Sử dụng vân tay, khuôn mặt để mở khóa điện thoại tồn tại những rủi ro gì?",
-      "en": "What are the risks of using fingerprints and face to unlock the phone?"
+      "vi": "Google Maps ngoại tuyến không phải là một phiên bản hoàn hảo.",
+      "en": "Offline Google Maps is not a perfect version."
     },
     "categories": [
       "windows"
@@ -36603,7 +36758,7 @@
       "en": "machine"
     },
     "hidden": false,
-    "slug": "vi-sao-khong-nen-su-dung-khuon-mat-van-tay-de-mo-khoa-dien-t-de7b7e"
+    "slug": "loi-khuyen-quan-trong-ma-nhung-nguoi-dung-google-maps-ngoai-a3aec8"
   },
   "51f8dcdc7f9b270d": {
     "id": "51f8dcdc7f9b270d",
@@ -36678,30 +36833,30 @@
     "hidden": false,
     "slug": "toi-da-biet-duoc-tinh-nang-dat-lai-pc-nay-thuc-su-co-trong-w-8099aa"
   },
-  "657c1b7c5a36fe10": {
-    "id": "657c1b7c5a36fe10",
-    "url": "https://linuxhandbook.com/newsletter/26-15",
+  "de7b7e50d713f055": {
+    "id": "de7b7e50d713f055",
+    "url": "https://genk.vn/vi-sao-khong-nen-su-dung-khuon-mat-van-tay-de-mo-khoa-dien-thoai-1652610011748567.chn",
     "source": {
-      "id": "linuxhandbook",
-      "name": "Linux Handbook",
-      "site_url": "https://linuxhandbook.com",
+      "id": "genk",
+      "name": "GenK Thủ Thuật",
+      "site_url": "https://genk.vn",
       "kind": "tips",
       "content_type": "article"
     },
-    "author": "Abhishek Prakash",
-    "published_at": "2026-10-16T12:34:23+00:00",
-    "fetched_at": "2026-10-29T04:55:47.488469+00:00",
-    "original_lang": "en",
+    "author": null,
+    "published_at": "2026-10-01T12:36:00+00:00",
+    "fetched_at": "2026-10-29T06:55:21.278157+00:00",
+    "original_lang": "vi",
     "title": {
-      "en": "LHB Linux Digest #26.15: Taming stderr, Cybersecurity Certification and More",
-      "vi": "LHB Linux Digest #26.15: Thuần hóa stderr, Chứng nhận an ninh mạng và hơn thế nữa"
+      "vi": "Vì sao không nên sử dụng khuôn mặt, vân tay để mở khóa điện thoại?",
+      "en": "Why shouldn't you use your face or fingerprint to unlock your phone?"
     },
     "summary": {
-      "en": "Errors are output too. Learn where they go.",
-      "vi": "Lỗi cũng xuất hiện. Tìm hiểu xem họ đi đâu."
+      "vi": "Sử dụng vân tay, khuôn mặt để mở khóa điện thoại tồn tại những rủi ro gì?",
+      "en": "What are the risks of using fingerprints and face to unlock the phone?"
     },
     "categories": [
-      "linux"
+      "windows"
     ],
     "tags": [],
     "difficulty": null,
@@ -36709,10 +36864,10 @@
     "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": "machine"
+      "en": "machine"
     },
     "hidden": false,
-    "slug": "lhb-linux-digest-2615-thuan-hoa-stderr-chung-nhan-an-ninh-ma-657c1b"
+    "slug": "vi-sao-khong-nen-su-dung-khuon-mat-van-tay-de-mo-khoa-dien-t-de7b7e"
   },
   "e3b74b75e702204f": {
     "id": "e3b74b75e702204f",
@@ -36749,6 +36904,42 @@
     },
     "hidden": false,
     "slug": "bay-gio-toi-thuc-hien-hau-het-moi-cong-viec-pdf-kho-chiu-tre-e3b74b"
+  },
+  "657c1b7c5a36fe10": {
+    "id": "657c1b7c5a36fe10",
+    "url": "https://linuxhandbook.com/newsletter/26-15",
+    "source": {
+      "id": "linuxhandbook",
+      "name": "Linux Handbook",
+      "site_url": "https://linuxhandbook.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Abhishek Prakash",
+    "published_at": "2026-10-16T12:34:23+00:00",
+    "fetched_at": "2026-10-29T04:55:47.488469+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "LHB Linux Digest #26.15: Taming stderr, Cybersecurity Certification and More",
+      "vi": "LHB Linux Digest #26.15: Thuần hóa stderr, Chứng nhận an ninh mạng và hơn thế nữa"
+    },
+    "summary": {
+      "en": "Errors are output too. Learn where they go.",
+      "vi": "Lỗi cũng xuất hiện. Tìm hiểu xem họ đi đâu."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 0.54,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false,
+    "slug": "lhb-linux-digest-2615-thuan-hoa-stderr-chung-nhan-an-ninh-ma-657c1b"
   },
   "7c214f2efd884062": {
     "id": "7c214f2efd884062",
