@@ -4121,7 +4121,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "77e32da8e58573a6": {
@@ -7733,6 +7733,82 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "bfeb6b3659b3a5e2": {
+    "id": "bfeb6b3659b3a5e2",
+    "slug": "the-best-android-calendar-app-isnt-on-the-play-store-heres-h-bfeb6b",
+    "url": "https://www.androidauthority.com/best-android-calendar-app-not-on-play-store-3745874",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Dhruv Bhutani",
+    "published_at": "2026-12-19T10:00:06+00:00",
+    "fetched_at": "2026-12-19T14:19:41.776090+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "The best Android calendar app isn’t on the Play Store. Here’s how to install it",
+      "vi": "The best Android calendar app isn’t on the Play Store. Here’s how to install it"
+    },
+    "summary": {
+      "en": "I tried over a dozen calendar apps before settling on MA Calendar. Here’s why I think it’s worth installing.",
+      "vi": "I tried over a dozen calendar apps before settling on MA Calendar. Here’s why I think it’s worth installing."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "628588c4c4ef8887": {
+    "id": "628588c4c4ef8887",
+    "slug": "our-favorite-installer-things-of-2026-628588",
+    "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+    "source": {
+      "id": "theverge",
+      "name": "The Verge",
+      "site_url": "https://www.theverge.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "David Pierce",
+    "published_at": "2026-12-19T13:00:00+00:00",
+    "fetched_at": "2026-12-19T14:19:41.776090+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Our favorite Installer things of 2026",
+      "vi": "Our favorite Installer things of 2026"
+    },
+    "summary": {
+      "en": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers…",
+      "vi": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers…"
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "009d89703dd91abd": {
@@ -14758,39 +14834,47 @@
       "vi": "machine"
     }
   },
-  "c80c5fcac2e3fe98": {
-    "id": "c80c5fcac2e3fe98",
-    "slug": "euro-office-the-onlyoffice-fork-now-has-a-desktop-app-c80c5f",
-    "url": "https://www.omgubuntu.co.uk/2026/11/euro-office-desktop-apps-nextcloud",
+  "4d30ac95af0737da": {
+    "id": "4d30ac95af0737da",
+    "slug": "1-4d30ac",
+    "url": "https://sspai.com/post/121048",
     "source": {
-      "id": "omgubuntu",
-      "name": "OMG! Ubuntu!",
-      "site_url": "https://www.omgubuntu.co.uk",
-      "kind": "tips",
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
       "content_type": "article"
     },
-    "author": "Joey Sneddon",
-    "published_at": "2026-11-13T20:14:18+00:00",
-    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
-    "original_lang": "en",
+    "author": "少数派编辑部",
+    "published_at": "2026-12-19T13:00:00+00:00",
+    "fetched_at": "2026-12-19T14:19:41.776090+00:00",
+    "original_lang": "zh-CN",
     "title": {
-      "en": "Euro-Office, the ONLYOFFICE fork, now has a desktop app",
-      "vi": "Euro-Office, nhánh DUY NHẤT, hiện có ứng dụng dành cho máy tính để bàn"
+      "zh-CN": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
+      "vi": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
+      "en": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点"
     },
     "summary": {
-      "en": "Euro-Office, the Nextcloud-backed fork of ONLYOFFICE, is now available to download and install on desktops as Nextcloud Office Desktop. Announced in March 2026, Euro-Office is a European-based alternative to Microsoft 365 and a fork of ONLYOFFICE. It’s currently something users…",
-      "vi": "Euro-Office, một nhánh của ONLYOFFICE được Nextcloud hỗ trợ, hiện có sẵn để tải xuống và cài đặt trên máy tính để bàn dưới dạng Nextcloud Office Desktop. Được công bố vào tháng 3 năm 2026, Euro-Office là một giải pháp thay thế cho Microsoft 365 có trụ sở tại Châu Âu và là một nhánh của ONLYOFFICE. Hiện tại nó là thứ…"
+      "zh-CN": "过去几年，围绕鸿蒙生态的讨论，大多集中在两个问题上——有多少人在使用鸿蒙，又有多少应用完成了鸿蒙适配。放在鸿蒙独立发展之初，这两个问题几乎决定了一个新兴操作系统能否站稳脚跟。用户在意的是换一部手机之后 ... 查看全文",
+      "vi": "过去几年，围绕鸿蒙生态的讨论，大多集中在两个问题上——有多少人在使用鸿蒙，又有多少应用完成了鸿蒙适配。放在鸿蒙独立发展之初，这两个问题几乎决定了一个新兴操作系统能否站稳脚跟。用户在意的是换一部手机之后 ... 查看全文",
+      "en": "过去几年，围绕鸿蒙生态的讨论，大多集中在两个问题上——有多少人在使用鸿蒙，又有多少应用完成了鸿蒙适配。放在鸿蒙独立发展之初，这两个问题几乎决定了一个新兴操作系统能否站稳脚跟。用户在意的是换一部手机之后 ... 查看全文"
     },
     "categories": [
-      "windows"
+      "android",
+      "dev"
     ],
     "tags": [],
-    "difficulty": "medium",
-    "score": 1.26,
-    "howto": true,
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": "machine"
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
     }
   },
   "e3d02a2f842b1cae": {
@@ -14828,7 +14912,122 @@
       "vi": false
     },
     "translate_attempts": {
+      "vi": 2
+    }
+  },
+  "680f311e539dfa84": {
+    "id": "680f311e539dfa84",
+    "slug": "tip-680f31",
+    "url": "https://sspai.com/prime/story/zhuanglesha-261219",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "少数派编辑部",
+    "published_at": "2026-12-19T07:59:23+00:00",
+    "fetched_at": "2026-12-19T14:19:41.776090+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "装了啥：少数派编辑部的年度应用",
+      "vi": "装了啥：少数派编辑部的年度应用",
+      "en": "装了啥：少数派编辑部的年度应用"
+    },
+    "summary": {
+      "zh-CN": "按：2026年即将结束，各家应用商店的年度应用也已公布。和「官方」的榜单相比，少数派编辑部成员在过去的一年里的「年度最佳应用」有什么不同？我们在编辑部里做了一番征集，以下是我们收到的答案，希望也能给你 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
+      "vi": "按：2026年即将结束，各家应用商店的年度应用也已公布。和「官方」的榜单相比，少数派编辑部成员在过去的一年里的「年度最佳应用」有什么不同？我们在编辑部里做了一番征集，以下是我们收到的答案，希望也能给你 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
+      "en": "按：2026年即将结束，各家应用商店的年度应用也已公布。和「官方」的榜单相比，少数派编辑部成员在过去的一年里的「年度最佳应用」有什么不同？我们在编辑部里做了一番征集，以下是我们收到的答案，希望也能给你 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
+    }
+  },
+  "1ee52e30e5ce247d": {
+    "id": "1ee52e30e5ce247d",
+    "slug": "encrypted-messenger-session-stays-free-for-18m-users-but-its-1ee52e",
+    "url": "https://feed.itsfoss.com/link/24361/17572882/session-fold-token-swap",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Sourav Rudra",
+    "published_at": "2026-12-19T13:12:26+00:00",
+    "fetched_at": "2026-12-19T14:19:41.776090+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Encrypted Messenger Session Stays Free for 1.8M Users, but Its Token Is Being Replaced",
+      "vi": "Encrypted Messenger Session Stays Free for 1.8M Users, but Its Token Is Being Replaced"
+    },
+    "summary": {
+      "en": "Session's core developers now work at Gnosis Guild, the Berlin lab behind Interfold, months after the messenger's funding ran short. The app stays free, but its SESH token is set to become FOLD.",
+      "vi": "Session's core developers now work at Gnosis Guild, the Berlin lab behind Interfold, months after the messenger's funding ran short. The app stays free, but its SESH token is set to become FOLD."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
       "vi": 1
+    }
+  },
+  "c80c5fcac2e3fe98": {
+    "id": "c80c5fcac2e3fe98",
+    "slug": "euro-office-the-onlyoffice-fork-now-has-a-desktop-app-c80c5f",
+    "url": "https://www.omgubuntu.co.uk/2026/11/euro-office-desktop-apps-nextcloud",
+    "source": {
+      "id": "omgubuntu",
+      "name": "OMG! Ubuntu!",
+      "site_url": "https://www.omgubuntu.co.uk",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Joey Sneddon",
+    "published_at": "2026-11-13T20:14:18+00:00",
+    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Euro-Office, the ONLYOFFICE fork, now has a desktop app",
+      "vi": "Euro-Office, nhánh DUY NHẤT, hiện có ứng dụng dành cho máy tính để bàn"
+    },
+    "summary": {
+      "en": "Euro-Office, the Nextcloud-backed fork of ONLYOFFICE, is now available to download and install on desktops as Nextcloud Office Desktop. Announced in March 2026, Euro-Office is a European-based alternative to Microsoft 365 and a fork of ONLYOFFICE. It’s currently something users…",
+      "vi": "Euro-Office, một nhánh của ONLYOFFICE được Nextcloud hỗ trợ, hiện có sẵn để tải xuống và cài đặt trên máy tính để bàn dưới dạng Nextcloud Office Desktop. Được công bố vào tháng 3 năm 2026, Euro-Office là một giải pháp thay thế cho Microsoft 365 có trụ sở tại Châu Âu và là một nhánh của ONLYOFFICE. Hiện tại nó là thứ…"
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.26,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
     }
   },
   "cbfa72c74089ca49": {
@@ -17330,6 +17529,44 @@
       "vi": "machine"
     }
   },
+  "322db84f4958cfb9": {
+    "id": "322db84f4958cfb9",
+    "slug": "your-new-phone-might-not-be-as-new-as-you-think-heres-how-to-322db8",
+    "url": "https://www.androidauthority.com/new-phone-hardware-checklist-3747401",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Robert Triggs",
+    "published_at": "2026-12-19T11:00:01+00:00",
+    "fetched_at": "2026-12-19T14:19:41.776090+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Your new phone might not be as new as you think. Here’s how to check",
+      "vi": "Your new phone might not be as new as you think. Here’s how to check"
+    },
+    "summary": {
+      "en": "How to spot the warning signs of a pre-owned phone.",
+      "vi": "How to spot the warning signs of a pre-owned phone."
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.1,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
   "8a3c70b7b080caca": {
     "id": "8a3c70b7b080caca",
     "slug": "give-your-gaming-setup-a-serious-upgrade-with-the-razer-basi-8a3c70",
@@ -19754,7 +19991,7 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 1
+      "en": 2
     }
   },
   "5de087d0131615ff": {
@@ -19784,6 +20021,46 @@
       "ios"
     ],
     "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": false
+    },
+    "translate_attempts": {
+      "en": 2
+    }
+  },
+  "d7786e3ac82584e0": {
+    "id": "d7786e3ac82584e0",
+    "slug": "nguoi-dung-claude-sap-co-them-nhieu-cach-lam-viec-voi-ai-d7786e",
+    "url": "https://thanhnien.vn/nguoi-dung-claude-sap-co-them-nhieu-cach-lam-viec-voi-ai-18526121911392984.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-19T08:48:00+00:00",
+    "fetched_at": "2026-12-19T14:19:41.776090+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Người dùng Claude sắp có thêm nhiều cách làm việc với AI",
+      "en": "Người dùng Claude sắp có thêm nhiều cách làm việc với AI"
+    },
+    "summary": {
+      "vi": "Anthropic vừa bổ sung loạt tính năng giúp người dùng Claude có thể soạn thảo văn bản, phiên dịch và thực hiện nhiều công việc thông qua giọng nói.",
+      "en": "Anthropic vừa bổ sung loạt tính năng giúp người dùng Claude có thể soạn thảo văn bản, phiên dịch và thực hiện nhiều công việc thông qua giọng nói."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [
+      "claude"
+    ],
     "difficulty": "medium",
     "score": 1.09,
     "howto": true,
@@ -24215,6 +24492,122 @@
     "reading_time_min": 1,
     "translated": {
       "en": "machine"
+    }
+  },
+  "501229afa668b098": {
+    "id": "501229afa668b098",
+    "slug": "scientists-build-edible-noodle-battery-powered-by-gastric-fl-501229",
+    "url": "https://www.tomshardware.com/peripherals/wearable-tech/scientists-build-edible-noodle-battery-to-power-implanted-devices-digestible-energy-source-stores-enough-power-to-run-pacemakers-nerve-stimulators-daily",
+    "source": {
+      "id": "tomshardware",
+      "name": "Tom's Hardware",
+      "site_url": "https://www.tomshardware.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Jowi Morales",
+    "published_at": "2026-12-19T11:30:00+00:00",
+    "fetched_at": "2026-12-19T14:19:41.776090+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Scientists build edible 'noodle battery' powered by gastric fluids",
+      "vi": "Scientists build edible 'noodle battery' powered by gastric fluids"
+    },
+    "summary": {
+      "en": "The edible battery uses zinc and gold to store energy and connects to devices implanted in the gastrointestinal tract.",
+      "vi": "The edible battery uses zinc and gold to store energy and connects to devices implanted in the gastrointestinal tract."
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [
+      "battery"
+    ],
+    "difficulty": "medium",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "9fcd39134eb62520": {
+    "id": "9fcd39134eb62520",
+    "slug": "tim-lai-kenh-nuoc-2800-nam-o-jerusalem-giai-bi-an-duong-ham-9fcd39",
+    "url": "https://tinhte.vn/thread/tim-lai-kenh-nuoc-2-800-nam-o-jerusalem-giai-bi-an-duong-ham-tu-nam-1867.4201986",
+    "source": {
+      "id": "tinhte",
+      "name": "Tinh tế",
+      "site_url": "https://tinhte.vn",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Quocxi",
+    "published_at": "2026-12-18T02:07:09+00:00",
+    "fetched_at": "2026-12-19T14:19:41.776090+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Tìm lại kênh nước 2.800 năm ở Jerusalem, giải bí ẩn đường hầm từ năm 1867",
+      "en": "Tìm lại kênh nước 2.800 năm ở Jerusalem, giải bí ẩn đường hầm từ năm 1867"
+    },
+    "summary": {
+      "vi": "Nhiều người khi hình dung về Jerusalem (Israel) thời cổ đại thường nghĩ đến một thành phố nằm rải rác trên các ngọn đồi cao, bị chia cắt bởi những thung lũng sâu như ranh giới tự nhiên. Thế nhưng",
+      "en": "Nhiều người khi hình dung về Jerusalem (Israel) thời cổ đại thường nghĩ đến một thành phố nằm rải rác trên các ngọn đồi cao, bị chia cắt bởi những thung lũng sâu như ranh giới tự nhiên. Thế nhưng"
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": false
+    },
+    "translate_attempts": {
+      "en": 1
+    }
+  },
+  "688c67ce2921faac": {
+    "id": "688c67ce2921faac",
+    "slug": "google-bi-buoc-hoan-tien-vi-tang-gia-youtube-premium-trai-ph-688c67",
+    "url": "https://thanhnien.vn/google-bi-buoc-hoan-tien-vi-tang-gia-youtube-premium-trai-phep-185261219100810521.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-19T08:57:00+00:00",
+    "fetched_at": "2026-12-19T14:19:41.776090+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Google bị buộc hoàn tiền vì tăng giá YouTube Premium trái phép",
+      "en": "Google bị buộc hoàn tiền vì tăng giá YouTube Premium trái phép"
+    },
+    "summary": {
+      "vi": "Google bị buộc phải hoàn tiền từ đợt điều chỉnh phí năm 2023 cho gói YouTube Premium và xin chấp thuận rõ ràng trước lần tăng giá tiếp theo, theo TechSpot.",
+      "en": "Google bị buộc phải hoàn tiền từ đợt điều chỉnh phí năm 2023 cho gói YouTube Premium và xin chấp thuận rõ ràng trước lần tăng giá tiếp theo, theo TechSpot."
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": false
+    },
+    "translate_attempts": {
+      "en": 1
     }
   },
   "d9c39429d489eec5": {
@@ -32870,7 +33263,7 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 1
+      "en": 2
     }
   },
   "c83e4a34493e1229": {
