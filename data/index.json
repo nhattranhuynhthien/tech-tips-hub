@@ -4048,6 +4048,44 @@
       "vi": "machine"
     }
   },
+  "798724f3eb70f8e4": {
+    "id": "798724f3eb70f8e4",
+    "slug": "ket-qua-dieu-tra-ve-su-co-zunjie-v800-da-duoc-cong-bo-cctv-d-798724",
+    "url": "https://www.ithome.com/1/044/392.htm",
+    "source": {
+      "id": "ithome-cn",
+      "name": "IT之家",
+      "site_url": "https://www.ithome.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-19T01:52:59+00:00",
+    "fetched_at": "2026-12-19T02:18:40.616348+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "“尊界 V800 事件”调查结果发布，央视详解如何明确断裂原因是在结构强度设计上",
+      "vi": "Kết quả điều tra về \"Sự cố Zunjie V800\" đã được công bố. CCTV đã giải thích chi tiết cách xác định nguyên nhân gãy xương trong thiết kế cường độ kết cấu.",
+      "en": "The investigation results of the \"Zunjie V800 Incident\" were released. CCTV explained in detail how to determine the cause of the fracture in the structural strength design."
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 19 日消息，据央视新闻报道，日前，国内某平台发布视频，三台尊界 V800 在每小时 100 公里到 0 紧急制动测试中，出现制动踏板支架断裂，迅速引发广泛关注。今天，工业和信息化部、中央网信办、市场监管总局联合成立的调查组公布了此次事件的调查结果。 调查结果显示， 制动踏板“结构强度设计”存在问题，是导致此次断裂的原因 ；同时，制造工艺没有问题，包括环境与老化也不是事件的成因…",
+      "vi": "IT House ngày 19/12 đưa tin, theo CCTV News, một nền tảng trong nước mới đây đã tung ra một đoạn video cho thấy khung bàn đạp phanh của Santai Zunjie V800 bị gãy trong quá trình thử nghiệm phanh khẩn cấp ở tốc độ 100 km/h về 0, nhanh chóng thu hút sự chú ý rộng rãi. Hôm nay, một nhóm điều tra do Bộ Công nghiệp và Công…",
+      "en": "IT House reported on December 19 that according to CCTV News, a domestic platform recently released a video showing that the brake pedal bracket of Santai Zunjie V800 broke during the 100 kilometers per hour to 0 emergency braking test, which quickly attracted widespread attention. Today, an investigation team jointly…"
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
   "77e32da8e58573a6": {
     "id": "77e32da8e58573a6",
     "slug": "sap-xep-va-truyen-dat-thong-tin-phuc-tap-bang-danh-sach-duoc-77e32d",
@@ -7537,6 +7575,120 @@
       "macos"
     ],
     "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "940851ecc5c2c7f3": {
+    "id": "940851ecc5c2c7f3",
+    "slug": "apple-cites-openais-own-defense-against-xai-in-bid-to-dismis-940851",
+    "url": "https://9to5mac.com/2026/12/18/apple-cites-openais-own-defense-against-xai-in-bid-to-dismiss-countersuit",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Marcus Mendes",
+    "published_at": "2026-12-19T01:54:37+00:00",
+    "fetched_at": "2026-12-19T02:18:40.616348+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Apple cites OpenAI’s own defense against xAI in bid to dismiss countersuit",
+      "vi": "Apple trích dẫn lời biện hộ của chính OpenAI chống lại xAI nhằm bác bỏ vụ kiện ngược lại"
+    },
+    "summary": {
+      "en": "Apple has filed a motion to dismiss OpenAI’s counterclaims of trade secret theft and unfair competition in the lawsuit it brought against the ChatGPT maker earlier this year. Here are the details.",
+      "vi": "Apple đã đệ trình kiến ​​nghị bác bỏ các cáo buộc phản tố của OpenAI về hành vi trộm cắp bí mật thương mại và cạnh tranh không lành mạnh trong vụ kiện mà hãng này đưa ra chống lại nhà sản xuất ChatGPT vào đầu năm nay. Dưới đây là chi tiết."
+    },
+    "categories": [
+      "ai",
+      "macos"
+    ],
+    "tags": [
+      "chatgpt"
+    ],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "3b211ce87d49ddab": {
+    "id": "3b211ce87d49ddab",
+    "slug": "how-to-enable-the-gemini-apps-deeper-google-messages-integra-3b211c",
+    "url": "https://9to5google.com/2026/12/18/gemini-integration-google-messages-android",
+    "source": {
+      "id": "9to5google",
+      "name": "9to5Google",
+      "site_url": "https://9to5google.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Abner Li",
+    "published_at": "2026-12-18T23:41:00+00:00",
+    "fetched_at": "2026-12-19T02:18:40.616348+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "How to enable the Gemini app’s deeper Google Messages integration on Android",
+      "vi": "Cách kích hoạt tích hợp Google Messages sâu hơn của ứng dụng Gemini trên Android"
+    },
+    "summary": {
+      "en": "As previewed with the Gemini agent announcement earlier this week, Google is rolling out a deeper integration for Google Messages on Android.",
+      "vi": "Như được xem trước trong thông báo của đại lý Gemini vào đầu tuần này, Google đang triển khai tính năng tích hợp sâu hơn cho Google Messages trên Android."
+    },
+    "categories": [
+      "android",
+      "ai"
+    ],
+    "tags": [
+      "gemini"
+    ],
+    "difficulty": "easy",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "92b78ba7f8d59ce7": {
+    "id": "92b78ba7f8d59ce7",
+    "slug": "linux-app-support-fixes-one-of-the-googlebooks-biggest-probl-92b78b",
+    "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+    "source": {
+      "id": "theverge",
+      "name": "The Verge",
+      "site_url": "https://www.theverge.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Stevie Bonifield",
+    "published_at": "2026-12-18T23:47:42+00:00",
+    "fetched_at": "2026-12-19T02:18:40.616348+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "vi": "Hỗ trợ ứng dụng Linux khắc phục một trong những vấn đề lớn nhất của Googlebooks"
+    },
+    "summary": {
+      "en": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for…",
+      "vi": "Googlebooks cuối cùng cũng có thứ mà lẽ ra họ nên ra mắt: phiên bản Chrome đầy đủ dành cho máy tính để bàn. Khi chúng tôi thử nghiệm một số Googlebook đầu tiên vào đầu năm nay, chúng chỉ giới hạn ở các trình duyệt di động. Phiên bản Chrome dành cho Android mà họ cung cấp có hỗ trợ cho…"
+    },
+    "categories": [
+      "linux",
+      "browser"
+    ],
+    "tags": [
+      "chrome"
+    ],
     "difficulty": "medium",
     "score": 1.41,
     "howto": true,
@@ -15310,6 +15462,43 @@
       "ai"
     ],
     "tags": [],
+    "difficulty": "easy",
+    "score": 1.19,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "523255cd5e3320b7": {
+    "id": "523255cd5e3320b7",
+    "slug": "6-cai-dat-nguoi-dung-nen-doi-ngay-tren-iphone-18-pro-523255",
+    "url": "https://thanhnien.vn/6-cai-dat-nguoi-dung-nen-doi-ngay-tren-iphone-18-pro-185261218130402218.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-19T01:54:00+00:00",
+    "fetched_at": "2026-12-19T02:18:40.616348+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "6 cài đặt người dùng nên đổi ngay trên iPhone 18 Pro",
+      "en": "6 settings users should change immediately on iPhone 18 Pro"
+    },
+    "summary": {
+      "vi": "Thay vì chỉ khôi phục bản sao lưu cũ, người dùng cần chủ động tinh chỉnh một số thiết lập quan trọng để khai thác trọn vẹn các nâng cấp trên iPhone 18 Pro.",
+      "en": "Instead of just restoring the old backup, users need to proactively tweak some important settings to fully exploit the upgrades on iPhone 18 Pro."
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [
+      "tinh chỉnh"
+    ],
     "difficulty": "easy",
     "score": 1.19,
     "howto": true,

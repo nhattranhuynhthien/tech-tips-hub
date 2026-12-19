@@ -1,17 +1,5 @@
 [
   {
-    "id": "f5a1df83d41d0b10",
-    "title": "Bỏ qua các nhà bảo trì hạt nhân Linux trong 7 ngày và báo cáo bảo mật của bạn sẽ bị hủy",
-    "featured_at": "2026-12-04T10:21:40.487259+00:00",
-    "date": "2026-12-04"
-  },
-  {
-    "id": "00f3262e545e4404",
-    "title": "Chạy bất kỳ PyTorch LLM nào nguyên bản trên Google TPU: Hướng dẫn Zero-to-Hero về TorchTPU (Phần 1)",
-    "featured_at": "2026-12-05T01:55:23.548781+00:00",
-    "date": "2026-12-05"
-  },
-  {
     "id": "338a7ba8690a2ee3",
     "title": "Công ty có trụ sở tại Vương quốc Anh này đang mang lại cho chúng tôi hy vọng về Đồng hồ GPS nguồn mở dành cho các nhà xây dựng",
     "featured_at": "2026-12-06T01:04:16.976568+00:00",
@@ -88,5 +76,11 @@
     "title": "Làm cho Ubuntu Scraper Proxy của bạn nhận biết được mà không làm hỏng mọi thứ",
     "featured_at": "2026-12-18T00:48:24.686879+00:00",
     "date": "2026-12-18"
+  },
+  {
+    "id": "507a19ab9a588904",
+    "title": "Nhiệm vụ của máy nhắn tin",
+    "featured_at": "2026-12-19T02:19:19.452604+00:00",
+    "date": "2026-12-19"
   }
 ]
