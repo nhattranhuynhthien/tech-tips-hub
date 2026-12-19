@@ -4166,7 +4166,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "55036d1e032c3743": {
@@ -4204,7 +4204,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "77e32da8e58573a6": {
@@ -7853,7 +7853,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-20T22:18:50+00:00"
     }
   },
   "628588c4c4ef8887": {
@@ -7891,7 +7894,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-20T22:18:50+00:00"
     }
   },
   "f72fb20a3e3b9ac5": {
@@ -7932,7 +7938,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "634defb86e74fbba": {
@@ -7973,7 +7979,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "009d89703dd91abd": {
@@ -10852,6 +10858,45 @@
     "categories": [
       "ios",
       "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 2
+    }
+  },
+  "b39cef206cdaac53": {
+    "id": "b39cef206cdaac53",
+    "slug": "apple-says-its-siri-team-is-building-the-next-generation-of-b39cef",
+    "url": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Zac Hall",
+    "published_at": "2026-12-19T22:11:01+00:00",
+    "fetched_at": "2026-12-19T22:18:17.350226+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Apple says its Siri team is building the ‘next generation of agents’",
+      "vi": "Apple says its Siri team is building the ‘next generation of agents’"
+    },
+    "summary": {
+      "en": "Apple’s Siri team is apparently building AI agents designed to run on devices like the iPhone. In a new job listing, Apple says it is “building the next generation of agents and deploying them at the largest customer scale in the world.”",
+      "vi": "Apple’s Siri team is apparently building AI agents designed to run on devices like the iPhone. In a new job listing, Apple says it is “building the next generation of agents and deploying them at the largest customer scale in the world.”"
+    },
+    "categories": [
+      "ios",
+      "macos"
     ],
     "tags": [],
     "difficulty": "medium",
@@ -15077,8 +15122,12 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 2,
-      "en": 2
+      "vi": 3,
+      "en": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-20T22:18:44+00:00",
+      "en": "2026-12-20T22:18:46+00:00"
     }
   },
   "e3d02a2f842b1cae": {
@@ -15160,8 +15209,12 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 2,
-      "en": 2
+      "vi": 3,
+      "en": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-20T22:18:44+00:00",
+      "en": "2026-12-20T22:18:46+00:00"
     }
   },
   "1ee52e30e5ce247d": {
@@ -15199,7 +15252,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-20T22:18:57+00:00"
     }
   },
   "c80c5fcac2e3fe98": {
@@ -17771,7 +17827,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-20T22:18:55+00:00"
     }
   },
   "8a3c70b7b080caca": {
@@ -20282,7 +20341,10 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 2
+      "en": 3
+    },
+    "translate_next_retry": {
+      "en": "2026-12-20T22:19:00+00:00"
     }
   },
   "db85abacb121d037": {
@@ -24744,7 +24806,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-20T22:18:55+00:00"
     }
   },
   "9fcd39134eb62520": {
@@ -24782,7 +24847,10 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 2
+      "en": 3
+    },
+    "translate_next_retry": {
+      "en": "2026-12-20T22:19:00+00:00"
     }
   },
   "688c67ce2921faac": {
@@ -24820,7 +24888,10 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 2
+      "en": 3
+    },
+    "translate_next_retry": {
+      "en": "2026-12-20T22:19:00+00:00"
     }
   },
   "d9c39429d489eec5": {
@@ -34348,7 +34419,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "b5dd38c1b651141f": {
