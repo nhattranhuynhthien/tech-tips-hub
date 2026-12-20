@@ -4213,6 +4213,44 @@
       "vi": "2026-12-21T01:07:12+00:00"
     }
   },
+  "e3e37901452b1353": {
+    "id": "e3e37901452b1353",
+    "slug": "bo-tan-nhiet-lam-mat-bang-khong-khi-dau-tien-cua-lingrui-inn-e3e379",
+    "url": "https://www.ithome.com/1/044/705.htm",
+    "source": {
+      "id": "ithome-cn",
+      "name": "IT之家",
+      "site_url": "https://www.ithome.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-20T05:05:41+00:00",
+    "fetched_at": "2026-12-20T06:35:45.890337+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "零锐创新首款风冷散热器 NEX A61 ARGB 上架：AMD AM5 平台专属积热优化，169 元起",
+      "vi": "Bộ tản nhiệt làm mát bằng không khí đầu tiên của Lingrui Innovation NEX A61 ARGB hiện đã có sẵn: tối ưu hóa tích lũy nhiệt độc quyền cho nền tảng AMD AM5, bắt đầu từ 169 nhân dân…",
+      "en": "Lingrui Innovation’s first air-cooled radiator NEX A61 ARGB is now available: exclusive heat accumulation optimization for AMD AM5 platform, starting from 169 yuan"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 20 日消息，零锐创新现已在京东上架了旗下首款风冷散热器 NEX A61 ARGB，该产品为单塔双风扇设计，提供 AM5 平台专属优化， 其中黑色定价为 179 元（首发价 169 元），白色定价为 189 元（首发价 179 元） 。 系列散热器塔顶盖采用拉丝金属设计，带有品牌 Logo，风扇提供 ARGB 灯效。其配备 6 根热管，铜管底部采用热管直触和定制三并管排布设计，号称专门为 AMD AM5 平台优化，能够攻克积热问题。除此之外也兼容 Intel LGA 1851/1700/1200/115X 及 AMD AM4 平台…",
+      "vi": "IT House đã báo cáo vào ngày 20 tháng 12 rằng Lingrui Innovation hiện đã ra mắt bộ tản nhiệt làm mát bằng không khí đầu tiên NEX A61 ARGB trên JD.com. Sản phẩm này có thiết kế quạt kép một tháp và cung cấp khả năng tối ưu hóa độc quyền cho nền tảng AM5. Giá đen là 179 nhân dân tệ (giá ban đầu 169 nhân dân tệ), và giá…",
+      "en": "IT House reported on December 20 that Lingrui Innovation has now launched its first air-cooled radiator NEX A61 ARGB on JD.com. This product is a single-tower dual-fan design and provides exclusive optimization for the AM5 platform. The black price is 179 yuan (initial price 169 yuan), and the white price is 189 yuan…"
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
   "77e32da8e58573a6": {
     "id": "77e32da8e58573a6",
     "slug": "sap-xep-va-truyen-dat-thong-tin-phuc-tap-bang-danh-sach-duoc-77e32d",
@@ -10903,11 +10941,11 @@
     "original_lang": "en",
     "title": {
       "en": "Apple says its Siri team is building the ‘next generation of agents’",
-      "vi": "Apple says its Siri team is building the ‘next generation of agents’"
+      "vi": "Apple cho biết nhóm Siri của họ đang xây dựng 'thế hệ đại lý tiếp theo'"
     },
     "summary": {
       "en": "Apple’s Siri team is apparently building AI agents designed to run on devices like the iPhone. In a new job listing, Apple says it is “building the next generation of agents and deploying them at the largest customer scale in the world.”",
-      "vi": "Apple’s Siri team is apparently building AI agents designed to run on devices like the iPhone. In a new job listing, Apple says it is “building the next generation of agents and deploying them at the largest customer scale in the world.”"
+      "vi": "Nhóm Siri của Apple dường như đang xây dựng các tác nhân AI được thiết kế để chạy trên các thiết bị như iPhone. Trong danh sách việc làm mới, Apple cho biết họ đang “xây dựng thế hệ đại lý tiếp theo và triển khai họ ở quy mô khách hàng lớn nhất trên thế giới”."
     },
     "categories": [
       "ios",
@@ -10919,10 +10957,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 2
+      "vi": "machine"
     }
   },
   "73d60418285cd4ad": {
@@ -15271,6 +15306,43 @@
     },
     "translate_next_retry": {
       "vi": "2026-12-20T22:18:57+00:00"
+    }
+  },
+  "d546ebfa9de8bdda": {
+    "id": "d546ebfa9de8bdda",
+    "slug": "i-got-an-app-on-flathub-it-took-16-days-4-pull-requests-and-d546eb",
+    "url": "https://feed.itsfoss.com/link/24361/17573122/getting-app-on-flathub",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Igor Giamoniano",
+    "published_at": "2026-12-20T06:09:00+00:00",
+    "fetched_at": "2026-12-20T06:35:45.890337+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "I Got an App on Flathub. It Took 16 Days, 4 Pull Requests, and Cloudflare Got in the Way",
+      "vi": "Tôi có một ứng dụng trên Flathub. Phải mất 16 ngày, 4 yêu cầu kéo và Cloudflare đã cản trở"
+    },
+    "summary": {
+      "en": "Porting Ashy Terminal to Flathub exposed an SSH bug that also hit people who never use Flatpak. The cause: a file path that was 21 bytes too long.",
+      "vi": "Việc chuyển Ashy Terminal sang Flathub đã phát hiện ra một lỗi SSH cũng ảnh hưởng đến những người không bao giờ sử dụng Flatpak. Nguyên nhân: đường dẫn tệp quá dài 21 byte."
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [
+      "terminal"
+    ],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
     }
   },
   "c80c5fcac2e3fe98": {
@@ -20398,6 +20470,80 @@
       "vi": "machine"
     },
     "hidden": false
+  },
+  "97721437a5463a62": {
+    "id": "97721437a5463a62",
+    "slug": "microsoft-sua-loi-may-tinh-windows-cu-khong-duoc-bao-ve-truo-977214",
+    "url": "https://thanhnien.vn/microsoft-sua-loi-may-tinh-windows-cu-khong-duoc-bao-ve-truoc-virus-185261219104724382.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-20T03:43:00+00:00",
+    "fetched_at": "2026-12-20T06:35:45.890337+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Microsoft sửa lỗi máy tính Windows cũ không được bảo vệ trước virus",
+      "en": "Microsoft fixes old Windows computers that are not protected against viruses"
+    },
+    "summary": {
+      "vi": "Bản cập nhật mới đã xử lý sự cố tương thích khiến nhiều máy tính Windows 10 dùng chip cũ không được bảo vệ trước các loại virus mới.",
+      "en": "The new update has resolved a compatibility issue that left many Windows 10 computers with older chips unprotected against new viruses."
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [
+      "sửa lỗi"
+    ],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "773f150348b03a4d": {
+    "id": "773f150348b03a4d",
+    "slug": "dung-chatgpt-de-tu-bao-chua-mot-nguoi-dan-ong-gap-rac-roi-ph-773f15",
+    "url": "https://thanhnien.vn/dung-chatgpt-de-tu-bao-chua-mot-nguoi-dan-ong-gap-rac-roi-phap-ly-185261219105708245.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-20T02:15:00+00:00",
+    "fetched_at": "2026-12-20T06:35:45.890337+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Dùng ChatGPT để tự bào chữa, một người đàn ông gặp rắc rối pháp lý",
+      "en": "Using ChatGPT to defend himself, a man got into legal trouble"
+    },
+    "summary": {
+      "vi": "Một người đàn ông Mỹ sử dụng AI để đối đầu Airbnb tại tòa, nhưng cách công cụ này tiếp cận tài liệu mật lại khiến ông bị xử lý.",
+      "en": "An American man used AI to confront Airbnb in court, but the way the tool accessed confidential documents caused him to be punished."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [
+      "chatgpt"
+    ],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
+    }
   },
   "a7a4443eb612c81a": {
     "id": "a7a4443eb612c81a",
@@ -36875,6 +37021,41 @@
     "hidden": false,
     "slug": "tai-nghe-khong-day-cua-ban-co-ngay-het-han-nhung-cap-tai-ngh-6353f8"
   },
+  "0e11f777c182ce94": {
+    "id": "0e11f777c182ce94",
+    "slug": "may-anh-may-quay-yeu-thich-sony-a7-mark-v-0e11f7",
+    "url": "https://tinhte.vn/thread/may-anh-may-quay-yeu-thich-sony-a7-mark-v.4192522",
+    "source": {
+      "id": "tinhte",
+      "name": "Tinh tế",
+      "site_url": "https://tinhte.vn",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Tinh tế Bình Chọn",
+    "published_at": "2026-11-14T12:15:34+00:00",
+    "fetched_at": "2026-12-20T06:35:45.890337+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Máy ảnh, máy quay yêu thích - Sony A7 Mark V",
+      "en": "Favorite camera and camcorder - Sony A7 Mark V"
+    },
+    "summary": {
+      "vi": "Hạng mục Máy ảnh, máy quay yêu thích năm nay tạo nên cuộc rượt đuổi căng thẳng nhất ở nhóm sáng tạo nội dung khi ba vị trí đầu chỉ cách nhau tối đa 0.3 điểm phần trăm. Sony A7 V về nhất với 15.6%,",
+      "en": "This year's favorite cameras and camcorders category creates the most intense chase in the content creation group when the top three positions are only separated by a maximum of 0.3 percentage points. Sony A7 V came in first with 15.6%,"
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 0.57,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
+    }
+  },
   "60d519cdefb3958d": {
     "id": "60d519cdefb3958d",
     "url": "https://www.makeuseof.com/make-wi-fi-feel-fast-with-metered-connection-windows-11",
@@ -36911,42 +37092,6 @@
     },
     "hidden": false,
     "slug": "toi-da-dat-wi-fi-cua-minh-o-che-do-do-theo-luong-du-lieu-tro-60d519"
-  },
-  "fa62f87463ae5def": {
-    "id": "fa62f87463ae5def",
-    "url": "https://genk.vn/loi-khuyen-cho-nguoi-vua-chuyen-khoan-cho-lua-dao-lam-ngay-5-viec-sau-trong-30-phut-dau-de-han-che-mat-tien-165261018175612162.chn",
-    "source": {
-      "id": "genk",
-      "name": "GenK Thủ Thuật",
-      "site_url": "https://genk.vn",
-      "kind": "tips",
-      "content_type": "article"
-    },
-    "author": null,
-    "published_at": "2026-10-18T11:25:00+00:00",
-    "fetched_at": "2026-10-29T06:55:21.278157+00:00",
-    "original_lang": "vi",
-    "title": {
-      "vi": "Lời khuyên cho người vừa chuyển khoản cho lừa đảo: Làm ngay 5 việc sau trong 30 phút đầu để hạn chế mất tiền",
-      "en": "Advice for people who have just transferred money to a scammer: Do the following 5 things within the first 30 minutes to limit losing money"
-    },
-    "summary": {
-      "vi": "Khi phát hiện dấu hiệu bị lừa đảo trên không gian mạng, người dân cần lập tức dừng giao dịch, liên hệ ngân hàng đề nghị ngăn chặn giao dịch đáng ngờ, bảo vệ các tài khoản cá nhân và trình báo cơ quan Công an.",
-      "en": "When detecting signs of fraud in cyberspace, people need to immediately stop transactions, contact the bank to request to prevent suspicious transactions, protect personal accounts and report to the police."
-    },
-    "categories": [
-      "windows"
-    ],
-    "tags": [],
-    "difficulty": null,
-    "score": 0.54,
-    "howto": false,
-    "reading_time_min": 1,
-    "translated": {
-      "en": "machine"
-    },
-    "hidden": false,
-    "slug": "loi-khuyen-cho-nguoi-vua-chuyen-khoan-cho-lua-dao-lam-ngay-5-fa62f8"
   },
   "25eaafa71e2783ee": {
     "id": "25eaafa71e2783ee",
@@ -36985,6 +37130,42 @@
     "hidden": false,
     "slug": "co-linux-chay-tro-choi-dien-tu-cua-microsoft-tot-hon-windows-25eaaf"
   },
+  "fa62f87463ae5def": {
+    "id": "fa62f87463ae5def",
+    "url": "https://genk.vn/loi-khuyen-cho-nguoi-vua-chuyen-khoan-cho-lua-dao-lam-ngay-5-viec-sau-trong-30-phut-dau-de-han-che-mat-tien-165261018175612162.chn",
+    "source": {
+      "id": "genk",
+      "name": "GenK Thủ Thuật",
+      "site_url": "https://genk.vn",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-10-18T11:25:00+00:00",
+    "fetched_at": "2026-10-29T06:55:21.278157+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Lời khuyên cho người vừa chuyển khoản cho lừa đảo: Làm ngay 5 việc sau trong 30 phút đầu để hạn chế mất tiền",
+      "en": "Advice for people who have just transferred money to a scammer: Do the following 5 things within the first 30 minutes to limit losing money"
+    },
+    "summary": {
+      "vi": "Khi phát hiện dấu hiệu bị lừa đảo trên không gian mạng, người dân cần lập tức dừng giao dịch, liên hệ ngân hàng đề nghị ngăn chặn giao dịch đáng ngờ, bảo vệ các tài khoản cá nhân và trình báo cơ quan Công an.",
+      "en": "When detecting signs of fraud in cyberspace, people need to immediately stop transactions, contact the bank to request to prevent suspicious transactions, protect personal accounts and report to the police."
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 0.54,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
+    },
+    "hidden": false,
+    "slug": "loi-khuyen-cho-nguoi-vua-chuyen-khoan-cho-lua-dao-lam-ngay-5-fa62f8"
+  },
   "8f2e770fee6ae2bc": {
     "id": "8f2e770fee6ae2bc",
     "url": "https://www.makeuseof.com/excel-font-more-improtant-than-conditional-formatting",
@@ -37022,43 +37203,6 @@
     },
     "hidden": false,
     "slug": "bang-tinh-excel-cua-ban-khong-can-nhieu-mau-sac-hon-no-can-p-8f2e77"
-  },
-  "3c45809cc7350ab1": {
-    "id": "3c45809cc7350ab1",
-    "url": "https://genk.vn/5-ung-dung-khien-iphone-het-pin-nhanh-165261016115420936.chn",
-    "source": {
-      "id": "genk",
-      "name": "GenK Thủ Thuật",
-      "site_url": "https://genk.vn",
-      "kind": "tips",
-      "content_type": "article"
-    },
-    "author": null,
-    "published_at": "2026-10-16T06:53:00+00:00",
-    "fetched_at": "2026-10-29T06:55:21.278157+00:00",
-    "original_lang": "vi",
-    "title": {
-      "vi": "5 ứng dụng khiến iPhone hết pin nhanh",
-      "en": "5 applications that cause iPhone battery to drain quickly"
-    },
-    "summary": {
-      "vi": "Nhiều ứng dụng quen thuộc là nguyên nhân khiến pin iPhone tụt nhanh hơn người dùng nghĩ.",
-      "en": "Many familiar applications are the cause of iPhone battery draining faster than users think."
-    },
-    "categories": [
-      "ios",
-      "hardware"
-    ],
-    "tags": [],
-    "difficulty": null,
-    "score": 0.54,
-    "howto": false,
-    "reading_time_min": 1,
-    "translated": {
-      "en": "machine"
-    },
-    "hidden": false,
-    "slug": "5-ung-dung-khien-iphone-het-pin-nhanh-3c4580"
   },
   "07a76fde9339273c": {
     "id": "07a76fde9339273c",
@@ -37100,42 +37244,42 @@
     },
     "hidden": false
   },
-  "61edf3cbed8ccf17": {
-    "id": "61edf3cbed8ccf17",
-    "slug": "trinh-duyet-cua-ban-co-the-ghi-vao-o-ssd-nhieu-hon-windows-b-61edf3",
-    "url": "https://www.makeuseof.com/browser-writing-more-ssd-than-windows",
+  "3c45809cc7350ab1": {
+    "id": "3c45809cc7350ab1",
+    "url": "https://genk.vn/5-ung-dung-khien-iphone-het-pin-nhanh-165261016115420936.chn",
     "source": {
-      "id": "makeuseof",
-      "name": "MakeUseOf",
-      "site_url": "https://www.makeuseof.com",
+      "id": "genk",
+      "name": "GenK Thủ Thuật",
+      "site_url": "https://genk.vn",
       "kind": "tips",
       "content_type": "article"
     },
-    "author": "Yadullah Abidi",
-    "published_at": "2026-10-29T20:00:16+00:00",
-    "fetched_at": "2026-10-29T20:42:13.630789+00:00",
-    "original_lang": "en",
+    "author": null,
+    "published_at": "2026-10-16T06:53:00+00:00",
+    "fetched_at": "2026-10-29T06:55:21.278157+00:00",
+    "original_lang": "vi",
     "title": {
-      "en": "Your browser might be writing more to your SSD than Windows ever will",
-      "vi": "Trình duyệt của bạn có thể ghi vào ổ SSD nhiều hơn Windows bao giờ hết"
+      "vi": "5 ứng dụng khiến iPhone hết pin nhanh",
+      "en": "5 applications that cause iPhone battery to drain quickly"
     },
     "summary": {
-      "en": "You closed the tab. Your SSD is still doing the paperwork.",
-      "vi": "Bạn đã đóng tab. SSD của bạn vẫn đang làm thủ tục giấy tờ."
+      "vi": "Nhiều ứng dụng quen thuộc là nguyên nhân khiến pin iPhone tụt nhanh hơn người dùng nghĩ.",
+      "en": "Many familiar applications are the cause of iPhone battery draining faster than users think."
     },
     "categories": [
-      "hardware",
-      "windows"
+      "ios",
+      "hardware"
     ],
     "tags": [],
     "difficulty": null,
-    "score": 0.55,
+    "score": 0.54,
     "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": "machine"
+      "en": "machine"
     },
-    "hidden": false
+    "hidden": false,
+    "slug": "5-ung-dung-khien-iphone-het-pin-nhanh-3c4580"
   },
   "b302cd56f6ec631a": {
     "id": "b302cd56f6ec631a",
@@ -37172,6 +37316,43 @@
     },
     "hidden": false,
     "slug": "hieu-nhung-gi-ai-vua-tao-ra-trong-boi-canh-van-toc-500-damgi-b302cd"
+  },
+  "61edf3cbed8ccf17": {
+    "id": "61edf3cbed8ccf17",
+    "slug": "trinh-duyet-cua-ban-co-the-ghi-vao-o-ssd-nhieu-hon-windows-b-61edf3",
+    "url": "https://www.makeuseof.com/browser-writing-more-ssd-than-windows",
+    "source": {
+      "id": "makeuseof",
+      "name": "MakeUseOf",
+      "site_url": "https://www.makeuseof.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Yadullah Abidi",
+    "published_at": "2026-10-29T20:00:16+00:00",
+    "fetched_at": "2026-10-29T20:42:13.630789+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Your browser might be writing more to your SSD than Windows ever will",
+      "vi": "Trình duyệt của bạn có thể ghi vào ổ SSD nhiều hơn Windows bao giờ hết"
+    },
+    "summary": {
+      "en": "You closed the tab. Your SSD is still doing the paperwork.",
+      "vi": "Bạn đã đóng tab. SSD của bạn vẫn đang làm thủ tục giấy tờ."
+    },
+    "categories": [
+      "hardware",
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 0.55,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false
   },
   "9667e0ac7686bb5b": {
     "id": "9667e0ac7686bb5b",
@@ -37210,6 +37391,44 @@
     },
     "hidden": false
   },
+  "5f14c29ca41dcbe8": {
+    "id": "5f14c29ca41dcbe8",
+    "slug": "debloating-an-android-tv-with-claude-code-5f14c2",
+    "url": "https://dev.to/shubham399/debloating-an-android-tv-with-claude-code-3b8",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "Shubham",
+    "published_at": "2026-11-18T04:38:57+00:00",
+    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Debloating an Android TV with Claude Code",
+      "vi": "Gỡ lỗi Android TV bằng mã Claude"
+    },
+    "summary": {
+      "en": "I used Claude Code and CleanYourTV to strip TV bloatware over ADB. The set is faster and easier to use, with a one-line restore path.",
+      "vi": "Tôi đã sử dụng Claude Code và CleanYourTV để loại bỏ bloatware TV trên ADB. Bộ này nhanh hơn và dễ sử dụng hơn với đường dẫn khôi phục một dòng."
+    },
+    "categories": [
+      "android",
+      "ai"
+    ],
+    "tags": [
+      "claude"
+    ],
+    "difficulty": null,
+    "score": 0.74,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "f370cc54cb497e18": {
     "id": "f370cc54cb497e18",
     "url": "https://www.makeuseof.com/replace-7-zip-winrar-with-nanazip",
@@ -37246,10 +37465,10 @@
     "hidden": false,
     "slug": "toi-da-bo-ca-7-zip-va-winrar-cho-giai-phap-thay-the-nay-vi-l-f370cc"
   },
-  "5f14c29ca41dcbe8": {
-    "id": "5f14c29ca41dcbe8",
-    "slug": "debloating-an-android-tv-with-claude-code-5f14c2",
-    "url": "https://dev.to/shubham399/debloating-an-android-tv-with-claude-code-3b8",
+  "4b544d4f2401d22a": {
+    "id": "4b544d4f2401d22a",
+    "slug": "turn-any-image-into-a-3d-scene-25d-and-gaussian-splats-4b544d",
+    "url": "https://dev.to/hiper2d/turn-any-image-into-a-3d-scene-25d-and-gaussian-splats-37i3",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -37257,25 +37476,22 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Shubham",
-    "published_at": "2026-11-18T04:38:57+00:00",
-    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
+    "author": "Aliaksei Zelianouski",
+    "published_at": "2026-11-20T13:25:01+00:00",
+    "fetched_at": "2026-11-21T19:27:35.867239+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Debloating an Android TV with Claude Code",
-      "vi": "Gỡ lỗi Android TV bằng mã Claude"
+      "en": "Turn Any Image into a 3D Scene: 2.5D and Gaussian Splats",
+      "vi": "Biến bất kỳ hình ảnh nào thành cảnh 3D: Các mảng 2.5D và Gaussian"
     },
     "summary": {
-      "en": "I used Claude Code and CleanYourTV to strip TV bloatware over ADB. The set is faster and easier to use, with a one-line restore path.",
-      "vi": "Tôi đã sử dụng Claude Code và CleanYourTV để loại bỏ bloatware TV trên ADB. Bộ này nhanh hơn và dễ sử dụng hơn với đường dẫn khôi phục một dòng."
+      "en": "One still image, a camera that moves through it, lights that go out, a room that burns into embers.",
+      "vi": "Một hình ảnh tĩnh, một chiếc camera di chuyển qua nó, đèn tắt, một căn phòng cháy thành than hồng."
     },
     "categories": [
-      "android",
-      "ai"
+      "dev"
     ],
-    "tags": [
-      "claude"
-    ],
+    "tags": [],
     "difficulty": null,
     "score": 0.74,
     "howto": false,
@@ -37320,41 +37536,6 @@
     "hidden": false,
     "slug": "toi-da-xay-dung-thu-vien-nhac-lossless-khong-can-dang-ky-ban-024e8d"
   },
-  "4b544d4f2401d22a": {
-    "id": "4b544d4f2401d22a",
-    "slug": "turn-any-image-into-a-3d-scene-25d-and-gaussian-splats-4b544d",
-    "url": "https://dev.to/hiper2d/turn-any-image-into-a-3d-scene-25d-and-gaussian-splats-37i3",
-    "source": {
-      "id": "devto_tips",
-      "name": "Dev.to Tutorials",
-      "site_url": "https://dev.to",
-      "kind": "tips",
-      "content_type": "community"
-    },
-    "author": "Aliaksei Zelianouski",
-    "published_at": "2026-11-20T13:25:01+00:00",
-    "fetched_at": "2026-11-21T19:27:35.867239+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Turn Any Image into a 3D Scene: 2.5D and Gaussian Splats",
-      "vi": "Biến bất kỳ hình ảnh nào thành cảnh 3D: Các mảng 2.5D và Gaussian"
-    },
-    "summary": {
-      "en": "One still image, a camera that moves through it, lights that go out, a room that burns into embers.",
-      "vi": "Một hình ảnh tĩnh, một chiếc camera di chuyển qua nó, đèn tắt, một căn phòng cháy thành than hồng."
-    },
-    "categories": [
-      "dev"
-    ],
-    "tags": [],
-    "difficulty": null,
-    "score": 0.74,
-    "howto": false,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    }
-  },
   "10ef57b720dca9c5": {
     "id": "10ef57b720dca9c5",
     "url": "https://www.makeuseof.com/the-next-big-wi-fi-upgrade-is-tackling-something-more-important-than-speed",
@@ -37391,42 +37572,6 @@
     "hidden": false,
     "slug": "ban-nang-cap-wi-fi-lon-tiep-theo-dang-giai-quyet-mot-van-de-10ef57"
   },
-  "0f61e1e47dbe051e": {
-    "id": "0f61e1e47dbe051e",
-    "url": "https://www.makeuseof.com/ikea-kreativ-home-furnishings",
-    "source": {
-      "id": "makeuseof",
-      "name": "MakeUseOf",
-      "site_url": "https://www.makeuseof.com",
-      "kind": "tips",
-      "content_type": "article"
-    },
-    "author": "Chris Hachey",
-    "published_at": "2026-10-28T17:30:16+00:00",
-    "fetched_at": "2026-10-29T07:34:48.891250+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "IKEA has a better way to shop for furniture than scrolling product pages",
-      "vi": "IKEA có cách mua đồ nội thất tốt hơn là cuộn trang sản phẩm"
-    },
-    "summary": {
-      "en": "Take the tour around the room yourself.",
-      "vi": "Hãy tự mình đi tham quan quanh phòng."
-    },
-    "categories": [
-      "windows"
-    ],
-    "tags": [],
-    "difficulty": null,
-    "score": 0.55,
-    "howto": false,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    },
-    "hidden": false,
-    "slug": "ikea-co-cach-mua-do-noi-that-tot-hon-la-cuon-trang-san-pham-0f61e1"
-  },
   "a3aec8177249f1ba": {
     "id": "a3aec8177249f1ba",
     "url": "https://genk.vn/loi-khuyen-quan-trong-ma-nhung-nguoi-dung-google-maps-ngoai-tuyen-nen-biet-165261005110833462.chn",
@@ -37462,6 +37607,42 @@
     },
     "hidden": false,
     "slug": "loi-khuyen-quan-trong-ma-nhung-nguoi-dung-google-maps-ngoai-a3aec8"
+  },
+  "0f61e1e47dbe051e": {
+    "id": "0f61e1e47dbe051e",
+    "url": "https://www.makeuseof.com/ikea-kreativ-home-furnishings",
+    "source": {
+      "id": "makeuseof",
+      "name": "MakeUseOf",
+      "site_url": "https://www.makeuseof.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Chris Hachey",
+    "published_at": "2026-10-28T17:30:16+00:00",
+    "fetched_at": "2026-10-29T07:34:48.891250+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "IKEA has a better way to shop for furniture than scrolling product pages",
+      "vi": "IKEA có cách mua đồ nội thất tốt hơn là cuộn trang sản phẩm"
+    },
+    "summary": {
+      "en": "Take the tour around the room yourself.",
+      "vi": "Hãy tự mình đi tham quan quanh phòng."
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 0.55,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false,
+    "slug": "ikea-co-cach-mua-do-noi-that-tot-hon-la-cuon-trang-san-pham-0f61e1"
   },
   "51f8dcdc7f9b270d": {
     "id": "51f8dcdc7f9b270d",
@@ -37500,42 +37681,6 @@
     "hidden": false,
     "slug": "microsoft-muon-tao-ra-bo-luu-tru-co-tuoi-tho-10000-nam-va-kh-51f8dc"
   },
-  "8099aaefadc9434a": {
-    "id": "8099aaefadc9434a",
-    "url": "https://www.makeuseof.com/windows-reset-options-explained",
-    "source": {
-      "id": "makeuseof",
-      "name": "MakeUseOf",
-      "site_url": "https://www.makeuseof.com",
-      "kind": "tips",
-      "content_type": "article"
-    },
-    "author": "Pankil Shah",
-    "published_at": "2026-10-28T16:30:18+00:00",
-    "fetched_at": "2026-10-29T07:34:48.891250+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "I learned what Windows “Reset this PC” actually keeps, and it’s not what I expected",
-      "vi": "Tôi đã biết được tính năng “Đặt lại PC này” thực sự có trong Windows và đó không phải là điều tôi mong đợi"
-    },
-    "summary": {
-      "en": "It's not as straightforward as you think.",
-      "vi": "Nó không đơn giản như bạn nghĩ."
-    },
-    "categories": [
-      "windows"
-    ],
-    "tags": [],
-    "difficulty": null,
-    "score": 0.55,
-    "howto": false,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    },
-    "hidden": false,
-    "slug": "toi-da-biet-duoc-tinh-nang-dat-lai-pc-nay-thuc-su-co-trong-w-8099aa"
-  },
   "de7b7e50d713f055": {
     "id": "de7b7e50d713f055",
     "url": "https://genk.vn/vi-sao-khong-nen-su-dung-khuon-mat-van-tay-de-mo-khoa-dien-thoai-1652610011748567.chn",
@@ -37571,6 +37716,42 @@
     },
     "hidden": false,
     "slug": "vi-sao-khong-nen-su-dung-khuon-mat-van-tay-de-mo-khoa-dien-t-de7b7e"
+  },
+  "8099aaefadc9434a": {
+    "id": "8099aaefadc9434a",
+    "url": "https://www.makeuseof.com/windows-reset-options-explained",
+    "source": {
+      "id": "makeuseof",
+      "name": "MakeUseOf",
+      "site_url": "https://www.makeuseof.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Pankil Shah",
+    "published_at": "2026-10-28T16:30:18+00:00",
+    "fetched_at": "2026-10-29T07:34:48.891250+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "I learned what Windows “Reset this PC” actually keeps, and it’s not what I expected",
+      "vi": "Tôi đã biết được tính năng “Đặt lại PC này” thực sự có trong Windows và đó không phải là điều tôi mong đợi"
+    },
+    "summary": {
+      "en": "It's not as straightforward as you think.",
+      "vi": "Nó không đơn giản như bạn nghĩ."
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 0.55,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false,
+    "slug": "toi-da-biet-duoc-tinh-nang-dat-lai-pc-nay-thuc-su-co-trong-w-8099aa"
   },
   "e3b74b75e702204f": {
     "id": "e3b74b75e702204f",
@@ -38012,42 +38193,6 @@
     "hidden": false,
     "slug": "tinh-nang-tren-dien-thoai-nguoi-dung-ngan-hang-nen-tat-ngay-789154"
   },
-  "67792300585839e1": {
-    "id": "67792300585839e1",
-    "url": "https://genk.vn/loi-khuyen-cho-nhung-nguoi-dang-dung-android-165260729022159939.chn",
-    "source": {
-      "id": "genk",
-      "name": "GenK Thủ Thuật",
-      "site_url": "https://genk.vn",
-      "kind": "tips",
-      "content_type": "article"
-    },
-    "author": null,
-    "published_at": "2026-07-29T03:06:00+00:00",
-    "fetched_at": "2026-10-29T06:55:21.278157+00:00",
-    "original_lang": "vi",
-    "title": {
-      "vi": "Lời khuyên cho những người đang dùng Android",
-      "en": "Advice for Android users"
-    },
-    "summary": {
-      "vi": "Nếu không kịp thời cập nhiều, người dùng có thể không xem được YouTube, bị hạn chế Gmail, hoặc một số ứng dụng có liên quan.",
-      "en": "If not updated in a timely manner, users may not be able to watch YouTube, or be restricted from Gmail, or some related applications."
-    },
-    "categories": [
-      "android"
-    ],
-    "tags": [],
-    "difficulty": null,
-    "score": 0.54,
-    "howto": false,
-    "reading_time_min": 1,
-    "translated": {
-      "en": "machine"
-    },
-    "hidden": false,
-    "slug": "loi-khuyen-cho-nhung-nguoi-dang-dung-android-677923"
-  },
   "9724dd0a88181e75": {
     "id": "9724dd0a88181e75",
     "slug": "bat-cu-khi-nao-noi-chuyen-voi-nhan-vien-dich-vu-khach-hang-q-9724dd",
@@ -38083,6 +38228,42 @@
       "vi": "machine"
     },
     "hidden": false
+  },
+  "67792300585839e1": {
+    "id": "67792300585839e1",
+    "url": "https://genk.vn/loi-khuyen-cho-nhung-nguoi-dang-dung-android-165260729022159939.chn",
+    "source": {
+      "id": "genk",
+      "name": "GenK Thủ Thuật",
+      "site_url": "https://genk.vn",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-07-29T03:06:00+00:00",
+    "fetched_at": "2026-10-29T06:55:21.278157+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Lời khuyên cho những người đang dùng Android",
+      "en": "Advice for Android users"
+    },
+    "summary": {
+      "vi": "Nếu không kịp thời cập nhiều, người dùng có thể không xem được YouTube, bị hạn chế Gmail, hoặc một số ứng dụng có liên quan.",
+      "en": "If not updated in a timely manner, users may not be able to watch YouTube, or be restricted from Gmail, or some related applications."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 0.54,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
+    },
+    "hidden": false,
+    "slug": "loi-khuyen-cho-nhung-nguoi-dang-dung-android-677923"
   },
   "71d01e5f69b83d3a": {
     "id": "71d01e5f69b83d3a",

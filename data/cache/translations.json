@@ -15814,5 +15814,86 @@
     "translated": {
       "en": "machine"
     }
+  },
+  "e3e37901452b1353": {
+    "title": {
+      "zh-CN": "零锐创新首款风冷散热器 NEX A61 ARGB 上架：AMD AM5 平台专属积热优化，169 元起",
+      "vi": "Bộ tản nhiệt làm mát bằng không khí đầu tiên của Lingrui Innovation NEX A61 ARGB hiện đã có sẵn: tối ưu hóa tích lũy nhiệt độc quyền cho nền tảng AMD AM5, bắt đầu từ 169 nhân dân…",
+      "en": "Lingrui Innovation’s first air-cooled radiator NEX A61 ARGB is now available: exclusive heat accumulation optimization for AMD AM5 platform, starting from 169 yuan"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 20 日消息，零锐创新现已在京东上架了旗下首款风冷散热器 NEX A61 ARGB，该产品为单塔双风扇设计，提供 AM5 平台专属优化， 其中黑色定价为 179 元（首发价 169 元），白色定价为 189 元（首发价 179 元） 。 系列散热器塔顶盖采用拉丝金属设计，带有品牌 Logo，风扇提供 ARGB 灯效。其配备 6 根热管，铜管底部采用热管直触和定制三并管排布设计，号称专门为 AMD AM5 平台优化，能够攻克积热问题。除此之外也兼容 Intel LGA 1851/1700/1200/115X 及 AMD AM4 平台…",
+      "vi": "IT House đã báo cáo vào ngày 20 tháng 12 rằng Lingrui Innovation hiện đã ra mắt bộ tản nhiệt làm mát bằng không khí đầu tiên NEX A61 ARGB trên JD.com. Sản phẩm này có thiết kế quạt kép một tháp và cung cấp khả năng tối ưu hóa độc quyền cho nền tảng AM5. Giá đen là 179 nhân dân tệ (giá ban đầu 169 nhân dân tệ), và giá…",
+      "en": "IT House reported on December 20 that Lingrui Innovation has now launched its first air-cooled radiator NEX A61 ARGB on JD.com. This product is a single-tower dual-fan design and provides exclusive optimization for the AM5 platform. The black price is 179 yuan (initial price 169 yuan), and the white price is 189 yuan…"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "b39cef206cdaac53": {
+    "title": {
+      "en": "Apple says its Siri team is building the ‘next generation of agents’",
+      "vi": "Apple cho biết nhóm Siri của họ đang xây dựng 'thế hệ đại lý tiếp theo'"
+    },
+    "summary": {
+      "en": "Apple’s Siri team is apparently building AI agents designed to run on devices like the iPhone. In a new job listing, Apple says it is “building the next generation of agents and deploying them at the largest customer scale in the world.”",
+      "vi": "Nhóm Siri của Apple dường như đang xây dựng các tác nhân AI được thiết kế để chạy trên các thiết bị như iPhone. Trong danh sách việc làm mới, Apple cho biết họ đang “xây dựng thế hệ đại lý tiếp theo và triển khai họ ở quy mô khách hàng lớn nhất trên thế giới”."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "d546ebfa9de8bdda": {
+    "title": {
+      "en": "I Got an App on Flathub. It Took 16 Days, 4 Pull Requests, and Cloudflare Got in the Way",
+      "vi": "Tôi có một ứng dụng trên Flathub. Phải mất 16 ngày, 4 yêu cầu kéo và Cloudflare đã cản trở"
+    },
+    "summary": {
+      "en": "Porting Ashy Terminal to Flathub exposed an SSH bug that also hit people who never use Flatpak. The cause: a file path that was 21 bytes too long.",
+      "vi": "Việc chuyển Ashy Terminal sang Flathub đã phát hiện ra một lỗi SSH cũng ảnh hưởng đến những người không bao giờ sử dụng Flatpak. Nguyên nhân: đường dẫn tệp quá dài 21 byte."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "97721437a5463a62": {
+    "title": {
+      "vi": "Microsoft sửa lỗi máy tính Windows cũ không được bảo vệ trước virus",
+      "en": "Microsoft fixes old Windows computers that are not protected against viruses"
+    },
+    "summary": {
+      "vi": "Bản cập nhật mới đã xử lý sự cố tương thích khiến nhiều máy tính Windows 10 dùng chip cũ không được bảo vệ trước các loại virus mới.",
+      "en": "The new update has resolved a compatibility issue that left many Windows 10 computers with older chips unprotected against new viruses."
+    },
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "773f150348b03a4d": {
+    "title": {
+      "vi": "Dùng ChatGPT để tự bào chữa, một người đàn ông gặp rắc rối pháp lý",
+      "en": "Using ChatGPT to defend himself, a man got into legal trouble"
+    },
+    "summary": {
+      "vi": "Một người đàn ông Mỹ sử dụng AI để đối đầu Airbnb tại tòa, nhưng cách công cụ này tiếp cận tài liệu mật lại khiến ông bị xử lý.",
+      "en": "An American man used AI to confront Airbnb in court, but the way the tool accessed confidential documents caused him to be punished."
+    },
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "0e11f777c182ce94": {
+    "title": {
+      "vi": "Máy ảnh, máy quay yêu thích - Sony A7 Mark V",
+      "en": "Favorite camera and camcorder - Sony A7 Mark V"
+    },
+    "summary": {
+      "vi": "Hạng mục Máy ảnh, máy quay yêu thích năm nay tạo nên cuộc rượt đuổi căng thẳng nhất ở nhóm sáng tạo nội dung khi ba vị trí đầu chỉ cách nhau tối đa 0.3 điểm phần trăm. Sony A7 V về nhất với 15.6%,",
+      "en": "This year's favorite cameras and camcorders category creates the most intense chase in the content creation group when the top three positions are only separated by a maximum of 0.3 percentage points. Sony A7 V came in first with 15.6%,"
+    },
+    "translated": {
+      "en": "machine"
+    }
   }
 }
