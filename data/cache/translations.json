@@ -15973,5 +15973,31 @@
     "translated": {
       "en": "machine"
     }
+  },
+  "0a3f8e36b1f057a5": {
+    "title": {
+      "en": "2026 was the year Google caught up",
+      "vi": "2026 là năm Google bắt kịp"
+    },
+    "summary": {
+      "en": "Ben is offline this week (he walked you through how he set up his Pixel to unplug last Sunday), so I’m borrowing his chair. Given the craziness of this year, I figured it would be fun to recount some of the biggest stories, both from 9to5Google as well as the wider world of…",
+      "vi": "Tuần này Ben ngoại tuyến (anh ấy đã hướng dẫn bạn cách thiết lập Pixel của mình để rút phích cắm vào Chủ nhật tuần trước), vì vậy tôi sẽ mượn ghế của anh ấy. Với sự điên rồ của năm nay, tôi nghĩ sẽ rất thú vị khi kể lại một số câu chuyện lớn nhất, cả từ 9to5Google cũng như thế giới rộng lớn hơn của…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "0815759bdd30f20a": {
+    "title": {
+      "en": "Just Dashboard: One Private Control Panel for Your Linux Server",
+      "vi": "Chỉ bảng điều khiển: Một bảng điều khiển riêng cho máy chủ Linux của bạn"
+    },
+    "summary": {
+      "en": "Imagine you could manage your server graphically, without touching the terminal. Just Dashboard gives you an overview of databases, app deployment templates, and much more.",
+      "vi": "Hãy tưởng tượng bạn có thể quản lý máy chủ của mình bằng đồ họa mà không cần chạm vào thiết bị đầu cuối. Just Dashboard cung cấp cho bạn thông tin tổng quan về cơ sở dữ liệu, mẫu triển khai ứng dụng và nhiều thông tin khác."
+    },
+    "translated": {
+      "vi": "machine"
+    }
   }
 }

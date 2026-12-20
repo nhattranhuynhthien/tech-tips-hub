@@ -11101,6 +11101,41 @@
       "vi": "machine"
     }
   },
+  "0a3f8e36b1f057a5": {
+    "id": "0a3f8e36b1f057a5",
+    "slug": "2026-was-the-year-google-caught-up-0a3f8e",
+    "url": "https://9to5google.com/2026/12/20/2026-was-the-year-google-caught-up",
+    "source": {
+      "id": "9to5google",
+      "name": "9to5Google",
+      "site_url": "https://9to5google.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Daniel Bader",
+    "published_at": "2026-12-20T16:56:26+00:00",
+    "fetched_at": "2026-12-20T18:35:25.473144+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "2026 was the year Google caught up",
+      "vi": "2026 là năm Google bắt kịp"
+    },
+    "summary": {
+      "en": "Ben is offline this week (he walked you through how he set up his Pixel to unplug last Sunday), so I’m borrowing his chair. Given the craziness of this year, I figured it would be fun to recount some of the biggest stories, both from 9to5Google as well as the wider world of…",
+      "vi": "Tuần này Ben ngoại tuyến (anh ấy đã hướng dẫn bạn cách thiết lập Pixel của mình để rút phích cắm vào Chủ nhật tuần trước), vì vậy tôi sẽ mượn ghế của anh ấy. Với sự điên rồ của năm nay, tôi nghĩ sẽ rất thú vị khi kể lại một số câu chuyện lớn nhất, cả từ 9to5Google cũng như thế giới rộng lớn hơn của…"
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "73d60418285cd4ad": {
     "id": "73d60418285cd4ad",
     "slug": "firefox-has-a-hidden-snake-game-heres-how-to-play-it-73d604",
@@ -15473,6 +15508,44 @@
       "vi": "Việc chuyển Ashy Terminal sang Flathub đã phát hiện ra một lỗi SSH cũng ảnh hưởng đến những người không bao giờ sử dụng Flatpak. Nguyên nhân: đường dẫn tệp quá dài 21 byte."
     },
     "categories": [
+      "dev"
+    ],
+    "tags": [
+      "terminal"
+    ],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "0815759bdd30f20a": {
+    "id": "0815759bdd30f20a",
+    "slug": "just-dashboard-one-private-control-panel-for-your-linux-serv-081575",
+    "url": "https://linuxhandbook.com/apps/just-dashboard",
+    "source": {
+      "id": "linuxhandbook",
+      "name": "Linux Handbook",
+      "site_url": "https://linuxhandbook.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Yash Kiran Patil",
+    "published_at": "2026-12-20T14:15:45+00:00",
+    "fetched_at": "2026-12-20T18:35:25.473144+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Just Dashboard: One Private Control Panel for Your Linux Server",
+      "vi": "Chỉ bảng điều khiển: Một bảng điều khiển riêng cho máy chủ Linux của bạn"
+    },
+    "summary": {
+      "en": "Imagine you could manage your server graphically, without touching the terminal. Just Dashboard gives you an overview of databases, app deployment templates, and much more.",
+      "vi": "Hãy tưởng tượng bạn có thể quản lý máy chủ của mình bằng đồ họa mà không cần chạm vào thiết bị đầu cuối. Just Dashboard cung cấp cho bạn thông tin tổng quan về cơ sở dữ liệu, mẫu triển khai ứng dụng và nhiều thông tin khác."
+    },
+    "categories": [
+      "linux",
       "dev"
     ],
     "tags": [
