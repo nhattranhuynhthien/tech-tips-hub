@@ -4251,6 +4251,76 @@
       "en": "machine"
     }
   },
+  "a2f163835c871e7c": {
+    "id": "a2f163835c871e7c",
+    "slug": "tau-vu-tru-quan-sat-trai-dat-tu-goc-nhin-nguoi-ngoai-hanh-ti-a2f163",
+    "url": "https://vnexpress.net/tau-vu-tru-quan-sat-trai-dat-tu-goc-nhin-nguoi-ngoai-hanh-tinh-5157346.html",
+    "source": {
+      "id": "vnexpress-sohoa-news",
+      "name": "VnExpress Số hóa",
+      "site_url": "https://vnexpress.net/so-hoa",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-18T22:00:00+00:00",
+    "fetched_at": "2026-12-20T13:31:39.102248+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Tàu vũ trụ quan sát Trái Đất từ góc nhìn 'người ngoài hành tinh'",
+      "en": "Spaceship observes Earth from an 'alien' perspective"
+    },
+    "summary": {
+      "vi": "Tàu vũ trụ NASA quan sát Trái Đất từ khoảng cách hàng triệu km, phát hiện ánh sáng phản chiếu từ đại dương có khả năng được dùng để tìm những hành tinh có thể hỗ trợ sự sống.",
+      "en": "NASA spacecraft observed Earth from millions of kilometers away, detecting light reflected from the ocean that could potentially be used to find planets that could support life."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "14eb1ac55f59b5e4": {
+    "id": "14eb1ac55f59b5e4",
+    "slug": "cach-mang-ai-trong-toan-hoc-tro-thanh-dot-pha-cua-nam-14eb1a",
+    "url": "https://vnexpress.net/cach-mang-ai-trong-toan-hoc-tro-thanh-dot-pha-cua-nam-5157631.html",
+    "source": {
+      "id": "vnexpress-sohoa-news",
+      "name": "VnExpress Số hóa",
+      "site_url": "https://vnexpress.net/so-hoa",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-18T17:00:00+00:00",
+    "fetched_at": "2026-12-20T13:31:39.102248+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Cách mạng AI trong toán học trở thành đột phá của năm",
+      "en": "The AI ​​revolution in mathematics became the breakthrough of the year"
+    },
+    "summary": {
+      "vi": "Tạp chí khoa học danh tiếng của Mỹ Science vinh danh bước chuyển mình của ngành toán học nhờ trí tuệ nhân tạo (AI) là đột phá nghiên cứu quan trọng nhất năm 2026.",
+      "en": "The prestigious American scientific magazine Science honored the transformation of mathematics thanks to artificial intelligence (AI) as the most important research breakthrough of 2026."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
+    }
+  },
   "77e32da8e58573a6": {
     "id": "77e32da8e58573a6",
     "slug": "sap-xep-va-truyen-dat-thong-tin-phuc-tap-bang-danh-sach-duoc-77e32d",
@@ -8030,6 +8100,77 @@
     },
     "translate_next_retry": {
       "vi": "2026-12-21T01:07:12+00:00"
+    }
+  },
+  "e5efa316aef5ec7d": {
+    "id": "e5efa316aef5ec7d",
+    "slug": "google-search-can-edit-your-photos-with-ai-heres-how-to-use-e5efa3",
+    "url": "https://www.androidauthority.com/google-search-ai-photo-editing-3748154",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Karandeep Singh",
+    "published_at": "2026-12-20T12:00:19+00:00",
+    "fetched_at": "2026-12-20T13:31:39.102248+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Google Search can edit your photos with AI — here’s how to use it",
+      "vi": "Google Tìm kiếm có thể chỉnh sửa ảnh của bạn bằng AI – đây là cách sử dụng nó"
+    },
+    "summary": {
+      "en": "Nano Banana 3 is better at reimagining your photos than editing them.",
+      "vi": "Nano Banana 3 có khả năng mô phỏng lại ảnh của bạn tốt hơn là chỉnh sửa chúng."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "7d0abafcb26ea4f3": {
+    "id": "7d0abafcb26ea4f3",
+    "slug": "auracast-explained-how-to-broadcast-bluetooth-audio-from-you-7d0aba",
+    "url": "https://www.androidauthority.com/how-to-use-auracast-features-compatible-android-devices-3743534",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Hadlee Simons",
+    "published_at": "2026-12-20T11:00:19+00:00",
+    "fetched_at": "2026-12-20T13:31:39.102248+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Auracast explained: How to broadcast Bluetooth audio from your Android phone",
+      "vi": "Auracast giải thích: Cách phát âm thanh Bluetooth từ điện thoại Android của bạn"
+    },
+    "summary": {
+      "en": "From use-cases and compatible devices to supported locations, here's everything you need to know about Auracast.",
+      "vi": "Từ các trường hợp sử dụng và thiết bị tương thích đến các vị trí được hỗ trợ, đây là mọi thứ bạn cần biết về Auracast."
+    },
+    "categories": [
+      "android",
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
     }
   },
   "009d89703dd91abd": {
@@ -17131,10 +17272,10 @@
     },
     "hn_points": 413
   },
-  "8c3d78a6b6f93782": {
-    "id": "8c3d78a6b6f93782",
-    "slug": "9-small-desktop-tools-to-build-that-will-teach-you-real-prog-8c3d78",
-    "url": "https://dev.to/akhourianmolkumar/9-small-desktop-tools-to-build-that-will-teach-you-real-programming-51o3",
+  "6b36a6a3ca4da46a": {
+    "id": "6b36a6a3ca4da46a",
+    "slug": "why-90-of-side-projects-die-in-localhost3000-and-how-to-actu-6b36a6",
+    "url": "https://dev.to/necoz/why-90-of-side-projects-die-in-localhost3000-and-how-to-actually-ship-5b4h",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -17142,24 +17283,24 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Akhouri Anmol Kumar",
-    "published_at": "2026-12-14T10:58:45+00:00",
-    "fetched_at": "2026-12-15T05:20:43.536223+00:00",
+    "author": "Pratyush Ranjan Roul",
+    "published_at": "2026-12-20T07:36:25+00:00",
+    "fetched_at": "2026-12-20T13:31:39.102248+00:00",
     "original_lang": "en",
     "title": {
-      "en": "9 Small Desktop Tools to Build That Will Teach You Real Programming 🛠️",
-      "vi": "9 công cụ máy tính để bàn nhỏ sẽ dạy bạn lập trình thực sự 🛠️"
+      "en": "Why 90% of Side Projects Die in localhost:3000 (And How to Actually Ship)",
+      "vi": "Tại sao 90% dự án phụ chết trong localhost:3000 (Và cách vận chuyển thực sự)"
     },
     "summary": {
-      "en": "You've finished the tutorial. You've made the to-do list. Now you're staring at an empty folder",
-      "vi": "Bạn đã hoàn thành phần hướng dẫn. Bạn đã lập danh sách việc cần làm. Bây giờ bạn đang nhìn chằm chằm vào một thư mục trống"
+      "en": "Every developer has a graveyard. Not a real one—a folder on your hard drive called projects or dev.",
+      "vi": "Mỗi nhà phát triển đều có một nghĩa địa. Không phải là thư mục thật—một thư mục trên ổ cứng của bạn có tên là dự án hoặc dev."
     },
     "categories": [
       "dev"
     ],
     "tags": [],
     "difficulty": "medium",
-    "score": 1.12,
+    "score": 1.13,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
@@ -17557,10 +17698,10 @@
       "vi": "machine"
     }
   },
-  "66a394c1c22b52bc": {
-    "id": "66a394c1c22b52bc",
-    "slug": "point-claude-code-at-a-local-model-with-ollama-in-its-own-wo-66a394",
-    "url": "https://dev.to/gabrielanhaia/point-claude-code-at-a-local-model-with-ollama-in-its-own-worktree-with-no-api-bill-3nf0",
+  "8c3d78a6b6f93782": {
+    "id": "8c3d78a6b6f93782",
+    "slug": "9-small-desktop-tools-to-build-that-will-teach-you-real-prog-8c3d78",
+    "url": "https://dev.to/akhourianmolkumar/9-small-desktop-tools-to-build-that-will-teach-you-real-programming-51o3",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -17568,27 +17709,24 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Gabriel Anhaia",
-    "published_at": "2026-11-28T13:08:40+00:00",
-    "fetched_at": "2026-11-29T10:38:10.036066+00:00",
+    "author": "Akhouri Anmol Kumar",
+    "published_at": "2026-12-14T10:58:45+00:00",
+    "fetched_at": "2026-12-15T05:20:43.536223+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Point Claude Code at a Local Model With Ollama, in Its Own Worktree, With No API Bill",
-      "vi": "Hướng mã Claude vào mô hình cục bộ với Ollama, trong cây làm việc riêng của nó, không có hóa đơn API"
+      "en": "9 Small Desktop Tools to Build That Will Teach You Real Programming 🛠️",
+      "vi": "9 công cụ máy tính để bàn nhỏ sẽ dạy bạn lập trình thực sự 🛠️"
     },
     "summary": {
-      "en": "Ollama speaks Anthropic's Messages API since v0.14. Pull a coding model, map every model tier, fix the context window, test it in a throwaway worktree.",
-      "vi": "Ollama sử dụng API Tin nhắn của Anthropic kể từ phiên bản 0.14. Kéo một mô hình mã hóa, ánh xạ mọi tầng mô hình, sửa cửa sổ ngữ cảnh, kiểm tra nó trong một cây công việc dùng một lần."
+      "en": "You've finished the tutorial. You've made the to-do list. Now you're staring at an empty folder",
+      "vi": "Bạn đã hoàn thành phần hướng dẫn. Bạn đã lập danh sách việc cần làm. Bây giờ bạn đang nhìn chằm chằm vào một thư mục trống"
     },
     "categories": [
-      "ai",
       "dev"
     ],
-    "tags": [
-      "claude"
-    ],
+    "tags": [],
     "difficulty": "medium",
-    "score": 1.1,
+    "score": 1.12,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
@@ -17807,6 +17945,44 @@
     "reading_time_min": 1,
     "translated": {
       "en": "machine"
+    }
+  },
+  "66a394c1c22b52bc": {
+    "id": "66a394c1c22b52bc",
+    "slug": "point-claude-code-at-a-local-model-with-ollama-in-its-own-wo-66a394",
+    "url": "https://dev.to/gabrielanhaia/point-claude-code-at-a-local-model-with-ollama-in-its-own-worktree-with-no-api-bill-3nf0",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "Gabriel Anhaia",
+    "published_at": "2026-11-28T13:08:40+00:00",
+    "fetched_at": "2026-11-29T10:38:10.036066+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Point Claude Code at a Local Model With Ollama, in Its Own Worktree, With No API Bill",
+      "vi": "Hướng mã Claude vào mô hình cục bộ với Ollama, trong cây làm việc riêng của nó, không có hóa đơn API"
+    },
+    "summary": {
+      "en": "Ollama speaks Anthropic's Messages API since v0.14. Pull a coding model, map every model tier, fix the context window, test it in a throwaway worktree.",
+      "vi": "Ollama sử dụng API Tin nhắn của Anthropic kể từ phiên bản 0.14. Kéo một mô hình mã hóa, ánh xạ mọi tầng mô hình, sửa cửa sổ ngữ cảnh, kiểm tra nó trong một cây công việc dùng một lần."
+    },
+    "categories": [
+      "ai",
+      "dev"
+    ],
+    "tags": [
+      "claude"
+    ],
+    "difficulty": "medium",
+    "score": 1.1,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
     }
   },
   "00f3262e545e4404": {
@@ -20434,42 +20610,40 @@
       "en": "2026-12-20T22:19:00+00:00"
     }
   },
-  "db85abacb121d037": {
-    "id": "db85abacb121d037",
-    "slug": "sanket-cho-phep-ban-thiet-ke-lai-menu-ngay-va-cai-dat-nhanh-db85ab",
-    "url": "https://www.omgubuntu.co.uk/2026/10/sanket-rearrange-gnome-calendar-menus",
+  "7d9c74d2e163a9d6": {
+    "id": "7d9c74d2e163a9d6",
+    "slug": "6-cach-chuyen-sach-vao-may-doc-sach-kindle-7d9c74",
+    "url": "https://tinhte.vn/thread/6-cach-chuyen-sach-vao-may-doc-sach-kindle.4202543",
     "source": {
-      "id": "omgubuntu",
-      "name": "OMG! Ubuntu!",
-      "site_url": "https://www.omgubuntu.co.uk",
-      "kind": "tips",
+      "id": "tinhte",
+      "name": "Tinh tế",
+      "site_url": "https://tinhte.vn",
+      "kind": "news",
       "content_type": "article"
     },
-    "author": "Joey Sneddon",
-    "published_at": "2026-10-31T20:51:16+00:00",
-    "fetched_at": "2026-11-01T07:38:37.124686+00:00",
-    "original_lang": "en",
+    "author": "cuhiep",
+    "published_at": "2026-12-20T06:58:52+00:00",
+    "fetched_at": "2026-12-20T13:31:39.102248+00:00",
+    "original_lang": "vi",
     "title": {
-      "en": "Sanket lets you redesign GNOME’s date menu and Quick Settings",
-      "vi": "Sanket cho phép bạn thiết kế lại menu ngày và Cài đặt nhanh của Gnome"
+      "vi": "6 cách chuyển sách vào máy đọc sách Kindle",
+      "en": "6 ways to transfer books to Kindle reader"
     },
     "summary": {
-      "en": "Sanket is a GNOME Shell extension that lets you rejig how the desktop’s date menu, calendar, notifications and Quick Settings look and behave – and then some. It can put notifications beneath the Quick Settings menu in a floating island, or embedded inside of it. Quick Settings…",
-      "vi": "Sanket là một tiện ích mở rộng của Gnome Shell cho phép bạn điều chỉnh lại giao diện và hoạt động của menu ngày, lịch, thông báo và Cài đặt nhanh trên máy tính để bàn – và sau đó là một số. Nó có thể đặt thông báo bên dưới menu Cài đặt nhanh trên một hòn đảo nổi hoặc được nhúng bên trong nó. Cài đặt nhanh…"
+      "vi": "Mình đang chuyển sách vào máy Kindle mới của mình nên tiện liệt kê ra 6 cách mà anh em có thể chuyển sách vào máy. Mình thường làm 3 cái đầu tiên thôi. 1 - Mua trên Kindle Store [ATTACH]",
+      "en": "I'm transferring books to my new Kindle, so I'll list 6 ways you can transfer books to your device. I usually only do the first 3. 1 - Buy on Kindle Store [ATTACH]"
     },
     "categories": [
-      "linux",
-      "browser"
+      "ios"
     ],
     "tags": [],
-    "difficulty": "easy",
-    "score": 1.07,
+    "difficulty": "medium",
+    "score": 1.09,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": "machine"
-    },
-    "hidden": false
+      "en": "machine"
+    }
   },
   "97721437a5463a62": {
     "id": "97721437a5463a62",
@@ -20544,6 +20718,43 @@
     "translated": {
       "en": "machine"
     }
+  },
+  "db85abacb121d037": {
+    "id": "db85abacb121d037",
+    "slug": "sanket-cho-phep-ban-thiet-ke-lai-menu-ngay-va-cai-dat-nhanh-db85ab",
+    "url": "https://www.omgubuntu.co.uk/2026/10/sanket-rearrange-gnome-calendar-menus",
+    "source": {
+      "id": "omgubuntu",
+      "name": "OMG! Ubuntu!",
+      "site_url": "https://www.omgubuntu.co.uk",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Joey Sneddon",
+    "published_at": "2026-10-31T20:51:16+00:00",
+    "fetched_at": "2026-11-01T07:38:37.124686+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Sanket lets you redesign GNOME’s date menu and Quick Settings",
+      "vi": "Sanket cho phép bạn thiết kế lại menu ngày và Cài đặt nhanh của Gnome"
+    },
+    "summary": {
+      "en": "Sanket is a GNOME Shell extension that lets you rejig how the desktop’s date menu, calendar, notifications and Quick Settings look and behave – and then some. It can put notifications beneath the Quick Settings menu in a floating island, or embedded inside of it. Quick Settings…",
+      "vi": "Sanket là một tiện ích mở rộng của Gnome Shell cho phép bạn điều chỉnh lại giao diện và hoạt động của menu ngày, lịch, thông báo và Cài đặt nhanh trên máy tính để bàn – và sau đó là một số. Nó có thể đặt thông báo bên dưới menu Cài đặt nhanh trên một hòn đảo nổi hoặc được nhúng bên trong nó. Cài đặt nhanh…"
+    },
+    "categories": [
+      "linux",
+      "browser"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.07,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false
   },
   "a7a4443eb612c81a": {
     "id": "a7a4443eb612c81a",

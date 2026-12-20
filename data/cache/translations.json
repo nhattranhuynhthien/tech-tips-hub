@@ -15895,5 +15895,83 @@
     "translated": {
       "en": "machine"
     }
+  },
+  "e5efa316aef5ec7d": {
+    "title": {
+      "en": "Google Search can edit your photos with AI — here’s how to use it",
+      "vi": "Google Tìm kiếm có thể chỉnh sửa ảnh của bạn bằng AI – đây là cách sử dụng nó"
+    },
+    "summary": {
+      "en": "Nano Banana 3 is better at reimagining your photos than editing them.",
+      "vi": "Nano Banana 3 có khả năng mô phỏng lại ảnh của bạn tốt hơn là chỉnh sửa chúng."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "7d0abafcb26ea4f3": {
+    "title": {
+      "en": "Auracast explained: How to broadcast Bluetooth audio from your Android phone",
+      "vi": "Auracast giải thích: Cách phát âm thanh Bluetooth từ điện thoại Android của bạn"
+    },
+    "summary": {
+      "en": "From use-cases and compatible devices to supported locations, here's everything you need to know about Auracast.",
+      "vi": "Từ các trường hợp sử dụng và thiết bị tương thích đến các vị trí được hỗ trợ, đây là mọi thứ bạn cần biết về Auracast."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "6b36a6a3ca4da46a": {
+    "title": {
+      "en": "Why 90% of Side Projects Die in localhost:3000 (And How to Actually Ship)",
+      "vi": "Tại sao 90% dự án phụ chết trong localhost:3000 (Và cách vận chuyển thực sự)"
+    },
+    "summary": {
+      "en": "Every developer has a graveyard. Not a real one—a folder on your hard drive called projects or dev.",
+      "vi": "Mỗi nhà phát triển đều có một nghĩa địa. Không phải là thư mục thật—một thư mục trên ổ cứng của bạn có tên là dự án hoặc dev."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "a2f163835c871e7c": {
+    "title": {
+      "vi": "Tàu vũ trụ quan sát Trái Đất từ góc nhìn 'người ngoài hành tinh'",
+      "en": "Spaceship observes Earth from an 'alien' perspective"
+    },
+    "summary": {
+      "vi": "Tàu vũ trụ NASA quan sát Trái Đất từ khoảng cách hàng triệu km, phát hiện ánh sáng phản chiếu từ đại dương có khả năng được dùng để tìm những hành tinh có thể hỗ trợ sự sống.",
+      "en": "NASA spacecraft observed Earth from millions of kilometers away, detecting light reflected from the ocean that could potentially be used to find planets that could support life."
+    },
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "14eb1ac55f59b5e4": {
+    "title": {
+      "vi": "Cách mạng AI trong toán học trở thành đột phá của năm",
+      "en": "The AI ​​revolution in mathematics became the breakthrough of the year"
+    },
+    "summary": {
+      "vi": "Tạp chí khoa học danh tiếng của Mỹ Science vinh danh bước chuyển mình của ngành toán học nhờ trí tuệ nhân tạo (AI) là đột phá nghiên cứu quan trọng nhất năm 2026.",
+      "en": "The prestigious American scientific magazine Science honored the transformation of mathematics thanks to artificial intelligence (AI) as the most important research breakthrough of 2026."
+    },
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "7d9c74d2e163a9d6": {
+    "title": {
+      "vi": "6 cách chuyển sách vào máy đọc sách Kindle",
+      "en": "6 ways to transfer books to Kindle reader"
+    },
+    "summary": {
+      "vi": "Mình đang chuyển sách vào máy Kindle mới của mình nên tiện liệt kê ra 6 cách mà anh em có thể chuyển sách vào máy. Mình thường làm 3 cái đầu tiên thôi. 1 - Mua trên Kindle Store [ATTACH]",
+      "en": "I'm transferring books to my new Kindle, so I'll list 6 ways you can transfer books to your device. I usually only do the first 3. 1 - Buy on Kindle Store [ATTACH]"
+    },
+    "translated": {
+      "en": "machine"
+    }
   }
 }
