@@ -4166,7 +4166,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-21T01:07:12+00:00"
     }
   },
   "55036d1e032c3743": {
@@ -4204,7 +4207,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-21T01:07:12+00:00"
     }
   },
   "77e32da8e58573a6": {
@@ -7938,7 +7944,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-21T01:07:12+00:00"
     }
   },
   "634defb86e74fbba": {
@@ -7979,7 +7988,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-21T01:07:12+00:00"
     }
   },
   "009d89703dd91abd": {
@@ -10868,7 +10880,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-21T01:07:12+00:00"
     }
   },
   "b39cef206cdaac53": {
@@ -10907,7 +10922,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "73d60418285cd4ad": {
@@ -34419,7 +34434,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-21T01:07:14+00:00"
     }
   },
   "b5dd38c1b651141f": {
