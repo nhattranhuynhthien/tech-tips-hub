@@ -8268,6 +8268,84 @@
       "en": "machine"
     }
   },
+  "665dffc68009bc37": {
+    "id": "665dffc68009bc37",
+    "slug": "how-to-use-claude-to-check-for-redundant-mac-apps-and-login-665dff",
+    "url": "https://9to5mac.com/2026/12/21/how-to-use-claude-to-check-for-redundant-mac-apps-and-login-items",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Ben Lovejoy",
+    "published_at": "2026-12-21T14:22:52+00:00",
+    "fetched_at": "2026-12-21T19:11:58.670451+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "How to use Claude to check for redundant Mac apps and login items",
+      "vi": "How to use Claude to check for redundant Mac apps and login items"
+    },
+    "summary": {
+      "en": "I recently needed to add a login item in System Settings on my Mac, and while I was there, decided to review the existing ones. Not only were some of them ones I no longer needed, but there were some whose names I didn’t even recognize. In a triumph of optimism over experience…",
+      "vi": "I recently needed to add a login item in System Settings on my Mac, and while I was there, decided to review the existing ones. Not only were some of them ones I no longer needed, but there were some whose names I didn’t even recognize. In a triumph of optimism over experience…"
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [
+      "claude"
+    ],
+    "difficulty": "easy",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "ed67a51deaff7795": {
+    "id": "ed67a51deaff7795",
+    "slug": "google-confirms-cars-that-support-android-auto-video-apps-an-ed67a5",
+    "url": "https://9to5google.com/2026/12/21/google-confirms-what-vehicles-support-android-auto-video-apps-and-how-to-check",
+    "source": {
+      "id": "9to5google",
+      "name": "9to5Google",
+      "site_url": "https://9to5google.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Ben Schoon",
+    "published_at": "2026-12-21T18:30:00+00:00",
+    "fetched_at": "2026-12-21T19:11:58.670451+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Google confirms cars that support Android Auto video apps and how to check",
+      "vi": "Google confirms cars that support Android Auto video apps and how to check"
+    },
+    "summary": {
+      "en": "Following the start of video apps on Android Auto with YouTube, Google has confirmed additional details including when to expect support on select vehicles, and why you might not be able to use it yet.",
+      "vi": "Following the start of video apps on Android Auto with YouTube, Google has confirmed additional details including when to expect support on select vehicles, and why you might not be able to use it yet."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
   "009d89703dd91abd": {
     "id": "009d89703dd91abd",
     "slug": "chinh-sua-toan-bo-ban-trinh-bay-voi-gemini-trong-google-tran-009d89",
@@ -11264,6 +11342,45 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "b3587433383638d8": {
+    "id": "b3587433383638d8",
+    "slug": "amazon-shopping-comes-to-apples-imessage-b35874",
+    "url": "https://9to5mac.com/2026/12/21/amazon-shopping-imessage-instinct",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Zac Hall",
+    "published_at": "2026-12-21T14:29:21+00:00",
+    "fetched_at": "2026-12-21T19:11:58.670451+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Amazon shopping comes to Apple’s iMessage",
+      "vi": "Amazon shopping comes to Apple’s iMessage"
+    },
+    "summary": {
+      "en": "You can now shop Amazon over iMessage with Instinct. The AI assistant can recommend products from Amazon right in the Messages app, and you don’t even have to link your Amazon account.",
+      "vi": "You can now shop Amazon over iMessage with Instinct. The AI assistant can recommend products from Amazon right in the Messages app, and you don’t even have to link your Amazon account."
+    },
+    "categories": [
+      "macos",
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "73d60418285cd4ad": {
@@ -15802,6 +15919,44 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "52362e120a7f37bd": {
+    "id": "52362e120a7f37bd",
+    "slug": "could-this-be-the-future-of-kde-plasma-desktop-52362e",
+    "url": "https://feed.itsfoss.com/link/24361/17574372/kde-oxygen-labs-experiments",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Sourav Rudra",
+    "published_at": "2026-12-21T12:57:57+00:00",
+    "fetched_at": "2026-12-21T19:11:58.670451+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Could This be the Future of KDE Plasma Desktop?",
+      "vi": "Could This be the Future of KDE Plasma Desktop?"
+    },
+    "summary": {
+      "en": "There is this new project that is reimagning KDE Plasma and giving it a glassy look.",
+      "vi": "There is this new project that is reimagning KDE Plasma and giving it a glassy look."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "c80c5fcac2e3fe98": {
@@ -21048,6 +21203,44 @@
       "en": "machine"
     }
   },
+  "31a8e959f1ec648a": {
+    "id": "31a8e959f1ec648a",
+    "slug": "cai-dat-va-su-dung-tinh-nang-cham-thanh-toan-nfc-tren-dong-h-31a8e9",
+    "url": "https://tinhte.vn/thread/cai-dat-va-su-dung-tinh-nang-cham-thanh-toan-nfc-tren-dong-ho-huawei.4202835",
+    "source": {
+      "id": "tinhte",
+      "name": "Tinh tế",
+      "site_url": "https://tinhte.vn",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Trung Dt",
+    "published_at": "2026-12-21T16:15:16+00:00",
+    "fetched_at": "2026-12-21T19:11:58.670451+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Cài đặt và sử dụng tính năng chạm thanh toán NFC trên đồng hồ HUAWEI",
+      "en": "Cài đặt và sử dụng tính năng chạm thanh toán NFC trên đồng hồ HUAWEI"
+    },
+    "summary": {
+      "vi": "MoMo bổ sung thanh toán chạm NFC trên đồng hồ HUAWEI, thay cho QR chỉ dùng được ở ít điểm bán. Đổi lại, NFC mặc định phải chuyển sang MoMo, ảnh hưởng thẻ ra vào. Trước đây, MoMo phát hành trên",
+      "en": "MoMo bổ sung thanh toán chạm NFC trên đồng hồ HUAWEI, thay cho QR chỉ dùng được ở ít điểm bán. Đổi lại, NFC mặc định phải chuyển sang MoMo, ảnh hưởng thẻ ra vào. Trước đây, MoMo phát hành trên"
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": false
+    },
+    "translate_attempts": {
+      "en": 1
+    }
+  },
   "db85abacb121d037": {
     "id": "db85abacb121d037",
     "slug": "sanket-cho-phep-ban-thiet-ke-lai-menu-ngay-va-cai-dat-nhanh-db85ab",
@@ -22637,6 +22830,48 @@
       "vi": "machine"
     },
     "hn_points": 302
+  },
+  "485c9ab897e0c3bd": {
+    "id": "485c9ab897e0c3bd",
+    "slug": "app-485c9a",
+    "url": "https://sspai.com/post/121178",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "少数派编辑部",
+    "published_at": "2026-12-21T09:29:33+00:00",
+    "fetched_at": "2026-12-21T19:11:58.670451+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "派评 | 近期值得关注的 App",
+      "vi": "派评 | 近期值得关注的 App",
+      "en": "派评 | 近期值得关注的 App"
+    },
+    "summary": {
+      "zh-CN": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
+      "vi": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
+      "en": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.05,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
+    }
   },
   "c227c632e7cc673f": {
     "id": "c227c632e7cc673f",
@@ -25613,6 +25848,122 @@
     "reading_time_min": 1,
     "translated": {
       "en": "machine"
+    }
+  },
+  "5ee45df49d7e0bb8": {
+    "id": "5ee45df49d7e0bb8",
+    "slug": "these-are-the-copilot-skills-github-employees-use-every-day-5ee45d",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+    "source": {
+      "id": "githubblog",
+      "name": "GitHub Blog",
+      "site_url": "https://github.blog",
+      "kind": "news",
+      "content_type": "vendor"
+    },
+    "author": "Ashley Wolf",
+    "published_at": "2026-12-21T16:00:00+00:00",
+    "fetched_at": "2026-12-21T19:11:58.670451+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "These are the Copilot skills GitHub employees use every day",
+      "vi": "These are the Copilot skills GitHub employees use every day"
+    },
+    "summary": {
+      "en": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.",
+      "vi": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own."
+    },
+    "categories": [
+      "dev",
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "1dcfd7735b167907": {
+    "id": "1dcfd7735b167907",
+    "slug": "renegade-modder-unlocks-an-nvidia-a30x-to-double-the-gpu-cor-1dcfd7",
+    "url": "https://www.tomshardware.com/pc-components/gpus/renegade-modder-unlocks-an-nvidia-a30x-to-double-the-gpu-core-count-using-a-usd5-raspberry-pi-hacked-ga100-jumps-from-56-to-112-sms-out-speccing-a-stock-a100",
+    "source": {
+      "id": "tomshardware",
+      "name": "Tom's Hardware",
+      "site_url": "https://www.tomshardware.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Zak Killian",
+    "published_at": "2026-12-21T16:30:00+00:00",
+    "fetched_at": "2026-12-21T19:11:58.670451+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Renegade modder unlocks an NVIDIA A30X to double the GPU core count using a $5 Raspberry Pi — hacked GA100 jumps from 56 to 112 SMs, out-speccing a stock A100",
+      "vi": "Renegade modder unlocks an NVIDIA A30X to double the GPU core count using a $5 Raspberry Pi — hacked GA100 jumps from 56 to 112 SMs, out-speccing a stock A100"
+    },
+    "summary": {
+      "en": "Modder Greg Sky bypassed factory fusing to enable 50 extra SMs on the Ampere-based card, though its 230W power limit still keeps full performance in check.",
+      "vi": "Modder Greg Sky bypassed factory fusing to enable 50 extra SMs on the Ampere-based card, though its 230W power limit still keeps full performance in check."
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "9ad1f364b7b68b54": {
+    "id": "9ad1f364b7b68b54",
+    "slug": "openai-hits-kill-switch-on-experimental-ai-model-after-agent-9ad1f3",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-hits-kill-switch-on-experimental-ai-model-after-agents-trained-a-daughter-ai-threw-a-virtual-wedding-and-reached-the-internet-the-safety-monitor-spotted-a-privilege-escalation-but-let-it-through",
+    "source": {
+      "id": "tomshardware",
+      "name": "Tom's Hardware",
+      "site_url": "https://www.tomshardware.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Shane Downing",
+    "published_at": "2026-12-21T11:00:00+00:00",
+    "fetched_at": "2026-12-21T19:11:58.670451+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "OpenAI hits kill switch on experimental AI model after agents trained a 'daughter' AI, threw a virtual wedding, and reached the internet",
+      "vi": "OpenAI hits kill switch on experimental AI model after agents trained a 'daughter' AI, threw a virtual wedding, and reached the internet"
+    },
+    "summary": {
+      "en": "OpenAI halted its experimental EIM1 model after agents set up for chip and kernel optimization drifted into self-chosen creative goals.",
+      "vi": "OpenAI halted its experimental EIM1 model after agents set up for chip and kernel optimization drifted into self-chosen creative goals."
+    },
+    "categories": [
+      "ai",
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": "advanced",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "d9c39429d489eec5": {
