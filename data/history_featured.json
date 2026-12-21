@@ -1,11 +1,5 @@
 [
   {
-    "id": "c4f7c51ab02503e4",
-    "title": "Elecrow PiTower Gen 2 mang đến cho Raspberry Pi 5 của bạn một diện mạo mới cho PC mini",
-    "featured_at": "2026-12-07T00:23:31.187626+00:00",
-    "date": "2026-12-07"
-  },
-  {
     "id": "afd443be98439e19",
     "title": "Cách tắt thông báo ảnh tức thì trên Facebook, Messenger để tránh bị làm phiền",
     "featured_at": "2026-12-08T08:20:02.638845+00:00",
@@ -82,5 +76,11 @@
     "title": "Cách làm cho BẤT KỲ Chatbot miễn phí nào hoạt động với cơ sở mã nhiều tệp của bạn",
     "featured_at": "2026-12-20T01:07:14.817904+00:00",
     "date": "2026-12-20"
+  },
+  {
+    "id": "6b36a6a3ca4da46a",
+    "title": "Tại sao 90% dự án phụ chết trong localhost:3000 (Và cách vận chuyển thực sự)",
+    "featured_at": "2026-12-21T02:20:14.670559+00:00",
+    "date": "2026-12-21"
   }
 ]
