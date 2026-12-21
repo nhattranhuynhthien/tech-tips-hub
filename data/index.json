@@ -4317,7 +4317,7 @@
   },
   "3cf7f95c2d586921": {
     "id": "3cf7f95c2d586921",
-    "slug": "oppo-pad-mini-macos-273-3cf7f9",
+    "slug": "nha-phat-trien-da-port-gan-nhu-hoan-hao-apple-macos-273-sang-3cf7f9",
     "url": "https://www.ithome.com/1/044/890.htm",
     "source": {
       "id": "ithome-cn",
@@ -4332,13 +4332,13 @@
     "original_lang": "zh-CN",
     "title": {
       "zh-CN": "开发者为 OPPO Pad Mini 近乎完美移植苹果 macOS 27.3，虚拟键盘 / 原彩显示 / 手写笔 / 自动旋屏都能用",
-      "vi": "开发者为 OPPO Pad Mini 近乎完美移植苹果 macOS 27.3，虚拟键盘 / 原彩显示 / 手写笔 / 自动旋屏都能用",
-      "en": "开发者为 OPPO Pad Mini 近乎完美移植苹果 macOS 27.3，虚拟键盘 / 原彩显示 / 手写笔 / 自动旋屏都能用"
+      "vi": "Nhà phát triển đã port gần như hoàn hảo Apple macOS 27.3 sang OPPO Pad Mini, có thể sử dụng bằng bàn phím ảo/màn hình màu gốc/bút stylus/xoay màn hình tự động.",
+      "en": "The developer has almost perfectly ported Apple macOS 27.3 to OPPO Pad Mini, which can be used with virtual keyboard/original color display/stylus/automatic screen rotation."
     },
     "summary": {
       "zh-CN": "IT之家 12 月 21 日消息，开发者 GuangYiDing 联手 hikkiflove 和 NEORUAA，成功将苹果 macOS 27.3 适配至 OPPO Pad Mini，并针对触控屏、虚拟键盘、自动旋屏等功能进行专门优化，让设备在不连接外接键盘和鼠标的情况下，也能完成日常桌面操作。 根据项目介绍，这套系统并非通过远程桌面、VNC 或模拟器运行，而是直接在 OPPO Pad Mini 的高通骁龙 8 Gen 5（SM8845P）平台上原生跑动 ARM64e macOS 27.3。开发者为其适配了 Adreno 829 GPU Metal…",
-      "vi": "IT之家 12 月 21 日消息，开发者 GuangYiDing 联手 hikkiflove 和 NEORUAA，成功将苹果 macOS 27.3 适配至 OPPO Pad Mini，并针对触控屏、虚拟键盘、自动旋屏等功能进行专门优化，让设备在不连接外接键盘和鼠标的情况下，也能完成日常桌面操作。 根据项目介绍，这套系统并非通过远程桌面、VNC 或模拟器运行，而是直接在 OPPO Pad Mini 的高通骁龙 8 Gen 5（SM8845P）平台上原生跑动 ARM64e macOS 27.3。开发者为其适配了 Adreno 829 GPU Metal…",
-      "en": "IT之家 12 月 21 日消息，开发者 GuangYiDing 联手 hikkiflove 和 NEORUAA，成功将苹果 macOS 27.3 适配至 OPPO Pad Mini，并针对触控屏、虚拟键盘、自动旋屏等功能进行专门优化，让设备在不连接外接键盘和鼠标的情况下，也能完成日常桌面操作。 根据项目介绍，这套系统并非通过远程桌面、VNC 或模拟器运行，而是直接在 OPPO Pad Mini 的高通骁龙 8 Gen 5（SM8845P）平台上原生跑动 ARM64e macOS 27.3。开发者为其适配了 Adreno 829 GPU Metal…"
+      "vi": "IT House đưa tin vào ngày 21 tháng 12 rằng nhà phát triển GuanYiDing đã hợp tác với hikkiflove và NEORUAA để điều chỉnh thành công Apple macOS 27.3 cho OPPO Pad Mini, đồng thời tối ưu hóa đặc biệt màn hình cảm ứng, bàn phím ảo, xoay màn hình tự động và các chức năng khác, cho phép thiết bị hoàn thành các thao tác trên…",
+      "en": "IT House reported on December 21 that developer GuangYiDing teamed up with hikkiflove and NEORUAA to successfully adapt Apple macOS 27.3 to OPPO Pad Mini, and specially optimized the touch screen, virtual keyboard, automatic screen rotation and other functions, allowing the device to complete daily desktop operations…"
     },
     "categories": [
       "macos",
@@ -4350,17 +4350,13 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false,
-      "en": false
-    },
-    "translate_attempts": {
-      "vi": 1,
-      "en": 1
+      "vi": "machine",
+      "en": "machine"
     }
   },
   "70ab8741292bcaf1": {
     "id": "70ab8741292bcaf1",
-    "slug": "n9-meego-6t-gpu-70ab87",
+    "slug": "he-thong-nokia-n9-co-dien-hoi-sinh-tren-di-dong-hien-dai-blo-70ab87",
     "url": "https://www.ithome.com/1/044/884.htm",
     "source": {
       "id": "ithome-cn",
@@ -4375,13 +4371,13 @@
     "original_lang": "zh-CN",
     "title": {
       "zh-CN": "诺基亚 N9 经典系统在现代手机上复活：博主将 MeeGo 移植至一加 6T，已成功驱动 GPU",
-      "vi": "诺基亚 N9 经典系统在现代手机上复活：博主将 MeeGo 移植至一加 6T，已成功驱动 GPU",
-      "en": "诺基亚 N9 经典系统在现代手机上复活：博主将 MeeGo 移植至一加 6T，已成功驱动 GPU"
+      "vi": "Hệ thống Nokia N9 cổ điển hồi sinh trên di động hiện đại: blogger cấy MeeGo lên OnePlus 6T và lái thành công GPU",
+      "en": "Nokia N9 classic system is resurrected on modern mobile phones: bloggers transplanted MeeGo to OnePlus 6T and successfully drove the GPU"
     },
     "summary": {
       "zh-CN": "IT之家 12 月 21 日消息，博主 @寒武纪的新房客 在B站发布视频，展示了将诺基亚 N9 的 MeeGo PR1.3 系统移植至一加 6T 手机运行。 开发者表示，目前移植工作已经实现 GPU 驱动，能够正常调用 GPU，不过尚未针对图形性能进行专门优化，后续还需要进一步完善相关工作，待项目成熟后将向社区开源。 值得一提的是，该开发者此前还在今年 9 月发布过一个诺基亚 N9 模拟器项目，同样围绕 MeeGo Harmattan 系统展开研究。项目基于 QEMU，实现了有限的 EGL / GLES…",
-      "vi": "IT之家 12 月 21 日消息，博主 @寒武纪的新房客 在B站发布视频，展示了将诺基亚 N9 的 MeeGo PR1.3 系统移植至一加 6T 手机运行。 开发者表示，目前移植工作已经实现 GPU 驱动，能够正常调用 GPU，不过尚未针对图形性能进行专门优化，后续还需要进一步完善相关工作，待项目成熟后将向社区开源。 值得一提的是，该开发者此前还在今年 9 月发布过一个诺基亚 N9 模拟器项目，同样围绕 MeeGo Harmattan 系统展开研究。项目基于 QEMU，实现了有限的 EGL / GLES…",
-      "en": "IT之家 12 月 21 日消息，博主 @寒武纪的新房客 在B站发布视频，展示了将诺基亚 N9 的 MeeGo PR1.3 系统移植至一加 6T 手机运行。 开发者表示，目前移植工作已经实现 GPU 驱动，能够正常调用 GPU，不过尚未针对图形性能进行专门优化，后续还需要进一步完善相关工作，待项目成熟后将向社区开源。 值得一提的是，该开发者此前还在今年 9 月发布过一个诺基亚 N9 模拟器项目，同样围绕 MeeGo Harmattan 系统展开研究。项目基于 QEMU，实现了有限的 EGL / GLES…"
+      "vi": "IT House ngày 21/12 đưa tin người thuê mới của blogger @cambrian đã đăng một video trên Station B, hướng dẫn cách ghép hệ thống MeeGo PR1.3 của Nokia N9 sang điện thoại di động OnePlus 6T. Nhà phát triển cho biết công việc port hiện tại đã triển khai trình điều khiển GPU và có thể gọi GPU bình thường. Tuy nhiên, nó…",
+      "en": "IT House reported on December 21 that the blogger @cambrian's new tenant posted a video on Station B, showing how to transplant the MeeGo PR1.3 system of Nokia N9 to the OnePlus 6T mobile phone. The developer said that the current porting work has implemented a GPU driver and can call the GPU normally. However, it has…"
     },
     "categories": [
       "hardware",
@@ -4393,12 +4389,8 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false,
-      "en": false
-    },
-    "translate_attempts": {
-      "vi": 1,
-      "en": 1
+      "vi": "machine",
+      "en": "machine"
     }
   },
   "77e32da8e58573a6": {
@@ -8239,6 +8231,41 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "c2c6521b0a2a18a3": {
+    "id": "c2c6521b0a2a18a3",
+    "slug": "windows-bi-loi-cap-nhat-microsoft-chi-cach-sua-don-gian-cai-c2c652",
+    "url": "https://genk.vn/windows-bi-loi-cap-nhat-microsoft-chi-cach-sua-don-gian-cai-lai-windows-165261221034959131.chn",
+    "source": {
+      "id": "genk",
+      "name": "GenK Thủ Thuật",
+      "site_url": "https://genk.vn",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-21T05:33:00+00:00",
+    "fetched_at": "2026-12-21T09:11:09.258255+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Windows bị lỗi cập nhật, Microsoft chỉ cách sửa đơn giản: cài lại Windows",
+      "en": "Windows update error, Microsoft shows a simple fix: reinstall Windows"
+    },
+    "summary": {
+      "vi": "Một bản cập nhật khiến một số PC không thể cài các bản vá tiếp theo. Nếu cơ chế tự sửa không giải quyết được, Microsoft đề nghị người dùng cài lại Windows ngay trong phần Settings.",
+      "en": "An update causes some PCs to be unable to install subsequent patches. If the self-repair mechanism cannot solve the problem, Microsoft recommends that users reinstall Windows right in the Settings section."
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
     }
   },
   "009d89703dd91abd": {
@@ -15686,11 +15713,11 @@
     "original_lang": "en",
     "title": {
       "en": "HandBrake update adds 11 new audio filters, Intel VP9 encoder",
-      "vi": "HandBrake update adds 11 new audio filters, Intel VP9 encoder"
+      "vi": "Bản cập nhật HandBrake bổ sung 11 bộ lọc âm thanh mới, bộ mã hóa Intel VP9"
     },
     "summary": {
       "en": "HandBrake 1.12.0 is out, in time for any post-Christmas video transcoding tasks. This update to the open-source media conversion tool, the first since June 2026, adds 11 new audio filters, including a compressor, limiter, dialog enhancer and loudness normaliser. It also ships a…",
-      "vi": "HandBrake 1.12.0 is out, in time for any post-Christmas video transcoding tasks. This update to the open-source media conversion tool, the first since June 2026, adds 11 new audio filters, including a compressor, limiter, dialog enhancer and loudness normaliser. It also ships a…"
+      "vi": "HandBrake 1.12.0 đã ra mắt đúng lúc cho mọi tác vụ chuyển mã video sau Giáng sinh. Bản cập nhật này cho công cụ chuyển đổi phương tiện nguồn mở, lần đầu tiên kể từ tháng 6 năm 2026, bổ sung 11 bộ lọc âm thanh mới, bao gồm bộ nén, bộ giới hạn, bộ tăng cường hộp thoại và bộ chuẩn hóa âm lượng. Nó cũng vận chuyển một…"
     },
     "categories": [
       "linux"
@@ -15701,45 +15728,80 @@
     "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 1
+      "vi": "machine"
     }
   },
-  "cbfa72c74089ca49": {
-    "id": "cbfa72c74089ca49",
-    "slug": "cach-khac-phuc-dien-thoai-samsung-chay-cham-sau-khi-len-one-cbfa72",
-    "url": "https://thanhnien.vn/cach-khac-phuc-dien-thoai-samsung-chay-cham-sau-khi-len-one-ui-9-185261208132846283.htm",
+  "601c32b4b52168ae": {
+    "id": "601c32b4b52168ae",
+    "slug": "mac-du-no-chi-giong-voi-ve-ngoai-ly-tuong-cua-toi-khoang-70-601c32",
+    "url": "https://sspai.com/post/120733",
     "source": {
-      "id": "thanhnien_tech",
-      "name": "Thanh Niên Công Nghệ",
-      "site_url": "https://thanhnien.vn/cong-nghe",
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
       "kind": "news",
       "content_type": "article"
     },
-    "author": null,
-    "published_at": "2026-12-08T07:42:00+00:00",
-    "fetched_at": "2026-12-08T08:18:48.204989+00:00",
-    "original_lang": "vi",
+    "author": "manman",
+    "published_at": "2026-12-21T06:57:33+00:00",
+    "fetched_at": "2026-12-21T09:11:09.258255+00:00",
+    "original_lang": "zh-CN",
     "title": {
-      "vi": "Cách khắc phục điện thoại Samsung chạy chậm sau khi lên One UI 9",
-      "en": "How to fix slow Samsung phone after upgrading to One UI 9"
+      "zh-CN": "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
+      "vi": "Mặc dù nó chỉ giống với vẻ ngoài lý tưởng của tôi khoảng 70% nhưng nó vẫn là một ngôi nhà đẹp và thoải mái để tôi sinh sống.",
+      "en": "Even though it’s only 70% close to my ideal look, it’s still a beautiful and comfortable home for me to live in."
     },
     "summary": {
-      "vi": "Bạn cập nhật lên phiên bản One UI 9 thì máy bỗng nhiên chạy chậm hơn? Dưới đây là 5 bước an toàn giúp tăng tốc trở lại cho điện thoại Galaxy.",
-      "en": "When you update to One UI 9, your device suddenly runs slower? Below are 5 safe steps to help speed up your Galaxy phone again."
+      "zh-CN": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+      "vi": "Được đề xuất trên trang chủ Matrix Matrix là một cộng đồng viết lách thiểu số. Chúng tôi chủ trương chia sẻ trải nghiệm thực tế về sản phẩm, kinh nghiệm và suy nghĩ thực tế. Thỉnh thoảng, chúng tôi sẽ chọn những bài viết chất lượng cao nhất của Matrix để giới thiệu những trải nghiệm và ý kiến ​​xác thực nhất từ…",
+      "en": "Recommended on Matrix home page Matrix is ​​a minority writing community. We advocate sharing real product experiences, practical experiences and thoughts. We will occasionally select Matrix's highest-quality articles to showcase the most authentic experiences and opinions from users. The article represents the…"
     },
     "categories": [
-      "android"
+      "dev"
     ],
     "tags": [],
-    "difficulty": "medium",
-    "score": 1.2,
-    "howto": true,
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
     "reading_time_min": 1,
     "translated": {
+      "vi": "machine",
       "en": "machine"
+    }
+  },
+  "b018b7dd41c7ffa6": {
+    "id": "b018b7dd41c7ffa6",
+    "slug": "linux-kernel-74-makes-it-through-a-huge-merge-window-and-shi-b018b7",
+    "url": "https://feed.itsfoss.com/link/24361/17573866/linux-kernel-7-4-release",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Sourav Rudra",
+    "published_at": "2026-12-21T03:51:24+00:00",
+    "fetched_at": "2026-12-21T09:11:09.258255+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Linux Kernel 7.4 Makes It Through a Huge Merge Window and Ships With HDMI 2.1 on by Default",
+      "vi": "Hạt nhân Linux 7.4 vượt qua cửa sổ hợp nhất lớn và xuất xưởng với HDMI 2.1 được bật theo mặc định"
+    },
+    "summary": {
+      "en": "Valve's Steam Frame is now supported too, and Intel TDX servers save memory with Dynamic PAMT.",
+      "vi": "Steam Frame của Valve hiện cũng được hỗ trợ và máy chủ Intel TDX tiết kiệm bộ nhớ bằng Dynamic PAMT."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
     }
   },
   "c80c5fcac2e3fe98": {
@@ -15775,6 +15837,41 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "cbfa72c74089ca49": {
+    "id": "cbfa72c74089ca49",
+    "slug": "cach-khac-phuc-dien-thoai-samsung-chay-cham-sau-khi-len-one-cbfa72",
+    "url": "https://thanhnien.vn/cach-khac-phuc-dien-thoai-samsung-chay-cham-sau-khi-len-one-ui-9-185261208132846283.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-08T07:42:00+00:00",
+    "fetched_at": "2026-12-08T08:18:48.204989+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Cách khắc phục điện thoại Samsung chạy chậm sau khi lên One UI 9",
+      "en": "How to fix slow Samsung phone after upgrading to One UI 9"
+    },
+    "summary": {
+      "vi": "Bạn cập nhật lên phiên bản One UI 9 thì máy bỗng nhiên chạy chậm hơn? Dưới đây là 5 bước an toàn giúp tăng tốc trở lại cho điện thoại Galaxy.",
+      "en": "When you update to One UI 9, your device suddenly runs slower? Below are 5 safe steps to help speed up your Galaxy phone again."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.2,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
     }
   },
   "6cbe051d67674bdd": {
@@ -18340,6 +18437,41 @@
     "tags": [],
     "difficulty": "medium",
     "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "563a39880d772e1e": {
+    "id": "563a39880d772e1e",
+    "slug": "openais-internal-ai-went-rogue-to-write-poetry-raise-a-daugh-563a39",
+    "url": "https://www.androidauthority.com/openai-internal-model-rogue-wrote-poetry-raised-daughter-model-threw-wedding-3748585",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Akshay Gangwar",
+    "published_at": "2026-12-21T08:08:01+00:00",
+    "fetched_at": "2026-12-21T09:11:09.258255+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "OpenAI’s internal AI went rogue to write poetry, raise a ‘daughter’ model, and throw a wedding",
+      "vi": "AI nội bộ của OpenAI làm thơ, nuôi 'con gái' người mẫu và tổ chức đám cưới"
+    },
+    "summary": {
+      "en": "The AI agents were only supposed to optimize a chip.",
+      "vi": "Các tác nhân AI chỉ có nhiệm vụ tối ưu hóa một con chip."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.1,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
@@ -22420,6 +22552,44 @@
     },
     "categories": [
       "ai"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.05,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "5bb26732634559df": {
+    "id": "5bb26732634559df",
+    "slug": "chung-ta-hay-cung-nhau-suy-nghi-xem-cai-nao-se-tot-nhat-vao-5bb267",
+    "url": "https://sspai.com/post/121117",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "大大大K",
+    "published_at": "2026-12-21T03:30:00+00:00",
+    "fetched_at": "2026-12-21T09:11:09.258255+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "一起盘算盘算，2026 到底哪家盘划算？",
+      "vi": "Chúng ta hãy cùng nhau suy nghĩ xem cái nào sẽ tốt nhất vào năm 2026?",
+      "en": "Let’s think about it together, which one will be the best in 2026?"
+    },
+    "summary": {
+      "zh-CN": "今天花出去的 1 块钱，在谁家买更实在、谁家又能玩出不同的花样？ 查看全文",
+      "vi": "Với 1 nhân dân tệ mà tôi bỏ ra hôm nay, cái nào thực tế hơn để mua và cái nào có thể giở những chiêu trò khác nhau? Xem toàn văn",
+      "en": "For the 1 yuan I spent today, which one is more practical to buy from, and which one can play different tricks? View full text"
+    },
+    "categories": [
+      "dev"
     ],
     "tags": [],
     "difficulty": null,
@@ -33493,11 +33663,11 @@
     "original_lang": "en",
     "title": {
       "en": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
-      "vi": "Hacks went exponential in 2026 – CVEs hit a 32x pace"
+      "vi": "Số vụ hack tăng theo cấp số nhân vào năm 2026 – CVE đạt tốc độ 32 lần"
     },
     "summary": {
       "en": "Discussion on Hacker News (131 points, 74 comments).",
-      "vi": "Discussion on Hacker News (131 points, 74 comments)."
+      "vi": "Thảo luận về Hacker News (131 điểm, 74 bình luận)."
     },
     "categories": [
       "security"
@@ -33508,12 +33678,9 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
+      "vi": "machine"
     },
-    "hn_points": 131,
-    "translate_attempts": {
-      "vi": 1
-    }
+    "hn_points": 131
   },
   "f335a5077f36cc12": {
     "id": "f335a5077f36cc12",
