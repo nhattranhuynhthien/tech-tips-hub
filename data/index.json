@@ -4160,10 +4160,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 4
+      "vi": 5
     },
     "translate_next_retry": {
-      "vi": "2026-12-22T02:20:11+00:00"
+      "vi": "2026-12-23T09:09:58+00:00"
     }
   },
   "55036d1e032c3743": {
@@ -4201,10 +4201,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 4
+      "vi": 5
     },
     "translate_next_retry": {
-      "vi": "2026-12-22T02:20:11+00:00"
+      "vi": "2026-12-23T09:09:58+00:00"
     }
   },
   "e3e37901452b1353": {
@@ -8112,10 +8112,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 4
+      "vi": 5
     },
     "translate_next_retry": {
-      "vi": "2026-12-22T02:20:11+00:00"
+      "vi": "2026-12-23T09:09:58+00:00"
     }
   },
   "634defb86e74fbba": {
@@ -8156,10 +8156,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 4
+      "vi": 5
     },
     "translate_next_retry": {
-      "vi": "2026-12-22T02:20:11+00:00"
+      "vi": "2026-12-23T09:09:58+00:00"
     }
   },
   "e5efa316aef5ec7d": {
@@ -8305,7 +8305,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-23T09:09:58+00:00"
     }
   },
   "ed67a51deaff7795": {
@@ -8343,7 +8346,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-23T09:10:03+00:00"
     }
   },
   "c5241155aef90d09": {
@@ -8383,7 +8389,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "ffccb00fcf8a48cd": {
@@ -8422,7 +8428,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "69bd61c7a61ec311": {
@@ -8460,7 +8466,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "b2239fb2a4a80fd7": {
@@ -8502,7 +8508,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "009d89703dd91abd": {
@@ -11391,10 +11397,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 4
+      "vi": 5
     },
     "translate_next_retry": {
-      "vi": "2026-12-22T02:20:11+00:00"
+      "vi": "2026-12-23T09:10:08+00:00"
     }
   },
   "b39cef206cdaac53": {
@@ -11539,7 +11545,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-23T09:10:08+00:00"
     }
   },
   "84dd2ff55074cc5d": {
@@ -11578,7 +11587,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "73d60418285cd4ad": {
@@ -16154,7 +16163,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-23T09:10:13+00:00"
     }
   },
   "182c4ff23fad4e09": {
@@ -16183,6 +16195,44 @@
     "categories": [
       "linux",
       "ai"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 2
+    }
+  },
+  "679eb44808e58cfd": {
+    "id": "679eb44808e58cfd",
+    "slug": "libreoffice-says-its-still-open-source-after-free-of-charge-679eb4",
+    "url": "https://feed.itsfoss.com/link/24361/17574827/document-foundation-statutes-update",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Sourav Rudra",
+    "published_at": "2026-12-22T06:10:30+00:00",
+    "fetched_at": "2026-12-22T09:09:21.310171+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "LibreOffice Says It's Still Open Source After \"Free of Charge\" Wording Sparks Freeware Fears",
+      "vi": "LibreOffice Says It's Still Open Source After \"Free of Charge\" Wording Sparks Freeware Fears"
+    },
+    "summary": {
+      "en": "LibreOffice is staying open source, The Document Foundation says, after new \"free of charge\" wording raised freeware fears. Two of its own board members voted against the change.",
+      "vi": "LibreOffice is staying open source, The Document Foundation says, after new \"free of charge\" wording raised freeware fears. Two of its own board members voted against the change."
+    },
+    "categories": [
+      "linux"
     ],
     "tags": [],
     "difficulty": null,
@@ -18905,7 +18955,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "6defc0938764a52a": {
@@ -21513,7 +21563,48 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 2
+      "en": 3
+    },
+    "translate_next_retry": {
+      "en": "2026-12-23T09:10:17+00:00"
+    }
+  },
+  "d0c92dd525a74ae4": {
+    "id": "d0c92dd525a74ae4",
+    "slug": "nhung-thiet-bi-nha-thong-minh-cu-can-nhac-truoc-khi-mua-d0c92d",
+    "url": "https://thanhnien.vn/nhung-thiet-bi-nha-thong-minh-cu-can-nhac-truoc-khi-mua-185261221233920903.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-22T04:20:00+00:00",
+    "fetched_at": "2026-12-22T09:09:21.310171+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Những thiết bị nhà thông minh cũ cân nhắc trước khi mua",
+      "en": "Những thiết bị nhà thông minh cũ cân nhắc trước khi mua"
+    },
+    "summary": {
+      "vi": "Những thiết bị nhà thông minh như khóa cửa hay camera an ninh đã qua sử dụng có thể tiềm ẩn các vấn đề khó phát hiện khi kiểm tra.",
+      "en": "Những thiết bị nhà thông minh như khóa cửa hay camera an ninh đã qua sử dụng có thể tiềm ẩn các vấn đề khó phát hiện khi kiểm tra."
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": false
+    },
+    "translate_attempts": {
+      "en": 1
     }
   },
   "db85abacb121d037": {
@@ -23144,8 +23235,54 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 2,
-      "en": 2
+      "vi": 3,
+      "en": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-23T09:09:50+00:00",
+      "en": "2026-12-23T09:09:53+00:00"
+    }
+  },
+  "0f779ebb0b2e7382": {
+    "id": "0f779ebb0b2e7382",
+    "slug": "app1lil-babel-0f779e",
+    "url": "https://sspai.com/post/120416",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Ventuss",
+    "published_at": "2026-12-22T06:31:23+00:00",
+    "fetched_at": "2026-12-22T09:09:21.310171+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
+      "vi": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
+      "en": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔"
+    },
+    "summary": {
+      "zh-CN": "在这个遍地大模型、追求大结果的大时代，我希望用小小的方式建造一座小小的巴别塔。 查看全文",
+      "vi": "在这个遍地大模型、追求大结果的大时代，我希望用小小的方式建造一座小小的巴别塔。 查看全文",
+      "en": "在这个遍地大模型、追求大结果的大时代，我希望用小小的方式建造一座小小的巴别塔。 查看全文"
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.05,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
     }
   },
   "c227c632e7cc673f": {
@@ -23181,6 +23318,49 @@
     "reading_time_min": 1,
     "translated": {
       "en": "machine"
+    }
+  },
+  "13109c7fa07cc23e": {
+    "id": "13109c7fa07cc23e",
+    "slug": "2026-13109c",
+    "url": "https://sspai.com/post/121051",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "PiEgg",
+    "published_at": "2026-12-22T03:04:09+00:00",
+    "fetched_at": "2026-12-22T09:09:21.310171+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "回顾 2026 这一年，我的远程工作、开源与商业化",
+      "vi": "回顾 2026 这一年，我的远程工作、开源与商业化",
+      "en": "回顾 2026 这一年，我的远程工作、开源与商业化"
+    },
+    "summary": {
+      "zh-CN": "我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？ 查看全文",
+      "vi": "我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？ 查看全文",
+      "en": "我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？ 查看全文"
+    },
+    "categories": [
+      "linux",
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.05,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
     }
   },
   "2300a891d5e063b3": {
@@ -26161,7 +26341,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-23T09:10:08+00:00"
     }
   },
   "1dcfd7735b167907": {
@@ -26199,7 +26382,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-23T09:10:13+00:00"
     }
   },
   "9ad1f364b7b68b54": {
@@ -26238,7 +26424,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 2
+      "vi": 3
+    },
+    "translate_next_retry": {
+      "vi": "2026-12-23T09:10:13+00:00"
     }
   },
   "041cdce2b51ac686": {
@@ -26276,7 +26465,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "d9c39429d489eec5": {
@@ -36345,10 +36534,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 4
+      "vi": 5
     },
     "translate_next_retry": {
-      "vi": "2026-12-22T02:20:14+00:00"
+      "vi": "2026-12-23T09:10:15+00:00"
     }
   },
   "43c5160c744f7d57": {
