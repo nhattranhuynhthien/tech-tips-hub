@@ -8305,7 +8305,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "ed67a51deaff7795": {
@@ -8335,6 +8335,165 @@
       "android"
     ],
     "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 2
+    }
+  },
+  "c5241155aef90d09": {
+    "id": "c5241155aef90d09",
+    "slug": "this-hidden-safari-setting-is-a-must-for-anyone-who-uses-pro-c52411",
+    "url": "https://9to5mac.com/2026/12/21/this-hidden-safari-setting-is-a-must-for-anyone-who-uses-profiles",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Marcus Mendes",
+    "published_at": "2026-12-21T22:08:13+00:00",
+    "fetched_at": "2026-12-22T01:35:56.208806+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "This hidden Safari setting is a must for anyone who uses profiles",
+      "vi": "This hidden Safari setting is a must for anyone who uses profiles"
+    },
+    "summary": {
+      "en": "If you use Safari profiles to keep your personal and work browsing history and sessions separate, there’s a little-known setting that lets you automatically open links from other apps in the Safari profile of your choice. Here’s how it works.",
+      "vi": "If you use Safari profiles to keep your personal and work browsing history and sessions separate, there’s a little-known setting that lets you automatically open links from other apps in the Safari profile of your choice. Here’s how it works."
+    },
+    "categories": [
+      "browser"
+    ],
+    "tags": [
+      "safari"
+    ],
+    "difficulty": "easy",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "ffccb00fcf8a48cd": {
+    "id": "ffccb00fcf8a48cd",
+    "slug": "apple-asks-court-to-pause-discovery-in-openais-countersuit-ffccb0",
+    "url": "https://9to5mac.com/2026/12/21/apple-asks-court-to-pause-discovery-in-openais-countersuit",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Marcus Mendes",
+    "published_at": "2026-12-21T19:58:25+00:00",
+    "fetched_at": "2026-12-22T01:35:56.208806+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Apple asks court to pause discovery in OpenAI’s countersuit",
+      "vi": "Apple asks court to pause discovery in OpenAI’s countersuit"
+    },
+    "summary": {
+      "en": "In addition to asking the court to dismiss OpenAI’s counterclaims in its own trade secret theft lawsuit, Apple has filed a separate motion asking the court to pause discovery related to those counterclaims. Here are the details.",
+      "vi": "In addition to asking the court to dismiss OpenAI’s counterclaims in its own trade secret theft lawsuit, Apple has filed a separate motion asking the court to pause discovery related to those counterclaims. Here are the details."
+    },
+    "categories": [
+      "macos",
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "69bd61c7a61ec311": {
+    "id": "69bd61c7a61ec311",
+    "slug": "google-home-update-brings-big-automations-upgrade-nest-cam-v-69bd61",
+    "url": "https://9to5google.com/2026/12/21/google-home-automations-help-me-create-update",
+    "source": {
+      "id": "9to5google",
+      "name": "9to5Google",
+      "site_url": "https://9to5google.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Ben Schoon",
+    "published_at": "2026-12-21T19:15:00+00:00",
+    "fetched_at": "2026-12-22T01:35:56.208806+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Google Home update brings big Automations upgrade, Nest Cam video improvements",
+      "vi": "Google Home update brings big Automations upgrade, Nest Cam video improvements"
+    },
+    "summary": {
+      "en": "Just a few days after its last update, Google Home is rolling out another update with a big upgrade for Automations, Nest fixes, and more.",
+      "vi": "Just a few days after its last update, Google Home is rolling out another update with a big upgrade for Automations, Nest fixes, and more."
+    },
+    "categories": [
+      "browser"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "b2239fb2a4a80fd7": {
+    "id": "b2239fb2a4a80fd7",
+    "slug": "google-fixes-gemini-privacy-flaw-that-could-have-exposed-you-b2239f",
+    "url": "https://www.androidauthority.com/gemini-privacy-flaw-3748893",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Stephen Schenck",
+    "published_at": "2026-12-21T20:13:31+00:00",
+    "fetched_at": "2026-12-22T01:35:56.208806+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Google fixes Gemini privacy flaw that could have exposed your chat titles to anyone watching",
+      "vi": "Google fixes Gemini privacy flaw that could have exposed your chat titles to anyone watching"
+    },
+    "summary": {
+      "en": "The Gemini vulnerability revealed chat titles and enabled pseudonymous activity tracking.",
+      "vi": "The Gemini vulnerability revealed chat titles and enabled pseudonymous activity tracking."
+    },
+    "categories": [
+      "ai",
+      "security"
+    ],
+    "tags": [
+      "privacy",
+      "gemini"
+    ],
     "difficulty": "medium",
     "score": 1.41,
     "howto": true,
@@ -11370,6 +11529,45 @@
     "categories": [
       "macos",
       "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 2
+    }
+  },
+  "84dd2ff55074cc5d": {
+    "id": "84dd2ff55074cc5d",
+    "slug": "google-home-now-lets-you-create-and-refine-automations-by-ju-84dd2f",
+    "url": "https://www.androidauthority.com/google-home-update-conversational-automation-setup-3748917",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Matt Horne",
+    "published_at": "2026-12-21T21:44:26+00:00",
+    "fetched_at": "2026-12-22T01:35:56.208806+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Google Home now lets you create and refine automations by just describing what you want them to do",
+      "vi": "Google Home now lets you create and refine automations by just describing what you want them to do"
+    },
+    "summary": {
+      "en": "Ask Home is taking over the Help me create tool on Android and iOS.",
+      "vi": "Ask Home is taking over the Help me create tool on Android and iOS."
+    },
+    "categories": [
+      "android",
+      "ios"
     ],
     "tags": [],
     "difficulty": "medium",
@@ -15956,6 +16154,45 @@
       "vi": false
     },
     "translate_attempts": {
+      "vi": 2
+    }
+  },
+  "182c4ff23fad4e09": {
+    "id": "182c4ff23fad4e09",
+    "slug": "linux-74-kernel-is-out-with-plenty-of-changes-182c4f",
+    "url": "https://www.omgubuntu.co.uk/2026/12/linux-7-4-kernel-features",
+    "source": {
+      "id": "omgubuntu",
+      "name": "OMG! Ubuntu!",
+      "site_url": "https://www.omgubuntu.co.uk",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Joey Sneddon",
+    "published_at": "2026-12-21T23:29:28+00:00",
+    "fetched_at": "2026-12-22T01:35:56.208806+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Linux 7.4 kernel is out with plenty of changes",
+      "vi": "Linux 7.4 kernel is out with plenty of changes"
+    },
+    "summary": {
+      "en": "The Linux 7.4 kernel has been released following a record-breaking development cycle, including in the number of first-time contributors (many likely buddied up with an AI tool). Linux 7.4 is a sizeable update. It expands the capabilities of alternative CPU schedulers, improves…",
+      "vi": "The Linux 7.4 kernel has been released following a record-breaking development cycle, including in the number of first-time contributors (many likely buddied up with an AI tool). Linux 7.4 is a sizeable update. It expands the capabilities of alternative CPU schedulers, improves…"
+    },
+    "categories": [
+      "linux",
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
       "vi": 1
     }
   },
@@ -18633,6 +18870,44 @@
       "vi": "machine"
     }
   },
+  "c3395c4ddcd3272f": {
+    "id": "c3395c4ddcd3272f",
+    "slug": "ask-home-now-lets-you-talk-to-the-google-home-app-like-its-o-c3395c",
+    "url": "https://www.androidauthority.com/gemini-for-home-update-3748908",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Chandra Steele",
+    "published_at": "2026-12-21T21:06:26+00:00",
+    "fetched_at": "2026-12-22T01:35:56.208806+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Ask Home now lets you talk to the Google Home app like it’s one of your smart devices",
+      "vi": "Ask Home now lets you talk to the Google Home app like it’s one of your smart devices"
+    },
+    "summary": {
+      "en": "It's part of an update that includes voice assistant fixes.",
+      "vi": "It's part of an update that includes voice assistant fixes."
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.1,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
   "6defc0938764a52a": {
     "id": "6defc0938764a52a",
     "slug": "la-ban-chi-huong-bang-cach-nao-tu-thia-da-nam-cham-doi-han-d-6defc0",
@@ -21238,7 +21513,7 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 1
+      "en": 2
     }
   },
   "db85abacb121d037": {
@@ -22869,8 +23144,8 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 1,
-      "en": 1
+      "vi": 2,
+      "en": 2
     }
   },
   "c227c632e7cc673f": {
@@ -25886,7 +26161,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "1dcfd7735b167907": {
@@ -25924,7 +26199,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "9ad1f364b7b68b54": {
@@ -25956,6 +26231,44 @@
     ],
     "tags": [],
     "difficulty": "advanced",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 2
+    }
+  },
+  "041cdce2b51ac686": {
+    "id": "041cdce2b51ac686",
+    "slug": "robots-build-solar-farms-as-us-solar-power-growth-faces-labo-041cdc",
+    "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage",
+    "source": {
+      "id": "arstechnica",
+      "name": "Ars Technica",
+      "site_url": "https://arstechnica.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Jeremy Hsu",
+    "published_at": "2026-12-21T20:29:59+00:00",
+    "fetched_at": "2026-12-22T01:35:56.208806+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Robots build solar farms as US solar power growth faces labor shortage",
+      "vi": "Robots build solar farms as US solar power growth faces labor shortage"
+    },
+    "summary": {
+      "en": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+      "vi": "One robot can install 600 solar panels per day in tandem with a human coworker."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": "medium",
     "score": 1.0,
     "howto": true,
     "reading_time_min": 1,
