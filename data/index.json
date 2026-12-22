@@ -8681,6 +8681,47 @@
       "vi": "machine"
     }
   },
+  "be965928e261c9e3": {
+    "id": "be965928e261c9e3",
+    "slug": "ios-2731-fixes-iphone-flaw-linked-to-extremely-sophisticated-be9659",
+    "url": "https://9to5mac.com/2026/12/22/ios-27-3-1-iphone-backup-flaw",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Zac Hall",
+    "published_at": "2026-12-22T21:43:27+00:00",
+    "fetched_at": "2026-12-22T22:09:12.363581+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "iOS 27.3.1 fixes iPhone flaw linked to ‘extremely sophisticated attack’",
+      "vi": "iOS 27.3.1 fixes iPhone flaw linked to ‘extremely sophisticated attack’"
+    },
+    "summary": {
+      "en": "Apple says an iPhone backup flaw may have been used in an “extremely sophisticated attack” against specific individuals. The fix arrived yesterday with iOS 27.3.1 and iPadOS 27.3.1.",
+      "vi": "Apple says an iPhone backup flaw may have been used in an “extremely sophisticated attack” against specific individuals. The fix arrived yesterday with iOS 27.3.1 and iPadOS 27.3.1."
+    },
+    "categories": [
+      "ios",
+      "macos"
+    ],
+    "tags": [
+      "backup"
+    ],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
   "009d89703dd91abd": {
     "id": "009d89703dd91abd",
     "slug": "chinh-sua-toan-bo-ban-trinh-bay-voi-gemini-trong-google-tran-009d89",
@@ -16510,6 +16551,44 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "2205defd693ec3c5": {
+    "id": "2205defd693ec3c5",
+    "slug": "geary-mail-client-is-back-from-the-dead-no-ai-involved-2205de",
+    "url": "https://www.omgubuntu.co.uk/2026/12/geary-51-update-back-from-the-dead",
+    "source": {
+      "id": "omgubuntu",
+      "name": "OMG! Ubuntu!",
+      "site_url": "https://www.omgubuntu.co.uk",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Joey Sneddon",
+    "published_at": "2026-12-22T21:32:14+00:00",
+    "fetched_at": "2026-12-22T22:09:12.363581+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Geary mail client is back from the dead – no AI involved",
+      "vi": "Geary mail client is back from the dead – no AI involved"
+    },
+    "summary": {
+      "en": "Geary e-mail client has put out its first update in over two years. The Geary 51.0 update adds support for system dark mode, which applies across the full UI including email rendering. It also improves account configuration and adopts newer versions of key libraries for managing…",
+      "vi": "Geary e-mail client has put out its first update in over two years. The Geary 51.0 update adds support for system dark mode, which applies across the full UI including email rendering. It also improves account configuration and adopts newer versions of key libraries for managing…"
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "c80c5fcac2e3fe98": {
