@@ -4160,10 +4160,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 5
+      "vi": 6
     },
     "translate_next_retry": {
-      "vi": "2026-12-23T09:09:58+00:00"
+      "vi": "2026-12-24T10:26:11+00:00"
     }
   },
   "55036d1e032c3743": {
@@ -4201,10 +4201,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 5
+      "vi": 6
     },
     "translate_next_retry": {
-      "vi": "2026-12-23T09:09:58+00:00"
+      "vi": "2026-12-24T10:26:11+00:00"
     }
   },
   "e3e37901452b1353": {
@@ -4465,6 +4465,49 @@
     "translated": {
       "vi": "machine",
       "en": "machine"
+    }
+  },
+  "986a05d68e3d07df": {
+    "id": "986a05d68e3d07df",
+    "slug": "x-2026121-x2-llm-986a05",
+    "url": "https://www.ithome.com/1/046/446.htm",
+    "source": {
+      "id": "ithome-cn",
+      "name": "IT之家",
+      "site_url": "https://www.ithome.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-23T09:48:10+00:00",
+    "fetched_at": "2026-12-23T10:25:31.305632+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "高通为骁龙 X 发布 2026.12.1 显卡驱动，修正 X2 系列部分 LLM 模型性能过低问题",
+      "vi": "高通为骁龙 X 发布 2026.12.1 显卡驱动，修正 X2 系列部分 LLM 模型性能过低问题",
+      "en": "高通为骁龙 X 发布 2026.12.1 显卡驱动，修正 X2 系列部分 LLM 模型性能过低问题"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 23 日消息，Qualcomm（高通）当地时间本月 22 日为骁龙 X 平台发布了 Windows 平台的 2026.12.1 版本 Adreno GPU 驱动程序。 这一版本除日常的优化游戏和其它应用表现外，还单独 修正了高通骁龙 X2 系列平台在部分 LLM 模型上性能过低的问题 。高通表示后续还将进一步改进其 GPU 在 AI 上的表现。 2026.12.1 驱动完整更新内容如下： 骁龙 X 系列平台 游戏稳定性 / 质量改进： 《丧尸围城 4》 《饥荒》 《艾诺提亚：失落之歌》 《精灵与萤火意志》 《星球大战：亡命之徒》…",
+      "vi": "IT之家 12 月 23 日消息，Qualcomm（高通）当地时间本月 22 日为骁龙 X 平台发布了 Windows 平台的 2026.12.1 版本 Adreno GPU 驱动程序。 这一版本除日常的优化游戏和其它应用表现外，还单独 修正了高通骁龙 X2 系列平台在部分 LLM 模型上性能过低的问题 。高通表示后续还将进一步改进其 GPU 在 AI 上的表现。 2026.12.1 驱动完整更新内容如下： 骁龙 X 系列平台 游戏稳定性 / 质量改进： 《丧尸围城 4》 《饥荒》 《艾诺提亚：失落之歌》 《精灵与萤火意志》 《星球大战：亡命之徒》…",
+      "en": "IT之家 12 月 23 日消息，Qualcomm（高通）当地时间本月 22 日为骁龙 X 平台发布了 Windows 平台的 2026.12.1 版本 Adreno GPU 驱动程序。 这一版本除日常的优化游戏和其它应用表现外，还单独 修正了高通骁龙 X2 系列平台在部分 LLM 模型上性能过低的问题 。高通表示后续还将进一步改进其 GPU 在 AI 上的表现。 2026.12.1 驱动完整更新内容如下： 骁龙 X 系列平台 游戏稳定性 / 质量改进： 《丧尸围城 4》 《饥荒》 《艾诺提亚：失落之歌》 《精灵与萤火意志》 《星球大战：亡命之徒》…"
+    },
+    "categories": [
+      "ai",
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
     }
   },
   "77e32da8e58573a6": {
@@ -8222,10 +8265,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 5
+      "vi": 6
     },
     "translate_next_retry": {
-      "vi": "2026-12-23T09:09:58+00:00"
+      "vi": "2026-12-24T10:26:11+00:00"
     }
   },
   "634defb86e74fbba": {
@@ -8266,10 +8309,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 5
+      "vi": 6
     },
     "translate_next_retry": {
-      "vi": "2026-12-23T09:09:58+00:00"
+      "vi": "2026-12-24T10:26:11+00:00"
     }
   },
   "e5efa316aef5ec7d": {
@@ -8415,10 +8458,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-23T09:09:58+00:00"
+      "vi": "2026-12-24T10:26:11+00:00"
     }
   },
   "ed67a51deaff7795": {
@@ -8456,10 +8499,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-23T09:10:03+00:00"
+      "vi": "2026-12-24T10:26:15+00:00"
     }
   },
   "c5241155aef90d09": {
@@ -11787,10 +11830,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 5
+      "vi": 6
     },
     "translate_next_retry": {
-      "vi": "2026-12-23T09:10:08+00:00"
+      "vi": "2026-12-24T10:26:15+00:00"
     }
   },
   "b39cef206cdaac53": {
@@ -11935,10 +11978,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-23T09:10:08+00:00"
+      "vi": "2026-12-24T10:26:15+00:00"
     }
   },
   "84dd2ff55074cc5d": {
@@ -16620,10 +16663,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-23T09:10:13+00:00"
+      "vi": "2026-12-24T10:26:19+00:00"
     }
   },
   "182c4ff23fad4e09": {
@@ -16765,6 +16808,89 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "3f2cb29b066183a3": {
+    "id": "3f2cb29b066183a3",
+    "slug": "iphone-duo-30-ipad-3f2cb2",
+    "url": "https://sspai.com/post/120623",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "托马斯菌",
+    "published_at": "2026-12-23T03:01:19+00:00",
+    "fetched_at": "2026-12-23T10:25:31.305632+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad",
+      "vi": "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad",
+      "en": "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad"
+    },
+    "summary": {
+      "zh-CN": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+      "vi": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+      "en": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文"
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
+    }
+  },
+  "d6d301eeff62e3b0": {
+    "id": "d6d301eeff62e3b0",
+    "slug": "eolie-web-browser-is-back-from-the-dead-thanks-to-ai-d6d301",
+    "url": "https://www.omgubuntu.co.uk/2026/12/eolie-web-browser-is-back-from-the-dead-thanks-to-ai",
+    "source": {
+      "id": "omgubuntu",
+      "name": "OMG! Ubuntu!",
+      "site_url": "https://www.omgubuntu.co.uk",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Joey Sneddon",
+    "published_at": "2026-12-23T03:29:14+00:00",
+    "fetched_at": "2026-12-23T10:25:31.305632+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Eolie web browser is back from the dead – thanks to AI",
+      "vi": "Eolie web browser is back from the dead – thanks to AI"
+    },
+    "summary": {
+      "en": "Remember Eolie, the WebKitGTK browser Cédric Bellegarde (of Lollypop music player fame) made back in 2017? You might not. Eolie was an interesting alternative to GNOME Web/Epiphany, offering unique (at the time) features like vertical tabs, bulk media downloads and Firefox sync…",
+      "vi": "Remember Eolie, the WebKitGTK browser Cédric Bellegarde (of Lollypop music player fame) made back in 2017? You might not. Eolie was an interesting alternative to GNOME Web/Epiphany, offering unique (at the time) features like vertical tabs, bulk media downloads and Firefox sync…"
+    },
+    "categories": [
+      "ai",
+      "linux"
+    ],
+    "tags": [
+      "firefox"
+    ],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "c80c5fcac2e3fe98": {
@@ -22116,10 +22242,10 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 3
+      "en": 4
     },
     "translate_next_retry": {
-      "en": "2026-12-23T09:10:17+00:00"
+      "en": "2026-12-24T10:26:22+00:00"
     }
   },
   "d0c92dd525a74ae4": {
@@ -22190,6 +22316,83 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "8efa855dac12f148": {
+    "id": "8efa855dac12f148",
+    "slug": "tan-lanh-dao-samsung-cong-bo-chien-luoc-phat-trien-thiet-bi-8efa85",
+    "url": "https://thanhnien.vn/tan-lanh-dao-samsung-cong-bo-chien-luoc-phat-trien-thiet-bi-galaxy-185261222183135803.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-23T08:20:00+00:00",
+    "fetched_at": "2026-12-23T10:25:31.305632+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Tân lãnh đạo Samsung công bố chiến lược phát triển thiết bị Galaxy",
+      "en": "Tân lãnh đạo Samsung công bố chiến lược phát triển thiết bị Galaxy"
+    },
+    "summary": {
+      "vi": "Tân lãnh đạo Samsung muốn tập trung vào người dùng Galaxy hiện tại, đồng thời tìm cách khiến việc nâng cấp điện thoại hấp dẫn hơn.",
+      "en": "Tân lãnh đạo Samsung muốn tập trung vào người dùng Galaxy hiện tại, đồng thời tìm cách khiến việc nâng cấp điện thoại hấp dẫn hơn."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": false
+    },
+    "translate_attempts": {
+      "en": 1
+    }
+  },
+  "95395aba9dd566c4": {
+    "id": "95395aba9dd566c4",
+    "slug": "meo-quet-ma-qr-tren-laptop-khong-can-dung-dien-thoai-95395a",
+    "url": "https://thanhnien.vn/meo-quet-ma-qr-tren-laptop-khong-can-dung-dien-thoai-185261223092544775.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-23T03:01:00+00:00",
+    "fetched_at": "2026-12-23T10:25:31.305632+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Mẹo quét mã QR trên laptop không cần dùng điện thoại",
+      "en": "Mẹo quét mã QR trên laptop không cần dùng điện thoại"
+    },
+    "summary": {
+      "vi": "Người dùng Windows và macOS vẫn có thể quét được mã QR trên màn hình lẫn thực đơn, tờ rơi.",
+      "en": "Người dùng Windows và macOS vẫn có thể quét được mã QR trên màn hình lẫn thực đơn, tờ rơi."
+    },
+    "categories": [
+      "windows",
+      "macos"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": false
+    },
+    "translate_attempts": {
+      "en": 1
     }
   },
   "db85abacb121d037": {
@@ -23820,12 +24023,12 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 3,
-      "en": 3
+      "vi": 4,
+      "en": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-23T09:09:50+00:00",
-      "en": "2026-12-23T09:09:53+00:00"
+      "vi": "2026-12-24T10:26:03+00:00",
+      "en": "2026-12-24T10:26:07+00:00"
     }
   },
   "0f779ebb0b2e7382": {
@@ -23938,6 +24141,48 @@
     "translated": {
       "vi": "machine",
       "en": "machine"
+    }
+  },
+  "3225dade5efe11b9": {
+    "id": "3225dade5efe11b9",
+    "slug": "portege-3010ct-r500-3225da",
+    "url": "https://sspai.com/post/119597",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "随便好啦",
+    "published_at": "2026-12-23T06:49:49+00:00",
+    "fetched_at": "2026-12-23T10:25:31.305632+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」",
+      "vi": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」",
+      "en": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」"
+    },
+    "summary": {
+      "zh-CN": "从东芝到夏普，Portege 系列的定义一直未曾改变——为那些要求最薄、最轻、极致移动性的人设计。 查看全文",
+      "vi": "从东芝到夏普，Portege 系列的定义一直未曾改变——为那些要求最薄、最轻、极致移动性的人设计。 查看全文",
+      "en": "从东芝到夏普，Portege 系列的定义一直未曾改变——为那些要求最薄、最轻、极致移动性的人设计。 查看全文"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.05,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
     }
   },
   "2300a891d5e063b3": {
@@ -26918,10 +27163,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-23T09:10:08+00:00"
+      "vi": "2026-12-24T10:26:15+00:00"
     }
   },
   "1dcfd7735b167907": {
@@ -26959,10 +27204,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-23T09:10:13+00:00"
+      "vi": "2026-12-24T10:26:15+00:00"
     }
   },
   "9ad1f364b7b68b54": {
@@ -27001,10 +27246,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 3
+      "vi": 4
     },
     "translate_next_retry": {
-      "vi": "2026-12-23T09:10:13+00:00"
+      "vi": "2026-12-24T10:26:19+00:00"
     }
   },
   "041cdce2b51ac686": {
@@ -37215,10 +37460,10 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 5
+      "vi": 6
     },
     "translate_next_retry": {
-      "vi": "2026-12-23T09:10:15+00:00"
+      "vi": "2026-12-24T10:26:19+00:00"
     }
   },
   "29d0fd5470988252": {
