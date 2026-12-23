@@ -16663,5 +16663,96 @@
     "translated": {
       "en": "machine"
     }
+  },
+  "7d59ed322609f9fa": {
+    "title": {
+      "en": "Anyone can buy your home address right now – here’s how to fix that",
+      "vi": "Bất cứ ai cũng có thể mua địa chỉ nhà của bạn ngay bây giờ – đây là cách khắc phục điều đó"
+    },
+    "summary": {
+      "en": "You might expect your personal data to be protected by law, but that’s not the case in the US. Anyone can buy your addresses, phone numbers, email addresses together with details of highly-sensitive information like family members, income, location and even health data. There…",
+      "vi": "Bạn có thể mong đợi dữ liệu cá nhân của mình được pháp luật bảo vệ, nhưng điều đó không xảy ra ở Hoa Kỳ. Bất kỳ ai cũng có thể mua địa chỉ, số điện thoại, địa chỉ email của bạn cùng với thông tin chi tiết có độ nhạy cảm cao như thành viên gia đình, thu nhập, địa điểm và thậm chí cả dữ liệu sức khỏe. Ở đó…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "d36934e7298af696": {
+    "title": {
+      "en": "Chinese espionage op. has compromised The Intercept's confidential tip platform",
+      "vi": "Hoạt động gián điệp của Trung Quốc op. đã xâm phạm nền tảng thông tin bí mật của The Intercept"
+    },
+    "summary": {
+      "en": "Hacker News story with 55 points.",
+      "vi": "Câu chuyện Hacker News với 55 điểm."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "be965928e261c9e3": {
+    "title": {
+      "en": "iOS 27.3.1 fixes iPhone flaw linked to ‘extremely sophisticated attack’",
+      "vi": "iOS 27.3.1 sửa lỗ hổng iPhone liên quan đến 'cuộc tấn công cực kỳ tinh vi'"
+    },
+    "summary": {
+      "en": "Apple says an iPhone backup flaw may have been used in an “extremely sophisticated attack” against specific individuals. The fix arrived yesterday with iOS 27.3.1 and iPadOS 27.3.1.",
+      "vi": "Apple cho biết lỗ hổng sao lưu iPhone có thể đã được sử dụng trong một “cuộc tấn công cực kỳ tinh vi” nhằm vào các cá nhân cụ thể. Bản sửa lỗi đã có vào ngày hôm qua với iOS 27.3.1 và iPadOS 27.3.1."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "3a1ecb7b1331ec8f": {
+    "title": {
+      "en": "ChatGPT Skydive has a Christmas lights Easter egg",
+      "vi": "ChatGPT Skydive có quả trứng Phục sinh đèn Giáng sinh"
+    },
+    "summary": {
+      "en": "You can now string Christmas lights around the “Control computer” field in ChatGPT Skydive on your Mac. Here’s how to turn them on.",
+      "vi": "Giờ đây, bạn có thể xâu chuỗi đèn Giáng sinh xung quanh trường “Máy tính điều khiển” trong ChatGPT Skydive trên máy Mac của mình. Đây là cách bật chúng."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "b299b5ef2158243c": {
+    "title": {
+      "en": "This hidden Apple Photos feature lets you share holiday photos without using iCloud storage",
+      "vi": "Tính năng Apple Photos ẩn này cho phép bạn chia sẻ ảnh kỳ nghỉ mà không cần sử dụng bộ nhớ iCloud"
+    },
+    "summary": {
+      "en": "If you’re getting together with friends and family over the holidays, Apple recently introduced a handy new Photos feature that lets everyone share their favorite shots without taking up any of your iCloud storage. Here’s how it works.",
+      "vi": "Nếu bạn đang tụ tập cùng bạn bè và gia đình trong kỳ nghỉ lễ, Apple gần đây đã giới thiệu tính năng Ảnh mới tiện dụng cho phép mọi người chia sẻ những bức ảnh yêu thích của họ mà không chiếm bất kỳ bộ nhớ iCloud nào của bạn. Đây là cách nó hoạt động."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "5f3d5e94f3dca9ef": {
+    "title": {
+      "en": "How to enable Gemini’s deeper Google Messages integration on Android [U]",
+      "vi": "Cách kích hoạt tích hợp Google Messages sâu hơn của Gemini trên Android [U]"
+    },
+    "summary": {
+      "en": "As previewed with the Gemini agent announcement earlier this week, Google is rolling out a deeper integration for Google Messages on Android.",
+      "vi": "Như được xem trước trong thông báo của đại lý Gemini vào đầu tuần này, Google đang triển khai tính năng tích hợp sâu hơn cho Google Messages trên Android."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "2205defd693ec3c5": {
+    "title": {
+      "en": "Geary mail client is back from the dead – no AI involved",
+      "vi": "Ứng dụng thư Geary đã trở về từ cõi chết – không có AI liên quan"
+    },
+    "summary": {
+      "en": "Geary e-mail client has put out its first update in over two years. The Geary 51.0 update adds support for system dark mode, which applies across the full UI including email rendering. It also improves account configuration and adopts newer versions of key libraries for managing…",
+      "vi": "Ứng dụng e-mail Geary đã đưa ra bản cập nhật đầu tiên sau hơn hai năm. Bản cập nhật Geary 51.0 bổ sung hỗ trợ cho chế độ tối của hệ thống, áp dụng trên toàn bộ giao diện người dùng bao gồm cả hiển thị email. Nó cũng cải thiện cấu hình tài khoản và áp dụng các phiên bản mới hơn của thư viện chính để quản lý…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
   }
 }

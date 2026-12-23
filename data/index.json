@@ -4393,41 +4393,40 @@
       "en": "machine"
     }
   },
-  "77e32da8e58573a6": {
-    "id": "77e32da8e58573a6",
-    "slug": "sap-xep-va-truyen-dat-thong-tin-phuc-tap-bang-danh-sach-duoc-77e32d",
-    "url": "http://workspaceupdates.googleblog.com/2026/11/organize-and-communicate-complex-information-with-numbered-and-nested-lists-in-Google-Chat.html",
+  "7d59ed322609f9fa": {
+    "id": "7d59ed322609f9fa",
+    "slug": "anyone-can-buy-your-home-address-right-now-heres-how-to-fix-7d59ed",
+    "url": "https://9to5mac.com/2026/12/22/anyone-can-buy-your-home-address-right-now-how-to-fix-that",
     "source": {
-      "id": "workspace-updates",
-      "name": "Google Workspace Updates",
-      "site_url": "https://workspaceupdates.googleblog.com",
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
       "kind": "news",
-      "content_type": "vendor"
+      "content_type": "article"
     },
-    "author": "Paul Jiménez Vela (noreply@blogger.com)",
-    "published_at": "2026-11-11T21:18:23+00:00",
-    "fetched_at": "2026-11-11T22:47:17.796215+00:00",
+    "author": "Sponsored Post",
+    "published_at": "2026-12-22T23:00:00+00:00",
+    "fetched_at": "2026-12-23T02:34:30.426413+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Organize and communicate complex information with numbered and nested lists in Google Chat",
-      "vi": "Sắp xếp và truyền đạt thông tin phức tạp bằng danh sách được đánh số và lồng nhau trong Google Chat"
+      "en": "Anyone can buy your home address right now – here’s how to fix that",
+      "vi": "Bất cứ ai cũng có thể mua địa chỉ nhà của bạn ngay bây giờ – đây là cách khắc phục điều đó"
     },
     "summary": {
-      "en": "You can now use numbered lists and nested lists in your Google Chat messages. Numbered lists work well for step-by-step instructions, rankings, and agendas. Nested lists let you break a main point into smaller details, which helps for meeting notes, project plans, and status…",
-      "vi": "Giờ đây, bạn có thể sử dụng danh sách được đánh số và danh sách lồng nhau trong tin nhắn trên Google Chat. Danh sách được đánh số hoạt động tốt cho hướng dẫn từng bước, xếp hạng và chương trình làm việc. Danh sách lồng nhau cho phép bạn chia ý chính thành các chi tiết nhỏ hơn, giúp ghi chú cuộc họp, kế hoạch dự án và…"
+      "en": "You might expect your personal data to be protected by law, but that’s not the case in the US. Anyone can buy your addresses, phone numbers, email addresses together with details of highly-sensitive information like family members, income, location and even health data. There…",
+      "vi": "Bạn có thể mong đợi dữ liệu cá nhân của mình được pháp luật bảo vệ, nhưng điều đó không xảy ra ở Hoa Kỳ. Bất kỳ ai cũng có thể mua địa chỉ, số điện thoại, địa chỉ email của bạn cùng với thông tin chi tiết có độ nhạy cảm cao như thành viên gia đình, thu nhập, địa điểm và thậm chí cả dữ liệu sức khỏe. Ở đó…"
     },
     "categories": [
-      "office"
+      "ios"
     ],
     "tags": [],
     "difficulty": "medium",
-    "score": 1.49,
+    "score": 1.5,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    },
-    "hidden": false
+    }
   },
   "1dc97b7ef91d1f4b": {
     "id": "1dc97b7ef91d1f4b",
@@ -4468,6 +4467,42 @@
       "en": "machine"
     }
   },
+  "77e32da8e58573a6": {
+    "id": "77e32da8e58573a6",
+    "slug": "sap-xep-va-truyen-dat-thong-tin-phuc-tap-bang-danh-sach-duoc-77e32d",
+    "url": "http://workspaceupdates.googleblog.com/2026/11/organize-and-communicate-complex-information-with-numbered-and-nested-lists-in-Google-Chat.html",
+    "source": {
+      "id": "workspace-updates",
+      "name": "Google Workspace Updates",
+      "site_url": "https://workspaceupdates.googleblog.com",
+      "kind": "news",
+      "content_type": "vendor"
+    },
+    "author": "Paul Jiménez Vela (noreply@blogger.com)",
+    "published_at": "2026-11-11T21:18:23+00:00",
+    "fetched_at": "2026-11-11T22:47:17.796215+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Organize and communicate complex information with numbered and nested lists in Google Chat",
+      "vi": "Sắp xếp và truyền đạt thông tin phức tạp bằng danh sách được đánh số và lồng nhau trong Google Chat"
+    },
+    "summary": {
+      "en": "You can now use numbered lists and nested lists in your Google Chat messages. Numbered lists work well for step-by-step instructions, rankings, and agendas. Nested lists let you break a main point into smaller details, which helps for meeting notes, project plans, and status…",
+      "vi": "Giờ đây, bạn có thể sử dụng danh sách được đánh số và danh sách lồng nhau trong tin nhắn trên Google Chat. Danh sách được đánh số hoạt động tốt cho hướng dẫn từng bước, xếp hạng và chương trình làm việc. Danh sách lồng nhau cho phép bạn chia ý chính thành các chi tiết nhỏ hơn, giúp ghi chú cuộc họp, kế hoạch dự án và…"
+    },
+    "categories": [
+      "office"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.49,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false
+  },
   "7b79f8be4c63a7e9": {
     "id": "7b79f8be4c63a7e9",
     "slug": "schedule-meetings-with-a-default-5-minute-buffer-in-google-c-7b79f8",
@@ -4502,6 +4537,42 @@
     "translated": {
       "vi": "machine"
     }
+  },
+  "d36934e7298af696": {
+    "id": "d36934e7298af696",
+    "slug": "chinese-espionage-op-has-compromised-the-intercepts-confiden-d36934",
+    "url": "https://www.hewa.is/articles/2026/12/21/chinese-cyber-espionage-operation-targeted-us-journalists.html",
+    "source": {
+      "id": "hn-algolia",
+      "name": "Hacker News (Algolia)",
+      "site_url": "https://news.ycombinator.com",
+      "kind": "news",
+      "content_type": "community"
+    },
+    "author": "davikr",
+    "published_at": "2026-12-22T17:23:25+00:00",
+    "fetched_at": "2026-12-23T02:34:30.426413+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Chinese espionage op. has compromised The Intercept's confidential tip platform",
+      "vi": "Hoạt động gián điệp của Trung Quốc op. đã xâm phạm nền tảng thông tin bí mật của The Intercept"
+    },
+    "summary": {
+      "en": "Hacker News story with 55 points.",
+      "vi": "Câu chuyện Hacker News với 55 điểm."
+    },
+    "categories": [
+      "security"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.47,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hn_points": 55
   },
   "673a0004d679b424": {
     "id": "673a0004d679b424",
@@ -8698,11 +8769,11 @@
     "original_lang": "en",
     "title": {
       "en": "iOS 27.3.1 fixes iPhone flaw linked to ‘extremely sophisticated attack’",
-      "vi": "iOS 27.3.1 fixes iPhone flaw linked to ‘extremely sophisticated attack’"
+      "vi": "iOS 27.3.1 sửa lỗ hổng iPhone liên quan đến 'cuộc tấn công cực kỳ tinh vi'"
     },
     "summary": {
       "en": "Apple says an iPhone backup flaw may have been used in an “extremely sophisticated attack” against specific individuals. The fix arrived yesterday with iOS 27.3.1 and iPadOS 27.3.1.",
-      "vi": "Apple says an iPhone backup flaw may have been used in an “extremely sophisticated attack” against specific individuals. The fix arrived yesterday with iOS 27.3.1 and iPadOS 27.3.1."
+      "vi": "Apple cho biết lỗ hổng sao lưu iPhone có thể đã được sử dụng trong một “cuộc tấn công cực kỳ tinh vi” nhằm vào các cá nhân cụ thể. Bản sửa lỗi đã có vào ngày hôm qua với iOS 27.3.1 và iPadOS 27.3.1."
     },
     "categories": [
       "ios",
@@ -8716,10 +8787,118 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
+      "vi": "machine"
+    }
+  },
+  "3a1ecb7b1331ec8f": {
+    "id": "3a1ecb7b1331ec8f",
+    "slug": "chatgpt-skydive-has-a-christmas-lights-easter-egg-3a1ecb",
+    "url": "https://9to5mac.com/2026/12/22/chatgpt-skydive-christmas-lights-easter-egg",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
     },
-    "translate_attempts": {
-      "vi": 1
+    "author": "Zac Hall",
+    "published_at": "2026-12-23T00:53:40+00:00",
+    "fetched_at": "2026-12-23T02:34:30.426413+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "ChatGPT Skydive has a Christmas lights Easter egg",
+      "vi": "ChatGPT Skydive có quả trứng Phục sinh đèn Giáng sinh"
+    },
+    "summary": {
+      "en": "You can now string Christmas lights around the “Control computer” field in ChatGPT Skydive on your Mac. Here’s how to turn them on.",
+      "vi": "Giờ đây, bạn có thể xâu chuỗi đèn Giáng sinh xung quanh trường “Máy tính điều khiển” trong ChatGPT Skydive trên máy Mac của mình. Đây là cách bật chúng."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [
+      "chatgpt"
+    ],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "5f3d5e94f3dca9ef": {
+    "id": "5f3d5e94f3dca9ef",
+    "slug": "how-to-enable-geminis-deeper-google-messages-integration-on-5f3d5e",
+    "url": "https://9to5google.com/2026/12/22/gemini-integration-google-messages-android",
+    "source": {
+      "id": "9to5google",
+      "name": "9to5Google",
+      "site_url": "https://9to5google.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Abner Li",
+    "published_at": "2026-12-22T22:39:00+00:00",
+    "fetched_at": "2026-12-23T02:34:30.426413+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "How to enable Gemini’s deeper Google Messages integration on Android [U]",
+      "vi": "Cách kích hoạt tích hợp Google Messages sâu hơn của Gemini trên Android [U]"
+    },
+    "summary": {
+      "en": "As previewed with the Gemini agent announcement earlier this week, Google is rolling out a deeper integration for Google Messages on Android.",
+      "vi": "Như được xem trước trong thông báo của đại lý Gemini vào đầu tuần này, Google đang triển khai tính năng tích hợp sâu hơn cho Google Messages trên Android."
+    },
+    "categories": [
+      "android",
+      "ai"
+    ],
+    "tags": [
+      "gemini"
+    ],
+    "difficulty": "easy",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "b299b5ef2158243c": {
+    "id": "b299b5ef2158243c",
+    "slug": "this-hidden-apple-photos-feature-lets-you-share-holiday-phot-b299b5",
+    "url": "https://9to5mac.com/2026/12/22/this-hidden-apple-photos-feature-lets-you-share-holiday-photos-without-using-icloud-storage",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Marcus Mendes",
+    "published_at": "2026-12-22T22:26:02+00:00",
+    "fetched_at": "2026-12-23T02:34:30.426413+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "This hidden Apple Photos feature lets you share holiday photos without using iCloud storage",
+      "vi": "Tính năng Apple Photos ẩn này cho phép bạn chia sẻ ảnh kỳ nghỉ mà không cần sử dụng bộ nhớ iCloud"
+    },
+    "summary": {
+      "en": "If you’re getting together with friends and family over the holidays, Apple recently introduced a handy new Photos feature that lets everyone share their favorite shots without taking up any of your iCloud storage. Here’s how it works.",
+      "vi": "Nếu bạn đang tụ tập cùng bạn bè và gia đình trong kỳ nghỉ lễ, Apple gần đây đã giới thiệu tính năng Ảnh mới tiện dụng cho phép mọi người chia sẻ những bức ảnh yêu thích của họ mà không chiếm bất kỳ bộ nhớ iCloud nào của bạn. Đây là cách nó hoạt động."
+    },
+    "categories": [
+      "ios",
+      "macos"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
     }
   },
   "009d89703dd91abd": {
@@ -16570,11 +16749,11 @@
     "original_lang": "en",
     "title": {
       "en": "Geary mail client is back from the dead – no AI involved",
-      "vi": "Geary mail client is back from the dead – no AI involved"
+      "vi": "Ứng dụng thư Geary đã trở về từ cõi chết – không có AI liên quan"
     },
     "summary": {
       "en": "Geary e-mail client has put out its first update in over two years. The Geary 51.0 update adds support for system dark mode, which applies across the full UI including email rendering. It also improves account configuration and adopts newer versions of key libraries for managing…",
-      "vi": "Geary e-mail client has put out its first update in over two years. The Geary 51.0 update adds support for system dark mode, which applies across the full UI including email rendering. It also improves account configuration and adopts newer versions of key libraries for managing…"
+      "vi": "Ứng dụng e-mail Geary đã đưa ra bản cập nhật đầu tiên sau hơn hai năm. Bản cập nhật Geary 51.0 bổ sung hỗ trợ cho chế độ tối của hệ thống, áp dụng trên toàn bộ giao diện người dùng bao gồm cả hiển thị email. Nó cũng cải thiện cấu hình tài khoản và áp dụng các phiên bản mới hơn của thư viện chính để quản lý…"
     },
     "categories": [
       "ai"
@@ -16585,10 +16764,7 @@
     "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 1
+      "vi": "machine"
     }
   },
   "c80c5fcac2e3fe98": {
