@@ -8940,6 +8940,111 @@
       "vi": "machine"
     }
   },
+  "3e5c7ba708c288c5": {
+    "id": "3e5c7ba708c288c5",
+    "slug": "ios-27-gave-airpods-pro-a-convenient-new-setting-heres-how-t-3e5c7b",
+    "url": "https://9to5mac.com/2026/12/23/ios-27-gave-airpods-pro-convenient-new-setting-heres-how-to-use-it",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Ryan Christoffel",
+    "published_at": "2026-12-23T18:58:42+00:00",
+    "fetched_at": "2026-12-23T23:13:19.466767+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "iOS 27 gave AirPods Pro a convenient new setting, here’s how to use it",
+      "vi": "iOS 27 mang đến cho AirPods Pro một cài đặt mới tiện lợi, đây là cách sử dụng"
+    },
+    "summary": {
+      "en": "iOS 27 gave AirPods Pro a variety of new features , but there’s another addition that’s easy to miss: a convenient new setting in Control Center for Adaptive Audio.",
+      "vi": "iOS 27 đã mang đến cho AirPods Pro nhiều tính năng mới, nhưng có một bổ sung khác rất dễ bỏ lỡ: cài đặt mới tiện lợi trong Trung tâm điều khiển cho Âm thanh thích ứng."
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "96813a902b38ac8b": {
+    "id": "96813a902b38ac8b",
+    "slug": "the-out-of-touch-adults-guide-to-kid-culture-the-roblox-vapi-96813a",
+    "url": "https://lifehacker.com/entertainment/the-out-of-touch-adults-guide-to-kid-culture-roblox-vaping-sisters",
+    "source": {
+      "id": "lifehacker",
+      "name": "Lifehacker",
+      "site_url": "https://lifehacker.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Stephen Johnson",
+    "published_at": "2026-12-23T22:00:00+00:00",
+    "fetched_at": "2026-12-23T23:13:19.466767+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "The Out-of-Touch Adults' Guide to Kid Culture: The Roblox Vaping Sisters",
+      "vi": "Hướng dẫn về văn hóa trẻ em dành cho người lớn không liên lạc được: Chị em Vaping Roblox"
+    },
+    "summary": {
+      "en": "Decode the latest youth culture trends: Roblox vaping sisters, \"chalant\" vs. \"nonchalant,\" \"sicnorp\" calls, and viral GTA 6 clips—plus what connects them.",
+      "vi": "Giải mã các xu hướng văn hóa mới nhất của giới trẻ: các chị em hút thuốc lá điện tử Roblox, các cuộc gọi \"thô bạo\" so với \"thờ ơ\", \"sicnorp\" và các clip GTA 6 lan truyền—cộng với những gì kết nối chúng."
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "cadec2fd3c0cb801": {
+    "id": "cadec2fd3c0cb801",
+    "slug": "10-of-the-best-dirty-secret-santa-gifts-cadec2",
+    "url": "https://lifehacker.com/work/best-dirty-secret-santa-gifts",
+    "source": {
+      "id": "lifehacker",
+      "name": "Lifehacker",
+      "site_url": "https://lifehacker.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Meredith Dietz",
+    "published_at": "2026-12-23T20:30:37+00:00",
+    "fetched_at": "2026-12-23T23:13:19.466767+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "10 of the Best 'Dirty' Secret Santa Gifts",
+      "vi": "10 món quà bí mật của ông già Noel 'bẩn thỉu' nhất"
+    },
+    "summary": {
+      "en": "Just raunchy enough to get a little gasp, but still stay on the nice list.",
+      "vi": "Chỉ đủ thô tục để có một chút thở hổn hển, nhưng vẫn nằm trong danh sách tốt."
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "009d89703dd91abd": {
     "id": "009d89703dd91abd",
     "slug": "chinh-sua-toan-bo-ban-trinh-bay-voi-gemini-trong-google-tran-009d89",
@@ -25689,6 +25794,43 @@
     "tags": [],
     "difficulty": "medium",
     "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "bfb01bb3a4a54493": {
+    "id": "bfb01bb3a4a54493",
+    "slug": "gemini-users-report-a-strange-voice-change-when-setting-alar-bfb01b",
+    "url": "https://www.androidauthority.com/gemini-voice-alarm-3749812",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Stephen Schenck",
+    "published_at": "2026-12-23T19:04:34+00:00",
+    "fetched_at": "2026-12-23T23:13:19.466767+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Gemini users report a strange voice change when setting alarms",
+      "vi": "Người dùng Song Tử báo cáo sự thay đổi giọng nói kỳ lạ khi đặt báo thức"
+    },
+    "summary": {
+      "en": "What is behind this unexpected voice change?",
+      "vi": "Điều gì đằng sau sự thay đổi giọng nói bất ngờ này?"
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [
+      "gemini"
+    ],
+    "difficulty": "easy",
+    "score": 1.01,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
