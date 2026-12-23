@@ -4469,7 +4469,7 @@
   },
   "986a05d68e3d07df": {
     "id": "986a05d68e3d07df",
-    "slug": "x-2026121-x2-llm-986a05",
+    "slug": "qualcomm-phat-hanh-driver-card-do-hoa-2026121-cho-snapdragon-986a05",
     "url": "https://www.ithome.com/1/046/446.htm",
     "source": {
       "id": "ithome-cn",
@@ -4484,13 +4484,13 @@
     "original_lang": "zh-CN",
     "title": {
       "zh-CN": "高通为骁龙 X 发布 2026.12.1 显卡驱动，修正 X2 系列部分 LLM 模型性能过低问题",
-      "vi": "高通为骁龙 X 发布 2026.12.1 显卡驱动，修正 X2 系列部分 LLM 模型性能过低问题",
-      "en": "高通为骁龙 X 发布 2026.12.1 显卡驱动，修正 X2 系列部分 LLM 模型性能过低问题"
+      "vi": "Qualcomm phát hành driver card đồ họa 2026.12.1 cho Snapdragon X, khắc phục vấn đề hiệu năng thấp của một số mẫu LLM dòng X2",
+      "en": "Qualcomm releases 2026.12.1 graphics card driver for Snapdragon X, correcting the low performance problem of some LLM models in the X2 series"
     },
     "summary": {
       "zh-CN": "IT之家 12 月 23 日消息，Qualcomm（高通）当地时间本月 22 日为骁龙 X 平台发布了 Windows 平台的 2026.12.1 版本 Adreno GPU 驱动程序。 这一版本除日常的优化游戏和其它应用表现外，还单独 修正了高通骁龙 X2 系列平台在部分 LLM 模型上性能过低的问题 。高通表示后续还将进一步改进其 GPU 在 AI 上的表现。 2026.12.1 驱动完整更新内容如下： 骁龙 X 系列平台 游戏稳定性 / 质量改进： 《丧尸围城 4》 《饥荒》 《艾诺提亚：失落之歌》 《精灵与萤火意志》 《星球大战：亡命之徒》…",
-      "vi": "IT之家 12 月 23 日消息，Qualcomm（高通）当地时间本月 22 日为骁龙 X 平台发布了 Windows 平台的 2026.12.1 版本 Adreno GPU 驱动程序。 这一版本除日常的优化游戏和其它应用表现外，还单独 修正了高通骁龙 X2 系列平台在部分 LLM 模型上性能过低的问题 。高通表示后续还将进一步改进其 GPU 在 AI 上的表现。 2026.12.1 驱动完整更新内容如下： 骁龙 X 系列平台 游戏稳定性 / 质量改进： 《丧尸围城 4》 《饥荒》 《艾诺提亚：失落之歌》 《精灵与萤火意志》 《星球大战：亡命之徒》…",
-      "en": "IT之家 12 月 23 日消息，Qualcomm（高通）当地时间本月 22 日为骁龙 X 平台发布了 Windows 平台的 2026.12.1 版本 Adreno GPU 驱动程序。 这一版本除日常的优化游戏和其它应用表现外，还单独 修正了高通骁龙 X2 系列平台在部分 LLM 模型上性能过低的问题 。高通表示后续还将进一步改进其 GPU 在 AI 上的表现。 2026.12.1 驱动完整更新内容如下： 骁龙 X 系列平台 游戏稳定性 / 质量改进： 《丧尸围城 4》 《饥荒》 《艾诺提亚：失落之歌》 《精灵与萤火意志》 《星球大战：亡命之徒》…"
+      "vi": "IT House đưa tin vào ngày 23 tháng 12 rằng Qualcomm (Qualcomm) đã phát hành phiên bản 2026.12.1 của trình điều khiển GPU Adreno trên nền tảng Windows cho nền tảng Snapdragon X vào ngày 22 giờ địa phương. Ngoài việc tối ưu hóa hiệu suất chơi game và các ứng dụng khác hàng ngày, phiên bản này còn khắc phục riêng vấn đề…",
+      "en": "IT House reported on December 23 that Qualcomm (Qualcomm) released the 2026.12.1 version of the Windows platform Adreno GPU driver for the Snapdragon X platform on the 22nd local time. In addition to daily optimizing the performance of games and other applications, this version also separately corrects the problem of…"
     },
     "categories": [
       "ai",
@@ -4502,12 +4502,8 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false,
-      "en": false
-    },
-    "translate_attempts": {
-      "vi": 1,
-      "en": 1
+      "vi": "machine",
+      "en": "machine"
     }
   },
   "77e32da8e58573a6": {
@@ -12090,6 +12086,42 @@
       "vi": "machine"
     }
   },
+  "e02cf3738b62868d": {
+    "id": "e02cf3738b62868d",
+    "slug": "iphone-diary-setting-the-duo-aside-to-see-how-much-i-miss-it-e02cf3",
+    "url": "https://9to5mac.com/2026/12/23/iphone-diary-setting-the-duo-aside-to-see-how-much-i-miss-it",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Ben Lovejoy",
+    "published_at": "2026-12-23T15:38:28+00:00",
+    "fetched_at": "2026-12-23T17:57:22.262697+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "iPhone Diary: Setting the Duo aside to see how much I miss it",
+      "vi": "Nhật ký iPhone: Đặt Duo sang một bên để xem mình nhớ nó đến mức nào"
+    },
+    "summary": {
+      "en": "I’ve said before that the true test of a technology’s value is to live without it for a while. My iPhone Duo isn’t going back to Apple for another couple of weeks, but I decided this was the point at which to test my return to the iPhone 18 Pro . I said last time that I saw the…",
+      "vi": "Tôi đã nói trước đó rằng phép thử thực sự về giá trị của công nghệ là sống mà không có nó trong một thời gian. iPhone Duo của tôi sẽ không quay trở lại Apple trong vài tuần nữa, nhưng tôi quyết định đây là thời điểm để kiểm tra khả năng quay trở lại iPhone 18 Pro của tôi. Lần trước tôi đã nói là tôi nhìn thấy…"
+    },
+    "categories": [
+      "ios",
+      "macos"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "73d60418285cd4ad": {
     "id": "73d60418285cd4ad",
     "slug": "firefox-has-a-hidden-snake-game-heres-how-to-play-it-73d604",
@@ -16812,7 +16844,7 @@
   },
   "3f2cb29b066183a3": {
     "id": "3f2cb29b066183a3",
-    "slug": "iphone-duo-30-ipad-3f2cb2",
+    "slug": "sau-30-ngay-dung-iphone-duo-tai-sao-toi-it-dung-ipad-hon-3f2cb2",
     "url": "https://sspai.com/post/120623",
     "source": {
       "id": "sspai-cn",
@@ -16827,13 +16859,13 @@
     "original_lang": "zh-CN",
     "title": {
       "zh-CN": "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad",
-      "vi": "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad",
-      "en": "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad"
+      "vi": "Sau 30 ngày dùng iPhone Duo, tại sao tôi ít dùng iPad hơn",
+      "en": "After 30 days with iPhone Duo, why I use my iPad less"
     },
     "summary": {
       "zh-CN": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
-      "vi": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
-      "en": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文"
+      "vi": "Được đề xuất trên trang chủ Matrix Matrix là một cộng đồng viết lách thiểu số. Chúng tôi chủ trương chia sẻ trải nghiệm thực tế về sản phẩm, kinh nghiệm và suy nghĩ thực tế. Đôi khi, chúng tôi sẽ chọn những bài viết chất lượng cao nhất của Matrix để giới thiệu những trải nghiệm và ý kiến ​​xác thực nhất từ ​​người…",
+      "en": "Recommended on Matrix home page Matrix is ​​a minority writing community. We advocate sharing real product experiences, practical experiences and thoughts. We will occasionally select Matrix's highest-quality articles to showcase the most authentic experiences and opinions from users. The article represents the…"
     },
     "categories": [
       "ios"
@@ -16844,12 +16876,8 @@
     "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": false,
-      "en": false
-    },
-    "translate_attempts": {
-      "vi": 1,
-      "en": 1
+      "vi": "machine",
+      "en": "machine"
     }
   },
   "d6d301eeff62e3b0": {
@@ -16869,11 +16897,11 @@
     "original_lang": "en",
     "title": {
       "en": "Eolie web browser is back from the dead – thanks to AI",
-      "vi": "Eolie web browser is back from the dead – thanks to AI"
+      "vi": "Trình duyệt web Eolie đã trở lại từ cõi chết – nhờ AI"
     },
     "summary": {
       "en": "Remember Eolie, the WebKitGTK browser Cédric Bellegarde (of Lollypop music player fame) made back in 2017? You might not. Eolie was an interesting alternative to GNOME Web/Epiphany, offering unique (at the time) features like vertical tabs, bulk media downloads and Firefox sync…",
-      "vi": "Remember Eolie, the WebKitGTK browser Cédric Bellegarde (of Lollypop music player fame) made back in 2017? You might not. Eolie was an interesting alternative to GNOME Web/Epiphany, offering unique (at the time) features like vertical tabs, bulk media downloads and Firefox sync…"
+      "vi": "Bạn có nhớ Eolie, trình duyệt WebKitGTK Cédric Bellegarde (của trình phát nhạc Lollypop nổi tiếng) được ra mắt vào năm 2017 không? Bạn có thể không. Eolie là một giải pháp thay thế thú vị cho GNOME Web/Epiphany, cung cấp các tính năng độc đáo (vào thời điểm đó) như tab dọc, tải xuống phương tiện hàng loạt và đồng bộ…"
     },
     "categories": [
       "ai",
@@ -16887,10 +16915,43 @@
     "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
+      "vi": "machine"
+    }
+  },
+  "64a6b61e7f0786b4": {
+    "id": "64a6b61e7f0786b4",
+    "slug": "13-open-source-android-apps-i-discovered-this-year-and-will-64a6b6",
+    "url": "https://feed.itsfoss.com/link/24361/17575557/best-foss-android-apps-2026-27",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
     },
-    "translate_attempts": {
-      "vi": 1
+    "author": "Sourav Rudra",
+    "published_at": "2026-12-23T13:48:36+00:00",
+    "fetched_at": "2026-12-23T17:57:22.262697+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "13 Open Source Android Apps I Discovered This Year And Will Continue to Use in 2027",
+      "vi": "13 ứng dụng Android nguồn mở tôi đã khám phá trong năm nay và sẽ tiếp tục sử dụng vào năm 2027"
+    },
+    "summary": {
+      "en": "Open source software are not limited to your Linux desktop. Here are open source Android apps I am glad to have discovered this year.",
+      "vi": "Phần mềm nguồn mở không bị giới hạn ở máy tính để bàn Linux của bạn. Dưới đây là các ứng dụng Android nguồn mở mà tôi rất vui khi được khám phá trong năm nay."
+    },
+    "categories": [
+      "linux",
+      "android"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
     }
   },
   "c80c5fcac2e3fe98": {
@@ -22335,11 +22396,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "Tân lãnh đạo Samsung công bố chiến lược phát triển thiết bị Galaxy",
-      "en": "Tân lãnh đạo Samsung công bố chiến lược phát triển thiết bị Galaxy"
+      "en": "Samsung's new leader announced the Galaxy device development strategy"
     },
     "summary": {
       "vi": "Tân lãnh đạo Samsung muốn tập trung vào người dùng Galaxy hiện tại, đồng thời tìm cách khiến việc nâng cấp điện thoại hấp dẫn hơn.",
-      "en": "Tân lãnh đạo Samsung muốn tập trung vào người dùng Galaxy hiện tại, đồng thời tìm cách khiến việc nâng cấp điện thoại hấp dẫn hơn."
+      "en": "Samsung's new leader wants to focus on current Galaxy users, while also finding ways to make upgrading phones more attractive."
     },
     "categories": [
       "android"
@@ -22350,10 +22411,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": false
-    },
-    "translate_attempts": {
-      "en": 1
+      "en": "machine"
     }
   },
   "95395aba9dd566c4": {
@@ -22373,11 +22431,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "Mẹo quét mã QR trên laptop không cần dùng điện thoại",
-      "en": "Mẹo quét mã QR trên laptop không cần dùng điện thoại"
+      "en": "Tips for scanning QR codes on laptops without using a phone"
     },
     "summary": {
       "vi": "Người dùng Windows và macOS vẫn có thể quét được mã QR trên màn hình lẫn thực đơn, tờ rơi.",
-      "en": "Người dùng Windows và macOS vẫn có thể quét được mã QR trên màn hình lẫn thực đơn, tờ rơi."
+      "en": "Windows and macOS users can still scan QR codes on the screen as well as menus and leaflets."
     },
     "categories": [
       "windows",
@@ -22389,10 +22447,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": false
-    },
-    "translate_attempts": {
-      "en": 1
+      "en": "machine"
     }
   },
   "db85abacb121d037": {
@@ -24145,7 +24200,7 @@
   },
   "3225dade5efe11b9": {
     "id": "3225dade5efe11b9",
-    "slug": "portege-3010ct-r500-3225da",
+    "slug": "ghi-chu-hoai-niem-toshiba-portege-tu-3010ct-den-r500-toshiba-3225da",
     "url": "https://sspai.com/post/119597",
     "source": {
       "id": "sspai-cn",
@@ -24160,13 +24215,13 @@
     "original_lang": "zh-CN",
     "title": {
       "zh-CN": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」",
-      "vi": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」",
-      "en": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」"
+      "vi": "Ghi Chú Hoài Niệm | Toshiba Portege: Từ 3010CT đến R500, Toshiba đã dàn dựng hai sản phẩm \"mỏng và nhẹ nhất thế giới\"",
+      "en": "Nostalgic Notes | Toshiba Portege: From 3010CT to R500, Toshiba has staged two \"world's thinnest and lightest\" products"
     },
     "summary": {
       "zh-CN": "从东芝到夏普，Portege 系列的定义一直未曾改变——为那些要求最薄、最轻、极致移动性的人设计。 查看全文",
-      "vi": "从东芝到夏普，Portege 系列的定义一直未曾改变——为那些要求最薄、最轻、极致移动性的人设计。 查看全文",
-      "en": "从东芝到夏普，Portege 系列的定义一直未曾改变——为那些要求最薄、最轻、极致移动性的人设计。 查看全文"
+      "vi": "Từ Toshiba đến Sharp, định nghĩa về dòng Portege vẫn không thay đổi - được thiết kế dành cho những ai yêu cầu tính di động mỏng nhất, nhẹ nhất và tối ưu. Xem toàn văn",
+      "en": "From Toshiba to Sharp, the definition of the Portege series has remained unchanged - designed for those who demand the thinnest, lightest and ultimate mobility. View full text"
     },
     "categories": [
       "dev"
@@ -24177,12 +24232,8 @@
     "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": false,
-      "en": false
-    },
-    "translate_attempts": {
-      "vi": 1,
-      "en": 1
+      "vi": "machine",
+      "en": "machine"
     }
   },
   "2300a891d5e063b3": {
@@ -24224,6 +24275,44 @@
       "vi": "machine"
     },
     "hidden": false
+  },
+  "1cf2e53f0114882b": {
+    "id": "1cf2e53f0114882b",
+    "slug": "thiet-ke-lai-ke-hoach-thuong-nien-cho-nam-2027-duoi-goc-do-h-1cf2e5",
+    "url": "https://sspai.com/post/120381",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "乔淼",
+    "published_at": "2026-12-23T09:31:30+00:00",
+    "fetched_at": "2026-12-23T17:57:22.262697+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "从习惯养成的视角，重新设计 2027 年的「年度计划」",
+      "vi": "Thiết kế lại “Kế hoạch thường niên” cho năm 2027 dưới góc độ hình thành thói quen",
+      "en": "Redesign the “Annual Plan” for 2027 from the perspective of habit formation"
+    },
+    "summary": {
+      "zh-CN": "目标就是用来实现的。计划就是用来完成的。 查看全文",
+      "vi": "Mục tiêu có nghĩa là để đạt được. Các kế hoạch có nghĩa là phải được hoàn thành. Xem toàn văn",
+      "en": "Goals are meant to be achieved. Plans are meant to be completed. View full text"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.05,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
   },
   "85d642bc02984b99": {
     "id": "85d642bc02984b99",
@@ -27285,6 +27374,44 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "1a3b6e587f42f6bb": {
+    "id": "1a3b6e587f42f6bb",
+    "slug": "tu-canh-bao-bao-mat-thanh-chuyen-bia-dat-hack-iphone-1a3b6e",
+    "url": "https://thanhnien.vn/tu-canh-bao-bao-mat-thanh-chuyen-bia-dat-hack-iphone-185261223205220971.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-23T14:21:00+00:00",
+    "fetched_at": "2026-12-23T17:57:22.262697+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Từ cảnh báo bảo mật thành chuyện bịa đặt hack iPhone",
+      "en": "From a security warning to a fabricated story about iPhone hacking"
+    },
+    "summary": {
+      "vi": "Cảnh báo cập nhật iPhone mà Meta gửi tới người dùng Facebook, Instagram đang bị một số tài khoản mạng xã hội biến thành chuyện \"hack iPhone qua Wi-Fi chiếm iCloud\" để câu tương tác.",
+      "en": "The iPhone update warning that Meta sent to Facebook and Instagram users is being turned into a story about \"hacking iPhone via Wi-Fi to take over iCloud\" by some social network accounts to attract interaction."
+    },
+    "categories": [
+      "ios",
+      "security"
+    ],
+    "tags": [
+      "bảo mật"
+    ],
+    "difficulty": "medium",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
     }
   },
   "d9c39429d489eec5": {
