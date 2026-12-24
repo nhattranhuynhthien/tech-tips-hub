@@ -4569,6 +4569,49 @@
       "en": "machine"
     }
   },
+  "7884cf17ba594d66": {
+    "id": "7884cf17ba594d66",
+    "slug": "30022601155-qq-7884cf",
+    "url": "https://www.ithome.com/1/047/240.htm",
+    "source": {
+      "id": "ithome-cn",
+      "name": "IT之家",
+      "site_url": "https://www.ithome.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-24T16:37:58+00:00",
+    "fetched_at": "2026-12-24T18:55:57.209271+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "砺算发布 30.0.2260.1155 显卡驱动：修复《白银之城》《影之刃零》《QQ 炫舞》《卡拉彼丘》等游戏问题",
+      "vi": "砺算发布 30.0.2260.1155 显卡驱动：修复《白银之城》《影之刃零》《QQ 炫舞》《卡拉彼丘》等游戏问题",
+      "en": "砺算发布 30.0.2260.1155 显卡驱动：修复《白银之城》《影之刃零》《QQ 炫舞》《卡拉彼丘》等游戏问题"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 25 日消息，砺算科技于 12 月 24 日发布了最新的 v30.0.2260.1155 显卡驱动，适用于 Windows 系统。 此次更新，控制面板新增风扇静音模式，并为 Win+G 录屏及远程桌面增加硬件编码支持。同时修复 OBS 特定 FPS 下花屏、PotPlayer 窗口缩放、腾讯视频切换码流分辨率等问题。 系统层面，该版本驱动修复了 Windows 10 息屏后低概率无法唤醒、屏幕夜间模式强度调整、特定显示模式下 HDR 无法打开，以及特定 src / dst 分辨率组合下部分 App 显示错误…",
+      "vi": "IT之家 12 月 25 日消息，砺算科技于 12 月 24 日发布了最新的 v30.0.2260.1155 显卡驱动，适用于 Windows 系统。 此次更新，控制面板新增风扇静音模式，并为 Win+G 录屏及远程桌面增加硬件编码支持。同时修复 OBS 特定 FPS 下花屏、PotPlayer 窗口缩放、腾讯视频切换码流分辨率等问题。 系统层面，该版本驱动修复了 Windows 10 息屏后低概率无法唤醒、屏幕夜间模式强度调整、特定显示模式下 HDR 无法打开，以及特定 src / dst 分辨率组合下部分 App 显示错误…",
+      "en": "IT之家 12 月 25 日消息，砺算科技于 12 月 24 日发布了最新的 v30.0.2260.1155 显卡驱动，适用于 Windows 系统。 此次更新，控制面板新增风扇静音模式，并为 Win+G 录屏及远程桌面增加硬件编码支持。同时修复 OBS 特定 FPS 下花屏、PotPlayer 窗口缩放、腾讯视频切换码流分辨率等问题。 系统层面，该版本驱动修复了 Windows 10 息屏后低概率无法唤醒、屏幕夜间模式强度调整、特定显示模式下 HDR 无法打开，以及特定 src / dst 分辨率组合下部分 App 显示错误…"
+    },
+    "categories": [
+      "hardware",
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
+    }
+  },
   "7b79f8be4c63a7e9": {
     "id": "7b79f8be4c63a7e9",
     "slug": "schedule-meetings-with-a-default-5-minute-buffer-in-google-c-7b79f8",
@@ -17299,6 +17342,44 @@
       "vi": "machine"
     }
   },
+  "ffcb3234a96db64a": {
+    "id": "ffcb3234a96db64a",
+    "slug": "tux-saves-christmas-a-linux-ctf-for-absolute-beginners-ffcb32",
+    "url": "https://linuxhandbook.com/ctf/tux-saves-christmas",
+    "source": {
+      "id": "linuxhandbook",
+      "name": "Linux Handbook",
+      "site_url": "https://linuxhandbook.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Abhishek Prakash",
+    "published_at": "2026-12-24T17:37:23+00:00",
+    "fetched_at": "2026-12-24T18:55:57.209271+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Tux Saves Christmas: A Linux CTF for Absolute Beginners",
+      "vi": "Tux Saves Christmas: A Linux CTF for Absolute Beginners"
+    },
+    "summary": {
+      "en": "A free Christmas CTF game for Linux beginners. Solve the simple command line puzzles in interactive environment.",
+      "vi": "A free Christmas CTF game for Linux beginners. Solve the simple command line puzzles in interactive environment."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
   "c80c5fcac2e3fe98": {
     "id": "c80c5fcac2e3fe98",
     "slug": "euro-office-the-onlyoffice-fork-now-has-a-desktop-app-c80c5f",
@@ -22858,6 +22939,83 @@
     "reading_time_min": 1,
     "translated": {
       "en": "machine"
+    }
+  },
+  "0d22c7404a819ce5": {
+    "id": "0d22c7404a819ce5",
+    "slug": "a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-0d22c7",
+    "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets",
+    "source": {
+      "id": "arstechnica",
+      "name": "Ars Technica",
+      "site_url": "https://arstechnica.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Jacek Krywko",
+    "published_at": "2026-12-24T15:00:23+00:00",
+    "fetched_at": "2026-12-24T18:55:57.209271+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+      "vi": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets"
+    },
+    "summary": {
+      "en": "Watching Earth from spacecraft to understand what living planets look like.",
+      "vi": "Watching Earth from spacecraft to understand what living planets look like."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "b0aa2ac90c2952ce": {
+    "id": "b0aa2ac90c2952ce",
+    "slug": "annoyed-by-gigabytes-automatic-oled-monitor-dimming-modder-f-b0aa2a",
+    "url": "https://www.tomshardware.com/monitors/gaming-monitors/annoyed-by-gigabytes-automatic-oled-monitor-dimming-modder-fixes-feature-with-a-one-byte-ai-firmware-mod-unlocks-static-control-though-bricking-and-burn-in-risks-remain",
+    "source": {
+      "id": "tomshardware",
+      "name": "Tom's Hardware",
+      "site_url": "https://www.tomshardware.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Kunal Khullar",
+    "published_at": "2026-12-24T14:10:00+00:00",
+    "fetched_at": "2026-12-24T18:55:57.209271+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Annoyed by Gigabyte's automatic OLED monitor dimming, modder fixes feature with a one-byte AI firmware mod",
+      "vi": "Annoyed by Gigabyte's automatic OLED monitor dimming, modder fixes feature with a one-byte AI firmware mod"
+    },
+    "summary": {
+      "en": "The custom firmware is based on an older release and has only been tested on one monitor, so owners should consider the potential risks before flashing it.",
+      "vi": "The custom firmware is based on an older release and has only been tested on one monitor, so owners should consider the potential risks before flashing it."
+    },
+    "categories": [
+      "hardware",
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "db85abacb121d037": {
