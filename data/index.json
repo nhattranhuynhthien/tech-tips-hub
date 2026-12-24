@@ -17059,6 +17059,47 @@
       "vi": "machine"
     }
   },
+  "a7fdd1206744b654": {
+    "id": "a7fdd1206744b654",
+    "slug": "firefox-crashes-on-launch-in-ubuntu-2610-after-kernel-update-a7fdd1",
+    "url": "https://www.omgubuntu.co.uk/2026/12/firefox-crash-on-launch-ubuntu",
+    "source": {
+      "id": "omgubuntu",
+      "name": "OMG! Ubuntu!",
+      "site_url": "https://www.omgubuntu.co.uk",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Joey Sneddon",
+    "published_at": "2026-12-24T01:09:11+00:00",
+    "fetched_at": "2026-12-24T03:26:59.729647+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Firefox crashes on launch in Ubuntu 26.10 after kernel update",
+      "vi": "Firefox crashes on launch in Ubuntu 26.10 after kernel update"
+    },
+    "summary": {
+      "en": "Some Ubuntu 26.10 users report that Firefox (and other browsers based on it) no longer open with the latest 7.3 kernel update. Affected users say Firefox, Zen Browser and LibreWolf are among browsers crash on launch after applying and booting the recent 7.3.0-23-generic kernel…",
+      "vi": "Some Ubuntu 26.10 users report that Firefox (and other browsers based on it) no longer open with the latest 7.3 kernel update. Affected users say Firefox, Zen Browser and LibreWolf are among browsers crash on launch after applying and booting the recent 7.3.0-23-generic kernel…"
+    },
+    "categories": [
+      "linux",
+      "browser"
+    ],
+    "tags": [
+      "firefox"
+    ],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
   "c80c5fcac2e3fe98": {
     "id": "c80c5fcac2e3fe98",
     "slug": "euro-office-the-onlyoffice-fork-now-has-a-desktop-app-c80c5f",
@@ -36206,41 +36247,43 @@
       "en": "machine"
     }
   },
-  "c83e4a34493e1229": {
-    "id": "c83e4a34493e1229",
-    "url": "https://genk.vn/loi-khuyen-danh-cho-tat-ca-nhung-ai-hay-dung-google-maps-de-tra-duong-165261010112912055.chn",
+  "bdb36b0c18c99f00": {
+    "id": "bdb36b0c18c99f00",
+    "slug": "sonar-tu-tang-bang-cach-32-km-nam-1914-den-287-day-bien-da-c-bdb36b",
+    "url": "https://tinhte.vn/thread/sonar-tu-tang-bang-cach-3-2-km-nam-1914-den-28-7-day-bien-da-co-ban-do.4198739",
     "source": {
-      "id": "genk",
-      "name": "GenK Thủ Thuật",
-      "site_url": "https://genk.vn",
-      "kind": "tips",
+      "id": "tinhte",
+      "name": "Tinh tế",
+      "site_url": "https://tinhte.vn",
+      "kind": "news",
       "content_type": "article"
     },
-    "author": null,
-    "published_at": "2026-10-10T07:00:00+00:00",
-    "fetched_at": "2026-10-29T06:55:21.278157+00:00",
+    "author": "Quocxi",
+    "published_at": "2026-12-06T11:38:06+00:00",
+    "fetched_at": "2026-12-24T03:26:59.729647+00:00",
     "original_lang": "vi",
     "title": {
-      "vi": "Lời khuyên dành cho tất cả những ai hay dùng Google Maps để tra đường",
-      "en": "Advice for everyone who often uses Google Maps to look up directions"
+      "vi": "Sonar: từ tảng băng cách 3,2 km năm 1914 đến 28,7% đáy biển đã có bản đồ",
+      "en": "Sonar: từ tảng băng cách 3,2 km năm 1914 đến 28,7% đáy biển đã có bản đồ"
     },
     "summary": {
-      "vi": "Với những ai thường xuyên sử dụng, việc nắm rõ một vài thiết lập thông minh sẽ giúp bạn tối ưu hóa công năng của Google Maps.",
-      "en": "For those who regularly use it, understanding a few smart settings will help you optimize the functionality of Google Maps."
+      "vi": "Dưới mặt nước, ánh sáng không thể truyền đi xa được và tắt rất nhanh. Khi xuống tới khoảng 200 m, ánh sáng mặt trời gần như không tồn tại, sóng radio cũng không đi xa hơn được. Âm thanh thì khác:",
+      "en": "Dưới mặt nước, ánh sáng không thể truyền đi xa được và tắt rất nhanh. Khi xuống tới khoảng 200 m, ánh sáng mặt trời gần như không tồn tại, sóng radio cũng không đi xa hơn được. Âm thanh thì khác:"
     },
     "categories": [
-      "ai"
+      "ios"
     ],
     "tags": [],
-    "difficulty": "medium",
-    "score": 0.73,
+    "difficulty": "easy",
+    "score": 0.74,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": "machine"
+      "en": false
     },
-    "hidden": false,
-    "slug": "loi-khuyen-danh-cho-tat-ca-nhung-ai-hay-dung-google-maps-de-c83e4a"
+    "translate_attempts": {
+      "en": 1
+    }
   },
   "07935a3f8c21e28a": {
     "id": "07935a3f8c21e28a",
@@ -36278,9 +36321,9 @@
     },
     "hidden": false
   },
-  "df7f2e84081d3bfb": {
-    "id": "df7f2e84081d3bfb",
-    "url": "https://genk.vn/loi-khuyen-cho-nhung-gia-dinh-hay-tat-wifi-bang-cach-rut-phich-cam-165260905132351422.chn",
+  "c83e4a34493e1229": {
+    "id": "c83e4a34493e1229",
+    "url": "https://genk.vn/loi-khuyen-danh-cho-tat-ca-nhung-ai-hay-dung-google-maps-de-tra-duong-165261010112912055.chn",
     "source": {
       "id": "genk",
       "name": "GenK Thủ Thuật",
@@ -36289,24 +36332,22 @@
       "content_type": "article"
     },
     "author": null,
-    "published_at": "2026-09-05T08:22:00+00:00",
+    "published_at": "2026-10-10T07:00:00+00:00",
     "fetched_at": "2026-10-29T06:55:21.278157+00:00",
     "original_lang": "vi",
     "title": {
-      "vi": "Lời khuyên cho những gia đình hay tắt WiFi bằng cách rút phích cắm",
-      "en": "Advice for families who often turn off WiFi by unplugging it"
+      "vi": "Lời khuyên dành cho tất cả những ai hay dùng Google Maps để tra đường",
+      "en": "Advice for everyone who often uses Google Maps to look up directions"
     },
     "summary": {
-      "vi": "Rút phích cắm là cách nhiều gia đình vẫn dùng để tắt WiFi, nhưng có vài điều nên biết trước khi duy trì thói quen này hàng ngày.",
-      "en": "Unplugging is a way many families still use to turn off WiFi, but there are a few things you should know before maintaining this daily habit."
+      "vi": "Với những ai thường xuyên sử dụng, việc nắm rõ một vài thiết lập thông minh sẽ giúp bạn tối ưu hóa công năng của Google Maps.",
+      "en": "For those who regularly use it, understanding a few smart settings will help you optimize the functionality of Google Maps."
     },
     "categories": [
-      "hardware"
+      "ai"
     ],
-    "tags": [
-      "wifi"
-    ],
-    "difficulty": "easy",
+    "tags": [],
+    "difficulty": "medium",
     "score": 0.73,
     "howto": true,
     "reading_time_min": 1,
@@ -36314,7 +36355,7 @@
       "en": "machine"
     },
     "hidden": false,
-    "slug": "loi-khuyen-cho-nhung-gia-dinh-hay-tat-wifi-bang-cach-rut-phi-df7f2e"
+    "slug": "loi-khuyen-danh-cho-tat-ca-nhung-ai-hay-dung-google-maps-de-c83e4a"
   },
   "631ce813943e5869": {
     "id": "631ce813943e5869",
@@ -36353,6 +36394,44 @@
     "translated": {
       "vi": "machine"
     }
+  },
+  "df7f2e84081d3bfb": {
+    "id": "df7f2e84081d3bfb",
+    "url": "https://genk.vn/loi-khuyen-cho-nhung-gia-dinh-hay-tat-wifi-bang-cach-rut-phich-cam-165260905132351422.chn",
+    "source": {
+      "id": "genk",
+      "name": "GenK Thủ Thuật",
+      "site_url": "https://genk.vn",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-09-05T08:22:00+00:00",
+    "fetched_at": "2026-10-29T06:55:21.278157+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Lời khuyên cho những gia đình hay tắt WiFi bằng cách rút phích cắm",
+      "en": "Advice for families who often turn off WiFi by unplugging it"
+    },
+    "summary": {
+      "vi": "Rút phích cắm là cách nhiều gia đình vẫn dùng để tắt WiFi, nhưng có vài điều nên biết trước khi duy trì thói quen này hàng ngày.",
+      "en": "Unplugging is a way many families still use to turn off WiFi, but there are a few things you should know before maintaining this daily habit."
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [
+      "wifi"
+    ],
+    "difficulty": "easy",
+    "score": 0.73,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
+    },
+    "hidden": false,
+    "slug": "loi-khuyen-cho-nhung-gia-dinh-hay-tat-wifi-bang-cach-rut-phi-df7f2e"
   },
   "7a82ad8fe469044c": {
     "id": "7a82ad8fe469044c",
@@ -36823,6 +36902,41 @@
     },
     "hidden": false
   },
+  "24276bc070884eb5": {
+    "id": "24276bc070884eb5",
+    "slug": "flashattention-on-tpus-splashsdpa-custom-verified-pallas-ker-24276b",
+    "url": "https://dev.to/gde/flashattention-on-tpus-splashsdpa-custom-verified-pallas-kernels-xprof-in-torchtpu-part-4-44ki",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "Ahmed Elnaggar",
+    "published_at": "2026-12-04T13:43:15+00:00",
+    "fetched_at": "2026-12-04T19:14:27.826801+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "FlashAttention on TPUs (splash_sdpa), Custom Verified Pallas Kernels & XProf in TorchTPU (Part 4)",
+      "vi": "FlashAttention trên TPU (splash_sdpa), Hạt nhân Pallas đã được xác minh tùy chỉnh & XProf trong TorchTPU (Phần 4)"
+    },
+    "summary": {
+      "en": "Eliminate O(S^2) attention HBM bottlenecks on Google TPUs with torch.tpu.ops.splash_sdpa (6.39x faster at 4K, 1.2 GiB vs OOM at 8K), author custom differentiable Pallas kernels verified with pallas.verifier.verify, control 6-pass MXU float32 precision, and capture XProf hardware…",
+      "vi": "Loại bỏ tắc nghẽn HBM chú ý O(S^2) trên Google TPU bằng torch.tpu.ops.splash_sdpa (nhanh hơn 6,39 lần ở 4K, 1,2 GiB so với OOM ở 8K), hạt nhân Pallas có thể phân biệt tùy chỉnh của tác giả đã được xác minh bằng pallas.verifier.verify, kiểm soát độ chính xác MXU float32 6 lượt và nắm bắt phần cứng XProf…"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 0.81,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "423389ff22ed21b7": {
     "id": "423389ff22ed21b7",
     "slug": "toi-da-tang-toc-do-cho-galaxy-cua-minh-bang-cach-xoa-cac-ung-423389",
@@ -36858,41 +36972,6 @@
       "vi": "machine"
     },
     "hidden": false
-  },
-  "24276bc070884eb5": {
-    "id": "24276bc070884eb5",
-    "slug": "flashattention-on-tpus-splashsdpa-custom-verified-pallas-ker-24276b",
-    "url": "https://dev.to/gde/flashattention-on-tpus-splashsdpa-custom-verified-pallas-kernels-xprof-in-torchtpu-part-4-44ki",
-    "source": {
-      "id": "devto_tips",
-      "name": "Dev.to Tutorials",
-      "site_url": "https://dev.to",
-      "kind": "tips",
-      "content_type": "community"
-    },
-    "author": "Ahmed Elnaggar",
-    "published_at": "2026-12-04T13:43:15+00:00",
-    "fetched_at": "2026-12-04T19:14:27.826801+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "FlashAttention on TPUs (splash_sdpa), Custom Verified Pallas Kernels & XProf in TorchTPU (Part 4)",
-      "vi": "FlashAttention trên TPU (splash_sdpa), Hạt nhân Pallas đã được xác minh tùy chỉnh & XProf trong TorchTPU (Phần 4)"
-    },
-    "summary": {
-      "en": "Eliminate O(S^2) attention HBM bottlenecks on Google TPUs with torch.tpu.ops.splash_sdpa (6.39x faster at 4K, 1.2 GiB vs OOM at 8K), author custom differentiable Pallas kernels verified with pallas.verifier.verify, control 6-pass MXU float32 precision, and capture XProf hardware…",
-      "vi": "Loại bỏ tắc nghẽn HBM chú ý O(S^2) trên Google TPU bằng torch.tpu.ops.splash_sdpa (nhanh hơn 6,39 lần ở 4K, 1,2 GiB so với OOM ở 8K), hạt nhân Pallas có thể phân biệt tùy chỉnh của tác giả đã được xác minh bằng pallas.verifier.verify, kiểm soát độ chính xác MXU float32 6 lượt và nắm bắt phần cứng XProf…"
-    },
-    "categories": [
-      "dev"
-    ],
-    "tags": [],
-    "difficulty": null,
-    "score": 0.81,
-    "howto": false,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    }
   },
   "f31034dae2dd9dde": {
     "id": "f31034dae2dd9dde",
@@ -36931,6 +37010,41 @@
     "hidden": false,
     "slug": "thanh-trang-thai-android-cua-ban-chua-day-cac-bieu-tuong-vi-f31034"
   },
+  "c29ba2218c0a34de": {
+    "id": "c29ba2218c0a34de",
+    "slug": "post-training-alignment-dpo-live-online-grpo-reinforcement-l-c29ba2",
+    "url": "https://dev.to/gde/post-training-alignment-dpo-live-online-grpo-reinforcement-learning-on-tpus-with-torchtpu-part-p27",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "Ahmed Elnaggar",
+    "published_at": "2026-12-04T13:42:15+00:00",
+    "fetched_at": "2026-12-04T19:14:27.826801+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Post-Training Alignment (DPO) & Live Online GRPO Reinforcement Learning on TPUs with TorchTPU (Part 3)",
+      "vi": "Điều chỉnh sau đào tạo (DPO) & Học tăng cường GRPO trực tuyến trực tiếp trên TPU với TorchTPU (Phần 3)"
+    },
+    "summary": {
+      "en": "Run static-shape compiled Direct Preference Optimization (DPO) and live online Group Relative Policy Optimization (GRPO) RL on a single 16 GiB Colab TPU (0.0% -> 96.9% math accuracy, 0 recompiles), plus Disaggregated TPU Pod RL with VeRL + vllm-torchtpu + TorchTitan.",
+      "vi": "Chạy Tối ưu hóa tùy chọn trực tiếp (DPO) được biên dịch dạng tĩnh và Tối ưu hóa chính sách tương đối nhóm (GRPO) RL trực tuyến trực tuyến trên một TPU Colab 16 GiB duy nhất (độ chính xác toán học 0,0% -> 96,9%, 0 lần biên dịch lại), cộng với TPU Pod RL phân tách với VeRL + vllm-torchtpu + TorchTitan."
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 0.81,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "3dc4efcd06779d78": {
     "id": "3dc4efcd06779d78",
     "slug": "google-dat-ngay-ket-thuc-tren-moi-chromebook-va-mot-so-se-kh-3dc4ef",
@@ -36967,40 +37081,41 @@
     },
     "hidden": false
   },
-  "c29ba2218c0a34de": {
-    "id": "c29ba2218c0a34de",
-    "slug": "post-training-alignment-dpo-live-online-grpo-reinforcement-l-c29ba2",
-    "url": "https://dev.to/gde/post-training-alignment-dpo-live-online-grpo-reinforcement-learning-on-tpus-with-torchtpu-part-p27",
+  "080241bb61dfb215": {
+    "id": "080241bb61dfb215",
+    "slug": "show-hn-german-enigma-machine-walkthrough-080241",
+    "url": "https://raemond.com/enigma",
     "source": {
-      "id": "devto_tips",
-      "name": "Dev.to Tutorials",
-      "site_url": "https://dev.to",
-      "kind": "tips",
+      "id": "hackernews",
+      "name": "Hacker News",
+      "site_url": "https://news.ycombinator.com",
+      "kind": "news",
       "content_type": "community"
     },
-    "author": "Ahmed Elnaggar",
-    "published_at": "2026-12-04T13:42:15+00:00",
-    "fetched_at": "2026-12-04T19:14:27.826801+00:00",
+    "author": "stingrae",
+    "published_at": "2026-12-06T21:36:50+00:00",
+    "fetched_at": "2026-12-07T08:39:05.345831+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Post-Training Alignment (DPO) & Live Online GRPO Reinforcement Learning on TPUs with TorchTPU (Part 3)",
-      "vi": "Điều chỉnh sau đào tạo (DPO) & Học tăng cường GRPO trực tuyến trực tiếp trên TPU với TorchTPU (Phần 3)"
+      "en": "Show HN: German Enigma Machine Walkthrough",
+      "vi": "Hiển thị HN: Hướng dẫn sử dụng máy Enigma của Đức"
     },
     "summary": {
-      "en": "Run static-shape compiled Direct Preference Optimization (DPO) and live online Group Relative Policy Optimization (GRPO) RL on a single 16 GiB Colab TPU (0.0% -> 96.9% math accuracy, 0 recompiles), plus Disaggregated TPU Pod RL with VeRL + vllm-torchtpu + TorchTitan.",
-      "vi": "Chạy Tối ưu hóa tùy chọn trực tiếp (DPO) được biên dịch dạng tĩnh và Tối ưu hóa chính sách tương đối nhóm (GRPO) RL trực tuyến trực tuyến trên một TPU Colab 16 GiB duy nhất (độ chính xác toán học 0,0% -> 96,9%, 0 lần biên dịch lại), cộng với TPU Pod RL phân tách với VeRL + vllm-torchtpu + TorchTitan."
+      "en": "Discussion on Hacker News (124 points, 10 comments).",
+      "vi": "Thảo luận về Hacker News (124 điểm, 10 bình luận)."
     },
     "categories": [
-      "dev"
+      "security"
     ],
     "tags": [],
-    "difficulty": null,
+    "difficulty": "medium",
     "score": 0.81,
-    "howto": false,
+    "howto": true,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    }
+    },
+    "hn_points": 124
   },
   "4a8d15ba801ad04d": {
     "id": "4a8d15ba801ad04d",
@@ -37037,42 +37152,6 @@
     },
     "hidden": false,
     "slug": "xpipe-lam-cho-viec-quan-ly-phong-thi-nghiem-tai-nha-tro-nen-4a8d15"
-  },
-  "080241bb61dfb215": {
-    "id": "080241bb61dfb215",
-    "slug": "show-hn-german-enigma-machine-walkthrough-080241",
-    "url": "https://raemond.com/enigma",
-    "source": {
-      "id": "hackernews",
-      "name": "Hacker News",
-      "site_url": "https://news.ycombinator.com",
-      "kind": "news",
-      "content_type": "community"
-    },
-    "author": "stingrae",
-    "published_at": "2026-12-06T21:36:50+00:00",
-    "fetched_at": "2026-12-07T08:39:05.345831+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Show HN: German Enigma Machine Walkthrough",
-      "vi": "Hiển thị HN: Hướng dẫn sử dụng máy Enigma của Đức"
-    },
-    "summary": {
-      "en": "Discussion on Hacker News (124 points, 10 comments).",
-      "vi": "Thảo luận về Hacker News (124 điểm, 10 bình luận)."
-    },
-    "categories": [
-      "security"
-    ],
-    "tags": [],
-    "difficulty": "medium",
-    "score": 0.81,
-    "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    },
-    "hn_points": 124
   },
   "b5dd38c1b651141f": {
     "id": "b5dd38c1b651141f",
@@ -37546,45 +37625,6 @@
     "hidden": false,
     "slug": "toi-gan-the-nfc-vao-cac-thiet-bi-cua-minh-de-co-the-ngung-ti-5d2cdd"
   },
-  "cbcf319bc193c467": {
-    "id": "cbcf319bc193c467",
-    "slug": "pin-pixel-cua-ban-se-khong-sac-o-toc-do-nhanh-nhat-tru-khi-b-cbcf31",
-    "url": "https://www.makeuseof.com/google-pixel-battery-fastest-speed-setting",
-    "source": {
-      "id": "makeuseof",
-      "name": "MakeUseOf",
-      "site_url": "https://www.makeuseof.com",
-      "kind": "tips",
-      "content_type": "article"
-    },
-    "author": "Brady Snyder",
-    "published_at": "2026-10-29T21:01:16+00:00",
-    "fetched_at": "2026-10-30T03:03:38.917610+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Your Pixel battery won’t charge at its fastest speed unless you enable this setting",
-      "vi": "Pin Pixel của bạn sẽ không sạc ở tốc độ nhanh nhất trừ khi bạn bật cài đặt này"
-    },
-    "summary": {
-      "en": "It's time to try Extreme Charging Mode.",
-      "vi": "Đã đến lúc thử Chế độ sạc cực mạnh."
-    },
-    "categories": [
-      "android",
-      "hardware"
-    ],
-    "tags": [
-      "battery"
-    ],
-    "difficulty": "easy",
-    "score": 0.69,
-    "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    },
-    "hidden": false
-  },
   "19a0b722d3bedf38": {
     "id": "19a0b722d3bedf38",
     "slug": "ugly-sweater-css-mandalorian-19a0b7",
@@ -37805,6 +37845,45 @@
     "translated": {
       "vi": "machine"
     }
+  },
+  "cbcf319bc193c467": {
+    "id": "cbcf319bc193c467",
+    "slug": "pin-pixel-cua-ban-se-khong-sac-o-toc-do-nhanh-nhat-tru-khi-b-cbcf31",
+    "url": "https://www.makeuseof.com/google-pixel-battery-fastest-speed-setting",
+    "source": {
+      "id": "makeuseof",
+      "name": "MakeUseOf",
+      "site_url": "https://www.makeuseof.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Brady Snyder",
+    "published_at": "2026-10-29T21:01:16+00:00",
+    "fetched_at": "2026-10-30T03:03:38.917610+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Your Pixel battery won’t charge at its fastest speed unless you enable this setting",
+      "vi": "Pin Pixel của bạn sẽ không sạc ở tốc độ nhanh nhất trừ khi bạn bật cài đặt này"
+    },
+    "summary": {
+      "en": "It's time to try Extreme Charging Mode.",
+      "vi": "Đã đến lúc thử Chế độ sạc cực mạnh."
+    },
+    "categories": [
+      "android",
+      "hardware"
+    ],
+    "tags": [
+      "battery"
+    ],
+    "difficulty": "easy",
+    "score": 0.69,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false
   },
   "fabd9eb4d1e11f1b": {
     "id": "fabd9eb4d1e11f1b",
@@ -38282,6 +38361,42 @@
     },
     "hidden": false
   },
+  "04205c205494c548": {
+    "id": "04205c205494c548",
+    "slug": "just-switch-to-bing-whenever-google-stops-you-with-their-cap-04205c",
+    "url": "https://www.reddit.com/r/LifeProTips/comments/1xpvgzc/lpt_just_switch_to_bing_whenever_google_stops_you",
+    "source": {
+      "id": "reddit-lpt",
+      "name": "Reddit r/LifeProTips",
+      "site_url": "https://www.reddit.com/r/LifeProTips/",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "/u/huhuhahamwuah",
+    "published_at": "2026-11-07T02:43:33+00:00",
+    "fetched_at": "2026-11-07T10:25:58.721404+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Just switch to Bing whenever Google stops you with their captcha",
+      "vi": "Chỉ cần chuyển sang Bing bất cứ khi nào Google chặn bạn bằng hình ảnh xác thực của họ"
+    },
+    "summary": {
+      "en": "I got annoyed whenever I do simple, basic search on Google then hit back with a roadblock called captcha. What I do? I just switch to their competitors because I cannot fathom to be mistaken for a robot when you correctly do what is asked, especially that multiple choices where…",
+      "vi": "Tôi cảm thấy khó chịu bất cứ khi nào tôi thực hiện tìm kiếm cơ bản, đơn giản trên Google rồi lại gặp phải rào cản gọi là hình ảnh xác thực. Tôi làm gì? Tôi chỉ chuyển sang đối thủ cạnh tranh của họ vì tôi không thể hiểu được việc bị nhầm với robot khi bạn thực hiện chính xác những gì được yêu cầu, đặc biệt là nhiều…"
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 0.79,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false
+  },
   "8cb32db05a65d2b9": {
     "id": "8cb32db05a65d2b9",
     "slug": "pixel-phones-getting-new-icon-styles-create-my-widget-and-mo-8cb32d",
@@ -38313,42 +38428,6 @@
     "difficulty": "medium",
     "score": 0.68,
     "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    },
-    "hidden": false
-  },
-  "04205c205494c548": {
-    "id": "04205c205494c548",
-    "slug": "just-switch-to-bing-whenever-google-stops-you-with-their-cap-04205c",
-    "url": "https://www.reddit.com/r/LifeProTips/comments/1xpvgzc/lpt_just_switch_to_bing_whenever_google_stops_you",
-    "source": {
-      "id": "reddit-lpt",
-      "name": "Reddit r/LifeProTips",
-      "site_url": "https://www.reddit.com/r/LifeProTips/",
-      "kind": "tips",
-      "content_type": "community"
-    },
-    "author": "/u/huhuhahamwuah",
-    "published_at": "2026-11-07T02:43:33+00:00",
-    "fetched_at": "2026-11-07T10:25:58.721404+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Just switch to Bing whenever Google stops you with their captcha",
-      "vi": "Chỉ cần chuyển sang Bing bất cứ khi nào Google chặn bạn bằng hình ảnh xác thực của họ"
-    },
-    "summary": {
-      "en": "I got annoyed whenever I do simple, basic search on Google then hit back with a roadblock called captcha. What I do? I just switch to their competitors because I cannot fathom to be mistaken for a robot when you correctly do what is asked, especially that multiple choices where…",
-      "vi": "Tôi cảm thấy khó chịu bất cứ khi nào tôi thực hiện tìm kiếm cơ bản, đơn giản trên Google rồi lại gặp phải rào cản gọi là hình ảnh xác thực. Tôi làm gì? Tôi chỉ chuyển sang đối thủ cạnh tranh của họ vì tôi không thể hiểu được việc bị nhầm với robot khi bạn thực hiện chính xác những gì được yêu cầu, đặc biệt là nhiều…"
-    },
-    "categories": [
-      "windows"
-    ],
-    "tags": [],
-    "difficulty": null,
-    "score": 0.79,
-    "howto": false,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
@@ -38392,42 +38471,6 @@
     },
     "hidden": false
   },
-  "84934b4fdd2aba87": {
-    "id": "84934b4fdd2aba87",
-    "slug": "elon-musk-wants-to-build-a-s-24-billion-gas-powered-ai-super-84934b",
-    "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-wants-to-build-a-new-gas-powered-data-center-in-starbase-texas-usd24-billion-site-goes-up-for-approval-in-december-but-could-face-headwinds-from-new-governor",
-    "source": {
-      "id": "tomshardware",
-      "name": "Tom's Hardware",
-      "site_url": "https://www.tomshardware.com",
-      "kind": "news",
-      "content_type": "article"
-    },
-    "author": "Jowi Morales",
-    "published_at": "2026-11-11T11:30:00+00:00",
-    "fetched_at": "2026-11-11T22:47:17.796215+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Elon Musk wants to build a s $24 billion gas-powered AI supercomputer in Texas company town",
-      "vi": "Elon Musk muốn xây dựng siêu máy tính AI chạy bằng khí đốt trị giá 24 tỷ USD tại thị trấn công ty Texas"
-    },
-    "summary": {
-      "en": "The city of Starbase, Texas, is set to vote on a proposed $24 billion data center to be built within its limits, but the SpaceX company town may not provide the friendly regulatory environment that owner Elon Musk might have hoped for.",
-      "vi": "Thành phố Starbase, Texas, chuẩn bị bỏ phiếu về một trung tâm dữ liệu trị giá 24 tỷ USD được đề xuất xây dựng trong giới hạn của nó, nhưng thị trấn công ty SpaceX có thể không cung cấp môi trường pháp lý thân thiện mà chủ sở hữu Elon Musk có thể hy vọng."
-    },
-    "categories": [
-      "ai"
-    ],
-    "tags": [],
-    "difficulty": "medium",
-    "score": 0.68,
-    "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    },
-    "hidden": false
-  },
   "5f16696a8573af30": {
     "id": "5f16696a8573af30",
     "slug": "ask-hn-tips-for-transitioning-from-web-development-to-embedd-5f1669",
@@ -38464,10 +38507,10 @@
     },
     "hn_points": 101
   },
-  "f6ce9f0cc130556c": {
-    "id": "f6ce9f0cc130556c",
-    "slug": "ukrainian-drone-operations-squeezed-by-fiber-optic-cable-sho-f6ce9f",
-    "url": "https://www.tomshardware.com/tech-industry/drones/data-center-demand-for-fiber-optics-squeezes-ukrainian-drone-operations-supply-crunch-has-incurred-6x-10x-cost-increase-for-critical-cabling",
+  "84934b4fdd2aba87": {
+    "id": "84934b4fdd2aba87",
+    "slug": "elon-musk-wants-to-build-a-s-24-billion-gas-powered-ai-super-84934b",
+    "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-wants-to-build-a-new-gas-powered-data-center-in-starbase-texas-usd24-billion-site-goes-up-for-approval-in-december-but-could-face-headwinds-from-new-governor",
     "source": {
       "id": "tomshardware",
       "name": "Tom's Hardware",
@@ -38476,16 +38519,16 @@
       "content_type": "article"
     },
     "author": "Jowi Morales",
-    "published_at": "2026-11-11T11:00:00+00:00",
+    "published_at": "2026-11-11T11:30:00+00:00",
     "fetched_at": "2026-11-11T22:47:17.796215+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Ukrainian drone operations squeezed by fiber optic cable shortage triggered by AI data center buildouts",
-      "vi": "Hoạt động của máy bay không người lái Ukraine bị hạn chế do thiếu cáp quang do xây dựng trung tâm dữ liệu AI"
+      "en": "Elon Musk wants to build a s $24 billion gas-powered AI supercomputer in Texas company town",
+      "vi": "Elon Musk muốn xây dựng siêu máy tính AI chạy bằng khí đốt trị giá 24 tỷ USD tại thị trấn công ty Texas"
     },
     "summary": {
-      "en": "Ukrainian drone manufacturer BlueBird Tech says that limited fiber optic supplies are making it harder to build jam-proof fiber optic drones.",
-      "vi": "Nhà sản xuất máy bay không người lái Ukraine BlueBird Tech cho biết nguồn cung cáp quang hạn chế đang khiến việc chế tạo máy bay không người lái bằng cáp quang chống kẹt trở nên khó khăn hơn."
+      "en": "The city of Starbase, Texas, is set to vote on a proposed $24 billion data center to be built within its limits, but the SpaceX company town may not provide the friendly regulatory environment that owner Elon Musk might have hoped for.",
+      "vi": "Thành phố Starbase, Texas, chuẩn bị bỏ phiếu về một trung tâm dữ liệu trị giá 24 tỷ USD được đề xuất xây dựng trong giới hạn của nó, nhưng thị trấn công ty SpaceX có thể không cung cấp môi trường pháp lý thân thiện mà chủ sở hữu Elon Musk có thể hy vọng."
     },
     "categories": [
       "ai"
@@ -38534,6 +38577,42 @@
     "translated": {
       "vi": "machine"
     }
+  },
+  "f6ce9f0cc130556c": {
+    "id": "f6ce9f0cc130556c",
+    "slug": "ukrainian-drone-operations-squeezed-by-fiber-optic-cable-sho-f6ce9f",
+    "url": "https://www.tomshardware.com/tech-industry/drones/data-center-demand-for-fiber-optics-squeezes-ukrainian-drone-operations-supply-crunch-has-incurred-6x-10x-cost-increase-for-critical-cabling",
+    "source": {
+      "id": "tomshardware",
+      "name": "Tom's Hardware",
+      "site_url": "https://www.tomshardware.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Jowi Morales",
+    "published_at": "2026-11-11T11:00:00+00:00",
+    "fetched_at": "2026-11-11T22:47:17.796215+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Ukrainian drone operations squeezed by fiber optic cable shortage triggered by AI data center buildouts",
+      "vi": "Hoạt động của máy bay không người lái Ukraine bị hạn chế do thiếu cáp quang do xây dựng trung tâm dữ liệu AI"
+    },
+    "summary": {
+      "en": "Ukrainian drone manufacturer BlueBird Tech says that limited fiber optic supplies are making it harder to build jam-proof fiber optic drones.",
+      "vi": "Nhà sản xuất máy bay không người lái Ukraine BlueBird Tech cho biết nguồn cung cáp quang hạn chế đang khiến việc chế tạo máy bay không người lái bằng cáp quang chống kẹt trở nên khó khăn hơn."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 0.68,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false
   },
   "ef9bb7c17bc1bce5": {
     "id": "ef9bb7c17bc1bce5",
@@ -39012,6 +39091,41 @@
     "hidden": false,
     "slug": "nguyen-tac-co-ban-ve-tmux-1ef8ba"
   },
+  "38ce929f036e3fe6": {
+    "id": "38ce929f036e3fe6",
+    "slug": "how-to-scroll-between-separate-components-in-react-38ce92",
+    "url": "https://dev.to/amelia2802/how-to-scroll-between-separate-components-in-react-gf2",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "Amelia Dutta",
+    "published_at": "2026-11-13T11:34:52+00:00",
+    "fetched_at": "2026-11-24T02:20:02.392856+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "How to Scroll Between Separate Components in React",
+      "vi": "Cách cuộn giữa các thành phần riêng biệt trong React"
+    },
+    "summary": {
+      "en": "Let's say you're creating a reusable button component in React and want to use it to navigate to a",
+      "vi": "Giả sử bạn đang tạo một thành phần nút có thể tái sử dụng trong React và muốn sử dụng nó để điều hướng đến một"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 0.75,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "f92547e7125a4981": {
     "id": "f92547e7125a4981",
     "url": "https://genk.vn/loi-khuyen-cho-tat-ca-nguoi-dung-android-pin-dien-thoai-co-the-cong-them-2-gio-neu-ban-biet-cach-cai-dat-165260827080844937.chn",
@@ -39049,41 +39163,6 @@
     "hidden": false,
     "slug": "loi-khuyen-cho-tat-ca-nguoi-dung-android-pin-dien-thoai-co-t-f92547"
   },
-  "38ce929f036e3fe6": {
-    "id": "38ce929f036e3fe6",
-    "slug": "how-to-scroll-between-separate-components-in-react-38ce92",
-    "url": "https://dev.to/amelia2802/how-to-scroll-between-separate-components-in-react-gf2",
-    "source": {
-      "id": "devto_tips",
-      "name": "Dev.to Tutorials",
-      "site_url": "https://dev.to",
-      "kind": "tips",
-      "content_type": "community"
-    },
-    "author": "Amelia Dutta",
-    "published_at": "2026-11-13T11:34:52+00:00",
-    "fetched_at": "2026-11-24T02:20:02.392856+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "How to Scroll Between Separate Components in React",
-      "vi": "Cách cuộn giữa các thành phần riêng biệt trong React"
-    },
-    "summary": {
-      "en": "Let's say you're creating a reusable button component in React and want to use it to navigate to a",
-      "vi": "Giả sử bạn đang tạo một thành phần nút có thể tái sử dụng trong React và muốn sử dụng nó để điều hướng đến một"
-    },
-    "categories": [
-      "dev"
-    ],
-    "tags": [],
-    "difficulty": "medium",
-    "score": 0.75,
-    "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    }
-  },
   "8e4bd3d9e1e92b58": {
     "id": "8e4bd3d9e1e92b58",
     "slug": "ring-cuoi-cung-da-khac-phuc-duoc-van-de-lon-nhat-voi-o-khoa-8e4bd3",
@@ -39119,42 +39198,6 @@
       "vi": "machine"
     },
     "hidden": false
-  },
-  "47487520da62623a": {
-    "id": "47487520da62623a",
-    "url": "https://genk.vn/thong-tin-quan-trong-tren-vneid-tat-ca-nguoi-dan-di-may-bay-can-biet-165260829141738442.chn",
-    "source": {
-      "id": "genk",
-      "name": "GenK Thủ Thuật",
-      "site_url": "https://genk.vn",
-      "kind": "tips",
-      "content_type": "article"
-    },
-    "author": null,
-    "published_at": "2026-08-29T08:46:00+00:00",
-    "fetched_at": "2026-10-29T06:55:21.278157+00:00",
-    "original_lang": "vi",
-    "title": {
-      "vi": "Thông tin quan trọng trên VNeID, tất cả người dân đi máy bay cần biết",
-      "en": "Important information on VNeID that all people flying should know"
-    },
-    "summary": {
-      "vi": "Để giúp hành khách tiết kiệm thời gian làm thủ tục, lực lượng an ninh hàng không khuyến nghị hành khách chủ động thực hiện check-in online trước khi đến sân bay.",
-      "en": "To help passengers save time on check-in procedures, aviation security forces recommend that passengers proactively check-in online before arriving at the airport."
-    },
-    "categories": [
-      "windows"
-    ],
-    "tags": [],
-    "difficulty": null,
-    "score": 0.6,
-    "howto": false,
-    "reading_time_min": 1,
-    "translated": {
-      "en": "machine"
-    },
-    "hidden": false,
-    "slug": "thong-tin-quan-trong-tren-vneid-tat-ca-nguoi-dan-di-may-bay-474875"
   },
   "fadd7467dc36644c": {
     "id": "fadd7467dc36644c",
@@ -39192,42 +39235,41 @@
     "hidden": false,
     "slug": "dem-tu-kho-hon-ve-ngoai-cua-no-huong-dan-danh-cho-nha-phat-t-fadd74"
   },
-  "acb868617334bc3b": {
-    "id": "acb868617334bc3b",
-    "url": "https://github.blog/ai-and-ml/github-copilot/github-copilot-app-for-beginners-how-to-teach-copilot-about-your-codebase",
+  "47487520da62623a": {
+    "id": "47487520da62623a",
+    "url": "https://genk.vn/thong-tin-quan-trong-tren-vneid-tat-ca-nguoi-dan-di-may-bay-can-biet-165260829141738442.chn",
     "source": {
-      "id": "githubblog",
-      "name": "GitHub Blog",
-      "site_url": "https://github.blog",
-      "kind": "news",
-      "content_type": "vendor"
+      "id": "genk",
+      "name": "GenK Thủ Thuật",
+      "site_url": "https://genk.vn",
+      "kind": "tips",
+      "content_type": "article"
     },
-    "author": "Christopher Harrison",
-    "published_at": "2026-10-12T17:43:59+00:00",
-    "fetched_at": "2026-10-28T05:36:09.755308+00:00",
-    "original_lang": "en",
+    "author": null,
+    "published_at": "2026-08-29T08:46:00+00:00",
+    "fetched_at": "2026-10-29T06:55:21.278157+00:00",
+    "original_lang": "vi",
     "title": {
-      "en": "GitHub Copilot app for Beginners: How to teach Copilot about your codebase",
-      "vi": "Ứng dụng GitHub Copilot dành cho người mới bắt đầu: Cách dạy Copilot về cơ sở mã của bạn"
+      "vi": "Thông tin quan trọng trên VNeID, tất cả người dân đi máy bay cần biết",
+      "en": "Important information on VNeID that all people flying should know"
     },
     "summary": {
-      "en": "Learn how to add custom instructions and skills to your repository, use custom agents, and connect MCP servers like Playwright.",
-      "vi": "Tìm hiểu cách thêm hướng dẫn và kỹ năng tùy chỉnh vào kho lưu trữ của bạn, sử dụng tác nhân tùy chỉnh và kết nối máy chủ MCP như Playwright."
+      "vi": "Để giúp hành khách tiết kiệm thời gian làm thủ tục, lực lượng an ninh hàng không khuyến nghị hành khách chủ động thực hiện check-in online trước khi đến sân bay.",
+      "en": "To help passengers save time on check-in procedures, aviation security forces recommend that passengers proactively check-in online before arriving at the airport."
     },
     "categories": [
-      "ai",
-      "dev"
+      "windows"
     ],
     "tags": [],
-    "difficulty": "medium",
-    "score": 0.57,
-    "howto": true,
+    "difficulty": null,
+    "score": 0.6,
+    "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": "machine"
+      "en": "machine"
     },
     "hidden": false,
-    "slug": "ung-dung-github-copilot-danh-cho-nguoi-moi-bat-dau-cach-day-acb868"
+    "slug": "thong-tin-quan-trong-tren-vneid-tat-ca-nguoi-dan-di-may-bay-474875"
   },
   "f4cb4a6778724aeb": {
     "id": "f4cb4a6778724aeb",
@@ -39264,6 +39306,43 @@
     },
     "hidden": false,
     "slug": "cach-nen-hinh-anh-den-gioi-han-kb-chinh-xac-trong-trinh-duye-f4cb4a"
+  },
+  "acb868617334bc3b": {
+    "id": "acb868617334bc3b",
+    "url": "https://github.blog/ai-and-ml/github-copilot/github-copilot-app-for-beginners-how-to-teach-copilot-about-your-codebase",
+    "source": {
+      "id": "githubblog",
+      "name": "GitHub Blog",
+      "site_url": "https://github.blog",
+      "kind": "news",
+      "content_type": "vendor"
+    },
+    "author": "Christopher Harrison",
+    "published_at": "2026-10-12T17:43:59+00:00",
+    "fetched_at": "2026-10-28T05:36:09.755308+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "GitHub Copilot app for Beginners: How to teach Copilot about your codebase",
+      "vi": "Ứng dụng GitHub Copilot dành cho người mới bắt đầu: Cách dạy Copilot về cơ sở mã của bạn"
+    },
+    "summary": {
+      "en": "Learn how to add custom instructions and skills to your repository, use custom agents, and connect MCP servers like Playwright.",
+      "vi": "Tìm hiểu cách thêm hướng dẫn và kỹ năng tùy chỉnh vào kho lưu trữ của bạn, sử dụng tác nhân tùy chỉnh và kết nối máy chủ MCP như Playwright."
+    },
+    "categories": [
+      "ai",
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 0.57,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false,
+    "slug": "ung-dung-github-copilot-danh-cho-nguoi-moi-bat-dau-cach-day-acb868"
   },
   "2ad84ab401bee4f9": {
     "id": "2ad84ab401bee4f9",
@@ -39738,43 +39817,6 @@
     },
     "hidden": false
   },
-  "3c45809cc7350ab1": {
-    "id": "3c45809cc7350ab1",
-    "url": "https://genk.vn/5-ung-dung-khien-iphone-het-pin-nhanh-165261016115420936.chn",
-    "source": {
-      "id": "genk",
-      "name": "GenK Thủ Thuật",
-      "site_url": "https://genk.vn",
-      "kind": "tips",
-      "content_type": "article"
-    },
-    "author": null,
-    "published_at": "2026-10-16T06:53:00+00:00",
-    "fetched_at": "2026-10-29T06:55:21.278157+00:00",
-    "original_lang": "vi",
-    "title": {
-      "vi": "5 ứng dụng khiến iPhone hết pin nhanh",
-      "en": "5 applications that cause iPhone battery to drain quickly"
-    },
-    "summary": {
-      "vi": "Nhiều ứng dụng quen thuộc là nguyên nhân khiến pin iPhone tụt nhanh hơn người dùng nghĩ.",
-      "en": "Many familiar applications are the cause of iPhone battery draining faster than users think."
-    },
-    "categories": [
-      "ios",
-      "hardware"
-    ],
-    "tags": [],
-    "difficulty": null,
-    "score": 0.54,
-    "howto": false,
-    "reading_time_min": 1,
-    "translated": {
-      "en": "machine"
-    },
-    "hidden": false,
-    "slug": "5-ung-dung-khien-iphone-het-pin-nhanh-3c4580"
-  },
   "6508908febf34a09": {
     "id": "6508908febf34a09",
     "url": "https://dev.to/tomaszkrystman/building-an-mlops-workflow-from-experiment-to-production-4d3c",
@@ -40065,9 +40107,9 @@
     "hidden": false,
     "slug": "ban-nang-cap-wi-fi-lon-tiep-theo-dang-giai-quyet-mot-van-de-10ef57"
   },
-  "a3aec8177249f1ba": {
-    "id": "a3aec8177249f1ba",
-    "url": "https://genk.vn/loi-khuyen-quan-trong-ma-nhung-nguoi-dung-google-maps-ngoai-tuyen-nen-biet-165261005110833462.chn",
+  "3c45809cc7350ab1": {
+    "id": "3c45809cc7350ab1",
+    "url": "https://genk.vn/5-ung-dung-khien-iphone-het-pin-nhanh-165261016115420936.chn",
     "source": {
       "id": "genk",
       "name": "GenK Thủ Thuật",
@@ -40076,19 +40118,20 @@
       "content_type": "article"
     },
     "author": null,
-    "published_at": "2026-10-05T04:18:00+00:00",
+    "published_at": "2026-10-16T06:53:00+00:00",
     "fetched_at": "2026-10-29T06:55:21.278157+00:00",
     "original_lang": "vi",
     "title": {
-      "vi": "Lời khuyên quan trọng mà những người dùng Google Maps ngoại tuyến nên biết",
-      "en": "Important tips that offline Google Maps users should know"
+      "vi": "5 ứng dụng khiến iPhone hết pin nhanh",
+      "en": "5 applications that cause iPhone battery to drain quickly"
     },
     "summary": {
-      "vi": "Google Maps ngoại tuyến không phải là một phiên bản hoàn hảo.",
-      "en": "Offline Google Maps is not a perfect version."
+      "vi": "Nhiều ứng dụng quen thuộc là nguyên nhân khiến pin iPhone tụt nhanh hơn người dùng nghĩ.",
+      "en": "Many familiar applications are the cause of iPhone battery draining faster than users think."
     },
     "categories": [
-      "windows"
+      "ios",
+      "hardware"
     ],
     "tags": [],
     "difficulty": null,
@@ -40099,7 +40142,7 @@
       "en": "machine"
     },
     "hidden": false,
-    "slug": "loi-khuyen-quan-trong-ma-nhung-nguoi-dung-google-maps-ngoai-a3aec8"
+    "slug": "5-ung-dung-khien-iphone-het-pin-nhanh-3c4580"
   },
   "0f61e1e47dbe051e": {
     "id": "0f61e1e47dbe051e",
@@ -40174,9 +40217,9 @@
     "hidden": false,
     "slug": "microsoft-muon-tao-ra-bo-luu-tru-co-tuoi-tho-10000-nam-va-kh-51f8dc"
   },
-  "de7b7e50d713f055": {
-    "id": "de7b7e50d713f055",
-    "url": "https://genk.vn/vi-sao-khong-nen-su-dung-khuon-mat-van-tay-de-mo-khoa-dien-thoai-1652610011748567.chn",
+  "a3aec8177249f1ba": {
+    "id": "a3aec8177249f1ba",
+    "url": "https://genk.vn/loi-khuyen-quan-trong-ma-nhung-nguoi-dung-google-maps-ngoai-tuyen-nen-biet-165261005110833462.chn",
     "source": {
       "id": "genk",
       "name": "GenK Thủ Thuật",
@@ -40185,16 +40228,16 @@
       "content_type": "article"
     },
     "author": null,
-    "published_at": "2026-10-01T12:36:00+00:00",
+    "published_at": "2026-10-05T04:18:00+00:00",
     "fetched_at": "2026-10-29T06:55:21.278157+00:00",
     "original_lang": "vi",
     "title": {
-      "vi": "Vì sao không nên sử dụng khuôn mặt, vân tay để mở khóa điện thoại?",
-      "en": "Why shouldn't you use your face or fingerprint to unlock your phone?"
+      "vi": "Lời khuyên quan trọng mà những người dùng Google Maps ngoại tuyến nên biết",
+      "en": "Important tips that offline Google Maps users should know"
     },
     "summary": {
-      "vi": "Sử dụng vân tay, khuôn mặt để mở khóa điện thoại tồn tại những rủi ro gì?",
-      "en": "What are the risks of using fingerprints and face to unlock the phone?"
+      "vi": "Google Maps ngoại tuyến không phải là một phiên bản hoàn hảo.",
+      "en": "Offline Google Maps is not a perfect version."
     },
     "categories": [
       "windows"
@@ -40208,7 +40251,7 @@
       "en": "machine"
     },
     "hidden": false,
-    "slug": "vi-sao-khong-nen-su-dung-khuon-mat-van-tay-de-mo-khoa-dien-t-de7b7e"
+    "slug": "loi-khuyen-quan-trong-ma-nhung-nguoi-dung-google-maps-ngoai-a3aec8"
   },
   "8099aaefadc9434a": {
     "id": "8099aaefadc9434a",
@@ -40281,6 +40324,42 @@
     },
     "hidden": false,
     "slug": "bay-gio-toi-thuc-hien-hau-het-moi-cong-viec-pdf-kho-chiu-tre-e3b74b"
+  },
+  "de7b7e50d713f055": {
+    "id": "de7b7e50d713f055",
+    "url": "https://genk.vn/vi-sao-khong-nen-su-dung-khuon-mat-van-tay-de-mo-khoa-dien-thoai-1652610011748567.chn",
+    "source": {
+      "id": "genk",
+      "name": "GenK Thủ Thuật",
+      "site_url": "https://genk.vn",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-10-01T12:36:00+00:00",
+    "fetched_at": "2026-10-29T06:55:21.278157+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Vì sao không nên sử dụng khuôn mặt, vân tay để mở khóa điện thoại?",
+      "en": "Why shouldn't you use your face or fingerprint to unlock your phone?"
+    },
+    "summary": {
+      "vi": "Sử dụng vân tay, khuôn mặt để mở khóa điện thoại tồn tại những rủi ro gì?",
+      "en": "What are the risks of using fingerprints and face to unlock the phone?"
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 0.54,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
+    },
+    "hidden": false,
+    "slug": "vi-sao-khong-nen-su-dung-khuon-mat-van-tay-de-mo-khoa-dien-t-de7b7e"
   },
   "657c1b7c5a36fe10": {
     "id": "657c1b7c5a36fe10",
@@ -40467,44 +40546,6 @@
     "hidden": false,
     "slug": "tu-iphone-13-pro-len-doi-z-fold8-hoa-ra-chuyen-du-lieu-tu-ap-1f87f1"
   },
-  "7bc142ac7586d52e": {
-    "id": "7bc142ac7586d52e",
-    "url": "https://genk.vn/vi-sao-wifi-trong-nha-o-rat-gan-nhung-tin-hieu-lai-yeu-hon-cua-hang-xom-165260814033909292.chn",
-    "source": {
-      "id": "genk",
-      "name": "GenK Thủ Thuật",
-      "site_url": "https://genk.vn",
-      "kind": "tips",
-      "content_type": "article"
-    },
-    "author": null,
-    "published_at": "2026-08-14T03:23:00+00:00",
-    "fetched_at": "2026-10-29T06:55:21.278157+00:00",
-    "original_lang": "vi",
-    "title": {
-      "vi": "Vì sao wifi trong nhà ở rất gần nhưng tín hiệu lại yếu hơn của hàng xóm?",
-      "en": "Why is the wifi in my house very close but the signal is weaker than the neighbor's?"
-    },
-    "summary": {
-      "vi": "Liệu bộ định tuyến không dây của hàng xóm có thể ảnh hưởng đến cường độ Wi-Fi của bạn không?",
-      "en": "Can your neighbor's wireless router affect your Wi-Fi strength?"
-    },
-    "categories": [
-      "hardware"
-    ],
-    "tags": [
-      "wifi"
-    ],
-    "difficulty": null,
-    "score": 0.54,
-    "howto": false,
-    "reading_time_min": 1,
-    "translated": {
-      "en": "machine"
-    },
-    "hidden": false,
-    "slug": "vi-sao-wifi-trong-nha-o-rat-gan-nhung-tin-hieu-lai-yeu-hon-c-7bc142"
-  },
   "5f14c29ca41dcbe8": {
     "id": "5f14c29ca41dcbe8",
     "slug": "debloating-an-android-tv-with-claude-code-5f14c2",
@@ -40543,6 +40584,44 @@
       "vi": "machine"
     }
   },
+  "7bc142ac7586d52e": {
+    "id": "7bc142ac7586d52e",
+    "url": "https://genk.vn/vi-sao-wifi-trong-nha-o-rat-gan-nhung-tin-hieu-lai-yeu-hon-cua-hang-xom-165260814033909292.chn",
+    "source": {
+      "id": "genk",
+      "name": "GenK Thủ Thuật",
+      "site_url": "https://genk.vn",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-08-14T03:23:00+00:00",
+    "fetched_at": "2026-10-29T06:55:21.278157+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Vì sao wifi trong nhà ở rất gần nhưng tín hiệu lại yếu hơn của hàng xóm?",
+      "en": "Why is the wifi in my house very close but the signal is weaker than the neighbor's?"
+    },
+    "summary": {
+      "vi": "Liệu bộ định tuyến không dây của hàng xóm có thể ảnh hưởng đến cường độ Wi-Fi của bạn không?",
+      "en": "Can your neighbor's wireless router affect your Wi-Fi strength?"
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [
+      "wifi"
+    ],
+    "difficulty": null,
+    "score": 0.54,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
+    },
+    "hidden": false,
+    "slug": "vi-sao-wifi-trong-nha-o-rat-gan-nhung-tin-hieu-lai-yeu-hon-c-7bc142"
+  },
   "da96698ef028a283": {
     "id": "da96698ef028a283",
     "url": "https://genk.vn/tinh-nang-tren-zalo-giup-xem-tin-nhan-thoai-mai-nguoi-gui-khong-biet-nguoi-nhan-doc-tin-nhan-hay-chua-165260813170550719.chn",
@@ -40578,6 +40657,41 @@
     },
     "hidden": false,
     "slug": "tinh-nang-tren-zalo-giup-xem-tin-nhan-thoai-mai-nguoi-gui-kh-da9669"
+  },
+  "4b544d4f2401d22a": {
+    "id": "4b544d4f2401d22a",
+    "slug": "turn-any-image-into-a-3d-scene-25d-and-gaussian-splats-4b544d",
+    "url": "https://dev.to/hiper2d/turn-any-image-into-a-3d-scene-25d-and-gaussian-splats-37i3",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "Aliaksei Zelianouski",
+    "published_at": "2026-11-20T13:25:01+00:00",
+    "fetched_at": "2026-11-21T19:27:35.867239+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Turn Any Image into a 3D Scene: 2.5D and Gaussian Splats",
+      "vi": "Biến bất kỳ hình ảnh nào thành cảnh 3D: Các mảng 2.5D và Gaussian"
+    },
+    "summary": {
+      "en": "One still image, a camera that moves through it, lights that go out, a room that burns into embers.",
+      "vi": "Một hình ảnh tĩnh, một chiếc camera di chuyển qua nó, đèn tắt, một căn phòng cháy thành than hồng."
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 0.74,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
   },
   "5e6652c40b2a757d": {
     "id": "5e6652c40b2a757d",
@@ -40617,10 +40731,10 @@
     "hidden": false,
     "slug": "dat-wifi-xuong-san-nha-co-lam-sao-khong-hoa-ra-day-la-loi-nh-5e6652"
   },
-  "4b544d4f2401d22a": {
-    "id": "4b544d4f2401d22a",
-    "slug": "turn-any-image-into-a-3d-scene-25d-and-gaussian-splats-4b544d",
-    "url": "https://dev.to/hiper2d/turn-any-image-into-a-3d-scene-25d-and-gaussian-splats-37i3",
+  "f9c031d2f1da6f02": {
+    "id": "f9c031d2f1da6f02",
+    "slug": "shipping-software-from-a-vault-f9c031",
+    "url": "https://dev.to/alfredoperez/shipping-software-from-a-vault-1gg1",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -40628,17 +40742,17 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Aliaksei Zelianouski",
-    "published_at": "2026-11-20T13:25:01+00:00",
-    "fetched_at": "2026-11-21T19:27:35.867239+00:00",
+    "author": "Alfredo Perez",
+    "published_at": "2026-12-01T15:00:00+00:00",
+    "fetched_at": "2026-12-02T17:35:07.243448+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Turn Any Image into a 3D Scene: 2.5D and Gaussian Splats",
-      "vi": "Biến bất kỳ hình ảnh nào thành cảnh 3D: Các mảng 2.5D và Gaussian"
+      "en": "Shipping Software From a Vault",
+      "vi": "Phần mềm vận chuyển từ kho tiền"
     },
     "summary": {
-      "en": "One still image, a camera that moves through it, lights that go out, a room that burns into embers.",
-      "vi": "Một hình ảnh tĩnh, một chiếc camera di chuyển qua nó, đèn tắt, một căn phòng cháy thành than hồng."
+      "en": "You can take a feature from a rough idea to a set of GitHub issues without leaving your Obsidian",
+      "vi": "Bạn có thể sử dụng một tính năng từ một ý tưởng sơ bộ thành một tập hợp các sự cố GitHub mà không cần rời khỏi Obsidian của mình"
     },
     "categories": [
       "dev"
@@ -40687,41 +40801,6 @@
     },
     "hidden": false,
     "slug": "tinh-nang-tren-dien-thoai-nguoi-dung-ngan-hang-nen-tat-ngay-789154"
-  },
-  "f9c031d2f1da6f02": {
-    "id": "f9c031d2f1da6f02",
-    "slug": "shipping-software-from-a-vault-f9c031",
-    "url": "https://dev.to/alfredoperez/shipping-software-from-a-vault-1gg1",
-    "source": {
-      "id": "devto_tips",
-      "name": "Dev.to Tutorials",
-      "site_url": "https://dev.to",
-      "kind": "tips",
-      "content_type": "community"
-    },
-    "author": "Alfredo Perez",
-    "published_at": "2026-12-01T15:00:00+00:00",
-    "fetched_at": "2026-12-02T17:35:07.243448+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Shipping Software From a Vault",
-      "vi": "Phần mềm vận chuyển từ kho tiền"
-    },
-    "summary": {
-      "en": "You can take a feature from a rough idea to a set of GitHub issues without leaving your Obsidian",
-      "vi": "Bạn có thể sử dụng một tính năng từ một ý tưởng sơ bộ thành một tập hợp các sự cố GitHub mà không cần rời khỏi Obsidian của mình"
-    },
-    "categories": [
-      "dev"
-    ],
-    "tags": [],
-    "difficulty": null,
-    "score": 0.74,
-    "howto": false,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    }
   },
   "67792300585839e1": {
     "id": "67792300585839e1",
