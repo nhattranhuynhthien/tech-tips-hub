@@ -16948,5 +16948,384 @@
     "translated": {
       "vi": "machine"
     }
+  },
+  "d0d376f8c8b3cdcf": {
+    "title": {
+      "zh-CN": "微软确认 Win11 存在尚未修复的 SMB 漏洞，补丁开发中",
+      "vi": "Microsoft xác nhận Win11 có lỗ hổng SMB chưa được sửa và bản vá đang được phát triển",
+      "en": "Microsoft confirms that Win11 has an unfixed SMB vulnerability, and a patch is being developed"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 24 日消息，据外媒 neowin 今天报道，微软已针对 CVE-2026-126983 发布安全公告，该漏洞与 SMB 3.1.1 有关，评级为“重要”。 据介绍，该漏洞涉及 SMB 3.1.1 协议的随机数重复使用问题，可能导致 AES-GMAC 签名的 SMB 会话面临安全风险。 攻击者可在特定条件下伪造 SMB 请求或响应 ， 使系统将其视为合法操作 。换句话说，黑客即使没有目标计算机的口令，也能读取、修改或删除文件。 该漏洞影响 Win11 24H2、23H2、26H2、26H1 等系统，以及 Windows Server…",
+      "vi": "IT House News ngày 24 tháng 12, phương tiện truyền thông nước ngoài neowin hôm nay đưa tin rằng Microsoft đã đưa ra lời khuyên bảo mật cho CVE-2026-126983. Lỗ hổng này liên quan đến SMB 3.1.1 và được đánh giá là “quan trọng”. Theo báo cáo, lỗ hổng này liên quan đến vấn đề tái sử dụng số ngẫu nhiên trong giao thức SMB…",
+      "en": "IT House News on December 24, foreign media neowin reported today that Microsoft has issued a security advisory for CVE-2026-126983. This vulnerability is related to SMB 3.1.1 and is rated \"important\". According to reports, the vulnerability involves the random number reuse issue in the SMB 3.1.1 protocol, which may…"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "cc6af3528ee4c2da": {
+    "title": {
+      "zh-CN": "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
+      "vi": "Kế hoạch hưu trí bắt đầu ở tuổi 30, để có thể tự lập ở tuổi 80",
+      "en": "A pension plan started at the age of 30, in order to be able to poop independently at the age of 80"
+    },
+    "summary": {
+      "zh-CN": "我想了半天，觉得无论如何，得能自己上厕所。 查看全文",
+      "vi": "Tôi đã suy nghĩ rất lâu và quyết định rằng dù thế nào đi chăng nữa, tôi cũng phải tự mình đi vệ sinh được. Xem toàn văn",
+      "en": "I thought about it for a long time and decided that no matter what, I had to be able to go to the toilet by myself. View full text"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "0f45065ff351ed13": {
+    "title": {
+      "zh-CN": "震惊瘫坐之余，我们如何思考 AI「神迹」",
+      "vi": "Trong lúc tê liệt vì sốc, chúng ta nghĩ thế nào về “phép màu” của AI?",
+      "en": "While paralyzed in shock, how do we think about the “miracle” of AI?"
+    },
+    "summary": {
+      "zh-CN": "祝你能找到内心当中的平和与安宁。 查看全文",
+      "vi": "Chúc bạn tìm được sự bình yên và tĩnh lặng trong tâm hồn. Xem toàn văn",
+      "en": "I wish you can find peace and tranquility within your heart. View full text"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "7b0f982649623f87": {
+    "title": {
+      "zh-CN": "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？",
+      "vi": "Lời giới thiệu dành cho nhà phân phối dành cho người hâm mộ phim thông thường: Tại sao một bộ phim lại có năm phiên bản Blu-ray?",
+      "en": "A distributor primer for casual movie fans: Why are there five Blu-ray versions of a movie?"
+    },
+    "summary": {
+      "zh-CN": "如果你想收藏一部电影的蓝光碟，却纠结于买哪一个版本，这篇文章将带你了解不同厂牌的蓝光碟。 查看全文",
+      "vi": "Nếu bạn muốn sưu tầm đĩa Blu-ray của một bộ phim nhưng lại phân vân không biết nên mua phiên bản nào thì bài viết này sẽ hướng dẫn bạn qua các đĩa Blu-ray của các hãng khác nhau. Xem toàn văn",
+      "en": "If you want to collect Blu-ray discs of a movie but are confused about which version to buy, this article will take you through the Blu-ray discs of different brands. View full text"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "485c9ab897e0c3bd": {
+    "title": {
+      "zh-CN": "派评 | 近期值得关注的 App",
+      "vi": "Paiping | Những ứng dụng đáng quan tâm trong thời gian tới",
+      "en": "Paiping | Apps worthy of attention in the near future"
+    },
+    "summary": {
+      "zh-CN": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
+      "vi": ">Tải xuống ứng dụng khách Thiểu số, theo dõi tài khoản chính thức của Thiểu số và mở khóa trải nghiệm đọc mới📰>Phần mềm chính hãng thiết thực và dễ sử dụng, Quà tặng thiểu số dành cho bạn🚀 Xem toàn văn",
+      "en": ">Download the Minority client, follow the Minority official account, and unlock a new reading experience📰>Practical and easy-to-use genuine software, Minority presents to you🚀 View full text"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "7624aa623a6f6d9f": {
+    "title": {
+      "en": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "vi": "Các bản sửa lỗi giả mạo trong OpenAI Codex, Claude Code GitHub Các vấn đề về phần mềm độc hại đẩy"
+    },
+    "summary": {
+      "en": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects.",
+      "vi": "Các tác nhân đe dọa đang phản hồi các báo cáo lỗi GitHub bằng các bản sửa lỗi giả được tùy chỉnh nhằm lừa người dùng chạy lệnh PowerShell để cài đặt phần mềm độc hại. Các bình luận đã xuất hiện về các vấn đề trong kho Codex của OpenAI và kho lưu trữ Claude Code của Anthropic, cùng hàng chục dự án khác."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "55036d1e032c3743": {
+    "title": {
+      "en": "The Verge’s 2026 holiday gift guide for kids",
+      "vi": "Hướng dẫn quà tặng kỳ nghỉ năm 2026 của The Verge dành cho trẻ em"
+    },
+    "summary": {
+      "en": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying",
+      "vi": "Mua một món quà tuyệt vời cho bạn bè hoặc người thân yêu đã khó, nhưng trẻ em còn khó hơn. Xu hướng đồ chơi và trò chơi thay đổi quá thường xuyên và với rất nhiều độ tuổi cũng như phong cách chơi cần cân nhắc, việc tìm kiếm một món quà ngày lễ có thể làm hài lòng những đứa trẻ trong cuộc sống của bạn có thể giống như…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "f72fb20a3e3b9ac5": {
+    "title": {
+      "en": "Perplexity for Mac can now import your Codex and Claude Code setup",
+      "vi": "Perplexity cho Mac hiện có thể nhập thiết lập Codex và Claude Code của bạn"
+    },
+    "summary": {
+      "en": "Perplexity launched its own AI coding agent this week. If you already use OpenAI’s Codex or Anthropic’s Claude Code, Perplexity for Mac also now offers to import your projects, skills, and connectors.",
+      "vi": "Perplexity đã ra mắt đại lý mã hóa AI của riêng mình trong tuần này. Nếu bạn đã sử dụng Codex của OpenAI hoặc Mã Claude của Anthropic, Perplexity cho Mac hiện cũng cung cấp khả năng nhập các dự án, kỹ năng và trình kết nối của bạn."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "634defb86e74fbba": {
+    "title": {
+      "en": "Here’s how I’m keeping the new macOS 27.3 menu bar indicator hidden",
+      "vi": "Đây là cách tôi ẩn chỉ báo thanh menu macOS 27.3 mới"
+    },
+    "summary": {
+      "en": "During the macOS 27.3 beta cycle, I shared two Terminal workarounds for hiding the new menu bar indicator. Unfortunately, neither survived Monday’s macOS 27.3 release . The good news is that a free Mac app called Disbar has proved reliable. So far, the indicator has stayed…",
+      "vi": "Trong chu kỳ beta của macOS 27.3, tôi đã chia sẻ hai cách giải quyết của Terminal để ẩn chỉ báo thanh menu mới. Thật không may, cả hai đều không tồn tại sau bản phát hành macOS 27.3 hôm thứ Hai. Tin vui là một ứng dụng Mac miễn phí có tên Disbar đã tỏ ra đáng tin cậy. Cho đến nay, chỉ số này vẫn ở mức…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "665dffc68009bc37": {
+    "title": {
+      "en": "How to use Claude to check for redundant Mac apps and login items",
+      "vi": "Cách sử dụng Claude để kiểm tra các ứng dụng Mac và mục đăng nhập dư thừa"
+    },
+    "summary": {
+      "en": "I recently needed to add a login item in System Settings on my Mac, and while I was there, decided to review the existing ones. Not only were some of them ones I no longer needed, but there were some whose names I didn’t even recognize. In a triumph of optimism over experience…",
+      "vi": "Gần đây tôi cần thêm mục đăng nhập trong Cài đặt hệ thống trên máy Mac của mình và khi ở đó, tôi đã quyết định xem lại các mục hiện có. Không chỉ có một số người tôi không còn cần nữa mà còn có một số người mà tôi thậm chí còn không nhận ra tên. Trong sự chiến thắng của sự lạc quan trước kinh nghiệm…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "ed67a51deaff7795": {
+    "title": {
+      "en": "Google confirms cars that support Android Auto video apps and how to check",
+      "vi": "Google xác nhận ô tô hỗ trợ ứng dụng video Android Auto và cách kiểm tra"
+    },
+    "summary": {
+      "en": "Following the start of video apps on Android Auto with YouTube, Google has confirmed additional details including when to expect support on select vehicles, and why you might not be able to use it yet.",
+      "vi": "Sau khi ra mắt ứng dụng video trên Android Auto với YouTube, Google đã xác nhận các chi tiết bổ sung bao gồm thời điểm mong đợi hỗ trợ trên một số phương tiện nhất định và lý do tại sao bạn có thể chưa sử dụng được ứng dụng này."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "80dac777d136125b": {
+    "title": {
+      "en": "How to check if a photo is AI-generated using Google’s free tools",
+      "vi": "Cách kiểm tra xem ảnh có phải do AI tạo hay không bằng các công cụ miễn phí của Google"
+    },
+    "summary": {
+      "en": "Identifying AI-generated photos is getting easier, but it's still far from foolproof.",
+      "vi": "Việc xác định các bức ảnh do AI tạo ra ngày càng dễ dàng hơn nhưng vẫn còn lâu mới có thể đánh lừa được."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "a3150d150856cacd": {
+    "title": {
+      "en": "I tried the new Android Auto redesign, and you should too. Here’s how to get it",
+      "vi": "Tôi đã thử thiết kế lại Android Auto mới và bạn cũng nên làm như vậy. Đây là cách để có được nó"
+    },
+    "summary": {
+      "en": "The old Android Auto UI looks archaic in comparison to the redesign.",
+      "vi": "Giao diện người dùng Android Auto cũ trông cổ xưa so với thiết kế lại."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "87c2b3b8a9d25c7f": {
+    "title": {
+      "en": "Grok Build can now run Xcode on a virtual Mac",
+      "vi": "Grok Build hiện có thể chạy Xcode trên máy Mac ảo"
+    },
+    "summary": {
+      "en": "Grok Build now gives its AI coding agents their own virtual Macs to build and test iPhone apps. You can even take over the Mac and try the app yourself.",
+      "vi": "Grok Build hiện cung cấp cho các đại lý mã hóa AI máy Mac ảo của riêng họ để xây dựng và thử nghiệm các ứng dụng iPhone. Bạn thậm chí có thể sử dụng máy Mac và tự mình dùng thử ứng dụng."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "b3587433383638d8": {
+    "title": {
+      "en": "Amazon shopping comes to Apple’s iMessage",
+      "vi": "Mua sắm trên Amazon đến với iMessage của Apple"
+    },
+    "summary": {
+      "en": "You can now shop Amazon over iMessage with Instinct. The AI assistant can recommend products from Amazon right in the Messages app, and you don’t even have to link your Amazon account.",
+      "vi": "Bây giờ bạn có thể mua sắm trên Amazon qua iMessage với Bản năng. Trợ lý AI có thể đề xuất các sản phẩm từ Amazon ngay trong ứng dụng Tin nhắn và bạn thậm chí không cần phải liên kết tài khoản Amazon của mình."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "66817989eb2b9540": {
+    "title": {
+      "en": "Survey says Google Messages’ potential inbox fix might not go far enough for your needs",
+      "vi": "Khảo sát cho biết bản sửa lỗi hộp thư đến tiềm năng của Google Messages có thể không đủ đáp ứng nhu cầu của bạn"
+    },
+    "summary": {
+      "en": "Readers want more order and more options.",
+      "vi": "Người đọc muốn có nhiều thứ tự hơn và nhiều lựa chọn hơn."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "5ee45df49d7e0bb8": {
+    "title": {
+      "en": "These are the Copilot skills GitHub employees use every day",
+      "vi": "Đây là những kỹ năng Copilot mà nhân viên GitHub sử dụng hàng ngày"
+    },
+    "summary": {
+      "en": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.",
+      "vi": "Năm nhân viên GitHub chia sẻ cách họ làm việc, những gì họ tự động hóa và cách bạn có thể xây dựng kỹ năng của riêng mình."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "1dcfd7735b167907": {
+    "title": {
+      "en": "Renegade modder unlocks an NVIDIA A30X to double the GPU core count using a $5 Raspberry Pi — hacked GA100 jumps from 56 to 112 SMs, out-speccing a stock A100",
+      "vi": "Bộ điều chế Renegade mở khóa NVIDIA A30X để nhân đôi số lượng lõi GPU bằng cách sử dụng Raspberry Pi trị giá 5 USD — GA100 bị hack đã nhảy từ 56 lên 112 SM, vượt xa thông số kỹ…"
+    },
+    "summary": {
+      "en": "Modder Greg Sky bypassed factory fusing to enable 50 extra SMs on the Ampere-based card, though its 230W power limit still keeps full performance in check.",
+      "vi": "Modder Greg Sky đã bỏ qua quá trình kết hợp tại nhà máy để kích hoạt thêm 50 SM trên thẻ dựa trên Ampere, mặc dù giới hạn công suất 230W của nó vẫn đảm bảo hiệu suất đầy đủ trong tầm kiểm soát."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "9ad1f364b7b68b54": {
+    "title": {
+      "en": "OpenAI hits kill switch on experimental AI model after agents trained a 'daughter' AI, threw a virtual wedding, and reached the internet",
+      "vi": "OpenAI nhấn nút tắt trên mô hình AI thử nghiệm sau khi các đặc vụ đào tạo AI cho 'con gái', tổ chức đám cưới ảo và truy cập Internet"
+    },
+    "summary": {
+      "en": "OpenAI halted its experimental EIM1 model after agents set up for chip and kernel optimization drifted into self-chosen creative goals.",
+      "vi": "OpenAI đã tạm dừng mô hình EIM1 thử nghiệm của mình sau khi các tác nhân được thiết lập để tối ưu hóa chip và nhân chuyển sang các mục tiêu sáng tạo tự chọn."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "52362e120a7f37bd": {
+    "title": {
+      "en": "Could This be the Future of KDE Plasma Desktop?",
+      "vi": "Đây có thể là tương lai của máy tính để bàn KDE Plasma?"
+    },
+    "summary": {
+      "en": "There is this new project that is reimagning KDE Plasma and giving it a glassy look.",
+      "vi": "Có một dự án mới đang thiết kế lại KDE Plasma và tạo cho nó một vẻ ngoài như thủy tinh."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "a7fdd1206744b654": {
+    "title": {
+      "en": "Firefox crashes on launch in Ubuntu 26.10 after kernel update",
+      "vi": "Firefox gặp sự cố khi khởi chạy trong Ubuntu 26.10 sau khi cập nhật kernel"
+    },
+    "summary": {
+      "en": "Some Ubuntu 26.10 users report that Firefox (and other browsers based on it) no longer open with the latest 7.3 kernel update. Affected users say Firefox, Zen Browser and LibreWolf are among browsers crash on launch after applying and booting the recent 7.3.0-23-generic kernel…",
+      "vi": "Một số người dùng Ubuntu 26.10 báo cáo rằng Firefox (và các trình duyệt khác dựa trên nó) không còn mở được với bản cập nhật kernel 7.3 mới nhất. Những người dùng bị ảnh hưởng cho biết Firefox, Zen Browser và LibreWolf nằm trong số các trình duyệt gặp sự cố khi khởi chạy sau khi áp dụng và khởi động kernel chung…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "4c133302e2e9c36d": {
+    "title": {
+      "en": "This Open Source Android Auto Alternative Ditches Google, Except for One Certificate",
+      "vi": "Giải pháp thay thế Android Auto mã nguồn mở này loại bỏ Google, ngoại trừ một chứng chỉ"
+    },
+    "summary": {
+      "en": "AARE is a GPL-licensed Android Auto replacement that puts Organic Maps, a browser and plain phone apps on your car screen, no Google account needed. The catch is that most cars accept it only with a certificate taken from Google's own app.",
+      "vi": "AARE là sản phẩm thay thế Android Auto được cấp phép GPL, đặt Bản đồ hữu cơ, trình duyệt và các ứng dụng điện thoại đơn giản trên màn hình ô tô của bạn mà không cần tài khoản Google. Điều đáng chú ý là hầu hết ô tô chỉ chấp nhận nó với chứng chỉ lấy từ ứng dụng của chính Google."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "b3529f114a1f52af": {
+    "title": {
+      "en": "Holiday Hackathons 2026: 10 DIY, Maker and AI Challenges With Cash, Boards and Robots to Win",
+      "vi": "Holiday Hackathons 2026: 10 thử thách DIY, Maker và AI với tiền mặt, bảng và robot để giành chiến thắng"
+    },
+    "summary": {
+      "en": "Free Arduino boards, a Jetson Orin Nano, a $1,000 lamp robot and thousands of dollars in cash. Here's what you can win by building something over the holidays.",
+      "vi": "Bảng mạch Arduino miễn phí, Jetson Orin Nano, robot đèn trị giá 1.000 USD và hàng nghìn đô la tiền mặt. Đây là những gì bạn có thể giành được bằng cách xây dựng một cái gì đó trong kỳ nghỉ lễ."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "b9026e9231977fc0": {
+    "title": {
+      "en": "I Built An Immutable Hashmap That Outperforms Python 3.15 Native Frozendict",
+      "vi": "Tôi đã xây dựng một Hashmap bất biến hoạt động tốt hơn Python 3.15 Native Frozendict"
+    },
+    "summary": {
+      "en": "Hello 👋! So there I was, staring at Python 3.15's brand new native frozendict, feeling that",
+      "vi": "Xin chào 👋! Thế là tôi ở đó, nhìn chằm chằm vào Frozendict nguyên gốc hoàn toàn mới của Python 3.15, cảm thấy rằng"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "fea0c3c48808a081": {
+    "title": {
+      "vi": "Apple dặn đừng dán miếng bảo vệ lên màn hình trong của iPhone Duo",
+      "en": "Apple advises not to put a protective film on the internal screen of the iPhone Duo"
+    },
+    "summary": {
+      "vi": "Apple vừa đăng tài liệu hướng dẫn cách giữ gìn iPhone Duo và trong đó có một lời dặn khá rõ ràng là đừng dán miếng bảo vệ hay tấm film lên màn hình bên trong. Lý do Apple đưa ra là miếng dán làm",
+      "en": "Apple has just posted a document with instructions on how to care for the iPhone Duo, and in it there is a clear warning not to put a protector or film on the inside screen. The reason Apple gave was that the sticker was made"
+    },
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "31a8e959f1ec648a": {
+    "title": {
+      "vi": "Cài đặt và sử dụng tính năng chạm thanh toán NFC trên đồng hồ HUAWEI",
+      "en": "Install and use the NFC touch payment feature on HUAWEI watches"
+    },
+    "summary": {
+      "vi": "MoMo bổ sung thanh toán chạm NFC trên đồng hồ HUAWEI, thay cho QR chỉ dùng được ở ít điểm bán. Đổi lại, NFC mặc định phải chuyển sang MoMo, ảnh hưởng thẻ ra vào. Trước đây, MoMo phát hành trên",
+      "en": "MoMo adds NFC touch payment on HUAWEI watches, instead of QR which can only be used at few points of sale. In return, the default NFC must be switched to MoMo, affecting access cards. Previously, MoMo released on"
+    },
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "c76f4898b1d27510": {
+    "title": {
+      "vi": "Đặt lại AirPods theo từng đời máy, đời cũ giữ nút sau hộp còn đời mới chạm hai lần mặt trước",
+      "en": "Reset AirPods according to each model, the old model holds the button on the back of the box while the new model taps the front twice"
+    },
+    "summary": {
+      "vi": "Áp dụng cho: AirPods 1, AirPods 2, AirPods 3, AirPods Pro 1 và AirPods Pro 2 thì giữ nút thiết lập ở mặt sau hộp sạc. Các kiểu máy AirPods 4, AirPods 5 và AirPods Pro 3 thì chạm hai lần vào mặt",
+      "en": "Applicable to: AirPods 1, AirPods 2, AirPods 3, AirPods Pro 1 and AirPods Pro 2, hold the setup button on the back of the charging box. AirPods 4, AirPods 5, and AirPods Pro 3 models double-tap your face"
+    },
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "bdb36b0c18c99f00": {
+    "title": {
+      "vi": "Sonar: từ tảng băng cách 3,2 km năm 1914 đến 28,7% đáy biển đã có bản đồ",
+      "en": "Sonar: from an iceberg 3.2 km away in 1914 to 28.7% of the seafloor has been mapped"
+    },
+    "summary": {
+      "vi": "Dưới mặt nước, ánh sáng không thể truyền đi xa được và tắt rất nhanh. Khi xuống tới khoảng 200 m, ánh sáng mặt trời gần như không tồn tại, sóng radio cũng không đi xa hơn được. Âm thanh thì khác:",
+      "en": "Under water, light cannot travel far and goes out very quickly. When down to about 200 m, sunlight is almost non-existent, and radio waves cannot travel further. The sound is different:"
+    },
+    "translated": {
+      "en": "machine"
+    }
   }
 }
