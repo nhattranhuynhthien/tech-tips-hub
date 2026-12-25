@@ -4643,6 +4643,84 @@
       "vi": "machine"
     }
   },
+  "c953042bedf3f7af": {
+    "id": "c953042bedf3f7af",
+    "slug": "rust-11010-duoc-phat-hanh-ho-tro-cau-hinh-chien-luoc-toi-uu-c95304",
+    "url": "https://www.ithome.com/1/047/749.htm",
+    "source": {
+      "id": "ithome-cn",
+      "name": "IT之家",
+      "site_url": "https://www.ithome.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-25T14:19:35+00:00",
+    "fetched_at": "2026-12-25T14:53:08.821790+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "Rust 1.101.0 发布：支持按函数配置优化策略，Cargo 新增路径清理功能",
+      "vi": "Rust 1.101.0 được phát hành: hỗ trợ cấu hình chiến lược tối ưu hóa theo chức năng, Cargo bổ sung chức năng dọn dẹp đường dẫn",
+      "en": "Rust 1.101.0 released: support for configuring optimization strategies by function, Cargo adds path cleaning function"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 25 日消息，Rust 基金会于当地时间 12 月 24 日发布了 Rust 1.101.0 稳定版，为这款编程语言带来函数级可配置优化功能，并对 Cargo 的默认编译配置、路径清理和 Git 依赖拉取方式等作出更新。 本次更新最受关注的变化是稳定了 #[optimize] 属性，允许开发者针对单个函数指定不同的编译优化策略，而不必统一采用整个程序的优化配置。 该属性目前支持三种形式： #[optimize(size)] 优先减少代码体积， #[optimize(speed)] 优先提升运行速度…",
+      "vi": "IT House đã báo cáo vào ngày 25 tháng 12 rằng Rust Foundation đã phát hành phiên bản ổn định của Rust 1.101.0 vào ngày 24 tháng 12, giờ địa phương, mang đến các tính năng tối ưu hóa có thể định cấu hình ở cấp chức năng cho ngôn ngữ lập trình này và cập nhật cấu hình biên dịch mặc định của Cargo, làm sạch đường dẫn và…",
+      "en": "IT House reported on December 25 that the Rust Foundation released the stable version of Rust 1.101.0 on December 24, local time, which brings function-level configurable optimization features to this programming language and updates Cargo’s default compilation configuration, path cleaning, and Git dependency pulling…"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [
+      "git"
+    ],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "cfd1cf8b35fe984d": {
+    "id": "cfd1cf8b35fe984d",
+    "slug": "sun-guoliang-cua-muxi-shares-suc-manh-tinh-toan-trong-nuoc-d-cfd1cf",
+    "url": "https://www.ithome.com/1/047/741.htm",
+    "source": {
+      "id": "ithome-cn",
+      "name": "IT之家",
+      "site_url": "https://www.ithome.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-25T13:35:02+00:00",
+    "fetched_at": "2026-12-25T14:53:08.821790+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "沐曦股份孙国梁：国产算力已跨过“可用”关口，2027 年半导体供应链将“非常紧张”",
+      "vi": "Sun Guoliang của Muxi Shares: Sức mạnh tính toán trong nước đã vượt qua ngưỡng \"có sẵn\" và chuỗi cung ứng chất bán dẫn sẽ \"rất chặt chẽ\" vào năm 2027",
+      "en": "Sun Guoliang of Muxi Shares: Domestic computing power has crossed the \"available\" threshold, and the semiconductor supply chain will be \"very tight\" in 2027"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 25 日消息，沐曦股份高级副总裁孙国梁在接受科创板日报采访时表示， 国产算力已经跨过“可用”关口 ，对于当前主流的国产优势模型，国产芯片已可承担主力推理任务。 国产芯片与模型厂商之间已不再停留在“适配跑通”，而是进入联合研发、联合优化阶段，相关工作正在互联网厂商、央国企、科研单位和行业企业中同步推进。 孙国梁判断， 2027 年半导体供应链将“非常紧张” ，一体机除 GPU 外，CPU、网卡、交换芯片、硬盘乃至散热部件缺一不可，考验的是整体供应链能力，沐曦已做好应对准备，并有较强的国产供应链储备…",
+      "vi": "IT House đưa tin vào ngày 25 tháng 12 rằng Sun Guoliang, phó chủ tịch cấp cao của Muxi Co., Ltd., cho biết trong một cuộc phỏng vấn với Nhật báo Ban Đổi mới Khoa học và Công nghệ rằng sức mạnh tính toán trong nước đã vượt qua ngưỡng \"có sẵn\". Đối với các mô hình lợi thế nội địa phổ biến hiện nay, chip nội địa đã có…",
+      "en": "IT House reported on December 25 that Sun Guoliang, senior vice president of Muxi Co., Ltd., said in an interview with the Science and Technology Innovation Board Daily that domestic computing power has crossed the \"available\" threshold. For the current mainstream domestic advantage models, domestic chips can already…"
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
   "d36934e7298af696": {
     "id": "d36934e7298af696",
     "slug": "chinese-espionage-op-has-compromised-the-intercepts-confiden-d36934",
@@ -12439,6 +12517,41 @@
       "vi": "machine"
     }
   },
+  "188383b5f696ecaf": {
+    "id": "188383b5f696ecaf",
+    "slug": "you-install-or-try-these-apps-on-your-new-android-smartphone-188383",
+    "url": "https://9to5google.com/2026/12/25/android-apps-new-smartphone",
+    "source": {
+      "id": "9to5google",
+      "name": "9to5Google",
+      "site_url": "https://9to5google.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Ben Schoon",
+    "published_at": "2026-12-25T13:29:57+00:00",
+    "fetched_at": "2026-12-25T14:53:08.821790+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "You install or try these apps on your new Android smartphone",
+      "vi": "Bạn cài đặt hoặc dùng thử các ứng dụng này trên điện thoại thông minh Android mới của mình"
+    },
+    "summary": {
+      "en": "Just got a new Android smartphone for the holidays? If it’s your first one, it could be a little intimidating, so to get you started, here are a few apps you should immediately install or set up on a new Android device. Alternatively, if you’re not already using these apps, it…",
+      "vi": "Bạn vừa có một chiếc điện thoại thông minh Android mới cho kỳ nghỉ lễ? Nếu đây là ứng dụng đầu tiên của bạn, nó có thể hơi đáng sợ, vì vậy để bắt đầu, đây là một số ứng dụng bạn nên cài đặt hoặc thiết lập ngay trên thiết bị Android mới. Ngoài ra, nếu bạn chưa sử dụng các ứng dụng này thì…"
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "73d60418285cd4ad": {
     "id": "73d60418285cd4ad",
     "slug": "firefox-has-a-hidden-snake-game-heres-how-to-play-it-73d604",
@@ -17445,6 +17558,42 @@
     "translated": {
       "vi": "machine",
       "en": "machine"
+    }
+  },
+  "9d7b9dbdb45edfcf": {
+    "id": "9d7b9dbdb45edfcf",
+    "slug": "from-age-verification-laws-to-fortnite-10-linux-and-open-sou-9d7b9d",
+    "url": "https://feed.itsfoss.com/link/24361/17576791/linux-open-source-stories-2026",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Sourav Rudra",
+    "published_at": "2026-12-25T09:12:00+00:00",
+    "fetched_at": "2026-12-25T14:53:08.821790+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026",
+      "vi": "Từ Luật xác minh độ tuổi đến Fortnite: 10 câu chuyện về Linux và mã nguồn mở đã định hình năm 2026"
+    },
+    "summary": {
+      "en": "What a year 2026 has been. We have seen the AUR flooded with malware, France turning to Linux, and Fortnite arriving on Linux.",
+      "vi": "Thật là một năm 2026 trôi qua. Chúng tôi đã thấy AUR tràn ngập phần mềm độc hại, Pháp chuyển sang Linux và Fortnite xuất hiện trên Linux."
+    },
+    "categories": [
+      "linux",
+      "security"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
     }
   },
   "c80c5fcac2e3fe98": {
@@ -23716,44 +23865,40 @@
       "en": "machine"
     }
   },
-  "7b5ed5dd303b816a": {
-    "id": "7b5ed5dd303b816a",
-    "slug": "windows-11-thu-cac-phim-tat-moi-cho-che-do-choi-tro-choi-xbo-7b5ed5",
-    "url": "https://www.theverge.com/tech/1024058/windows-11-search-improvements-xbox-quick-settings",
+  "347ad4cc96606c02": {
+    "id": "347ad4cc96606c02",
+    "slug": "lhb-linux-digest-2624-two-free-gifts-for-you-this-christmas-347ad4",
+    "url": "https://linuxhandbook.com/newsletter/26-24",
     "source": {
-      "id": "theverge",
-      "name": "The Verge",
-      "site_url": "https://www.theverge.com",
-      "kind": "news",
+      "id": "linuxhandbook",
+      "name": "Linux Handbook",
+      "site_url": "https://linuxhandbook.com",
+      "kind": "tips",
       "content_type": "article"
     },
-    "author": "Terrence O’Brien",
-    "published_at": "2026-10-31T15:12:19+00:00",
-    "fetched_at": "2026-11-01T07:38:37.124686+00:00",
+    "author": "Abhishek Prakash",
+    "published_at": "2026-12-25T07:21:22+00:00",
+    "fetched_at": "2026-12-25T14:53:08.821790+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Windows 11 tries new shortcuts for Xbox gaming mode and search",
-      "vi": "Windows 11 thử các phím tắt mới cho chế độ chơi trò chơi Xbox và tìm kiếm"
+      "en": "LHB Linux Digest #26.24: Two Free Gifts for You This Christmas",
+      "vi": "LHB Linux Digest #26.24: Hai món quà miễn phí dành cho bạn vào Giáng sinh này"
     },
     "summary": {
-      "en": "The latest Windows 11 Insider build adds some powerful new search features and quick settings while in Xbox mode. The Xbox shortcuts let you control things like Bluetooth, WiFi, and power settings without having to exit gaming mode. The search improvements are quite…",
-      "vi": "Bản dựng Windows 11 Insider mới nhất bổ sung một số tính năng tìm kiếm mới mạnh mẽ và cài đặt nhanh khi ở chế độ Xbox. Các phím tắt Xbox cho phép bạn kiểm soát những thứ như Bluetooth, WiFi và cài đặt nguồn mà không cần phải thoát khỏi chế độ chơi trò chơi. Những cải tiến về tìm kiếm khá…"
+      "en": "Happy holidays. Enjoy the free gifts.",
+      "vi": "Ngày lễ vui vẻ. Tận hưởng những món quà miễn phí."
     },
     "categories": [
-      "windows",
-      "hardware"
+      "linux"
     ],
-    "tags": [
-      "wifi"
-    ],
-    "difficulty": "easy",
-    "score": 1.04,
-    "howto": true,
+    "tags": [],
+    "difficulty": null,
+    "score": 1.05,
+    "howto": false,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    },
-    "hidden": false
+    }
   },
   "862c155ef9773e93": {
     "id": "862c155ef9773e93",
@@ -23831,37 +23976,37 @@
       "en": "machine"
     }
   },
-  "86f92144e20a5795": {
-    "id": "86f92144e20a5795",
-    "slug": "google-is-quietly-reworking-geminis-sidebar-and-testing-a-ne-86f921",
-    "url": "https://www.androidauthority.com/google-gemini-ui-update-animation-you-tab-apk-teardown-3732589",
+  "7b5ed5dd303b816a": {
+    "id": "7b5ed5dd303b816a",
+    "slug": "windows-11-thu-cac-phim-tat-moi-cho-che-do-choi-tro-choi-xbo-7b5ed5",
+    "url": "https://www.theverge.com/tech/1024058/windows-11-search-improvements-xbox-quick-settings",
     "source": {
-      "id": "androidauthority",
-      "name": "Android Authority",
-      "site_url": "https://www.androidauthority.com",
+      "id": "theverge",
+      "name": "The Verge",
+      "site_url": "https://www.theverge.com",
       "kind": "news",
       "content_type": "article"
     },
-    "author": "Chethan Rao",
-    "published_at": "2026-11-06T16:18:13+00:00",
-    "fetched_at": "2026-11-07T10:25:58.721404+00:00",
+    "author": "Terrence O’Brien",
+    "published_at": "2026-10-31T15:12:19+00:00",
+    "fetched_at": "2026-11-01T07:38:37.124686+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Google is quietly reworking Gemini’s sidebar and testing a new overlay animation",
-      "vi": "Google đang âm thầm làm lại thanh bên của Gemini và thử nghiệm hoạt ảnh lớp phủ mới"
+      "en": "Windows 11 tries new shortcuts for Xbox gaming mode and search",
+      "vi": "Windows 11 thử các phím tắt mới cho chế độ chơi trò chơi Xbox và tìm kiếm"
     },
     "summary": {
-      "en": "Meanwhile, the Google app’s You tab could get a Shortcuts section to view or erase your search history.",
-      "vi": "Trong khi đó, tab Bạn của ứng dụng Google có thể có phần Phím tắt để xem hoặc xóa lịch sử tìm kiếm của bạn."
+      "en": "The latest Windows 11 Insider build adds some powerful new search features and quick settings while in Xbox mode. The Xbox shortcuts let you control things like Bluetooth, WiFi, and power settings without having to exit gaming mode. The search improvements are quite…",
+      "vi": "Bản dựng Windows 11 Insider mới nhất bổ sung một số tính năng tìm kiếm mới mạnh mẽ và cài đặt nhanh khi ở chế độ Xbox. Các phím tắt Xbox cho phép bạn kiểm soát những thứ như Bluetooth, WiFi và cài đặt nguồn mà không cần phải thoát khỏi chế độ chơi trò chơi. Những cải tiến về tìm kiếm khá…"
     },
     "categories": [
-      "ai",
-      "browser"
+      "windows",
+      "hardware"
     ],
     "tags": [
-      "gemini"
+      "wifi"
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "score": 1.04,
     "howto": true,
     "reading_time_min": 1,
@@ -23946,39 +24091,42 @@
       "en": "machine"
     }
   },
-  "8a43acce4b9913e2": {
-    "id": "8a43acce4b9913e2",
-    "slug": "cach-lay-lai-15gb-dung-luong-tren-iphone-8a43ac",
-    "url": "https://genk.vn/cach-lay-lai-15gb-dung-luong-tren-iphone-165261108005212893.chn",
+  "86f92144e20a5795": {
+    "id": "86f92144e20a5795",
+    "slug": "google-is-quietly-reworking-geminis-sidebar-and-testing-a-ne-86f921",
+    "url": "https://www.androidauthority.com/google-gemini-ui-update-animation-you-tab-apk-teardown-3732589",
     "source": {
-      "id": "genk",
-      "name": "GenK Thủ Thuật",
-      "site_url": "https://genk.vn",
-      "kind": "tips",
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
       "content_type": "article"
     },
-    "author": null,
-    "published_at": "2026-11-08T02:23:00+00:00",
-    "fetched_at": "2026-11-08T07:29:00.549077+00:00",
-    "original_lang": "vi",
+    "author": "Chethan Rao",
+    "published_at": "2026-11-06T16:18:13+00:00",
+    "fetched_at": "2026-11-07T10:25:58.721404+00:00",
+    "original_lang": "en",
     "title": {
-      "vi": "Cách lấy lại 15GB dung lượng trên iPhone",
-      "en": "How to reclaim 15GB of space on iPhone"
+      "en": "Google is quietly reworking Gemini’s sidebar and testing a new overlay animation",
+      "vi": "Google đang âm thầm làm lại thanh bên của Gemini và thử nghiệm hoạt ảnh lớp phủ mới"
     },
     "summary": {
-      "vi": "Một thay đổi trong cài đặt có thể giúp người dùng iPhone lấy lại hàng chục GB bộ nhớ.",
-      "en": "A change in settings can help iPhone users reclaim tens of gigabytes of memory."
+      "en": "Meanwhile, the Google app’s You tab could get a Shortcuts section to view or erase your search history.",
+      "vi": "Trong khi đó, tab Bạn của ứng dụng Google có thể có phần Phím tắt để xem hoặc xóa lịch sử tìm kiếm của bạn."
     },
     "categories": [
-      "ios"
+      "ai",
+      "browser"
     ],
-    "tags": [],
-    "difficulty": "easy",
+    "tags": [
+      "gemini"
+    ],
+    "difficulty": "medium",
     "score": 1.04,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": "machine"
+      "vi": "machine"
     },
     "hidden": false
   },
@@ -24058,41 +24206,39 @@
       "en": "machine"
     }
   },
-  "aaa1826627b9e69a": {
-    "id": "aaa1826627b9e69a",
-    "slug": "google-and-adobe-partner-to-add-app-integration-in-google-dr-aaa182",
-    "url": "https://9to5google.com/2026/11/10/google-adobe-partnership-adding-google-drive-gemini-integration",
+  "8a43acce4b9913e2": {
+    "id": "8a43acce4b9913e2",
+    "slug": "cach-lay-lai-15gb-dung-luong-tren-iphone-8a43ac",
+    "url": "https://genk.vn/cach-lay-lai-15gb-dung-luong-tren-iphone-165261108005212893.chn",
     "source": {
-      "id": "9to5google",
-      "name": "9to5Google",
-      "site_url": "https://9to5google.com",
-      "kind": "news",
+      "id": "genk",
+      "name": "GenK Thủ Thuật",
+      "site_url": "https://genk.vn",
+      "kind": "tips",
       "content_type": "article"
     },
-    "author": "Andrew Romero",
-    "published_at": "2026-11-10T15:49:12+00:00",
-    "fetched_at": "2026-11-10T17:57:11.447014+00:00",
-    "original_lang": "en",
+    "author": null,
+    "published_at": "2026-11-08T02:23:00+00:00",
+    "fetched_at": "2026-11-08T07:29:00.549077+00:00",
+    "original_lang": "vi",
     "title": {
-      "en": "Google and Adobe partner to add app integration in Google Drive, Gemini",
-      "vi": "Google và Adobe hợp tác để tích hợp ứng dụng vào Google Drive, Gemini"
+      "vi": "Cách lấy lại 15GB dung lượng trên iPhone",
+      "en": "How to reclaim 15GB of space on iPhone"
     },
     "summary": {
-      "en": "Google Drive will soon prompt users to switch to Adobe Acrobat while viewing PDFs, and Gemini will get a few new tricks powered by the company’s creative suite.",
-      "vi": "Google Drive sẽ sớm nhắc người dùng chuyển sang Adobe Acrobat trong khi xem các tệp PDF và Gemini sẽ nhận được một số thủ thuật mới được cung cấp bởi bộ công cụ sáng tạo của công ty."
+      "vi": "Một thay đổi trong cài đặt có thể giúp người dùng iPhone lấy lại hàng chục GB bộ nhớ.",
+      "en": "A change in settings can help iPhone users reclaim tens of gigabytes of memory."
     },
     "categories": [
-      "ai"
+      "ios"
     ],
-    "tags": [
-      "gemini"
-    ],
-    "difficulty": "medium",
+    "tags": [],
+    "difficulty": "easy",
     "score": 1.04,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": "machine"
+      "en": "machine"
     },
     "hidden": false
   },
@@ -24172,33 +24318,35 @@
       "en": "machine"
     }
   },
-  "493e91c50238a66c": {
-    "id": "493e91c50238a66c",
-    "slug": "google-and-adobe-are-teaming-up-to-make-editing-pdfs-and-pho-493e91",
-    "url": "https://www.androidauthority.com/google-adobe-partnership-3733512",
+  "aaa1826627b9e69a": {
+    "id": "aaa1826627b9e69a",
+    "slug": "google-and-adobe-partner-to-add-app-integration-in-google-dr-aaa182",
+    "url": "https://9to5google.com/2026/11/10/google-adobe-partnership-adding-google-drive-gemini-integration",
     "source": {
-      "id": "androidauthority",
-      "name": "Android Authority",
-      "site_url": "https://www.androidauthority.com",
+      "id": "9to5google",
+      "name": "9to5Google",
+      "site_url": "https://9to5google.com",
       "kind": "news",
       "content_type": "article"
     },
-    "author": "Shimul Sood",
-    "published_at": "2026-11-10T16:34:03+00:00",
+    "author": "Andrew Romero",
+    "published_at": "2026-11-10T15:49:12+00:00",
     "fetched_at": "2026-11-10T17:57:11.447014+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Google and Adobe are teaming up to make editing PDFs and photos a whole lot easier",
-      "vi": "Google và Adobe đang hợp tác để giúp việc chỉnh sửa tệp PDF và ảnh dễ dàng hơn rất nhiều"
+      "en": "Google and Adobe partner to add app integration in Google Drive, Gemini",
+      "vi": "Google và Adobe hợp tác để tích hợp ứng dụng vào Google Drive, Gemini"
     },
     "summary": {
-      "en": "Adobe's bringing its editing tricks to Google, and we're not complaining.",
-      "vi": "Adobe đang mang các thủ thuật chỉnh sửa của mình tới Google và chúng tôi không phàn nàn."
+      "en": "Google Drive will soon prompt users to switch to Adobe Acrobat while viewing PDFs, and Gemini will get a few new tricks powered by the company’s creative suite.",
+      "vi": "Google Drive sẽ sớm nhắc người dùng chuyển sang Adobe Acrobat trong khi xem các tệp PDF và Gemini sẽ nhận được một số thủ thuật mới được cung cấp bởi bộ công cụ sáng tạo của công ty."
     },
     "categories": [
-      "hardware"
+      "ai"
     ],
-    "tags": [],
+    "tags": [
+      "gemini"
+    ],
     "difficulty": "medium",
     "score": 1.04,
     "howto": true,
@@ -24290,31 +24438,31 @@
       "en": "machine"
     }
   },
-  "6f35d28347aacf68": {
-    "id": "6f35d28347aacf68",
-    "url": "https://9to5mac.com/2026/10/29/ios-27-2-gives-shortcuts-app-these-new-and-improved-features",
+  "493e91c50238a66c": {
+    "id": "493e91c50238a66c",
+    "slug": "google-and-adobe-are-teaming-up-to-make-editing-pdfs-and-pho-493e91",
+    "url": "https://www.androidauthority.com/google-adobe-partnership-3733512",
     "source": {
-      "id": "9to5mac",
-      "name": "9to5Mac",
-      "site_url": "https://9to5mac.com",
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
       "kind": "news",
       "content_type": "article"
     },
-    "author": "Ryan Christoffel",
-    "published_at": "2026-10-29T14:16:33+00:00",
-    "fetched_at": "2026-10-29T14:41:51.400230+00:00",
+    "author": "Shimul Sood",
+    "published_at": "2026-11-10T16:34:03+00:00",
+    "fetched_at": "2026-11-10T17:57:11.447014+00:00",
     "original_lang": "en",
     "title": {
-      "en": "iOS 27.2 gives Shortcuts app these new and improved features",
-      "vi": "iOS 27.2 cung cấp cho ứng dụng Phím tắt những tính năng mới và cải tiến này"
+      "en": "Google and Adobe are teaming up to make editing PDFs and photos a whole lot easier",
+      "vi": "Google và Adobe đang hợp tác để giúp việc chỉnh sửa tệp PDF và ảnh dễ dàng hơn rất nhiều"
     },
     "summary": {
-      "en": "iOS 27.2 launched this week with a variety of new features for Siri AI , FaceTime , Messages , and more, plus a handful of improvements for the Shortcuts app. Here’s everything new in Shortcuts.",
-      "vi": "iOS 27.2 ra mắt trong tuần này với nhiều tính năng mới cho Siri AI, FaceTime, Messages, v.v., cùng với một số cải tiến cho ứng dụng Phím tắt. Đây là mọi thứ mới trong Phím tắt."
+      "en": "Adobe's bringing its editing tricks to Google, and we're not complaining.",
+      "vi": "Adobe đang mang các thủ thuật chỉnh sửa của mình tới Google và chúng tôi không phàn nàn."
     },
     "categories": [
-      "ios",
-      "ai"
+      "hardware"
     ],
     "tags": [],
     "difficulty": "medium",
@@ -24324,8 +24472,7 @@
     "translated": {
       "vi": "machine"
     },
-    "hidden": false,
-    "slug": "ios-272-cung-cap-cho-ung-dung-phim-tat-nhung-tinh-nang-moi-v-6f35d2"
+    "hidden": false
   },
   "e1ef4f5d509ec070": {
     "id": "e1ef4f5d509ec070",
@@ -24403,43 +24550,42 @@
       "en": "machine"
     }
   },
-  "275a94abd355eccd": {
-    "id": "275a94abd355eccd",
-    "slug": "da-dong-chrome-van-bi-ngon-toi-700mb-ram-thu-pham-nam-o-mot-275a94",
-    "url": "https://genk.vn/da-dong-chrome-van-bi-ngon-toi-700mb-ram-thu-pham-nam-o-mot-tuy-chon-it-ai-de-y-165261125131316931.chn",
+  "6f35d28347aacf68": {
+    "id": "6f35d28347aacf68",
+    "url": "https://9to5mac.com/2026/10/29/ios-27-2-gives-shortcuts-app-these-new-and-improved-features",
     "source": {
-      "id": "genk",
-      "name": "GenK Thủ Thuật",
-      "site_url": "https://genk.vn",
-      "kind": "tips",
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
       "content_type": "article"
     },
-    "author": null,
-    "published_at": "2026-11-25T06:30:00+00:00",
-    "fetched_at": "2026-11-25T17:24:27.723080+00:00",
-    "original_lang": "vi",
+    "author": "Ryan Christoffel",
+    "published_at": "2026-10-29T14:16:33+00:00",
+    "fetched_at": "2026-10-29T14:41:51.400230+00:00",
+    "original_lang": "en",
     "title": {
-      "vi": "Đã đóng Chrome vẫn bị ngốn tới 700MB RAM, thủ phạm nằm ở một tùy chọn ít ai để ý",
-      "en": "Closed Chrome still consumes up to 700MB of RAM, the culprit lies in an option that few people pay attention to"
+      "en": "iOS 27.2 gives Shortcuts app these new and improved features",
+      "vi": "iOS 27.2 cung cấp cho ứng dụng Phím tắt những tính năng mới và cải tiến này"
     },
     "summary": {
-      "vi": "Người dùng phát hiện Chrome vẫn giữ nhiều tiến trình chạy nền dù đã đóng toàn bộ cửa sổ và tắt tùy chọn cho phép ứng dụng hoạt động ngầm.",
-      "en": "Users discovered that Chrome still kept many processes running in the background even after closing all windows and turning off the option to allow applications to run in the background."
+      "en": "iOS 27.2 launched this week with a variety of new features for Siri AI , FaceTime , Messages , and more, plus a handful of improvements for the Shortcuts app. Here’s everything new in Shortcuts.",
+      "vi": "iOS 27.2 ra mắt trong tuần này với nhiều tính năng mới cho Siri AI, FaceTime, Messages, v.v., cùng với một số cải tiến cho ứng dụng Phím tắt. Đây là mọi thứ mới trong Phím tắt."
     },
     "categories": [
-      "browser",
+      "ios",
       "ai"
     ],
-    "tags": [
-      "chrome"
-    ],
-    "difficulty": null,
+    "tags": [],
+    "difficulty": "medium",
     "score": 1.04,
-    "howto": false,
+    "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": "machine"
-    }
+      "vi": "machine"
+    },
+    "hidden": false,
+    "slug": "ios-272-cung-cap-cho-ung-dung-phim-tat-nhung-tinh-nang-moi-v-6f35d2"
   },
   "c0c8056ef389cb12": {
     "id": "c0c8056ef389cb12",
@@ -24518,10 +24664,10 @@
       "en": "machine"
     }
   },
-  "60243017ffb2c214": {
-    "id": "60243017ffb2c214",
-    "slug": "tien-ich-adobe-bi-nguoi-dung-phat-hien-am-tham-bao-ssd-lien-602430",
-    "url": "https://genk.vn/tien-ich-adobe-bi-nguoi-dung-phat-hien-am-tham-bao-ssd-lien-tuc-ghi-du-lieu-du-may-de-khong-165261126125459526.chn",
+  "275a94abd355eccd": {
+    "id": "275a94abd355eccd",
+    "slug": "da-dong-chrome-van-bi-ngon-toi-700mb-ram-thu-pham-nam-o-mot-275a94",
+    "url": "https://genk.vn/da-dong-chrome-van-bi-ngon-toi-700mb-ram-thu-pham-nam-o-mot-tuy-chon-it-ai-de-y-165261125131316931.chn",
     "source": {
       "id": "genk",
       "name": "GenK Thủ Thuật",
@@ -24530,20 +24676,20 @@
       "content_type": "article"
     },
     "author": null,
-    "published_at": "2026-11-26T05:54:00+00:00",
-    "fetched_at": "2026-11-26T11:03:17.143573+00:00",
+    "published_at": "2026-11-25T06:30:00+00:00",
+    "fetched_at": "2026-11-25T17:24:27.723080+00:00",
     "original_lang": "vi",
     "title": {
-      "vi": "Tiện ích Adobe bị người dùng phát hiện âm thầm “bào” SSD, liên tục ghi dữ liệu dù máy để không",
-      "en": "Adobe utility was discovered by users to silently \"scrape\" the SSD, continuously writing data even though the device was left idle"
+      "vi": "Đã đóng Chrome vẫn bị ngốn tới 700MB RAM, thủ phạm nằm ở một tùy chọn ít ai để ý",
+      "en": "Closed Chrome still consumes up to 700MB of RAM, the culprit lies in an option that few people pay attention to"
     },
     "summary": {
-      "vi": "Một người dùng Windows 11 phát hiện hoạt động ghi dữ liệu bất thường liên quan đến tiện ích Adobe trên Chrome.",
-      "en": "A Windows 11 user discovered unusual data writing activity related to Adobe extensions on Chrome."
+      "vi": "Người dùng phát hiện Chrome vẫn giữ nhiều tiến trình chạy nền dù đã đóng toàn bộ cửa sổ và tắt tùy chọn cho phép ứng dụng hoạt động ngầm.",
+      "en": "Users discovered that Chrome still kept many processes running in the background even after closing all windows and turning off the option to allow applications to run in the background."
     },
     "categories": [
-      "hardware",
-      "windows"
+      "browser",
+      "ai"
     ],
     "tags": [
       "chrome"
@@ -24632,42 +24778,43 @@
       "en": "machine"
     }
   },
-  "ee15c5b8f713bdb5": {
-    "id": "ee15c5b8f713bdb5",
-    "slug": "llm-ui-smells-and-how-to-avoid-them-ee15c5",
-    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+  "60243017ffb2c214": {
+    "id": "60243017ffb2c214",
+    "slug": "tien-ich-adobe-bi-nguoi-dung-phat-hien-am-tham-bao-ssd-lien-602430",
+    "url": "https://genk.vn/tien-ich-adobe-bi-nguoi-dung-phat-hien-am-tham-bao-ssd-lien-tuc-ghi-du-lieu-du-may-de-khong-165261126125459526.chn",
     "source": {
-      "id": "hackernews",
-      "name": "Hacker News",
-      "site_url": "https://news.ycombinator.com",
-      "kind": "news",
-      "content_type": "community"
+      "id": "genk",
+      "name": "GenK Thủ Thuật",
+      "site_url": "https://genk.vn",
+      "kind": "tips",
+      "content_type": "article"
     },
-    "author": "supermatt",
-    "published_at": "2026-12-06T13:36:11+00:00",
-    "fetched_at": "2026-12-06T17:59:30.470414+00:00",
-    "original_lang": "en",
+    "author": null,
+    "published_at": "2026-11-26T05:54:00+00:00",
+    "fetched_at": "2026-11-26T11:03:17.143573+00:00",
+    "original_lang": "vi",
     "title": {
-      "en": "LLM UI Smells and How to Avoid Them",
-      "vi": "Mùi UI LLM và cách tránh chúng"
+      "vi": "Tiện ích Adobe bị người dùng phát hiện âm thầm “bào” SSD, liên tục ghi dữ liệu dù máy để không",
+      "en": "Adobe utility was discovered by users to silently \"scrape\" the SSD, continuously writing data even though the device was left idle"
     },
     "summary": {
-      "en": "Discussion on Hacker News (302 points, 140 comments).",
-      "vi": "Thảo luận về Hacker News (302 điểm, 140 bình luận)."
+      "vi": "Một người dùng Windows 11 phát hiện hoạt động ghi dữ liệu bất thường liên quan đến tiện ích Adobe trên Chrome.",
+      "en": "A Windows 11 user discovered unusual data writing activity related to Adobe extensions on Chrome."
     },
     "categories": [
-      "ai",
-      "security"
+      "hardware",
+      "windows"
     ],
-    "tags": [],
-    "difficulty": "medium",
+    "tags": [
+      "chrome"
+    ],
+    "difficulty": null,
     "score": 1.04,
-    "howto": true,
+    "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": "machine"
-    },
-    "hn_points": 302
+      "en": "machine"
+    }
   },
   "485c9ab897e0c3bd": {
     "id": "485c9ab897e0c3bd",
@@ -24745,40 +24892,42 @@
       "en": "machine"
     }
   },
-  "c227c632e7cc673f": {
-    "id": "c227c632e7cc673f",
-    "slug": "tai-khoan-bi-mat-tien-do-loi-he-thong-ngan-hang-khach-hang-c-c227c6",
-    "url": "https://genk.vn/tai-khoan-bi-mat-tien-do-loi-he-thong-ngan-hang-khach-hang-can-lam-gi-165261202180434426.chn",
+  "ee15c5b8f713bdb5": {
+    "id": "ee15c5b8f713bdb5",
+    "slug": "llm-ui-smells-and-how-to-avoid-them-ee15c5",
+    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
     "source": {
-      "id": "genk",
-      "name": "GenK Thủ Thuật",
-      "site_url": "https://genk.vn",
-      "kind": "tips",
-      "content_type": "article"
+      "id": "hackernews",
+      "name": "Hacker News",
+      "site_url": "https://news.ycombinator.com",
+      "kind": "news",
+      "content_type": "community"
     },
-    "author": null,
-    "published_at": "2026-12-02T11:04:00+00:00",
-    "fetched_at": "2026-12-02T17:35:07.243448+00:00",
-    "original_lang": "vi",
+    "author": "supermatt",
+    "published_at": "2026-12-06T13:36:11+00:00",
+    "fetched_at": "2026-12-06T17:59:30.470414+00:00",
+    "original_lang": "en",
     "title": {
-      "vi": "Tài khoản bị mất tiền do lỗi hệ thống ngân hàng, khách hàng cần làm gì?",
-      "en": "Account lost money due to banking system error, what should customers do?"
+      "en": "LLM UI Smells and How to Avoid Them",
+      "vi": "Mùi UI LLM và cách tránh chúng"
     },
     "summary": {
-      "vi": "Bạn đọc Thu Hà (Phú Thọ) hỏi: Khi kiểm tra tài khoản ngân hàng, tôi phát hiện số dư bị giảm dù không thực hiện giao dịch. Nếu nguyên nhân được xác định là do lỗi hệ thống ngân hàng, tôi cần làm gì để được hoàn trả số tiền đã mất?",
-      "en": "Reader Thu Ha (Phu Tho) asked: When checking my bank account, I discovered that the balance was reduced even though I did not make any transactions. If the cause is determined to be a banking system error, what do I need to do to get my lost money refunded?"
+      "en": "Discussion on Hacker News (302 points, 140 comments).",
+      "vi": "Thảo luận về Hacker News (302 điểm, 140 bình luận)."
     },
     "categories": [
-      "windows"
+      "ai",
+      "security"
     ],
     "tags": [],
-    "difficulty": null,
+    "difficulty": "medium",
     "score": 1.04,
-    "howto": false,
+    "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": "machine"
-    }
+      "vi": "machine"
+    },
+    "hn_points": 302
   },
   "13109c7fa07cc23e": {
     "id": "13109c7fa07cc23e",
@@ -24857,45 +25006,40 @@
       "en": "machine"
     }
   },
-  "2300a891d5e063b3": {
-    "id": "2300a891d5e063b3",
-    "slug": "ios-273-bo-sung-cai-dat-moi-de-bo-qua-cua-so-bat-len-cookie-2300a8",
-    "url": "https://9to5mac.com/2026/11/11/ios-27-3-adds-new-setting-to-bypass-website-cookie-popups-eventually",
+  "c227c632e7cc673f": {
+    "id": "c227c632e7cc673f",
+    "slug": "tai-khoan-bi-mat-tien-do-loi-he-thong-ngan-hang-khach-hang-c-c227c6",
+    "url": "https://genk.vn/tai-khoan-bi-mat-tien-do-loi-he-thong-ngan-hang-khach-hang-can-lam-gi-165261202180434426.chn",
     "source": {
-      "id": "9to5mac",
-      "name": "9to5Mac",
-      "site_url": "https://9to5mac.com",
-      "kind": "news",
+      "id": "genk",
+      "name": "GenK Thủ Thuật",
+      "site_url": "https://genk.vn",
+      "kind": "tips",
       "content_type": "article"
     },
-    "author": "Ryan Christoffel",
-    "published_at": "2026-11-11T15:07:20+00:00",
-    "fetched_at": "2026-11-11T22:47:17.796215+00:00",
-    "original_lang": "en",
+    "author": null,
+    "published_at": "2026-12-02T11:04:00+00:00",
+    "fetched_at": "2026-12-02T17:35:07.243448+00:00",
+    "original_lang": "vi",
     "title": {
-      "en": "iOS 27.3 adds new setting to bypass website cookie popups (eventually)",
-      "vi": "iOS 27.3 bổ sung cài đặt mới để bỏ qua cửa sổ bật lên cookie của trang web (cuối cùng)"
+      "vi": "Tài khoản bị mất tiền do lỗi hệ thống ngân hàng, khách hàng cần làm gì?",
+      "en": "Account lost money due to banking system error, what should customers do?"
     },
     "summary": {
-      "en": "iOS 27.3 is currently in beta and packed with new features , including a ‘Global Privacy Control’ setting in Safari that could someday put an end to cookie consent pop-ups.",
-      "vi": "iOS 27.3 hiện đang ở giai đoạn thử nghiệm và được tích hợp nhiều tính năng mới, bao gồm cài đặt 'Kiểm soát quyền riêng tư toàn cầu' trong Safari mà một ngày nào đó có thể chấm dứt cửa sổ bật lên chấp thuận cookie."
+      "vi": "Bạn đọc Thu Hà (Phú Thọ) hỏi: Khi kiểm tra tài khoản ngân hàng, tôi phát hiện số dư bị giảm dù không thực hiện giao dịch. Nếu nguyên nhân được xác định là do lỗi hệ thống ngân hàng, tôi cần làm gì để được hoàn trả số tiền đã mất?",
+      "en": "Reader Thu Ha (Phu Tho) asked: When checking my bank account, I discovered that the balance was reduced even though I did not make any transactions. If the cause is determined to be a banking system error, what do I need to do to get my lost money refunded?"
     },
     "categories": [
-      "ios",
-      "browser"
+      "windows"
     ],
-    "tags": [
-      "safari",
-      "privacy"
-    ],
-    "difficulty": "easy",
-    "score": 1.03,
-    "howto": true,
+    "tags": [],
+    "difficulty": null,
+    "score": 1.04,
+    "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": "machine"
-    },
-    "hidden": false
+      "en": "machine"
+    }
   },
   "1cf2e53f0114882b": {
     "id": "1cf2e53f0114882b",
@@ -24972,6 +25116,46 @@
       "vi": "machine",
       "en": "machine"
     }
+  },
+  "2300a891d5e063b3": {
+    "id": "2300a891d5e063b3",
+    "slug": "ios-273-bo-sung-cai-dat-moi-de-bo-qua-cua-so-bat-len-cookie-2300a8",
+    "url": "https://9to5mac.com/2026/11/11/ios-27-3-adds-new-setting-to-bypass-website-cookie-popups-eventually",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Ryan Christoffel",
+    "published_at": "2026-11-11T15:07:20+00:00",
+    "fetched_at": "2026-11-11T22:47:17.796215+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "iOS 27.3 adds new setting to bypass website cookie popups (eventually)",
+      "vi": "iOS 27.3 bổ sung cài đặt mới để bỏ qua cửa sổ bật lên cookie của trang web (cuối cùng)"
+    },
+    "summary": {
+      "en": "iOS 27.3 is currently in beta and packed with new features , including a ‘Global Privacy Control’ setting in Safari that could someday put an end to cookie consent pop-ups.",
+      "vi": "iOS 27.3 hiện đang ở giai đoạn thử nghiệm và được tích hợp nhiều tính năng mới, bao gồm cài đặt 'Kiểm soát quyền riêng tư toàn cầu' trong Safari mà một ngày nào đó có thể chấm dứt cửa sổ bật lên chấp thuận cookie."
+    },
+    "categories": [
+      "ios",
+      "browser"
+    ],
+    "tags": [
+      "safari",
+      "privacy"
+    ],
+    "difficulty": "easy",
+    "score": 1.03,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false
   },
   "85d642bc02984b99": {
     "id": "85d642bc02984b99",
@@ -26383,6 +26567,41 @@
     "tags": [
       "gemini"
     ],
+    "difficulty": "easy",
+    "score": 1.01,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "a571ea30afe27034": {
+    "id": "a571ea30afe27034",
+    "slug": "just-got-a-pixel-or-galaxy-phone-for-christmas-do-these-7-th-a571ea",
+    "url": "https://www.androidauthority.com/set-up-new-galaxy-pixel-phone-3748099",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Pankil Shah",
+    "published_at": "2026-12-25T10:00:45+00:00",
+    "fetched_at": "2026-12-25T14:53:08.821790+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Just got a Pixel or Galaxy phone for Christmas? Do these 7 things first",
+      "vi": "Bạn vừa có điện thoại Pixel hoặc Galaxy cho dịp Giáng sinh? Hãy làm 7 điều này trước tiên"
+    },
+    "summary": {
+      "en": "Apps can wait. These settings can't.",
+      "vi": "Ứng dụng có thể chờ. Những cài đặt này không thể."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
     "difficulty": "easy",
     "score": 1.01,
     "howto": true,

@@ -17411,5 +17411,89 @@
     "translated": {
       "vi": "machine"
     }
+  },
+  "c953042bedf3f7af": {
+    "title": {
+      "zh-CN": "Rust 1.101.0 发布：支持按函数配置优化策略，Cargo 新增路径清理功能",
+      "vi": "Rust 1.101.0 được phát hành: hỗ trợ cấu hình chiến lược tối ưu hóa theo chức năng, Cargo bổ sung chức năng dọn dẹp đường dẫn",
+      "en": "Rust 1.101.0 released: support for configuring optimization strategies by function, Cargo adds path cleaning function"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 25 日消息，Rust 基金会于当地时间 12 月 24 日发布了 Rust 1.101.0 稳定版，为这款编程语言带来函数级可配置优化功能，并对 Cargo 的默认编译配置、路径清理和 Git 依赖拉取方式等作出更新。 本次更新最受关注的变化是稳定了 #[optimize] 属性，允许开发者针对单个函数指定不同的编译优化策略，而不必统一采用整个程序的优化配置。 该属性目前支持三种形式： #[optimize(size)] 优先减少代码体积， #[optimize(speed)] 优先提升运行速度…",
+      "vi": "IT House đã báo cáo vào ngày 25 tháng 12 rằng Rust Foundation đã phát hành phiên bản ổn định của Rust 1.101.0 vào ngày 24 tháng 12, giờ địa phương, mang đến các tính năng tối ưu hóa có thể định cấu hình ở cấp chức năng cho ngôn ngữ lập trình này và cập nhật cấu hình biên dịch mặc định của Cargo, làm sạch đường dẫn và…",
+      "en": "IT House reported on December 25 that the Rust Foundation released the stable version of Rust 1.101.0 on December 24, local time, which brings function-level configurable optimization features to this programming language and updates Cargo’s default compilation configuration, path cleaning, and Git dependency pulling…"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "cfd1cf8b35fe984d": {
+    "title": {
+      "zh-CN": "沐曦股份孙国梁：国产算力已跨过“可用”关口，2027 年半导体供应链将“非常紧张”",
+      "vi": "Sun Guoliang của Muxi Shares: Sức mạnh tính toán trong nước đã vượt qua ngưỡng \"có sẵn\" và chuỗi cung ứng chất bán dẫn sẽ \"rất chặt chẽ\" vào năm 2027",
+      "en": "Sun Guoliang of Muxi Shares: Domestic computing power has crossed the \"available\" threshold, and the semiconductor supply chain will be \"very tight\" in 2027"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 25 日消息，沐曦股份高级副总裁孙国梁在接受科创板日报采访时表示， 国产算力已经跨过“可用”关口 ，对于当前主流的国产优势模型，国产芯片已可承担主力推理任务。 国产芯片与模型厂商之间已不再停留在“适配跑通”，而是进入联合研发、联合优化阶段，相关工作正在互联网厂商、央国企、科研单位和行业企业中同步推进。 孙国梁判断， 2027 年半导体供应链将“非常紧张” ，一体机除 GPU 外，CPU、网卡、交换芯片、硬盘乃至散热部件缺一不可，考验的是整体供应链能力，沐曦已做好应对准备，并有较强的国产供应链储备…",
+      "vi": "IT House đưa tin vào ngày 25 tháng 12 rằng Sun Guoliang, phó chủ tịch cấp cao của Muxi Co., Ltd., cho biết trong một cuộc phỏng vấn với Nhật báo Ban Đổi mới Khoa học và Công nghệ rằng sức mạnh tính toán trong nước đã vượt qua ngưỡng \"có sẵn\". Đối với các mô hình lợi thế nội địa phổ biến hiện nay, chip nội địa đã có…",
+      "en": "IT House reported on December 25 that Sun Guoliang, senior vice president of Muxi Co., Ltd., said in an interview with the Science and Technology Innovation Board Daily that domestic computing power has crossed the \"available\" threshold. For the current mainstream domestic advantage models, domestic chips can already…"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "188383b5f696ecaf": {
+    "title": {
+      "en": "You install or try these apps on your new Android smartphone",
+      "vi": "Bạn cài đặt hoặc dùng thử các ứng dụng này trên điện thoại thông minh Android mới của mình"
+    },
+    "summary": {
+      "en": "Just got a new Android smartphone for the holidays? If it’s your first one, it could be a little intimidating, so to get you started, here are a few apps you should immediately install or set up on a new Android device. Alternatively, if you’re not already using these apps, it…",
+      "vi": "Bạn vừa có một chiếc điện thoại thông minh Android mới cho kỳ nghỉ lễ? Nếu đây là ứng dụng đầu tiên của bạn, nó có thể hơi đáng sợ, vì vậy để bắt đầu, đây là một số ứng dụng bạn nên cài đặt hoặc thiết lập ngay trên thiết bị Android mới. Ngoài ra, nếu bạn chưa sử dụng các ứng dụng này thì…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "a571ea30afe27034": {
+    "title": {
+      "en": "Just got a Pixel or Galaxy phone for Christmas? Do these 7 things first",
+      "vi": "Bạn vừa có điện thoại Pixel hoặc Galaxy cho dịp Giáng sinh? Hãy làm 7 điều này trước tiên"
+    },
+    "summary": {
+      "en": "Apps can wait. These settings can't.",
+      "vi": "Ứng dụng có thể chờ. Những cài đặt này không thể."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "9d7b9dbdb45edfcf": {
+    "title": {
+      "en": "From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026",
+      "vi": "Từ Luật xác minh độ tuổi đến Fortnite: 10 câu chuyện về Linux và mã nguồn mở đã định hình năm 2026"
+    },
+    "summary": {
+      "en": "What a year 2026 has been. We have seen the AUR flooded with malware, France turning to Linux, and Fortnite arriving on Linux.",
+      "vi": "Thật là một năm 2026 trôi qua. Chúng tôi đã thấy AUR tràn ngập phần mềm độc hại, Pháp chuyển sang Linux và Fortnite xuất hiện trên Linux."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "347ad4cc96606c02": {
+    "title": {
+      "en": "LHB Linux Digest #26.24: Two Free Gifts for You This Christmas",
+      "vi": "LHB Linux Digest #26.24: Hai món quà miễn phí dành cho bạn vào Giáng sinh này"
+    },
+    "summary": {
+      "en": "Happy holidays. Enjoy the free gifts.",
+      "vi": "Ngày lễ vui vẻ. Tận hưởng những món quà miễn phí."
+    },
+    "translated": {
+      "vi": "machine"
+    }
   }
 }
