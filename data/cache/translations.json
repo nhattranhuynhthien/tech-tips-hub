@@ -17495,5 +17495,31 @@
     "translated": {
       "vi": "machine"
     }
+  },
+  "abd38badb6142f56": {
+    "title": {
+      "en": "Coinbase Hack – $80M+ Stolen",
+      "vi": "Vụ hack Coinbase – Hơn 80 triệu USD bị đánh cắp"
+    },
+    "summary": {
+      "en": "Discussion on Hacker News (230 points, 60 comments).",
+      "vi": "Thảo luận về Hacker News (230 điểm, 60 bình luận)."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "4f2ac1f041582053": {
+    "title": {
+      "en": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "vi": "Hỏi HN: Anthropic có sử dụng dấu vết Claude đã chọn không tham gia để xây dựng môi trường RL không?"
+    },
+    "summary": {
+      "en": "Discussion on Hacker News (192 points, 133 comments).",
+      "vi": "Thảo luận về Hacker News (192 điểm, 133 bình luận)."
+    },
+    "translated": {
+      "vi": "machine"
+    }
   }
 }

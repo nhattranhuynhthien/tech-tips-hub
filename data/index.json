@@ -31086,6 +31086,42 @@
     },
     "hidden": false
   },
+  "abd38badb6142f56": {
+    "id": "abd38badb6142f56",
+    "slug": "coinbase-hack-80m-stolen-abd38b",
+    "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft",
+    "source": {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "site_url": "https://news.ycombinator.com",
+      "kind": "news",
+      "content_type": "community"
+    },
+    "author": "frostbyte64",
+    "published_at": "2026-12-25T14:24:43+00:00",
+    "fetched_at": "2026-12-25T20:38:46.800153+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Coinbase Hack – $80M+ Stolen",
+      "vi": "Vụ hack Coinbase – Hơn 80 triệu USD bị đánh cắp"
+    },
+    "summary": {
+      "en": "Discussion on Hacker News (230 points, 60 comments).",
+      "vi": "Thảo luận về Hacker News (230 điểm, 60 bình luận)."
+    },
+    "categories": [
+      "security"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 0.9,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hn_points": 230
+  },
   "8879475e62b3793a": {
     "id": "8879475e62b3793a",
     "slug": "why-a-new-report-on-anthropic-automating-ai-development-is-a-887947",
@@ -31816,6 +31852,45 @@
       "vi": "machine"
     },
     "hn_points": 104
+  },
+  "4f2ac1f041582053": {
+    "id": "4f2ac1f041582053",
+    "slug": "ask-hn-does-anthropic-use-opted-out-claude-traces-to-build-r-4f2ac1",
+    "url": "https://news.ycombinator.com/item?id=51050528",
+    "source": {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "site_url": "https://news.ycombinator.com",
+      "kind": "news",
+      "content_type": "community"
+    },
+    "author": "dmitriisn",
+    "published_at": "2026-12-25T15:34:21+00:00",
+    "fetched_at": "2026-12-25T20:38:46.800153+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "vi": "Hỏi HN: Anthropic có sử dụng dấu vết Claude đã chọn không tham gia để xây dựng môi trường RL không?"
+    },
+    "summary": {
+      "en": "Discussion on Hacker News (192 points, 133 comments).",
+      "vi": "Thảo luận về Hacker News (192 điểm, 133 bình luận)."
+    },
+    "categories": [
+      "ai",
+      "security"
+    ],
+    "tags": [
+      "claude"
+    ],
+    "difficulty": "medium",
+    "score": 0.87,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hn_points": 192
   },
   "9af257b1b79dfc6b": {
     "id": "9af257b1b79dfc6b",
