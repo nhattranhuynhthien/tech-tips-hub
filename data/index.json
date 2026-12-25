@@ -4571,7 +4571,7 @@
   },
   "7884cf17ba594d66": {
     "id": "7884cf17ba594d66",
-    "slug": "30022601155-qq-7884cf",
+    "slug": "lisuan-phat-hanh-driver-card-do-hoa-30022601155-khac-phuc-ca-7884cf",
     "url": "https://www.ithome.com/1/047/240.htm",
     "source": {
       "id": "ithome-cn",
@@ -4586,13 +4586,13 @@
     "original_lang": "zh-CN",
     "title": {
       "zh-CN": "砺算发布 30.0.2260.1155 显卡驱动：修复《白银之城》《影之刃零》《QQ 炫舞》《卡拉彼丘》等游戏问题",
-      "vi": "砺算发布 30.0.2260.1155 显卡驱动：修复《白银之城》《影之刃零》《QQ 炫舞》《卡拉彼丘》等游戏问题",
-      "en": "砺算发布 30.0.2260.1155 显卡驱动：修复《白银之城》《影之刃零》《QQ 炫舞》《卡拉彼丘》等游戏问题"
+      "vi": "Lisuan phát hành driver card đồ họa 30.0.2260.1155: khắc phục các sự cố game như \"Silver City\", \"Shadow Blade Zero\", \"QQ Dance\", \"Kala Picchu\" và các game khác",
+      "en": "Lisuan releases 30.0.2260.1155 graphics card driver: fixes game issues such as \"Silver City\", \"Shadow Blade Zero\", \"QQ Dance\", \"Kala Picchu\" and other games"
     },
     "summary": {
       "zh-CN": "IT之家 12 月 25 日消息，砺算科技于 12 月 24 日发布了最新的 v30.0.2260.1155 显卡驱动，适用于 Windows 系统。 此次更新，控制面板新增风扇静音模式，并为 Win+G 录屏及远程桌面增加硬件编码支持。同时修复 OBS 特定 FPS 下花屏、PotPlayer 窗口缩放、腾讯视频切换码流分辨率等问题。 系统层面，该版本驱动修复了 Windows 10 息屏后低概率无法唤醒、屏幕夜间模式强度调整、特定显示模式下 HDR 无法打开，以及特定 src / dst 分辨率组合下部分 App 显示错误…",
-      "vi": "IT之家 12 月 25 日消息，砺算科技于 12 月 24 日发布了最新的 v30.0.2260.1155 显卡驱动，适用于 Windows 系统。 此次更新，控制面板新增风扇静音模式，并为 Win+G 录屏及远程桌面增加硬件编码支持。同时修复 OBS 特定 FPS 下花屏、PotPlayer 窗口缩放、腾讯视频切换码流分辨率等问题。 系统层面，该版本驱动修复了 Windows 10 息屏后低概率无法唤醒、屏幕夜间模式强度调整、特定显示模式下 HDR 无法打开，以及特定 src / dst 分辨率组合下部分 App 显示错误…",
-      "en": "IT之家 12 月 25 日消息，砺算科技于 12 月 24 日发布了最新的 v30.0.2260.1155 显卡驱动，适用于 Windows 系统。 此次更新，控制面板新增风扇静音模式，并为 Win+G 录屏及远程桌面增加硬件编码支持。同时修复 OBS 特定 FPS 下花屏、PotPlayer 窗口缩放、腾讯视频切换码流分辨率等问题。 系统层面，该版本驱动修复了 Windows 10 息屏后低概率无法唤醒、屏幕夜间模式强度调整、特定显示模式下 HDR 无法打开，以及特定 src / dst 分辨率组合下部分 App 显示错误…"
+      "vi": "IT House ngày 25/12 đưa tin Lisuan Technology đã phát hành driver card đồ họa v30.0.2260.1155 mới nhất vào ngày 24/12, phù hợp với hệ thống Windows. Trong bản cập nhật này, bảng điều khiển bổ sung chế độ im lặng của quạt và thêm hỗ trợ mã hóa phần cứng để ghi màn hình Win+G và máy tính để bàn từ xa. Đồng thời, các vấn…",
+      "en": "IT House reported on December 25 that Lisuan Technology released the latest v30.0.2260.1155 graphics card driver on December 24, which is suitable for Windows systems. In this update, the control panel adds a fan silent mode and adds hardware encoding support for Win+G screen recording and remote desktop. At the same…"
     },
     "categories": [
       "hardware",
@@ -4604,12 +4604,8 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false,
-      "en": false
-    },
-    "translate_attempts": {
-      "vi": 2,
-      "en": 2
+      "vi": "machine",
+      "en": "machine"
     }
   },
   "7b79f8be4c63a7e9": {
@@ -12424,11 +12420,11 @@
     "original_lang": "en",
     "title": {
       "en": "Samsung Galaxy Store could soon use AI to tell you what an app does before you download it",
-      "vi": "Samsung Galaxy Store could soon use AI to tell you what an app does before you download it"
+      "vi": "Samsung Galaxy Store có thể sớm sử dụng AI để cho bạn biết ứng dụng làm gì trước khi bạn tải xuống"
     },
     "summary": {
       "en": "The feature was spotted in a One UI 9.5 beta build and could debut with the Galaxy S27 series.",
-      "vi": "The feature was spotted in a One UI 9.5 beta build and could debut with the Galaxy S27 series."
+      "vi": "Tính năng này đã được phát hiện trong bản dựng One UI 9.5 beta và có thể ra mắt cùng với dòng Galaxy S27."
     },
     "categories": [
       "android",
@@ -12440,10 +12436,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 1
+      "vi": "machine"
     }
   },
   "73d60418285cd4ad": {
@@ -17398,11 +17391,11 @@
     "original_lang": "en",
     "title": {
       "en": "Tux Saves Christmas: A Linux CTF for Absolute Beginners",
-      "vi": "Tux Saves Christmas: A Linux CTF for Absolute Beginners"
+      "vi": "Tux cứu Giáng sinh: CTF Linux dành cho người mới bắt đầu tuyệt đối"
     },
     "summary": {
       "en": "A free Christmas CTF game for Linux beginners. Solve the simple command line puzzles in interactive environment.",
-      "vi": "A free Christmas CTF game for Linux beginners. Solve the simple command line puzzles in interactive environment."
+      "vi": "Trò chơi CTF Giáng sinh miễn phí dành cho người mới bắt đầu sử dụng Linux. Giải các câu đố dòng lệnh đơn giản trong môi trường tương tác."
     },
     "categories": [
       "linux"
@@ -17413,10 +17406,45 @@
     "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
+      "vi": "machine"
+    }
+  },
+  "7471bb5c41893569": {
+    "id": "7471bb5c41893569",
+    "slug": "ghi-chu-hoai-niem-workpad-va-handspring-palm-nay-khong-phai-7471bb",
+    "url": "https://sspai.com/post/119962",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
     },
-    "translate_attempts": {
-      "vi": 2
+    "author": "随便好啦",
+    "published_at": "2026-12-25T02:24:53+00:00",
+    "fetched_at": "2026-12-25T06:25:24.349891+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
+      "vi": "Ghi Chú Hoài Niệm | WorkPad và Handspring: Palm này không phải Palm kia",
+      "en": "Nostalgic Notes | WorkPad and Handspring: This Palm is not that Palm"
+    },
+    "summary": {
+      "zh-CN": "这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。 查看全文",
+      "vi": "Trong số này, tôi xin chia sẻ với các bạn hai thiết bị Palm OS mà tôi mới mua: IBM WorkPad 30C và Handspring Visor Prism. Xem toàn văn",
+      "en": "In this issue, I would like to share with you two Palm OS devices that I recently purchased: IBM WorkPad 30C and Handspring Visor Prism. View full text"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
     }
   },
   "c80c5fcac2e3fe98": {
@@ -22997,11 +23025,11 @@
     "original_lang": "en",
     "title": {
       "en": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "vi": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets"
+      "vi": "Một tàu vũ trụ nhìn lại Trái đất để tìm cách phát hiện các đại dương trên các ngoại hành tinh"
     },
     "summary": {
       "en": "Watching Earth from spacecraft to understand what living planets look like.",
-      "vi": "Watching Earth from spacecraft to understand what living planets look like."
+      "vi": "Quan sát Trái Đất từ ​​tàu vũ trụ để hiểu các hành tinh sống trông như thế nào."
     },
     "categories": [
       "linux"
@@ -23012,10 +23040,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 2
+      "vi": "machine"
     }
   },
   "b0aa2ac90c2952ce": {
@@ -23035,11 +23060,11 @@
     "original_lang": "en",
     "title": {
       "en": "Annoyed by Gigabyte's automatic OLED monitor dimming, modder fixes feature with a one-byte AI firmware mod",
-      "vi": "Annoyed by Gigabyte's automatic OLED monitor dimming, modder fixes feature with a one-byte AI firmware mod"
+      "vi": "Bực mình vì tính năng làm mờ màn hình OLED tự động của Gigabyte, modder sửa lỗi bằng mod firmware AI một byte"
     },
     "summary": {
       "en": "The custom firmware is based on an older release and has only been tested on one monitor, so owners should consider the potential risks before flashing it.",
-      "vi": "The custom firmware is based on an older release and has only been tested on one monitor, so owners should consider the potential risks before flashing it."
+      "vi": "Phần sụn tùy chỉnh dựa trên bản phát hành cũ hơn và chỉ được thử nghiệm trên một màn hình, vì vậy chủ sở hữu nên xem xét các rủi ro tiềm ẩn trước khi flash nó."
     },
     "categories": [
       "hardware",
@@ -23051,10 +23076,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 2
+      "vi": "machine"
     }
   },
   "db85abacb121d037": {
