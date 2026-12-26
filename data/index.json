@@ -4757,6 +4757,45 @@
     },
     "hn_points": 55
   },
+  "e2ac40a8e0f2d100": {
+    "id": "e2ac40a8e0f2d100",
+    "slug": "nha-phat-trien-ra-mat-mo-dun-khoi-dong-nhanh-hon-cho-du-an-p-e2ac40",
+    "url": "https://www.ithome.com/1/047/777.htm",
+    "source": {
+      "id": "ithome-cn",
+      "name": "IT之家",
+      "site_url": "https://www.ithome.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-25T23:59:26+00:00",
+    "fetched_at": "2026-12-26T01:19:51.612580+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "开发者为《GTA 6》非官方 PC 项目推出 Faster Startup 模组，可将游戏启动时间缩短约 68%",
+      "vi": "Nhà phát triển ra mắt mô-đun Khởi động nhanh hơn cho dự án PC không chính thức \"GTA 6\", có thể rút ngắn thời gian khởi động trò chơi khoảng 68%",
+      "en": "Developer launches Faster Startup module for \"GTA 6\" unofficial PC project, which can shorten the game startup time by about 68%"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 26 日消息，得益于模组开发者社区的持续探索，《GTA 6》非官方 PC 移植版本近期取得了新的优化进展。近期便有第三方开发者 Zlizz3R 推出一款名为 Faster Startup 的模组问世，据称能够将游戏启动时间缩短约 68%，让玩家更快进入。 根据 Zlizz3R 介绍，相应项目采用完全开源的方式发布，主要通过消除不必要的启动等待时间来提升效率，在 VODKA 移植版本中， 玩家从点击启动游戏到进入实际游戏内容，所需时间已经从约 40 秒缩短至仅 13 秒，启动耗时减少约 68% 。 此次优化也让人想起 2021…",
+      "vi": "IT House ngày 26/12 đưa tin rằng nhờ sự tìm tòi không ngừng của cộng đồng nhà phát triển mod, phiên bản cổng PC không chính thức của \"GTA 6\" gần đây đã có tiến bộ tối ưu hóa mới. Gần đây, nhà phát triển bên thứ ba Zlizz3R đã tung ra một mô-đun có tên Faster Startup, được cho là có thể rút ngắn thời gian khởi động trò…",
+      "en": "IT House reported on December 26 that thanks to the continuous exploration of the mod developer community, the unofficial PC port version of \"GTA 6\" has recently made new optimization progress. Recently, third-party developer Zlizz3R launched a module called Faster Startup, which is said to be able to shorten the game…"
+    },
+    "categories": [
+      "dev",
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
   "673a0004d679b424": {
     "id": "673a0004d679b424",
     "slug": "huong-dan-di-bo-duong-dai-ngoc-long-va-ho-khieu-hem-va-thien-673a00",
@@ -28336,6 +28375,41 @@
     },
     "categories": [
       "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "12273b4419285484": {
+    "id": "12273b4419285484",
+    "slug": "nhung-vu-tin-tac-tan-cong-gay-chan-dong-trong-nam-2026-12273b",
+    "url": "https://thanhnien.vn/nhung-vu-tin-tac-tan-cong-gay-chan-dong-trong-nam-2026-185261223143142771.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-26T00:57:00+00:00",
+    "fetched_at": "2026-12-26T01:19:51.612580+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Những vụ tin tặc tấn công gây chấn động trong năm 2026",
+      "en": "Hacker attacks cause shock in 2026"
+    },
+    "summary": {
+      "vi": "Năm 2026 ghi nhận vụ trộm tiền mã hóa lớn nhất lịch sử, nhiều đợt hack rò rỉ dữ liệu hàng trăm triệu người dùng và khả năng tấn công tự động bằng AI.",
+      "en": "The year 2026 recorded the largest cryptocurrency theft in history, many hacks leaking data of hundreds of millions of users and the possibility of automatic attacks using AI."
+    },
+    "categories": [
+      "ai"
     ],
     "tags": [],
     "difficulty": "medium",
