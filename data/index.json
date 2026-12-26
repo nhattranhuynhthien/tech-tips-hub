@@ -4835,8 +4835,8 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 1,
-      "en": 1
+      "vi": 2,
+      "en": 2
     }
   },
   "673a0004d679b424": {
@@ -17714,7 +17714,7 @@
       "vi": false
     },
     "translate_attempts": {
-      "vi": 1
+      "vi": 2
     }
   },
   "c80c5fcac2e3fe98": {
@@ -17752,6 +17752,44 @@
       "vi": "machine"
     }
   },
+  "a92f8cf63000be31": {
+    "id": "a92f8cf63000be31",
+    "slug": "8-open-source-projects-that-were-discontinued-in-2026-a92f8c",
+    "url": "https://feed.itsfoss.com/link/24361/17577156/discontinued-open-source-projects-26",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Sourav Rudra",
+    "published_at": "2026-12-26T13:00:44+00:00",
+    "fetched_at": "2026-12-26T14:58:09.179467+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "8 Open Source Projects That Were Discontinued in 2026",
+      "vi": "8 Open Source Projects That Were Discontinued in 2026"
+    },
+    "summary": {
+      "en": "From MinIO to Orion, each one of these projects was either shut down, archived, or left without support this year.",
+      "vi": "From MinIO to Orion, each one of these projects was either shut down, archived, or left without support this year."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
   "cbfa72c74089ca49": {
     "id": "cbfa72c74089ca49",
     "slug": "cach-khac-phuc-dien-thoai-samsung-chay-cham-sau-khi-len-one-cbfa72",
@@ -17785,6 +17823,44 @@
     "reading_time_min": 1,
     "translated": {
       "en": "machine"
+    }
+  },
+  "340e1aa795d29d5c": {
+    "id": "340e1aa795d29d5c",
+    "slug": "your-galaxy-phone-has-a-secret-detective-that-tracks-odd-bac-340e1a",
+    "url": "https://www.androidauthority.com/how-to-use-samsung-nice-catch-3748078",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Yash Wate",
+    "published_at": "2026-12-26T10:00:35+00:00",
+    "fetched_at": "2026-12-26T14:58:09.179467+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Your Galaxy phone has a secret detective that tracks odd background behavior. Here’s how to use it",
+      "vi": "Your Galaxy phone has a secret detective that tracks odd background behavior. Here’s how to use it"
+    },
+    "summary": {
+      "en": "Saves you a lot of the guesswork and time.",
+      "vi": "Saves you a lot of the guesswork and time."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.2,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "6cbe051d67674bdd": {
@@ -23386,7 +23462,7 @@
       "en": false
     },
     "translate_attempts": {
-      "en": 1
+      "en": 2
     }
   },
   "db85abacb121d037": {
@@ -25356,8 +25432,8 @@
       "en": false
     },
     "translate_attempts": {
-      "vi": 1,
-      "en": 1
+      "vi": 2,
+      "en": 2
     }
   },
   "85d642bc02984b99": {
@@ -28582,6 +28658,83 @@
     "reading_time_min": 1,
     "translated": {
       "en": "machine"
+    }
+  },
+  "62887f9519a870ed": {
+    "id": "62887f9519a870ed",
+    "slug": "macos-27-runs-natively-on-a-raspberry-pi-5-with-a-single-com-62887f",
+    "url": "https://www.tomshardware.com/raspberry-pi/macos-27-runs-natively-on-a-raspberry-pi-5-with-a-single-command-open-source-project-malum-and-pectin-tools-use-custom-metal-drivers-and-kernelcache-translation-no-emulation-required",
+    "source": {
+      "id": "tomshardware",
+      "name": "Tom's Hardware",
+      "site_url": "https://www.tomshardware.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Andrew Heinzman",
+    "published_at": "2026-12-26T14:30:00+00:00",
+    "fetched_at": "2026-12-26T14:58:09.179467+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "macOS 27 runs natively on a Raspberry Pi 5 with a single command — open-source Project Malum and Pectin tools use custom Metal drivers and kernelcache…",
+      "vi": "macOS 27 runs natively on a Raspberry Pi 5 with a single command — open-source Project Malum and Pectin tools use custom Metal drivers and kernelcache…"
+    },
+    "summary": {
+      "en": "A duo of open-source tools, called Project Malum and Pectin, can install and run macOS 27.2.1 directly on a Raspberry Pi 5, Compute Module 5 (IO Board), or Pi 500+ through kernelcache translation and a custom Metal graphics driver.",
+      "vi": "A duo of open-source tools, called Project Malum and Pectin, can install and run macOS 27.2.1 directly on a Raspberry Pi 5, Compute Module 5 (IO Board), or Pi 500+ through kernelcache translation and a custom Metal graphics driver."
+    },
+    "categories": [
+      "macos",
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "0d983c3d484259dd": {
+    "id": "0d983c3d484259dd",
+    "slug": "san-tien-so-lon-nhat-nuoc-my-coinbase-bi-hack-vao-ngay-giang-0d983c",
+    "url": "https://thanhnien.vn/san-tien-so-lon-nhat-nuoc-my-coinbase-bi-hack-vao-ngay-giang-sinh-185261226171326395.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-26T10:54:00+00:00",
+    "fetched_at": "2026-12-26T14:58:09.179467+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Sàn tiền số lớn nhất nước Mỹ Coinbase bị hack vào ngày Giáng sinh",
+      "en": "Sàn tiền số lớn nhất nước Mỹ Coinbase bị hack vào ngày Giáng sinh"
+    },
+    "summary": {
+      "vi": "Coinbase, sàn tiền số lớn nhất nước Mỹ, xác nhận bị tấn công ngay trong Giáng sinh. Một số công ty phân tích ước tính thiệt hại khoảng 80 triệu USD.",
+      "en": "Coinbase, sàn tiền số lớn nhất nước Mỹ, xác nhận bị tấn công ngay trong Giáng sinh. Một số công ty phân tích ước tính thiệt hại khoảng 80 triệu USD."
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": false
+    },
+    "translate_attempts": {
+      "en": 1
     }
   },
   "d9c39429d489eec5": {
