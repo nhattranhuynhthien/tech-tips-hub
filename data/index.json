@@ -4796,6 +4796,49 @@
       "en": "machine"
     }
   },
+  "aaa43a02cc8ff7d0": {
+    "id": "aaa43a02cc8ff7d0",
+    "slug": "app-ios-aaa43a",
+    "url": "https://www.ithome.com/1/047/883.htm",
+    "source": {
+      "id": "ithome-cn",
+      "name": "IT之家",
+      "site_url": "https://www.ithome.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-26T06:46:30+00:00",
+    "fetched_at": "2026-12-26T07:23:46.936485+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "“个人所得税”App 更名为“个人税费”：iOS / 安卓 / 鸿蒙版已同步更新",
+      "vi": "“个人所得税”App 更名为“个人税费”：iOS / 安卓 / 鸿蒙版已同步更新",
+      "en": "“个人所得税”App 更名为“个人税费”：iOS / 安卓 / 鸿蒙版已同步更新"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 26 日消息，“个人所得税”App 今天（12 月 26 日）更新 2.3.8 版， 更名为“个人税费”App ，在官方日志中并未提供更多细节，只提及“优化部分功能的用户体验”。 在官方介绍中写道： 个人税费 APP（原个人所得税 APP）由国家税务总局主办 ，是为贯彻落实党中央、国务院提出的个人所得税综合与分类相结合的税制改革要求，保障全国自然人纳税人及时享受税改红利而推出的一款移动办税工具…",
+      "vi": "IT之家 12 月 26 日消息，“个人所得税”App 今天（12 月 26 日）更新 2.3.8 版， 更名为“个人税费”App ，在官方日志中并未提供更多细节，只提及“优化部分功能的用户体验”。 在官方介绍中写道： 个人税费 APP（原个人所得税 APP）由国家税务总局主办 ，是为贯彻落实党中央、国务院提出的个人所得税综合与分类相结合的税制改革要求，保障全国自然人纳税人及时享受税改红利而推出的一款移动办税工具…",
+      "en": "IT之家 12 月 26 日消息，“个人所得税”App 今天（12 月 26 日）更新 2.3.8 版， 更名为“个人税费”App ，在官方日志中并未提供更多细节，只提及“优化部分功能的用户体验”。 在官方介绍中写道： 个人税费 APP（原个人所得税 APP）由国家税务总局主办 ，是为贯彻落实党中央、国务院提出的个人所得税综合与分类相结合的税制改革要求，保障全国自然人纳税人及时享受税改红利而推出的一款移动办税工具…"
+    },
+    "categories": [
+      "android",
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
+    }
+  },
   "673a0004d679b424": {
     "id": "673a0004d679b424",
     "slug": "huong-dan-di-bo-duong-dai-ngoc-long-va-ho-khieu-hem-va-thien-673a00",
@@ -17635,6 +17678,45 @@
       "vi": "machine"
     }
   },
+  "b85f1b21b22ee585": {
+    "id": "b85f1b21b22ee585",
+    "slug": "this-pocket-linux-distro-was-dormant-for-years-its-developer-b85f1b",
+    "url": "https://feed.itsfoss.com/link/24361/17577091/slax-comeback",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Abhishek Prakash",
+    "published_at": "2026-12-26T06:58:00+00:00",
+    "fetched_at": "2026-12-26T07:23:46.936485+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "This Pocket Linux Distro Was Dormant for Years. Its Developer Says AI Brought It Back",
+      "vi": "This Pocket Linux Distro Was Dormant for Years. Its Developer Says AI Brought It Back"
+    },
+    "summary": {
+      "en": "Slax developer Tomas Matejicek told us AI now does most of the coding behind the distro's fast comeback. He also talks about the opt-in AI assistant, USB encryption and why Slax dropped 32-bit.",
+      "vi": "Slax developer Tomas Matejicek told us AI now does most of the coding behind the distro's fast comeback. He also talks about the opt-in AI assistant, USB encryption and why Slax dropped 32-bit."
+    },
+    "categories": [
+      "linux",
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
   "c80c5fcac2e3fe98": {
     "id": "c80c5fcac2e3fe98",
     "slug": "euro-office-the-onlyoffice-fork-now-has-a-desktop-app-c80c5f",
@@ -23267,6 +23349,46 @@
       "vi": "machine"
     }
   },
+  "9974fe12da08e1e8": {
+    "id": "9974fe12da08e1e8",
+    "slug": "ma-qr-rach-mot-goc-van-quet-duoc-vi-no-giau-san-du-lieu-de-t-9974fe",
+    "url": "https://tinhte.vn/thread/ma-qr-rach-mot-goc-van-quet-duoc-vi-no-giau-san-du-lieu-de-tu-sua-loi.4204241",
+    "source": {
+      "id": "tinhte",
+      "name": "Tinh tế",
+      "site_url": "https://tinhte.vn",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "sonradio",
+    "published_at": "2026-12-26T06:42:29+00:00",
+    "fetched_at": "2026-12-26T07:23:46.936485+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Mã QR rách một góc vẫn quét được vì nó giấu sẵn dữ liệu để tự sửa lỗi",
+      "en": "Mã QR rách một góc vẫn quét được vì nó giấu sẵn dữ liệu để tự sửa lỗi"
+    },
+    "summary": {
+      "vi": "Mã QR dán trên bàn quán cà phê bị trầy một góc, đưa điện thoại lên quét vẫn ra đúng nội dung. Chuyện đó đã được tính trước từ lúc tạo mã. Tờ giấy in mã bị ướt, bị rách mất một miếng cũng vậy, máy",
+      "en": "Mã QR dán trên bàn quán cà phê bị trầy một góc, đưa điện thoại lên quét vẫn ra đúng nội dung. Chuyện đó đã được tính trước từ lúc tạo mã. Tờ giấy in mã bị ướt, bị rách mất một miếng cũng vậy, máy"
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [
+      "sửa lỗi"
+    ],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": false
+    },
+    "translate_attempts": {
+      "en": 1
+    }
+  },
   "db85abacb121d037": {
     "id": "db85abacb121d037",
     "slug": "sanket-cho-phep-ban-thiet-ke-lai-menu-ngay-va-cai-dat-nhanh-db85ab",
@@ -25195,6 +25317,48 @@
       "vi": "machine"
     },
     "hidden": false
+  },
+  "e98dad3eda72e2db": {
+    "id": "e98dad3eda72e2db",
+    "slug": "99-e98dad",
+    "url": "https://sspai.com/post/121563",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "什么陈",
+    "published_at": "2026-12-26T04:01:08+00:00",
+    "fetched_at": "2026-12-26T07:23:46.936485+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "99 元，给新的一年留一点惊喜",
+      "vi": "99 元，给新的一年留一点惊喜",
+      "en": "99 元，给新的一年留一点惊喜"
+    },
+    "summary": {
+      "zh-CN": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。 查看全文",
+      "vi": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。 查看全文",
+      "en": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。 查看全文"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.05,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
+    }
   },
   "85d642bc02984b99": {
     "id": "85d642bc02984b99",
