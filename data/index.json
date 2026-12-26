@@ -4798,7 +4798,7 @@
   },
   "aaa43a02cc8ff7d0": {
     "id": "aaa43a02cc8ff7d0",
-    "slug": "app-ios-aaa43a",
+    "slug": "app-thue-thu-nhap-ca-nhan-duoc-doi-ten-thanh-thue-ca-nhan-ca-aaa43a",
     "url": "https://www.ithome.com/1/047/883.htm",
     "source": {
       "id": "ithome-cn",
@@ -4813,13 +4813,13 @@
     "original_lang": "zh-CN",
     "title": {
       "zh-CN": "“个人所得税”App 更名为“个人税费”：iOS / 安卓 / 鸿蒙版已同步更新",
-      "vi": "“个人所得税”App 更名为“个人税费”：iOS / 安卓 / 鸿蒙版已同步更新",
-      "en": "“个人所得税”App 更名为“个人税费”：iOS / 安卓 / 鸿蒙版已同步更新"
+      "vi": "App “Thuế thu nhập cá nhân” được đổi tên thành “Thuế cá nhân”: Cập nhật đồng loạt phiên bản iOS/Android/Hongmeng",
+      "en": "\"Personal Income Tax\" App has been renamed as \"Personal Tax\": iOS / Android / Hongmeng version has been updated simultaneously"
     },
     "summary": {
       "zh-CN": "IT之家 12 月 26 日消息，“个人所得税”App 今天（12 月 26 日）更新 2.3.8 版， 更名为“个人税费”App ，在官方日志中并未提供更多细节，只提及“优化部分功能的用户体验”。 在官方介绍中写道： 个人税费 APP（原个人所得税 APP）由国家税务总局主办 ，是为贯彻落实党中央、国务院提出的个人所得税综合与分类相结合的税制改革要求，保障全国自然人纳税人及时享受税改红利而推出的一款移动办税工具…",
-      "vi": "IT之家 12 月 26 日消息，“个人所得税”App 今天（12 月 26 日）更新 2.3.8 版， 更名为“个人税费”App ，在官方日志中并未提供更多细节，只提及“优化部分功能的用户体验”。 在官方介绍中写道： 个人税费 APP（原个人所得税 APP）由国家税务总局主办 ，是为贯彻落实党中央、国务院提出的个人所得税综合与分类相结合的税制改革要求，保障全国自然人纳税人及时享受税改红利而推出的一款移动办税工具…",
-      "en": "IT之家 12 月 26 日消息，“个人所得税”App 今天（12 月 26 日）更新 2.3.8 版， 更名为“个人税费”App ，在官方日志中并未提供更多细节，只提及“优化部分功能的用户体验”。 在官方介绍中写道： 个人税费 APP（原个人所得税 APP）由国家税务总局主办 ，是为贯彻落实党中央、国务院提出的个人所得税综合与分类相结合的税制改革要求，保障全国自然人纳税人及时享受税改红利而推出的一款移动办税工具…"
+      "vi": "IT House ngày 26/12 đưa tin App “Thuế thu nhập cá nhân” đã được cập nhật lên phiên bản 2.3.8 vào hôm nay (26/12) và được đổi tên thành App “Thuế cá nhân”. Không có thêm thông tin chi tiết nào được cung cấp trong nhật ký chính thức, chỉ đề cập đến việc \"tối ưu hóa trải nghiệm người dùng ở một số chức năng\". Lời giới…",
+      "en": "IT House reported on December 26 that the \"Personal Income Tax\" App was updated to version 2.3.8 today (December 26) and was renamed \"Personal Tax\" App. No more details were provided in the official log, only mentioning \"optimizing the user experience of some functions.\" The official introduction reads: The Personal…"
     },
     "categories": [
       "android",
@@ -4831,12 +4831,8 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false,
-      "en": false
-    },
-    "translate_attempts": {
-      "vi": 2,
-      "en": 2
+      "vi": "machine",
+      "en": "machine"
     }
   },
   "673a0004d679b424": {
@@ -12634,6 +12630,41 @@
       "vi": "machine"
     }
   },
+  "a7c75f7fc279222e": {
+    "id": "a7c75f7fc279222e",
+    "slug": "you-should-100-change-these-android-settings-right-now-video-a7c75f",
+    "url": "https://9to5google.com/2026/12/26/you-should-100-change-these-android-settings-right-now-video",
+    "source": {
+      "id": "9to5google",
+      "name": "9to5Google",
+      "site_url": "https://9to5google.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Damien Wilde",
+    "published_at": "2026-12-26T17:00:00+00:00",
+    "fetched_at": "2026-12-26T19:28:07.931618+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "You should 100% change these Android settings right now [Video]",
+      "vi": "Bạn nên thay đổi 100% các cài đặt Android này ngay bây giờ [Video]"
+    },
+    "summary": {
+      "en": "For whatever reason, Android, as customizable as it is, has a ton of settings disabled by default. Some you should 100% enable right now on basically any supported Android phone.",
+      "vi": "Vì bất kỳ lý do gì, Android, dù có thể tùy chỉnh như vậy, vẫn có rất nhiều cài đặt bị tắt theo mặc định. Một số tính năng bạn nên kích hoạt 100% ngay bây giờ trên mọi điện thoại Android được hỗ trợ."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "73d60418285cd4ad": {
     "id": "73d60418285cd4ad",
     "slug": "firefox-has-a-hidden-snake-game-heres-how-to-play-it-73d604",
@@ -17695,11 +17726,11 @@
     "original_lang": "en",
     "title": {
       "en": "This Pocket Linux Distro Was Dormant for Years. Its Developer Says AI Brought It Back",
-      "vi": "This Pocket Linux Distro Was Dormant for Years. Its Developer Says AI Brought It Back"
+      "vi": "Bản phân phối Linux bỏ túi này đã không hoạt động trong nhiều năm Nhà phát triển của nó cho biết AI đã mang nó trở lại"
     },
     "summary": {
       "en": "Slax developer Tomas Matejicek told us AI now does most of the coding behind the distro's fast comeback. He also talks about the opt-in AI assistant, USB encryption and why Slax dropped 32-bit.",
-      "vi": "Slax developer Tomas Matejicek told us AI now does most of the coding behind the distro's fast comeback. He also talks about the opt-in AI assistant, USB encryption and why Slax dropped 32-bit."
+      "vi": "Nhà phát triển Slax Tomas Matejicek nói với chúng tôi rằng AI hiện thực hiện hầu hết công việc mã hóa đằng sau sự trở lại nhanh chóng của bản phân phối. Anh ấy cũng nói về tính năng trợ lý AI được chọn tham gia, mã hóa USB và lý do Slax loại bỏ 32-bit."
     },
     "categories": [
       "linux",
@@ -17711,10 +17742,7 @@
     "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 2
+      "vi": "machine"
     }
   },
   "c80c5fcac2e3fe98": {
@@ -17769,11 +17797,11 @@
     "original_lang": "en",
     "title": {
       "en": "8 Open Source Projects That Were Discontinued in 2026",
-      "vi": "8 Open Source Projects That Were Discontinued in 2026"
+      "vi": "8 dự án nguồn mở đã bị ngừng vào năm 2026"
     },
     "summary": {
       "en": "From MinIO to Orion, each one of these projects was either shut down, archived, or left without support this year.",
-      "vi": "From MinIO to Orion, each one of these projects was either shut down, archived, or left without support this year."
+      "vi": "Từ MinIO đến Orion, mỗi dự án trong số này đều bị ngừng hoạt động, bị lưu trữ hoặc không được hỗ trợ trong năm nay."
     },
     "categories": [
       "linux"
@@ -17784,10 +17812,7 @@
     "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 1
+      "vi": "machine"
     }
   },
   "cbfa72c74089ca49": {
@@ -17842,11 +17867,11 @@
     "original_lang": "en",
     "title": {
       "en": "Your Galaxy phone has a secret detective that tracks odd background behavior. Here’s how to use it",
-      "vi": "Your Galaxy phone has a secret detective that tracks odd background behavior. Here’s how to use it"
+      "vi": "Điện thoại Galaxy của bạn có một thám tử bí mật theo dõi hành vi kỳ lạ trong nền. Đây là cách sử dụng nó"
     },
     "summary": {
       "en": "Saves you a lot of the guesswork and time.",
-      "vi": "Saves you a lot of the guesswork and time."
+      "vi": "Giúp bạn tiết kiệm rất nhiều phỏng đoán và thời gian."
     },
     "categories": [
       "android"
@@ -17857,10 +17882,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 1
+      "vi": "machine"
     }
   },
   "6cbe051d67674bdd": {
@@ -23442,11 +23464,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "Mã QR rách một góc vẫn quét được vì nó giấu sẵn dữ liệu để tự sửa lỗi",
-      "en": "Mã QR rách một góc vẫn quét được vì nó giấu sẵn dữ liệu để tự sửa lỗi"
+      "en": "A QR code with a torn corner can still be scanned because it hides data to self-correct errors"
     },
     "summary": {
       "vi": "Mã QR dán trên bàn quán cà phê bị trầy một góc, đưa điện thoại lên quét vẫn ra đúng nội dung. Chuyện đó đã được tính trước từ lúc tạo mã. Tờ giấy in mã bị ướt, bị rách mất một miếng cũng vậy, máy",
-      "en": "Mã QR dán trên bàn quán cà phê bị trầy một góc, đưa điện thoại lên quét vẫn ra đúng nội dung. Chuyện đó đã được tính trước từ lúc tạo mã. Tờ giấy in mã bị ướt, bị rách mất một miếng cũng vậy, máy"
+      "en": "The QR code stuck on the coffee shop table has a scratched corner. When I raise my phone to scan it, it still shows the correct content. That was pre-planned from the moment the code was created. The paper on which the code was printed got wet and had a piece torn off, the same thing happened to the machine"
     },
     "categories": [
       "ios"
@@ -23459,10 +23481,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": false
-    },
-    "translate_attempts": {
-      "en": 2
+      "en": "machine"
     }
   },
   "db85abacb121d037": {
@@ -25396,7 +25415,7 @@
   },
   "e98dad3eda72e2db": {
     "id": "e98dad3eda72e2db",
-    "slug": "99-e98dad",
+    "slug": "99-te-de-lai-chut-bat-ngo-cho-nam-moi-e98dad",
     "url": "https://sspai.com/post/121563",
     "source": {
       "id": "sspai-cn",
@@ -25411,13 +25430,13 @@
     "original_lang": "zh-CN",
     "title": {
       "zh-CN": "99 元，给新的一年留一点惊喜",
-      "vi": "99 元，给新的一年留一点惊喜",
-      "en": "99 元，给新的一年留一点惊喜"
+      "vi": "99 tệ, để lại chút bất ngờ cho năm mới",
+      "en": "99 yuan, leaving a little surprise for the new year"
     },
     "summary": {
       "zh-CN": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。 查看全文",
-      "vi": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。 查看全文",
-      "en": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。 查看全文"
+      "vi": "Chúng tôi đã chọn thêm bốn điều thú vị để tạo thành làn sóng hộp mù cuối cùng trước năm: \"Hộp mù kỹ thuật số năm mới dành cho thiểu số\". Xem toàn văn",
+      "en": "We picked four more fun little things to form the last wave of blind boxes before the year: \"Minority New Year Digital Blind Box.\" View full text"
     },
     "categories": [
       "dev"
@@ -25428,12 +25447,8 @@
     "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": false,
-      "en": false
-    },
-    "translate_attempts": {
-      "vi": 2,
-      "en": 2
+      "vi": "machine",
+      "en": "machine"
     }
   },
   "85d642bc02984b99": {
@@ -28677,11 +28692,11 @@
     "original_lang": "en",
     "title": {
       "en": "macOS 27 runs natively on a Raspberry Pi 5 with a single command — open-source Project Malum and Pectin tools use custom Metal drivers and kernelcache…",
-      "vi": "macOS 27 runs natively on a Raspberry Pi 5 with a single command — open-source Project Malum and Pectin tools use custom Metal drivers and kernelcache…"
+      "vi": "macOS 27 chạy tự nhiên trên Raspberry Pi 5 chỉ bằng một lệnh duy nhất — các công cụ Project Malum và Pectin mã nguồn mở sử dụng trình điều khiển Metal và kernelcache tùy chỉnh…"
     },
     "summary": {
       "en": "A duo of open-source tools, called Project Malum and Pectin, can install and run macOS 27.2.1 directly on a Raspberry Pi 5, Compute Module 5 (IO Board), or Pi 500+ through kernelcache translation and a custom Metal graphics driver.",
-      "vi": "A duo of open-source tools, called Project Malum and Pectin, can install and run macOS 27.2.1 directly on a Raspberry Pi 5, Compute Module 5 (IO Board), or Pi 500+ through kernelcache translation and a custom Metal graphics driver."
+      "vi": "Bộ đôi công cụ nguồn mở, được gọi là Project Malum và Pectin, có thể cài đặt và chạy macOS 27.2.1 trực tiếp trên Raspberry Pi 5, Computing Module 5 (IO Board) hoặc Pi 500+ thông qua dịch kernelcache và trình điều khiển đồ họa Metal tùy chỉnh."
     },
     "categories": [
       "macos",
@@ -28693,10 +28708,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 1
+      "vi": "machine"
     }
   },
   "0d983c3d484259dd": {
@@ -28716,11 +28728,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "Sàn tiền số lớn nhất nước Mỹ Coinbase bị hack vào ngày Giáng sinh",
-      "en": "Sàn tiền số lớn nhất nước Mỹ Coinbase bị hack vào ngày Giáng sinh"
+      "en": "America's largest cryptocurrency exchange Coinbase was hacked on Christmas day"
     },
     "summary": {
       "vi": "Coinbase, sàn tiền số lớn nhất nước Mỹ, xác nhận bị tấn công ngay trong Giáng sinh. Một số công ty phân tích ước tính thiệt hại khoảng 80 triệu USD.",
-      "en": "Coinbase, sàn tiền số lớn nhất nước Mỹ, xác nhận bị tấn công ngay trong Giáng sinh. Một số công ty phân tích ước tính thiệt hại khoảng 80 triệu USD."
+      "en": "Coinbase, America's largest digital currency exchange, confirmed it was attacked during Christmas. Some analysis firms estimate losses at around $80 million."
     },
     "categories": [
       "ios"
@@ -28731,10 +28743,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": false
-    },
-    "translate_attempts": {
-      "en": 1
+      "en": "machine"
     }
   },
   "d9c39429d489eec5": {
