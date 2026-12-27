@@ -17822,5 +17822,18 @@
     "translated": {
       "en": "machine"
     }
+  },
+  "97d732cbbf68859b": {
+    "title": {
+      "en": "YourFlix Gives Your Local Movie Collection a Media Server Look, Minus the Server",
+      "vi": "YourFlix mang đến cho bộ sưu tập phim địa phương của bạn một giao diện máy chủ đa phương tiện, trừ máy chủ"
+    },
+    "summary": {
+      "en": "An open source Linux desktop app that turns your folders of movies and TV shows into a poster-filled library, without setting up Jellyfin or Plex.",
+      "vi": "Một ứng dụng máy tính để bàn Linux nguồn mở biến các thư mục phim và chương trình truyền hình của bạn thành thư viện chứa đầy áp phích mà không cần thiết lập Jellyfin hoặc Plex."
+    },
+    "translated": {
+      "vi": "machine"
+    }
   }
 }

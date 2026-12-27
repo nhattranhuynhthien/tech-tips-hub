@@ -4494,41 +4494,40 @@
       "en": "machine"
     }
   },
-  "77e32da8e58573a6": {
-    "id": "77e32da8e58573a6",
-    "slug": "sap-xep-va-truyen-dat-thong-tin-phuc-tap-bang-danh-sach-duoc-77e32d",
-    "url": "http://workspaceupdates.googleblog.com/2026/11/organize-and-communicate-complex-information-with-numbered-and-nested-lists-in-Google-Chat.html",
+  "97d732cbbf68859b": {
+    "id": "97d732cbbf68859b",
+    "slug": "yourflix-gives-your-local-movie-collection-a-media-server-lo-97d732",
+    "url": "https://feed.itsfoss.com/link/24361/17577468/yourflix",
     "source": {
-      "id": "workspace-updates",
-      "name": "Google Workspace Updates",
-      "site_url": "https://workspaceupdates.googleblog.com",
-      "kind": "news",
-      "content_type": "vendor"
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
     },
-    "author": "Paul Jiménez Vela (noreply@blogger.com)",
-    "published_at": "2026-11-11T21:18:23+00:00",
-    "fetched_at": "2026-11-11T22:47:17.796215+00:00",
+    "author": "Abhishek Prakash",
+    "published_at": "2026-12-27T17:01:12+00:00",
+    "fetched_at": "2026-12-27T18:56:32.555963+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Organize and communicate complex information with numbered and nested lists in Google Chat",
-      "vi": "Sắp xếp và truyền đạt thông tin phức tạp bằng danh sách được đánh số và lồng nhau trong Google Chat"
+      "en": "YourFlix Gives Your Local Movie Collection a Media Server Look, Minus the Server",
+      "vi": "YourFlix mang đến cho bộ sưu tập phim địa phương của bạn một giao diện máy chủ đa phương tiện, trừ máy chủ"
     },
     "summary": {
-      "en": "You can now use numbered lists and nested lists in your Google Chat messages. Numbered lists work well for step-by-step instructions, rankings, and agendas. Nested lists let you break a main point into smaller details, which helps for meeting notes, project plans, and status…",
-      "vi": "Giờ đây, bạn có thể sử dụng danh sách được đánh số và danh sách lồng nhau trong tin nhắn trên Google Chat. Danh sách được đánh số hoạt động tốt cho hướng dẫn từng bước, xếp hạng và chương trình làm việc. Danh sách lồng nhau cho phép bạn chia ý chính thành các chi tiết nhỏ hơn, giúp ghi chú cuộc họp, kế hoạch dự án và…"
+      "en": "An open source Linux desktop app that turns your folders of movies and TV shows into a poster-filled library, without setting up Jellyfin or Plex.",
+      "vi": "Một ứng dụng máy tính để bàn Linux nguồn mở biến các thư mục phim và chương trình truyền hình của bạn thành thư viện chứa đầy áp phích mà không cần thiết lập Jellyfin hoặc Plex."
     },
     "categories": [
-      "office"
+      "linux"
     ],
     "tags": [],
-    "difficulty": "medium",
-    "score": 1.49,
+    "difficulty": "easy",
+    "score": 1.5,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    },
-    "hidden": false
+    }
   },
   "d0d376f8c8b3cdcf": {
     "id": "d0d376f8c8b3cdcf",
@@ -4608,10 +4607,10 @@
       "en": "machine"
     }
   },
-  "7b79f8be4c63a7e9": {
-    "id": "7b79f8be4c63a7e9",
-    "slug": "schedule-meetings-with-a-default-5-minute-buffer-in-google-c-7b79f8",
-    "url": "http://workspaceupdates.googleblog.com/2026/11/schedule-meetings-with-default-buffer-google-calendar.html",
+  "77e32da8e58573a6": {
+    "id": "77e32da8e58573a6",
+    "slug": "sap-xep-va-truyen-dat-thong-tin-phuc-tap-bang-danh-sach-duoc-77e32d",
+    "url": "http://workspaceupdates.googleblog.com/2026/11/organize-and-communicate-complex-information-with-numbered-and-nested-lists-in-Google-Chat.html",
     "source": {
       "id": "workspace-updates",
       "name": "Google Workspace Updates",
@@ -4619,29 +4618,30 @@
       "kind": "news",
       "content_type": "vendor"
     },
-    "author": "Dan C (noreply@blogger.com)",
-    "published_at": "2026-11-16T14:41:41+00:00",
-    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
+    "author": "Paul Jiménez Vela (noreply@blogger.com)",
+    "published_at": "2026-11-11T21:18:23+00:00",
+    "fetched_at": "2026-11-11T22:47:17.796215+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Schedule meetings with a default 5-minute buffer in Google Calendar",
-      "vi": "Lên lịch cuộc họp với khoảng thời gian đệm 5 phút mặc định trong Lịch Google"
+      "en": "Organize and communicate complex information with numbered and nested lists in Google Chat",
+      "vi": "Sắp xếp và truyền đạt thông tin phức tạp bằng danh sách được đánh số và lồng nhau trong Google Chat"
     },
     "summary": {
-      "en": "Back-to-back meetings can leave no time for a break in your day. To help you build in short breaks, we’re expanding the “Speedy meetings” setting in Google Calendar into new, per-calendar Event duration & buffer settings. Previously, Speedy meetings was an account-level setting…",
-      "vi": "Những cuộc họp liên tiếp có thể khiến bạn không có thời gian để nghỉ ngơi trong ngày. Để giúp bạn xây dựng các khoảng thời gian nghỉ ngắn, chúng tôi đang mở rộng cài đặt “Cuộc họp nhanh” trong Lịch Google thành cài đặt thời gian đệm và thời lượng sự kiện mới theo lịch. Trước đây, Cuộc họp nhanh chóng là cài đặt cấp…"
+      "en": "You can now use numbered lists and nested lists in your Google Chat messages. Numbered lists work well for step-by-step instructions, rankings, and agendas. Nested lists let you break a main point into smaller details, which helps for meeting notes, project plans, and status…",
+      "vi": "Giờ đây, bạn có thể sử dụng danh sách được đánh số và danh sách lồng nhau trong tin nhắn trên Google Chat. Danh sách được đánh số hoạt động tốt cho hướng dẫn từng bước, xếp hạng và chương trình làm việc. Danh sách lồng nhau cho phép bạn chia ý chính thành các chi tiết nhỏ hơn, giúp ghi chú cuộc họp, kế hoạch dự án và…"
     },
     "categories": [
       "office"
     ],
     "tags": [],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "score": 1.49,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    }
+    },
+    "hidden": false
   },
   "c953042bedf3f7af": {
     "id": "c953042bedf3f7af",
@@ -4721,41 +4721,40 @@
       "en": "machine"
     }
   },
-  "d36934e7298af696": {
-    "id": "d36934e7298af696",
-    "slug": "chinese-espionage-op-has-compromised-the-intercepts-confiden-d36934",
-    "url": "https://www.hewa.is/articles/2026/12/21/chinese-cyber-espionage-operation-targeted-us-journalists.html",
+  "7b79f8be4c63a7e9": {
+    "id": "7b79f8be4c63a7e9",
+    "slug": "schedule-meetings-with-a-default-5-minute-buffer-in-google-c-7b79f8",
+    "url": "http://workspaceupdates.googleblog.com/2026/11/schedule-meetings-with-default-buffer-google-calendar.html",
     "source": {
-      "id": "hn-algolia",
-      "name": "Hacker News (Algolia)",
-      "site_url": "https://news.ycombinator.com",
+      "id": "workspace-updates",
+      "name": "Google Workspace Updates",
+      "site_url": "https://workspaceupdates.googleblog.com",
       "kind": "news",
-      "content_type": "community"
+      "content_type": "vendor"
     },
-    "author": "davikr",
-    "published_at": "2026-12-22T17:23:25+00:00",
-    "fetched_at": "2026-12-23T02:34:30.426413+00:00",
+    "author": "Dan C (noreply@blogger.com)",
+    "published_at": "2026-11-16T14:41:41+00:00",
+    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Chinese espionage op. has compromised The Intercept's confidential tip platform",
-      "vi": "Hoạt động gián điệp của Trung Quốc op. đã xâm phạm nền tảng thông tin bí mật của The Intercept"
+      "en": "Schedule meetings with a default 5-minute buffer in Google Calendar",
+      "vi": "Lên lịch cuộc họp với khoảng thời gian đệm 5 phút mặc định trong Lịch Google"
     },
     "summary": {
-      "en": "Hacker News story with 55 points.",
-      "vi": "Câu chuyện Hacker News với 55 điểm."
+      "en": "Back-to-back meetings can leave no time for a break in your day. To help you build in short breaks, we’re expanding the “Speedy meetings” setting in Google Calendar into new, per-calendar Event duration & buffer settings. Previously, Speedy meetings was an account-level setting…",
+      "vi": "Những cuộc họp liên tiếp có thể khiến bạn không có thời gian để nghỉ ngơi trong ngày. Để giúp bạn xây dựng các khoảng thời gian nghỉ ngắn, chúng tôi đang mở rộng cài đặt “Cuộc họp nhanh” trong Lịch Google thành cài đặt thời gian đệm và thời lượng sự kiện mới theo lịch. Trước đây, Cuộc họp nhanh chóng là cài đặt cấp…"
     },
     "categories": [
-      "security"
+      "office"
     ],
     "tags": [],
-    "difficulty": "medium",
-    "score": 1.47,
+    "difficulty": "easy",
+    "score": 1.49,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    },
-    "hn_points": 55
+    }
   },
   "e2ac40a8e0f2d100": {
     "id": "e2ac40a8e0f2d100",
@@ -4835,43 +4834,41 @@
       "en": "machine"
     }
   },
-  "673a0004d679b424": {
-    "id": "673a0004d679b424",
-    "slug": "huong-dan-di-bo-duong-dai-ngoc-long-va-ho-khieu-hem-va-thien-673a00",
-    "url": "https://sspai.com/post/119039",
+  "d36934e7298af696": {
+    "id": "d36934e7298af696",
+    "slug": "chinese-espionage-op-has-compromised-the-intercepts-confiden-d36934",
+    "url": "https://www.hewa.is/articles/2026/12/21/chinese-cyber-espionage-operation-targeted-us-journalists.html",
     "source": {
-      "id": "sspai-cn",
-      "name": "少数派",
-      "site_url": "https://sspai.com",
+      "id": "hn-algolia",
+      "name": "Hacker News (Algolia)",
+      "site_url": "https://news.ycombinator.com",
       "kind": "news",
-      "content_type": "article"
+      "content_type": "community"
     },
-    "author": "PJHubs",
-    "published_at": "2026-11-19T02:58:08+00:00",
-    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
-    "original_lang": "zh-CN",
+    "author": "davikr",
+    "published_at": "2026-12-22T17:23:25+00:00",
+    "fetched_at": "2026-12-23T02:34:30.426413+00:00",
+    "original_lang": "en",
     "title": {
-      "zh-CN": "徒步旅行指南 | 玉龙虎跳峡与天堂雨崩",
-      "vi": "Hướng dẫn đi bộ đường dài | Ngọc Long và Hổ Khiêu Hẻm và Thiên đường Yubeng",
-      "en": "Hiking Guide | Jade Dragon and Tiger Leaping Gorge and Paradise Yubeng"
+      "en": "Chinese espionage op. has compromised The Intercept's confidential tip platform",
+      "vi": "Hoạt động gián điệp của Trung Quốc op. đã xâm phạm nền tảng thông tin bí mật của The Intercept"
     },
     "summary": {
-      "zh-CN": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
-      "vi": "Được đề xuất trên trang chủ Matrix Matrix là một cộng đồng viết lách thiểu số. Chúng tôi chủ trương chia sẻ trải nghiệm thực tế về sản phẩm, kinh nghiệm và suy nghĩ thực tế. Thỉnh thoảng, chúng tôi sẽ chọn những bài viết chất lượng cao nhất của Matrix để giới thiệu những trải nghiệm và ý kiến ​​xác thực nhất từ…",
-      "en": "Recommended on Matrix home page Matrix is ​​a minority writing community. We advocate sharing real product experiences, practical experiences and thoughts. We will occasionally select Matrix's highest-quality articles to showcase the most authentic experiences and opinions from users. The article represents the…"
+      "en": "Hacker News story with 55 points.",
+      "vi": "Câu chuyện Hacker News với 55 điểm."
     },
     "categories": [
-      "dev"
+      "security"
     ],
     "tags": [],
     "difficulty": "medium",
-    "score": 1.45,
+    "score": 1.47,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": "machine",
-      "en": "machine"
-    }
+      "vi": "machine"
+    },
+    "hn_points": 55
   },
   "8d2ec98190d7c546": {
     "id": "8d2ec98190d7c546",
@@ -4905,6 +4902,44 @@
     "tags": [],
     "difficulty": "medium",
     "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "673a0004d679b424": {
+    "id": "673a0004d679b424",
+    "slug": "huong-dan-di-bo-duong-dai-ngoc-long-va-ho-khieu-hem-va-thien-673a00",
+    "url": "https://sspai.com/post/119039",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "PJHubs",
+    "published_at": "2026-11-19T02:58:08+00:00",
+    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "徒步旅行指南 | 玉龙虎跳峡与天堂雨崩",
+      "vi": "Hướng dẫn đi bộ đường dài | Ngọc Long và Hổ Khiêu Hẻm và Thiên đường Yubeng",
+      "en": "Hiking Guide | Jade Dragon and Tiger Leaping Gorge and Paradise Yubeng"
+    },
+    "summary": {
+      "zh-CN": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+      "vi": "Được đề xuất trên trang chủ Matrix Matrix là một cộng đồng viết lách thiểu số. Chúng tôi chủ trương chia sẻ trải nghiệm thực tế về sản phẩm, kinh nghiệm và suy nghĩ thực tế. Thỉnh thoảng, chúng tôi sẽ chọn những bài viết chất lượng cao nhất của Matrix để giới thiệu những trải nghiệm và ý kiến ​​xác thực nhất từ…",
+      "en": "Recommended on Matrix home page Matrix is ​​a minority writing community. We advocate sharing real product experiences, practical experiences and thoughts. We will occasionally select Matrix's highest-quality articles to showcase the most authentic experiences and opinions from users. The article represents the…"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.45,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
