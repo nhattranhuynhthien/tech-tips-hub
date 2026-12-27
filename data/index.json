@@ -4607,41 +4607,40 @@
       "en": "machine"
     }
   },
-  "77e32da8e58573a6": {
-    "id": "77e32da8e58573a6",
-    "slug": "sap-xep-va-truyen-dat-thong-tin-phuc-tap-bang-danh-sach-duoc-77e32d",
-    "url": "http://workspaceupdates.googleblog.com/2026/11/organize-and-communicate-complex-information-with-numbered-and-nested-lists-in-Google-Chat.html",
+  "245567e17696a67b": {
+    "id": "245567e17696a67b",
+    "slug": "these-are-the-first-things-i-do-when-setting-up-a-new-mac-245567",
+    "url": "https://9to5mac.com/2026/12/27/setting-up-a-new-mac",
     "source": {
-      "id": "workspace-updates",
-      "name": "Google Workspace Updates",
-      "site_url": "https://workspaceupdates.googleblog.com",
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
       "kind": "news",
-      "content_type": "vendor"
+      "content_type": "article"
     },
-    "author": "Paul Jiménez Vela (noreply@blogger.com)",
-    "published_at": "2026-11-11T21:18:23+00:00",
-    "fetched_at": "2026-11-11T22:47:17.796215+00:00",
+    "author": "Zac Hall",
+    "published_at": "2026-12-27T22:31:57+00:00",
+    "fetched_at": "2026-12-27T22:57:24.730581+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Organize and communicate complex information with numbered and nested lists in Google Chat",
-      "vi": "Sắp xếp và truyền đạt thông tin phức tạp bằng danh sách được đánh số và lồng nhau trong Google Chat"
+      "en": "These are the first things I do when setting up a new Mac",
+      "vi": "Đây là những điều đầu tiên tôi làm khi thiết lập máy Mac mới"
     },
     "summary": {
-      "en": "You can now use numbered lists and nested lists in your Google Chat messages. Numbered lists work well for step-by-step instructions, rankings, and agendas. Nested lists let you break a main point into smaller details, which helps for meeting notes, project plans, and status…",
-      "vi": "Giờ đây, bạn có thể sử dụng danh sách được đánh số và danh sách lồng nhau trong tin nhắn trên Google Chat. Danh sách được đánh số hoạt động tốt cho hướng dẫn từng bước, xếp hạng và chương trình làm việc. Danh sách lồng nhau cho phép bạn chia ý chính thành các chi tiết nhỏ hơn, giúp ghi chú cuộc họp, kế hoạch dự án và…"
+      "en": "One of my favorite things about the Mac is just how much you can customize the experience. Over the years, I’ve developed a pretty specific set of preferences for how I like my Mac to work. From System Settings tweaks to trackpad gestures and keyboard shortcuts, these are my…",
+      "vi": "Một trong những điều tôi yêu thích nhất về Mac là mức độ bạn có thể tùy chỉnh trải nghiệm. Trong những năm qua, tôi đã phát triển một bộ tùy chọn khá cụ thể về cách tôi muốn máy Mac của mình hoạt động. Từ các chỉnh sửa trong Cài đặt hệ thống đến cử chỉ trên bàn di chuột và phím tắt, đây là…"
     },
     "categories": [
-      "office"
+      "ios"
     ],
     "tags": [],
-    "difficulty": "medium",
-    "score": 1.49,
+    "difficulty": "easy",
+    "score": 1.5,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    },
-    "hidden": false
+    }
   },
   "c953042bedf3f7af": {
     "id": "c953042bedf3f7af",
@@ -4721,10 +4720,10 @@
       "en": "machine"
     }
   },
-  "7b79f8be4c63a7e9": {
-    "id": "7b79f8be4c63a7e9",
-    "slug": "schedule-meetings-with-a-default-5-minute-buffer-in-google-c-7b79f8",
-    "url": "http://workspaceupdates.googleblog.com/2026/11/schedule-meetings-with-default-buffer-google-calendar.html",
+  "77e32da8e58573a6": {
+    "id": "77e32da8e58573a6",
+    "slug": "sap-xep-va-truyen-dat-thong-tin-phuc-tap-bang-danh-sach-duoc-77e32d",
+    "url": "http://workspaceupdates.googleblog.com/2026/11/organize-and-communicate-complex-information-with-numbered-and-nested-lists-in-Google-Chat.html",
     "source": {
       "id": "workspace-updates",
       "name": "Google Workspace Updates",
@@ -4732,29 +4731,30 @@
       "kind": "news",
       "content_type": "vendor"
     },
-    "author": "Dan C (noreply@blogger.com)",
-    "published_at": "2026-11-16T14:41:41+00:00",
-    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
+    "author": "Paul Jiménez Vela (noreply@blogger.com)",
+    "published_at": "2026-11-11T21:18:23+00:00",
+    "fetched_at": "2026-11-11T22:47:17.796215+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Schedule meetings with a default 5-minute buffer in Google Calendar",
-      "vi": "Lên lịch cuộc họp với khoảng thời gian đệm 5 phút mặc định trong Lịch Google"
+      "en": "Organize and communicate complex information with numbered and nested lists in Google Chat",
+      "vi": "Sắp xếp và truyền đạt thông tin phức tạp bằng danh sách được đánh số và lồng nhau trong Google Chat"
     },
     "summary": {
-      "en": "Back-to-back meetings can leave no time for a break in your day. To help you build in short breaks, we’re expanding the “Speedy meetings” setting in Google Calendar into new, per-calendar Event duration & buffer settings. Previously, Speedy meetings was an account-level setting…",
-      "vi": "Những cuộc họp liên tiếp có thể khiến bạn không có thời gian để nghỉ ngơi trong ngày. Để giúp bạn xây dựng các khoảng thời gian nghỉ ngắn, chúng tôi đang mở rộng cài đặt “Cuộc họp nhanh” trong Lịch Google thành cài đặt thời gian đệm và thời lượng sự kiện mới theo lịch. Trước đây, Cuộc họp nhanh chóng là cài đặt cấp…"
+      "en": "You can now use numbered lists and nested lists in your Google Chat messages. Numbered lists work well for step-by-step instructions, rankings, and agendas. Nested lists let you break a main point into smaller details, which helps for meeting notes, project plans, and status…",
+      "vi": "Giờ đây, bạn có thể sử dụng danh sách được đánh số và danh sách lồng nhau trong tin nhắn trên Google Chat. Danh sách được đánh số hoạt động tốt cho hướng dẫn từng bước, xếp hạng và chương trình làm việc. Danh sách lồng nhau cho phép bạn chia ý chính thành các chi tiết nhỏ hơn, giúp ghi chú cuộc họp, kế hoạch dự án và…"
     },
     "categories": [
       "office"
     ],
     "tags": [],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "score": 1.49,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    }
+    },
+    "hidden": false
   },
   "e2ac40a8e0f2d100": {
     "id": "e2ac40a8e0f2d100",
@@ -4834,41 +4834,40 @@
       "en": "machine"
     }
   },
-  "d36934e7298af696": {
-    "id": "d36934e7298af696",
-    "slug": "chinese-espionage-op-has-compromised-the-intercepts-confiden-d36934",
-    "url": "https://www.hewa.is/articles/2026/12/21/chinese-cyber-espionage-operation-targeted-us-journalists.html",
+  "7b79f8be4c63a7e9": {
+    "id": "7b79f8be4c63a7e9",
+    "slug": "schedule-meetings-with-a-default-5-minute-buffer-in-google-c-7b79f8",
+    "url": "http://workspaceupdates.googleblog.com/2026/11/schedule-meetings-with-default-buffer-google-calendar.html",
     "source": {
-      "id": "hn-algolia",
-      "name": "Hacker News (Algolia)",
-      "site_url": "https://news.ycombinator.com",
+      "id": "workspace-updates",
+      "name": "Google Workspace Updates",
+      "site_url": "https://workspaceupdates.googleblog.com",
       "kind": "news",
-      "content_type": "community"
+      "content_type": "vendor"
     },
-    "author": "davikr",
-    "published_at": "2026-12-22T17:23:25+00:00",
-    "fetched_at": "2026-12-23T02:34:30.426413+00:00",
+    "author": "Dan C (noreply@blogger.com)",
+    "published_at": "2026-11-16T14:41:41+00:00",
+    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Chinese espionage op. has compromised The Intercept's confidential tip platform",
-      "vi": "Hoạt động gián điệp của Trung Quốc op. đã xâm phạm nền tảng thông tin bí mật của The Intercept"
+      "en": "Schedule meetings with a default 5-minute buffer in Google Calendar",
+      "vi": "Lên lịch cuộc họp với khoảng thời gian đệm 5 phút mặc định trong Lịch Google"
     },
     "summary": {
-      "en": "Hacker News story with 55 points.",
-      "vi": "Câu chuyện Hacker News với 55 điểm."
+      "en": "Back-to-back meetings can leave no time for a break in your day. To help you build in short breaks, we’re expanding the “Speedy meetings” setting in Google Calendar into new, per-calendar Event duration & buffer settings. Previously, Speedy meetings was an account-level setting…",
+      "vi": "Những cuộc họp liên tiếp có thể khiến bạn không có thời gian để nghỉ ngơi trong ngày. Để giúp bạn xây dựng các khoảng thời gian nghỉ ngắn, chúng tôi đang mở rộng cài đặt “Cuộc họp nhanh” trong Lịch Google thành cài đặt thời gian đệm và thời lượng sự kiện mới theo lịch. Trước đây, Cuộc họp nhanh chóng là cài đặt cấp…"
     },
     "categories": [
-      "security"
+      "office"
     ],
     "tags": [],
-    "difficulty": "medium",
-    "score": 1.47,
+    "difficulty": "easy",
+    "score": 1.49,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    },
-    "hn_points": 55
+    }
   },
   "8d2ec98190d7c546": {
     "id": "8d2ec98190d7c546",
@@ -4908,6 +4907,42 @@
       "vi": "machine",
       "en": "machine"
     }
+  },
+  "d36934e7298af696": {
+    "id": "d36934e7298af696",
+    "slug": "chinese-espionage-op-has-compromised-the-intercepts-confiden-d36934",
+    "url": "https://www.hewa.is/articles/2026/12/21/chinese-cyber-espionage-operation-targeted-us-journalists.html",
+    "source": {
+      "id": "hn-algolia",
+      "name": "Hacker News (Algolia)",
+      "site_url": "https://news.ycombinator.com",
+      "kind": "news",
+      "content_type": "community"
+    },
+    "author": "davikr",
+    "published_at": "2026-12-22T17:23:25+00:00",
+    "fetched_at": "2026-12-23T02:34:30.426413+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Chinese espionage op. has compromised The Intercept's confidential tip platform",
+      "vi": "Hoạt động gián điệp của Trung Quốc op. đã xâm phạm nền tảng thông tin bí mật của The Intercept"
+    },
+    "summary": {
+      "en": "Hacker News story with 55 points.",
+      "vi": "Câu chuyện Hacker News với 55 điểm."
+    },
+    "categories": [
+      "security"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.47,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hn_points": 55
   },
   "673a0004d679b424": {
     "id": "673a0004d679b424",

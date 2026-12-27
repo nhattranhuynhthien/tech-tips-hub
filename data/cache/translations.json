@@ -17835,5 +17835,18 @@
     "translated": {
       "vi": "machine"
     }
+  },
+  "245567e17696a67b": {
+    "title": {
+      "en": "These are the first things I do when setting up a new Mac",
+      "vi": "Đây là những điều đầu tiên tôi làm khi thiết lập máy Mac mới"
+    },
+    "summary": {
+      "en": "One of my favorite things about the Mac is just how much you can customize the experience. Over the years, I’ve developed a pretty specific set of preferences for how I like my Mac to work. From System Settings tweaks to trackpad gestures and keyboard shortcuts, these are my…",
+      "vi": "Một trong những điều tôi yêu thích nhất về Mac là mức độ bạn có thể tùy chỉnh trải nghiệm. Trong những năm qua, tôi đã phát triển một bộ tùy chọn khá cụ thể về cách tôi muốn máy Mac của mình hoạt động. Từ các chỉnh sửa trong Cài đặt hệ thống đến cử chỉ trên bàn di chuột và phím tắt, đây là…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
   }
 }
