@@ -1,17 +1,5 @@
 [
   {
-    "id": "c6e72f5adbf26dc5",
-    "title": "Cách nâng cấp lên Ubuntu 26.10 từ 26.04",
-    "featured_at": "2026-12-12T11:16:51.733267+00:00",
-    "date": "2026-12-12"
-  },
-  {
-    "id": "02b2dfa59afe2524",
-    "title": "Một năm sau khi ra mắt, Collabora Office dành cho máy tính để bàn có hỗ trợ cho doanh nghiệp",
-    "featured_at": "2026-12-13T03:04:38.343039+00:00",
-    "date": "2026-12-13"
-  },
-  {
     "id": "ccdc7911c6acd0c2",
     "title": "Các tổ chức của Pháp đang nỗ lực xây dựng giải pháp thay thế Jira và hợp lưu",
     "featured_at": "2026-12-14T08:03:39.834777+00:00",
@@ -88,5 +76,11 @@
     "title": "Qualcomm phát hành driver card đồ họa 2026.12.1 cho Snapdragon X, khắc phục vấn đề hiệu năng thấp của một số mẫu LLM dòng X2",
     "featured_at": "2026-12-26T01:20:47.933790+00:00",
     "date": "2026-12-26"
+  },
+  {
+    "id": "d0d376f8c8b3cdcf",
+    "title": "Microsoft xác nhận Win11 có lỗ hổng SMB chưa được sửa và bản vá đang được phát triển",
+    "featured_at": "2026-12-27T06:00:09.169673+00:00",
+    "date": "2026-12-27"
   }
 ]

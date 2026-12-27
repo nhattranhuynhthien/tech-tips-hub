@@ -17673,5 +17673,73 @@
     "translated": {
       "en": "machine"
     }
+  },
+  "8d2ec98190d7c546": {
+    "title": {
+      "zh-CN": "Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能",
+      "vi": "Deepseek Harness 0.4.0 phiên bản RC đầu tiên được phát hành: tìm kiếm toàn văn phiên mới, cấu hình mô hình phụ trợ và các chức năng khác",
+      "en": "Deepseek Harness 0.4.0 first rc version released: new session full-text search, auxiliary model configuration and other functions"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 27 日消息，深度求索现已在 GitHub 发布 Deepseek Harness 0.4.0 的首个 rc 版本 rc.1，本次更新修复了大量问题，并带来一系列新功能。 IT之家附本次更新详情如下： 新增功能 新增会话全文搜索：侧边栏可搜索会话标题、正文、思考和工具调用内容，并接入模型搜索工具。 新增辅助模型配置，可在标题、翻译、时间线和自动审查功能中按任务选择模型，迁移方式见升级指南。 工作区支持配置多个本地目录。 体验优化 改善长会话界面在加载、滚动、输入、输出、切换时的流畅度…",
+      "vi": "IT House đưa tin vào ngày 27 tháng 12 rằng Deepseek Harness hiện đã phát hành phiên bản RC đầu tiên RC.1 của Deepseek Harness 0.4.0 trên GitHub. Bản cập nhật này khắc phục một số lượng lớn sự cố và mang đến một loạt tính năng mới. Trang chủ CNTT đính kèm các chi tiết của bản cập nhật này như sau: Các tính năng mới…",
+      "en": "IT House reported on December 27 that Deepseek Harness has now released the first rc version rc.1 of Deepseek Harness 0.4.0 on GitHub. This update fixes a large number of problems and brings a series of new features. IT Home attaches the details of this update as follows: New features: New session full-text search…"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "a68a2491855658de": {
+    "title": {
+      "en": "Upgrade to Apple Watch Series 12 or Ultra 4? Here’s how to get the most out of it",
+      "vi": "Nâng cấp lên Apple Watch Series 12 hay Ultra 4? Đây là cách tận dụng tối đa nó"
+    },
+    "summary": {
+      "en": "If you got an Apple Watch Series 12 or Ultra 4 for Christmas, you can put your live heart rate and step count on your watch face right away. A third number, your readiness score, takes a little longer. Readiness needs at least seven nights of sleep data. If you started tracking…",
+      "vi": "Nếu bạn có Apple Watch Series 12 hoặc Ultra 4 vào dịp Giáng sinh, bạn có thể hiển thị nhịp tim trực tiếp và số bước trên mặt đồng hồ của mình ngay lập tức. Số thứ ba, điểm sẵn sàng của bạn, sẽ lâu hơn một chút. Sự sẵn sàng cần ít nhất bảy đêm dữ liệu về giấc ngủ. Nếu bạn bắt đầu theo dõi…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "a27c61bdfbf9bf0f": {
+    "title": {
+      "vi": "Kính AI không màn hình đang trở thành mặt trận mới của Google, Samsung và Xiaomi",
+      "en": "Screenless AI glasses are becoming a new front for Google, Samsung and Xiaomi"
+    },
+    "summary": {
+      "vi": "Có một chuyện mình thấy khá thú vị: trong cùng một ngày 10/12, hai cặp kính AI không màn hình cùng bắt đầu bán ra, nhưng cách nghĩ của hai bên thì gần như ngược nhau. Một bên là Intelligent",
+      "en": "There is one thing I find quite interesting: on the same day, December 10, two pairs of screenless AI glasses started selling, but the thinking of both sides is almost opposite. On one side is Intelligent"
+    },
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "08cb618be8b81d99": {
+    "title": {
+      "vi": "Giun ống dài 2,4 m sống nhờ hóa chất ở độ sâu 2.400 m không có nắng",
+      "en": "The 2.4 m long tube worm lives on chemicals at a depth of 2,400 m without sunlight"
+    },
+    "summary": {
+      "vi": "Tháng 2/1977, tàu nghiên cứu Knorr của Viện Hải dương học Woods Hole, gọi tắt là WHOI, ở vị trí cách quần đảo Galapagos khoảng 322 km về phía bắc. Đoàn khoa học trên tàu gồm các nhà địa chất và",
+      "en": "In February 1977, the research vessel Knorr of the Woods Hole Oceanographic Institution, abbreviated as WHOI, was located about 322 km north of the Galapagos Islands. The scientific team on board includes geologists and scientists"
+    },
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "27f34317993e20b2": {
+    "title": {
+      "vi": "Máy in 3D FDM được yêu thích - Bambu Lab X2D",
+      "en": "Favorite FDM 3D printer - Bambu Lab X2D"
+    },
+    "summary": {
+      "vi": "Hoàn tất cú hat-trick ở mảng in 3D tại TTBC26, Bambu Lab chiếm trọn hai vị trí dẫn đầu hạng mục Máy in 3D FDM được yêu thích với Bambu Lab X2D đạt 16.9% và Bambu Lab H2C đạt 15.3%. Hai đại diện",
+      "en": "Completing a hat-trick in the 3D printing segment at TTBC26, Bambu Lab took the top two positions in the Popular FDM 3D Printer category with Bambu Lab X2D reaching 16.9% and Bambu Lab H2C reaching 15.3%. Two representatives"
+    },
+    "translated": {
+      "en": "machine"
+    }
   }
 }
