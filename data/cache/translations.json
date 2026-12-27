@@ -17741,5 +17741,86 @@
     "translated": {
       "en": "machine"
     }
+  },
+  "f29ca3dad885d2a1": {
+    "title": {
+      "zh-CN": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
+      "vi": "Mọi người đều bảo bạn \"ngủ đi\" và chờ AI mạnh hơn. Người trẻ thực sự có thể nằm xuống?",
+      "en": "Everyone is telling you to \"sleep\" and wait for stronger AI. Can young people really lie down?"
+    },
+    "summary": {
+      "zh-CN": "AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己 查看全文",
+      "vi": "AI sẽ trở thành một hệ số nhân ngày càng lớn hơn; và chính bạn là người ở phía bên kia của dấu nhân, là người quyết định phép nhân này cuối cùng sẽ đưa bạn đến đâu. Xem toàn văn",
+      "en": "AI will become a larger and larger multiplier; and it is you who is on the other side of the multiplication sign who determines where this multiplication will ultimately take you. See the full text"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "3e19da2714e835c3": {
+    "title": {
+      "en": "My AI Wrote a Tutorial. I Trashed It and Started Over.",
+      "vi": "AI của tôi đã viết một hướng dẫn. Tôi đã vứt nó đi và bắt đầu lại."
+    },
+    "summary": {
+      "en": "A while back, I made an embedded C tutorial with AI. It came together fast, and on a first skim it",
+      "vi": "Cách đây một thời gian, tôi đã làm một bài hướng dẫn về C nhúng với AI. Nó kết hợp với nhau rất nhanh, và ngay từ cái nhìn đầu tiên"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "20c14a92b994b828": {
+    "title": {
+      "en": "I Became a Station Master on Linux, and the Job Includes Sweeping Platforms",
+      "vi": "Tôi đã trở thành Người quản lý trạm trên Linux và công việc bao gồm các nền tảng quét"
+    },
+    "summary": {
+      "en": "In Train Station Tycoon, you don't just send trains to platforms. You hire cleaners, hand out bonuses and pay €500 every time you pick the wrong track. Runs natively on Linux.",
+      "vi": "Trong Train Station Tycoon, bạn không chỉ gửi tàu đến sân ga. Bạn thuê người dọn dẹp, trao tiền thưởng và trả 500 € mỗi khi bạn chọn sai đường. Chạy nguyên bản trên Linux."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "52b6008e8ee8cb31": {
+    "title": {
+      "vi": "Cách giúp cải thiện pin điện thoại Samsung Galaxy",
+      "en": "How to help improve Samsung Galaxy phone battery"
+    },
+    "summary": {
+      "vi": "Thay vì bật chế độ tiết kiệm pin làm giảm độ sáng và tần số quét, người dùng Samsung Galaxy có thể cải thiện pin mà vẫn giữ trải nghiệm hằng ngày với mẹo sau.",
+      "en": "Instead of turning on battery saving mode that reduces brightness and scanning frequency, Samsung Galaxy users can improve battery life while still maintaining daily experience with the following tips."
+    },
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "5b59ea08f4dfc0cf": {
+    "title": {
+      "vi": "Microsoft giúp SSD NVMe trên Windows 11 nhanh hơn",
+      "en": "Microsoft makes NVMe SSDs on Windows 11 faster"
+    },
+    "summary": {
+      "vi": "Windows 11 sắp đổi cách giao tiếp với ổ SSD NVMe, giúp ổ cứng hoạt động nhanh hơn mà không cần phần cứng mới.",
+      "en": "Windows 11 is about to change the way it communicates with NVMe SSDs, making hard drives work faster without the need for new hardware."
+    },
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "11dbd25b9429e5bf": {
+    "title": {
+      "vi": "Khách hàng Vietcombank, VietinBank, BIDV, Agribank, VPBank, Techcombank, ACB,... chú ý những tính năng này trên ứng dụng để bảo vệ tiền trong tài khoản",
+      "en": "Customers of Vietcombank, VietinBank, BIDV, Agribank, VPBank, Techcombank, ACB,... pay attention to these features on the application to protect money in their accounts"
+    },
+    "summary": {
+      "vi": "Các App ngân hàng số nhiều người dùng hiện nay như Vietcombank, VietinBank, BIDV, Agribank, VPBank, Techcombank, ACB,... đều có sẵn các tính năng giúp chủ tài khoản tự khóa thẻ, tự giới hạn số tiền có thể đi ra và được cảnh báo trước khi chuyển tiền cho kẻ gian.",
+      "en": "Digital banking apps with many users today such as Vietcombank, VietinBank, BIDV, Agribank, VPBank, Techcombank, ACB,... all have built-in features to help account holders lock their cards, limit the amount of money that can go out and be warned before transferring money to crooks."
+    },
+    "translated": {
+      "en": "machine"
+    }
   }
 }

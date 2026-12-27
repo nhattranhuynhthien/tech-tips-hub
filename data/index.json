@@ -17889,6 +17889,41 @@
       "vi": "machine"
     }
   },
+  "20c14a92b994b828": {
+    "id": "20c14a92b994b828",
+    "slug": "i-became-a-station-master-on-linux-and-the-job-includes-swee-20c14a",
+    "url": "https://feed.itsfoss.com/link/24361/17577347/train-station-tycoon",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Sourav Rudra",
+    "published_at": "2026-12-27T07:46:19+00:00",
+    "fetched_at": "2026-12-27T13:37:16.382158+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "I Became a Station Master on Linux, and the Job Includes Sweeping Platforms",
+      "vi": "Tôi đã trở thành Người quản lý trạm trên Linux và công việc bao gồm các nền tảng quét"
+    },
+    "summary": {
+      "en": "In Train Station Tycoon, you don't just send trains to platforms. You hire cleaners, hand out bonuses and pay €500 every time you pick the wrong track. Runs natively on Linux.",
+      "vi": "Trong Train Station Tycoon, bạn không chỉ gửi tàu đến sân ga. Bạn thuê người dọn dẹp, trao tiền thưởng và trả 500 € mỗi khi bạn chọn sai đường. Chạy nguyên bản trên Linux."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "cbfa72c74089ca49": {
     "id": "cbfa72c74089ca49",
     "slug": "cach-khac-phuc-dien-thoai-samsung-chay-cham-sau-khi-len-one-cbfa72",
@@ -17957,6 +17992,42 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "52b6008e8ee8cb31": {
+    "id": "52b6008e8ee8cb31",
+    "slug": "cach-giup-cai-thien-pin-dien-thoai-samsung-galaxy-52b600",
+    "url": "https://thanhnien.vn/cach-giup-cai-thien-pin-dien-thoai-samsung-galaxy-18526122714113351.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-27T08:03:00+00:00",
+    "fetched_at": "2026-12-27T13:37:16.382158+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Cách giúp cải thiện pin điện thoại Samsung Galaxy",
+      "en": "How to help improve Samsung Galaxy phone battery"
+    },
+    "summary": {
+      "vi": "Thay vì bật chế độ tiết kiệm pin làm giảm độ sáng và tần số quét, người dùng Samsung Galaxy có thể cải thiện pin mà vẫn giữ trải nghiệm hằng ngày với mẹo sau.",
+      "en": "Instead of turning on battery saving mode that reduces brightness and scanning frequency, Samsung Galaxy users can improve battery life while still maintaining daily experience with the following tips."
+    },
+    "categories": [
+      "hardware",
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.2,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
     }
   },
   "6cbe051d67674bdd": {
@@ -20421,6 +20492,41 @@
       "en": "machine"
     }
   },
+  "3e19da2714e835c3": {
+    "id": "3e19da2714e835c3",
+    "slug": "my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-3e19da",
+    "url": "https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "EffessDev",
+    "published_at": "2026-12-27T12:20:18+00:00",
+    "fetched_at": "2026-12-27T13:37:16.382158+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "My AI Wrote a Tutorial. I Trashed It and Started Over.",
+      "vi": "AI của tôi đã viết một hướng dẫn. Tôi đã vứt nó đi và bắt đầu lại."
+    },
+    "summary": {
+      "en": "A while back, I made an embedded C tutorial with AI. It came together fast, and on a first skim it",
+      "vi": "Cách đây một thời gian, tôi đã làm một bài hướng dẫn về C nhúng với AI. Nó kết hợp với nhau rất nhanh, và ngay từ cái nhìn đầu tiên"
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.12,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "66a394c1c22b52bc": {
     "id": "66a394c1c22b52bc",
     "slug": "point-claude-code-at-a-local-model-with-ollama-in-its-own-wo-66a394",
@@ -20451,41 +20557,6 @@
     "tags": [
       "claude"
     ],
-    "difficulty": "medium",
-    "score": 1.1,
-    "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    }
-  },
-  "00f3262e545e4404": {
-    "id": "00f3262e545e4404",
-    "slug": "run-any-pytorch-llm-natively-on-google-tpus-a-zero-to-hero-g-00f326",
-    "url": "https://dev.to/gde/run-any-pytorch-llm-natively-on-google-tpus-a-zero-to-hero-guide-to-torchtpu-part-1-3hj7",
-    "source": {
-      "id": "devto_tips",
-      "name": "Dev.to Tutorials",
-      "site_url": "https://dev.to",
-      "kind": "tips",
-      "content_type": "community"
-    },
-    "author": "Ahmed Elnaggar",
-    "published_at": "2026-12-04T13:39:33+00:00",
-    "fetched_at": "2026-12-04T19:14:27.826801+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Run Any PyTorch LLM Natively on Google TPUs: A Zero-to-Hero Guide to TorchTPU (Part 1)",
-      "vi": "Chạy bất kỳ PyTorch LLM nào nguyên bản trên Google TPU: Hướng dẫn Zero-to-Hero về TorchTPU (Phần 1)"
-    },
-    "summary": {
-      "en": "Run standard PyTorch and HuggingFace LLMs directly on Google Cloud TPUs using TorchTPU (torch.device('tpu')) with zero JAX wrappers. Includes execution mode benchmarks, MXU precision parity, bounded dynamism, and 36x faster StaticCache decoding on Colab TPU.",
-      "vi": "Chạy LLM PyTorch và HuggingFace tiêu chuẩn trực tiếp trên Google Cloud TPU bằng cách sử dụng TorchTPU (torch.device('tpu')) không có trình bao bọc JAX. Bao gồm các điểm chuẩn của chế độ thực thi, tính chẵn lẻ của độ chính xác MXU, tính năng động giới hạn và khả năng giải mã StaticCache nhanh hơn 36 lần trên Colab TPU."
-    },
-    "categories": [
-      "ai"
-    ],
-    "tags": [],
     "difficulty": "medium",
     "score": 1.1,
     "howto": true,
@@ -20878,6 +20949,41 @@
     "reading_time_min": 1,
     "translated": {
       "en": "machine"
+    }
+  },
+  "00f3262e545e4404": {
+    "id": "00f3262e545e4404",
+    "slug": "run-any-pytorch-llm-natively-on-google-tpus-a-zero-to-hero-g-00f326",
+    "url": "https://dev.to/gde/run-any-pytorch-llm-natively-on-google-tpus-a-zero-to-hero-guide-to-torchtpu-part-1-3hj7",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "Ahmed Elnaggar",
+    "published_at": "2026-12-04T13:39:33+00:00",
+    "fetched_at": "2026-12-04T19:14:27.826801+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Run Any PyTorch LLM Natively on Google TPUs: A Zero-to-Hero Guide to TorchTPU (Part 1)",
+      "vi": "Chạy bất kỳ PyTorch LLM nào nguyên bản trên Google TPU: Hướng dẫn Zero-to-Hero về TorchTPU (Phần 1)"
+    },
+    "summary": {
+      "en": "Run standard PyTorch and HuggingFace LLMs directly on Google Cloud TPUs using TorchTPU (torch.device('tpu')) with zero JAX wrappers. Includes execution mode benchmarks, MXU precision parity, bounded dynamism, and 36x faster StaticCache decoding on Colab TPU.",
+      "vi": "Chạy LLM PyTorch và HuggingFace tiêu chuẩn trực tiếp trên Google Cloud TPU bằng cách sử dụng TorchTPU (torch.device('tpu')) không có trình bao bọc JAX. Bao gồm các điểm chuẩn của chế độ thực thi, tính chẵn lẻ của độ chính xác MXU, tính năng động giới hạn và khả năng giải mã StaticCache nhanh hơn 36 lần trên Colab TPU."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.1,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
     }
   },
   "f5b305ca27f95316": {
@@ -23594,6 +23700,77 @@
       "en": "machine"
     }
   },
+  "5b59ea08f4dfc0cf": {
+    "id": "5b59ea08f4dfc0cf",
+    "slug": "microsoft-giup-ssd-nvme-tren-windows-11-nhanh-hon-5b59ea",
+    "url": "https://thanhnien.vn/microsoft-giup-ssd-nvme-tren-windows-11-nhanh-hon-185261227133250934.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-27T09:43:00+00:00",
+    "fetched_at": "2026-12-27T13:37:16.382158+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Microsoft giúp SSD NVMe trên Windows 11 nhanh hơn",
+      "en": "Microsoft makes NVMe SSDs on Windows 11 faster"
+    },
+    "summary": {
+      "vi": "Windows 11 sắp đổi cách giao tiếp với ổ SSD NVMe, giúp ổ cứng hoạt động nhanh hơn mà không cần phần cứng mới.",
+      "en": "Windows 11 is about to change the way it communicates with NVMe SSDs, making hard drives work faster without the need for new hardware."
+    },
+    "categories": [
+      "windows",
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "08cb618be8b81d99": {
+    "id": "08cb618be8b81d99",
+    "slug": "giun-ong-dai-24-m-song-nho-hoa-chat-o-do-sau-2400-m-khong-co-08cb61",
+    "url": "https://tinhte.vn/thread/giun-ong-dai-2-4-m-song-nho-hoa-chat-o-do-sau-2-400-m-khong-co-nang.4204434",
+    "source": {
+      "id": "tinhte",
+      "name": "Tinh tế",
+      "site_url": "https://tinhte.vn",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "sonradio",
+    "published_at": "2026-12-26T10:41:24+00:00",
+    "fetched_at": "2026-12-27T05:59:10.384854+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Giun ống dài 2,4 m sống nhờ hóa chất ở độ sâu 2.400 m không có nắng",
+      "en": "The 2.4 m long tube worm lives on chemicals at a depth of 2,400 m without sunlight"
+    },
+    "summary": {
+      "vi": "Tháng 2/1977, tàu nghiên cứu Knorr của Viện Hải dương học Woods Hole, gọi tắt là WHOI, ở vị trí cách quần đảo Galapagos khoảng 322 km về phía bắc. Đoàn khoa học trên tàu gồm các nhà địa chất và",
+      "en": "In February 1977, the research vessel Knorr of the Woods Hole Oceanographic Institution, abbreviated as WHOI, was located about 322 km north of the Galapagos Islands. The scientific team on board includes geologists and scientists"
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
+    }
+  },
   "db85abacb121d037": {
     "id": "db85abacb121d037",
     "slug": "sanket-cho-phep-ban-thiet-ke-lai-menu-ngay-va-cai-dat-nhanh-db85ab",
@@ -23630,41 +23807,6 @@
       "vi": "machine"
     },
     "hidden": false
-  },
-  "08cb618be8b81d99": {
-    "id": "08cb618be8b81d99",
-    "slug": "giun-ong-dai-24-m-song-nho-hoa-chat-o-do-sau-2400-m-khong-co-08cb61",
-    "url": "https://tinhte.vn/thread/giun-ong-dai-2-4-m-song-nho-hoa-chat-o-do-sau-2-400-m-khong-co-nang.4204434",
-    "source": {
-      "id": "tinhte",
-      "name": "Tinh tế",
-      "site_url": "https://tinhte.vn",
-      "kind": "news",
-      "content_type": "article"
-    },
-    "author": "sonradio",
-    "published_at": "2026-12-26T10:41:24+00:00",
-    "fetched_at": "2026-12-27T05:59:10.384854+00:00",
-    "original_lang": "vi",
-    "title": {
-      "vi": "Giun ống dài 2,4 m sống nhờ hóa chất ở độ sâu 2.400 m không có nắng",
-      "en": "The 2.4 m long tube worm lives on chemicals at a depth of 2,400 m without sunlight"
-    },
-    "summary": {
-      "vi": "Tháng 2/1977, tàu nghiên cứu Knorr của Viện Hải dương học Woods Hole, gọi tắt là WHOI, ở vị trí cách quần đảo Galapagos khoảng 322 km về phía bắc. Đoàn khoa học trên tàu gồm các nhà địa chất và",
-      "en": "In February 1977, the research vessel Knorr of the Woods Hole Oceanographic Institution, abbreviated as WHOI, was located about 322 km north of the Galapagos Islands. The scientific team on board includes geologists and scientists"
-    },
-    "categories": [
-      "ios"
-    ],
-    "tags": [],
-    "difficulty": "easy",
-    "score": 1.09,
-    "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "en": "machine"
-    }
   },
   "a7a4443eb612c81a": {
     "id": "a7a4443eb612c81a",
@@ -25518,6 +25660,117 @@
       "en": "machine"
     }
   },
+  "11dbd25b9429e5bf": {
+    "id": "11dbd25b9429e5bf",
+    "slug": "khach-hang-vietcombank-vietinbank-bidv-agribank-vpbank-techc-11dbd2",
+    "url": "https://genk.vn/khach-hang-vietcombank-vietinbank-bidv-agribank-vpbank-techcombank-acb-chu-y-nhung-tinh-nang-nay-tren-ung-dung-de-bao-ve-tien-trong-tai-khoan-16526122717003551.chn",
+    "source": {
+      "id": "genk",
+      "name": "GenK Thủ Thuật",
+      "site_url": "https://genk.vn",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-27T11:00:00+00:00",
+    "fetched_at": "2026-12-27T13:37:16.382158+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Khách hàng Vietcombank, VietinBank, BIDV, Agribank, VPBank, Techcombank, ACB,... chú ý những tính năng này trên ứng dụng để bảo vệ tiền trong tài khoản",
+      "en": "Customers of Vietcombank, VietinBank, BIDV, Agribank, VPBank, Techcombank, ACB,... pay attention to these features on the application to protect money in their accounts"
+    },
+    "summary": {
+      "vi": "Các App ngân hàng số nhiều người dùng hiện nay như Vietcombank, VietinBank, BIDV, Agribank, VPBank, Techcombank, ACB,... đều có sẵn các tính năng giúp chủ tài khoản tự khóa thẻ, tự giới hạn số tiền có thể đi ra và được cảnh báo trước khi chuyển tiền cho kẻ gian.",
+      "en": "Digital banking apps with many users today such as Vietcombank, VietinBank, BIDV, Agribank, VPBank, Techcombank, ACB,... all have built-in features to help account holders lock their cards, limit the amount of money that can go out and be warned before transferring money to crooks."
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.04,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "e98dad3eda72e2db": {
+    "id": "e98dad3eda72e2db",
+    "slug": "99-te-de-lai-chut-bat-ngo-cho-nam-moi-e98dad",
+    "url": "https://sspai.com/post/121563",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "什么陈",
+    "published_at": "2026-12-26T04:01:08+00:00",
+    "fetched_at": "2026-12-26T07:23:46.936485+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "99 元，给新的一年留一点惊喜",
+      "vi": "99 tệ, để lại chút bất ngờ cho năm mới",
+      "en": "99 yuan, leaving a little surprise for the new year"
+    },
+    "summary": {
+      "zh-CN": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。 查看全文",
+      "vi": "Chúng tôi đã chọn thêm bốn điều thú vị để tạo thành làn sóng hộp mù cuối cùng trước năm: \"Hộp mù kỹ thuật số năm mới dành cho thiểu số\". Xem toàn văn",
+      "en": "We picked four more fun little things to form the last wave of blind boxes before the year: \"Minority New Year Digital Blind Box.\" View full text"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.05,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "f29ca3dad885d2a1": {
+    "id": "f29ca3dad885d2a1",
+    "slug": "moi-nguoi-deu-bao-ban-ngu-di-va-cho-ai-manh-hon-nguoi-tre-th-f29ca3",
+    "url": "https://sspai.com/post/121442",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "玉树芝兰",
+    "published_at": "2026-12-27T07:30:07+00:00",
+    "fetched_at": "2026-12-27T13:37:16.382158+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
+      "vi": "Mọi người đều bảo bạn \"ngủ đi\" và chờ AI mạnh hơn. Người trẻ thực sự có thể nằm xuống?",
+      "en": "Everyone is telling you to \"sleep\" and wait for stronger AI. Can young people really lie down?"
+    },
+    "summary": {
+      "zh-CN": "AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己 查看全文",
+      "vi": "AI sẽ trở thành một hệ số nhân ngày càng lớn hơn; và chính bạn là người ở phía bên kia của dấu nhân, là người quyết định phép nhân này cuối cùng sẽ đưa bạn đến đâu. Xem toàn văn",
+      "en": "AI will become a larger and larger multiplier; and it is you who is on the other side of the multiplication sign who determines where this multiplication will ultimately take you. See the full text"
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.05,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
   "2300a891d5e063b3": {
     "id": "2300a891d5e063b3",
     "slug": "ios-273-bo-sung-cai-dat-moi-de-bo-qua-cua-so-bat-len-cookie-2300a8",
@@ -25557,44 +25810,6 @@
       "vi": "machine"
     },
     "hidden": false
-  },
-  "e98dad3eda72e2db": {
-    "id": "e98dad3eda72e2db",
-    "slug": "99-te-de-lai-chut-bat-ngo-cho-nam-moi-e98dad",
-    "url": "https://sspai.com/post/121563",
-    "source": {
-      "id": "sspai-cn",
-      "name": "少数派",
-      "site_url": "https://sspai.com",
-      "kind": "news",
-      "content_type": "article"
-    },
-    "author": "什么陈",
-    "published_at": "2026-12-26T04:01:08+00:00",
-    "fetched_at": "2026-12-26T07:23:46.936485+00:00",
-    "original_lang": "zh-CN",
-    "title": {
-      "zh-CN": "99 元，给新的一年留一点惊喜",
-      "vi": "99 tệ, để lại chút bất ngờ cho năm mới",
-      "en": "99 yuan, leaving a little surprise for the new year"
-    },
-    "summary": {
-      "zh-CN": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。 查看全文",
-      "vi": "Chúng tôi đã chọn thêm bốn điều thú vị để tạo thành làn sóng hộp mù cuối cùng trước năm: \"Hộp mù kỹ thuật số năm mới dành cho thiểu số\". Xem toàn văn",
-      "en": "We picked four more fun little things to form the last wave of blind boxes before the year: \"Minority New Year Digital Blind Box.\" View full text"
-    },
-    "categories": [
-      "dev"
-    ],
-    "tags": [],
-    "difficulty": null,
-    "score": 1.05,
-    "howto": false,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine",
-      "en": "machine"
-    }
   },
   "85d642bc02984b99": {
     "id": "85d642bc02984b99",
