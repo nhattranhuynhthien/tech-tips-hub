@@ -9457,6 +9457,82 @@
       "vi": "machine"
     }
   },
+  "44909b223a998106": {
+    "id": "44909b223a998106",
+    "slug": "this-clever-aawireless-trick-brings-youtube-to-unsupported-a-44909b",
+    "url": "https://www.androidauthority.com/youtube-on-unsupported-older-android-auto-cars-workaround-3749984",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Adamya Sharma",
+    "published_at": "2026-12-28T02:34:28+00:00",
+    "fetched_at": "2026-12-28T02:56:05.982518+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "This clever AAWireless trick brings YouTube to unsupported Android Auto cars",
+      "vi": "This clever AAWireless trick brings YouTube to unsupported Android Auto cars"
+    },
+    "summary": {
+      "en": "Your car might already support YouTube on Android Auto, thanks to this workaround.",
+      "vi": "Your car might already support YouTube on Android Auto, thanks to this workaround."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "71e1c26a9b477052": {
+    "id": "71e1c26a9b477052",
+    "slug": "cach-xac-dinh-so-dien-thoai-vua-goi-den-la-ai-biet-ngay-spam-71e1c2",
+    "url": "https://genk.vn/cach-xac-dinh-so-dien-thoai-vua-goi-den-la-ai-biet-ngay-spam-tiep-thi-hay-lua-dao-16526122800194242.chn",
+    "source": {
+      "id": "genk",
+      "name": "GenK Thủ Thuật",
+      "site_url": "https://genk.vn",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-28T02:56:00+00:00",
+    "fetched_at": "2026-12-28T02:56:05.982518+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Cách xác định số điện thoại vừa gọi đến là ai, biết ngay spam, tiếp thị hay lừa đảo",
+      "en": "Cách xác định số điện thoại vừa gọi đến là ai, biết ngay spam, tiếp thị hay lừa đảo"
+    },
+    "summary": {
+      "vi": "Người dân cần trang bị cho mình những phương thức bảo vệ bản thân khỏi chiêu trò lừa đảo.",
+      "en": "Người dân cần trang bị cho mình những phương thức bảo vệ bản thân khỏi chiêu trò lừa đảo."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": false
+    },
+    "translate_attempts": {
+      "en": 1
+    }
+  },
   "009d89703dd91abd": {
     "id": "009d89703dd91abd",
     "slug": "chinh-sua-toan-bo-ban-trinh-bay-voi-gemini-trong-google-tran-009d89",
@@ -20880,6 +20956,46 @@
       "vi": "machine"
     }
   },
+  "0a66e19dd343dd85": {
+    "id": "0a66e19dd343dd85",
+    "slug": "first-look-google-is-working-on-a-hidden-dino-game-for-gemin-0a66e1",
+    "url": "https://www.androidauthority.com/gemini-chrome-style-dino-game-apk-teardown-3749974",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Akshay Gangwar",
+    "published_at": "2026-12-28T01:55:41+00:00",
+    "fetched_at": "2026-12-28T02:56:05.982518+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "First look: Google is working on a hidden dino game for Gemini",
+      "vi": "First look: Google is working on a hidden dino game for Gemini"
+    },
+    "summary": {
+      "en": "Losing your connection in Gemini could soon be fun.",
+      "vi": "Losing your connection in Gemini could soon be fun."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [
+      "gemini"
+    ],
+    "difficulty": "medium",
+    "score": 1.1,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
   "4f9577781e5be200": {
     "id": "4f9577781e5be200",
     "slug": "russia-will-launch-a-routine-iss-supply-mission-tomorrowappa-4f9577",
@@ -20986,41 +21102,6 @@
       "vi": "machine"
     }
   },
-  "0f00d87bf8353e7f": {
-    "id": "0f00d87bf8353e7f",
-    "slug": "4-sai-lam-pho-bien-khi-su-dung-pin-sac-du-phong-0f00d8",
-    "url": "https://thanhnien.vn/4-sai-lam-pho-bien-khi-su-dung-pin-sac-du-phong-18526111811431109.htm",
-    "source": {
-      "id": "thanhnien_tech",
-      "name": "Thanh Niên Công Nghệ",
-      "site_url": "https://thanhnien.vn/cong-nghe",
-      "kind": "news",
-      "content_type": "article"
-    },
-    "author": null,
-    "published_at": "2026-11-24T14:29:00+00:00",
-    "fetched_at": "2026-11-24T23:05:31.752144+00:00",
-    "original_lang": "vi",
-    "title": {
-      "vi": "4 sai lầm phổ biến khi sử dụng pin sạc dự phòng",
-      "en": "4 common mistakes when using backup batteries"
-    },
-    "summary": {
-      "vi": "Pin sạc dự phòng giúp duy trì năng lượng cho thiết bị di động nhưng dễ giảm tuổi thọ hoặc mất an toàn nếu dùng sai cách.",
-      "en": "Backup batteries help maintain power for mobile devices but can easily reduce their lifespan or become unsafe if used incorrectly."
-    },
-    "categories": [
-      "hardware"
-    ],
-    "tags": [],
-    "difficulty": "medium",
-    "score": 1.09,
-    "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "en": "machine"
-    }
-  },
   "00f3262e545e4404": {
     "id": "00f3262e545e4404",
     "slug": "run-any-pytorch-llm-natively-on-google-tpus-a-zero-to-hero-g-00f326",
@@ -21054,6 +21135,41 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "0f00d87bf8353e7f": {
+    "id": "0f00d87bf8353e7f",
+    "slug": "4-sai-lam-pho-bien-khi-su-dung-pin-sac-du-phong-0f00d8",
+    "url": "https://thanhnien.vn/4-sai-lam-pho-bien-khi-su-dung-pin-sac-du-phong-18526111811431109.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-11-24T14:29:00+00:00",
+    "fetched_at": "2026-11-24T23:05:31.752144+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "4 sai lầm phổ biến khi sử dụng pin sạc dự phòng",
+      "en": "4 common mistakes when using backup batteries"
+    },
+    "summary": {
+      "vi": "Pin sạc dự phòng giúp duy trì năng lượng cho thiết bị di động nhưng dễ giảm tuổi thọ hoặc mất an toàn nếu dùng sai cách.",
+      "en": "Backup batteries help maintain power for mobile devices but can easily reduce their lifespan or become unsafe if used incorrectly."
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
     }
   },
   "f5b305ca27f95316": {
