@@ -17848,5 +17848,173 @@
     "translated": {
       "vi": "machine"
     }
+  },
+  "5d04d8681afbd7f6": {
+    "title": {
+      "zh-CN": "消息称英伟达重组 AI 芯片测试部门，以应对 GPU 设计复杂度不断提升",
+      "vi": "Các nguồn tin cho biết Nvidia đang tổ chức lại bộ phận thử nghiệm chip AI của mình để đối phó với sự phức tạp ngày càng tăng của thiết kế GPU",
+      "en": "Sources say Nvidia is reorganizing its AI chip testing department to cope with the increasing complexity of GPU design"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 28 日消息，据 Business Insider 今日援引知情人士消息报道，随着 AI 芯片设计日益复杂， 英伟达已于本月早些时候宣布重组其系统级测试部门 （IT之家注：System Level Test，简称 SLT），以优化部门管理。 该部门工程师负责在模拟真实使用环境的条件下测试芯片，以便在产品交付客户前识别潜在问题。尽管芯片设计最初会通过计算机仿真进行验证，但制造完成后仍需对实体产品开展测试，以确保其按预期运行。 随着英伟达为多家科技巨头 AI 系统提供算力的芯片愈发精密、产品阵容不断扩大，且公司已于 2024…",
+      "vi": "IT House đã báo cáo vào ngày 28 tháng 12 rằng Business Insider đã báo cáo hôm nay, trích dẫn những người quen thuộc với vấn đề này, rằng khi thiết kế chip AI ngày càng trở nên phức tạp, NVIDIA đã thông báo vào đầu tháng này về việc tổ chức lại bộ phận kiểm tra cấp hệ thống của mình (Lưu ý của IT House: Kiểm tra cấp độ…",
+      "en": "IT House reported on December 28 that Business Insider reported today, citing people familiar with the matter, that as AI chip design becomes increasingly complex, NVIDIA announced earlier this month the reorganization of its system-level test department (IT House Note: System Level Test, referred to as SLT) to…"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "beb87a2105895f35": {
+    "title": {
+      "zh-CN": "派评 | 近期值得关注的 App",
+      "vi": "Paiping | Những ứng dụng đáng quan tâm trong thời gian tới",
+      "en": "Paiping | Apps worthy of attention in the near future"
+    },
+    "summary": {
+      "zh-CN": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
+      "vi": ">Tải xuống ứng dụng khách Thiểu số, theo dõi tài khoản chính thức của Thiểu số và mở khóa trải nghiệm đọc mới📰>Phần mềm chính hãng thiết thực và dễ sử dụng, Quà tặng Thiểu số dành cho bạn🚀 Xem toàn văn",
+      "en": ">Download the Minority client, follow the Minority official account, and unlock a new reading experience📰>Practical and easy-to-use genuine software, Minority presents to you🚀 View full text"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "8ce686e827662bdb": {
+    "title": {
+      "zh-CN": "教育的新目标，绝不是换套题来做",
+      "vi": "Mục tiêu mới của giáo dục chắc chắn không phải là thay đổi bộ câu hỏi",
+      "en": "The new goal of education is definitely not to change the set of questions"
+    },
+    "summary": {
+      "zh-CN": "去感受另一种教育，去成就另一种人。 查看全文",
+      "vi": "Để trải nghiệm một loại hình giáo dục khác và trở thành một loại người khác. Xem toàn văn",
+      "en": "To experience another kind of education and to become another kind of person. View full text"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "ce0661eb18669588": {
+    "title": {
+      "zh-CN": "一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势",
+      "vi": "Một kỹ năng mỗi ngày | Sử dụng BetterTouchTool để chia sẻ cử chỉ trackpad trên hai máy Mac",
+      "en": "One skill a day | Use BetterTouchTool to share trackpad gestures across two Macs"
+    },
+    "summary": {
+      "zh-CN": "突破通用控制限制，让三指手势也能传递。 查看全文",
+      "vi": "Vượt qua những hạn chế của điều khiển phổ quát, cử chỉ ba ngón tay cũng có thể được truyền đi. Xem toàn văn",
+      "en": "Breaking through the limitations of universal control, three-finger gestures can also be transmitted. View full text"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "44909b223a998106": {
+    "title": {
+      "en": "This clever AAWireless trick brings YouTube to unsupported Android Auto cars",
+      "vi": "Thủ thuật AAWireless thông minh này đưa YouTube đến với những chiếc ô tô Android Auto không được hỗ trợ"
+    },
+    "summary": {
+      "en": "Your car might already support YouTube on Android Auto, thanks to this workaround.",
+      "vi": "Ô tô của bạn có thể đã hỗ trợ YouTube trên Android Auto nhờ giải pháp này."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "0a66e19dd343dd85": {
+    "title": {
+      "en": "First look: Google is working on a hidden dino game for Gemini",
+      "vi": "Cái nhìn đầu tiên: Google đang phát triển một trò chơi khủng long ẩn dành cho Song Tử"
+    },
+    "summary": {
+      "en": "Losing your connection in Gemini could soon be fun.",
+      "vi": "Việc mất kết nối với Song Tử có thể sẽ sớm trở nên thú vị."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "57cd19cd87c275b3": {
+    "title": {
+      "en": "How to Run a Postgres Job Queue Alongside an Axum API",
+      "vi": "Cách chạy hàng đợi công việc Postgres cùng với API Axum"
+    },
+    "summary": {
+      "en": "When an Axum handler needs to save a transcript and schedule indexing, insert the transcript and its",
+      "vi": "Khi trình xử lý Axum cần lưu bản ghi và lập lịch lập chỉ mục, hãy chèn bản ghi và"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "9eb0aa78e026b065": {
+    "title": {
+      "en": "How to Add a Background Worker to an Existing Go net/http API",
+      "vi": "Cách thêm Background Worker vào API Go net/http hiện có"
+    },
+    "summary": {
+      "en": "Keep your Go router and move the PNG rendering into a second process. The HTTP handler validates the",
+      "vi": "Giữ bộ định tuyến Go của bạn và chuyển kết xuất PNG sang quy trình thứ hai. Trình xử lý HTTP xác thực"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "4a0c5ef92b4dd4d6": {
+    "title": {
+      "en": "9 Events That Defined 2026 for Ubuntu",
+      "vi": "9 sự kiện quyết định năm 2026 cho Ubuntu"
+    },
+    "summary": {
+      "en": "Ubuntu's Year 2026 in highlight: Fiddling with AI, battling DDoS attacks and shaky community flavors.",
+      "vi": "Điểm nổi bật của Năm 2026 của Ubuntu: Thử thách AI, chiến đấu với các cuộc tấn công DDoS và hương vị cộng đồng không ổn định."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "71e1c26a9b477052": {
+    "title": {
+      "vi": "Cách xác định số điện thoại vừa gọi đến là ai, biết ngay spam, tiếp thị hay lừa đảo",
+      "en": "How to determine whose phone number you just called, immediately know whether it's spam, marketing or fraud"
+    },
+    "summary": {
+      "vi": "Người dân cần trang bị cho mình những phương thức bảo vệ bản thân khỏi chiêu trò lừa đảo.",
+      "en": "People need to equip themselves with ways to protect themselves from scams."
+    },
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "1dd52d7b136a7a74": {
+    "title": {
+      "vi": "Card đồ họa của năm: GIGABYTE AORUS GeForce 5070Ti INFINITY 16G",
+      "en": "Graphics Card of the Year: GIGABYTE AORUS GeForce 5070Ti INFINITY 16G"
+    },
+    "summary": {
+      "vi": "Các Mod đã vinh danh GIGABYTE AORUS GeForce RTX 5070 Ti INFINITY như một chuẩn mực mới về thẩm mỹ lẫn khả năng tối ưu hệ thống. Điểm đột phá lớn nhất giúp mẫu card này nổi bật hoàn toàn trên thị",
+      "en": "Mods have honored GIGABYTE AORUS GeForce RTX 5070 Ti INFINITY as a new standard in both aesthetics and system optimization. The biggest breakthrough helps this card model stand out completely in the market"
+    },
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "581f1fc015391434": {
+    "title": {
+      "vi": "Vì sao mã QR đen trắng luôn vượt trội hơn mã có màu?",
+      "en": "Why are black and white QR codes always superior to colored codes?"
+    },
+    "summary": {
+      "vi": "Dù việc thêm màu sắc giúp thiết kế bắt mắt hơn, nhưng mã QR đen trắng vẫn là lựa chọn tối ưu cho người quét.",
+      "en": "Although adding color makes the design more eye-catching, black and white QR codes are still the optimal choice for scanners."
+    },
+    "translated": {
+      "en": "machine"
+    }
   }
 }
