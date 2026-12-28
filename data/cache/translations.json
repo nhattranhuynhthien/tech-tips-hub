@@ -18016,5 +18016,161 @@
     "translated": {
       "en": "machine"
     }
+  },
+  "d0d5a3e6a3e7cf3e": {
+    "title": {
+      "en": "iximiuz Labs Is Ending Its Lifetime Plan on December 31, and You Can Still Get It for 20% Less",
+      "vi": "iximiuz Labs sẽ kết thúc kế hoạch trọn đời vào ngày 31 tháng 12 và bạn vẫn có thể nhận được nó với mức giá thấp hơn 20%"
+    },
+    "summary": {
+      "en": "Reading about Linux and Kubernetes only takes you so far. iximiuz Labs gives you real machines to break and fix, and you have until December 31 to pay once and keep access. Highly recommended.",
+      "vi": "Đọc về Linux và Kubernetes chỉ đưa bạn đi xa hơn. iximiuz Labs cung cấp cho bạn những cỗ máy thực sự để phá vỡ và sửa chữa, đồng thời bạn có thời hạn đến ngày 31 tháng 12 để thanh toán một lần và tiếp tục truy cập. Rất khuyến khích."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "a92ed5e6d98d0905": {
+    "title": {
+      "en": "My favorite tips and tricks for new AirPods users",
+      "vi": "Mẹo và thủ thuật yêu thích của tôi dành cho người dùng AirPods mới"
+    },
+    "summary": {
+      "en": "AirPods Pro 3 and AirPods 5 were some of the most popular Christmas gifts this year. We saw aggressive discounts throughout the holiday season, which led to a ton of people unwrapping AirPods over the last couple of weeks. Here are a few of my top tips and tricks for new AirPods…",
+      "vi": "AirPods Pro 3 và AirPods 5 là một trong những món quà Giáng sinh phổ biến nhất năm nay. Chúng tôi đã thấy các đợt giảm giá mạnh mẽ trong suốt kỳ nghỉ lễ, dẫn đến rất nhiều người đã mở gói AirPods trong vài tuần qua. Dưới đây là một số mẹo và thủ thuật hàng đầu của tôi dành cho AirPods mới…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "1b97941887982cc9": {
+    "title": {
+      "en": "My MX Master 4 is even better now with this TextSniper shortcut",
+      "vi": "MX Master 4 của tôi bây giờ thậm chí còn tốt hơn với phím tắt TextSniper này"
+    },
+    "summary": {
+      "en": "Though it took me a while to give TextSniper a try, pairing it with a dedicated button on my MX Master 4 made copying text on my Mac a whole lot easier. Here’s how I set it up.",
+      "vi": "Mặc dù tôi phải mất một thời gian mới dùng thử TextSniper, nhưng việc ghép nối nó với một nút chuyên dụng trên MX Master 4 đã giúp việc sao chép văn bản trên máy Mac của tôi dễ dàng hơn rất nhiều. Đây là cách tôi thiết lập nó."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "c2cafde7a2e6b0d3": {
+    "title": {
+      "en": "Claude’s desktop app had a hidden tool capable of collecting extensive details about your PC",
+      "vi": "Ứng dụng dành cho máy tính để bàn của Claude có một công cụ ẩn có khả năng thu thập thông tin chi tiết về PC của bạn"
+    },
+    "summary": {
+      "en": "The tool was reportedly intended to catch account farms and Claude access resellers.",
+      "vi": "Công cụ này được cho là nhằm mục đích bắt các trang trại tài khoản và truy cập vào các đại lý của Claude."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "72532303c9b90b17": {
+    "title": {
+      "en": "Microsoft to disable Exchange Online basic auth by default in January",
+      "vi": "Microsoft sẽ tắt tính năng xác thực cơ bản của Exchange Online theo mặc định vào tháng 1"
+    },
+    "summary": {
+      "en": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027.",
+      "vi": "Microsoft cảnh báo khách hàng rằng họ sẽ bắt đầu tắt xác thực cơ bản SMTP cho Exchange Online theo mặc định vào cuối tháng 1 năm 2027."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "eb92f4eb7f0c99f7": {
+    "title": {
+      "en": "ChatGPT now lets you prototype iPhone apps right on your iPhone",
+      "vi": "ChatGPT hiện cho phép bạn tạo nguyên mẫu ứng dụng iPhone ngay trên iPhone của mình"
+    },
+    "summary": {
+      "en": "OpenAI has added live iPhone and iPad app previews to Codex Cloud. You can now describe an app in ChatGPT on your iPhone, try it out, and ask for changes without touching a Mac.",
+      "vi": "OpenAI đã thêm bản xem trước ứng dụng iPhone và iPad trực tiếp vào Codex Cloud. Giờ đây, bạn có thể mô tả ứng dụng trong ChatGPT trên iPhone của mình, dùng thử và yêu cầu thay đổi mà không cần chạm vào máy Mac."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "cbbeb6328f47b655": {
+    "title": {
+      "en": "Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations",
+      "vi": "Anthropic vô hiệu hóa thử nghiệm kiểm tra thiết bị Claude Desktop ẩn sau cáo buộc 'phần mềm gián điệp'"
+    },
+    "summary": {
+      "en": "Anthropic has disabled Umber Finch, a hidden telemetry component bundled in Claude Desktop that could generate a 136-field report covering hardware identifiers, TPM and Secure Boot status, proxy and port data, and a tally of keyboard and mouse input. Addy Osmani says it was a…",
+      "vi": "Anthropic đã vô hiệu hóa Umber Finch, một thành phần đo từ xa ẩn được tích hợp trong Claude Desktop có thể tạo báo cáo 136 trường bao gồm số nhận dạng phần cứng, TPM và trạng thái Khởi động an toàn, dữ liệu proxy và cổng cũng như kiểm đếm đầu vào bàn phím và chuột. Addy Osmani nói rằng đó là…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "c9ea186031fdcc4b": {
+    "title": {
+      "en": "China calls for ‘international cooperation’ in new all-encompassing 81-article law",
+      "vi": "Trung Quốc kêu gọi 'hợp tác quốc tế' trong luật 81 điều mới"
+    },
+    "summary": {
+      "en": "China's top legislators set to review a sweeping AI law draft that hopes to unify existing rules, create an oversight body, and set tiered safety standards for domestic and foreign AI. The law is expected to pass next year.",
+      "vi": "Các nhà lập pháp hàng đầu của Trung Quốc chuẩn bị xem xét dự thảo luật AI sâu rộng với hy vọng thống nhất các quy tắc hiện có, tạo ra một cơ quan giám sát và đặt ra các tiêu chuẩn an toàn theo cấp độ cho AI trong và ngoài nước. Dự luật này dự kiến ​​sẽ được thông qua vào năm tới."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "7300b8df369ef7cd": {
+    "title": {
+      "en": "I Made Kitty Terminal Behave Like Guake and Quake",
+      "vi": "Tôi đã khiến thiết bị đầu cuối Kitty hoạt động giống như Guake và Quake"
+    },
+    "summary": {
+      "en": "Kitty is so freaking versatile. What can it not do? Drop down terminal? Absolutely.",
+      "vi": "Kitty thật đa năng. Nó không thể làm gì? Thả thiết bị đầu cuối xuống? Tuyệt đối."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "1f69a074d8cf2cf1": {
+    "title": {
+      "en": "I Built an AI Agent for Blender. Then the Phone Rang.",
+      "vi": "Tôi đã xây dựng Tác nhân AI cho Blender. Rồi điện thoại reo."
+    },
+    "summary": {
+      "en": "I’ve got a mechanic under a car, and I need him to answer the phone. I can type that sentence a",
+      "vi": "Tôi có một người thợ sửa xe ô tô và tôi cần anh ta trả lời điện thoại. Tôi có thể gõ câu đó một"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "cd8d04d0f8eb0ee5": {
+    "title": {
+      "vi": "Cách dùng AI tự động dựng clip du lịch trên DaVinci Resolve Studio",
+      "en": "How to use AI to automatically edit travel clips on DaVinci Resolve Studio"
+    },
+    "summary": {
+      "vi": "Mình kết hợp Grok Bot, Grok Build với DaVinci Resolve Studio trên Mac qua Python Scripting API để giao cho AI tự dựng nguyên một timeline hoàn chỉnh từ kho 598 ảnh và video chuyến Hè Mỹ 2024 thành",
+      "en": "I combined Grok Bot, Grok Build with DaVinci Resolve Studio on Mac via Python Scripting API to let the AI ​​build a complete timeline from a warehouse of 598 photos and videos of the 2024 American Summer trip into"
+    },
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "0d9d6b3835e35b9e": {
+    "title": {
+      "vi": "Nvidia mở rộng kinh doanh ngoài lĩnh vực chip AI",
+      "en": "Nvidia expands business beyond AI chips"
+    },
+    "summary": {
+      "vi": "Bên cạnh việc cung cấp chip, Nvidia đang tìm cách tham gia sâu hơn vào thị trường AI, nơi nhiều khách hàng của hãng đang cạnh tranh.",
+      "en": "Besides providing chips, Nvidia is looking to participate more deeply in the AI ​​market, where many of its customers are competing."
+    },
+    "translated": {
+      "en": "machine"
+    }
   }
 }
