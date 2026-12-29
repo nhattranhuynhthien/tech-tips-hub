@@ -4949,7 +4949,7 @@
   },
   "894d433d31857751": {
     "id": "894d433d31857751",
-    "slug": "inftylab-894d43",
+    "slug": "doi-thoai-voi-inftylab-triet-ly-san-pham-cua-doi-ngu-thiet-k-894d43",
     "url": "https://sspai.com/post/121807",
     "source": {
       "id": "sspai-cn",
@@ -4964,13 +4964,13 @@
     "original_lang": "zh-CN",
     "title": {
       "zh-CN": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
-      "vi": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
-      "en": "对话 INFTYLAB：一个「设计师团队」的产品哲学"
+      "vi": "Đối thoại với INFTYLAB: Triết lý sản phẩm của “đội ngũ thiết kế”",
+      "en": "Dialogue with INFTYLAB: The product philosophy of a “designer team”"
     },
     "summary": {
       "zh-CN": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。 查看全文",
-      "vi": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。 查看全文",
-      "en": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。 查看全文"
+      "vi": "Trao đổi với INFTYLAB về cách họ xem sự cân bằng giữa thiết kế và chức năng cũng như cách họ đưa ra lựa chọn giữa \"theo đuổi cái đẹp\" và \"đáp ứng nhu cầu của người dùng\". Xem toàn văn",
+      "en": "Talk to INFTYLAB about how they view the balance between design and functionality, and how they make a choice between \"pursuing beauty\" and \"meeting user needs.\" View full text"
     },
     "categories": [
       "dev"
@@ -4981,12 +4981,8 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false,
-      "en": false
-    },
-    "translate_attempts": {
-      "vi": 1,
-      "en": 1
+      "vi": "machine",
+      "en": "machine"
     }
   },
   "423a5ee67e1cc391": {
@@ -5044,11 +5040,11 @@
     "original_lang": "en",
     "title": {
       "en": "Samsung’s Tips app shows off One UI 9.5’s text copying and one-tap framing tools before they work",
-      "vi": "Samsung’s Tips app shows off One UI 9.5’s text copying and one-tap framing tools before they work"
+      "vi": "Ứng dụng Tips của Samsung khoe các công cụ sao chép văn bản và đóng khung một chạm của One UI 9.5 trước khi chúng hoạt động"
     },
     "summary": {
       "en": "We spotted both tools in One UI 9.5 code last month, and they still look tied to the Galaxy S27.",
-      "vi": "We spotted both tools in One UI 9.5 code last month, and they still look tied to the Galaxy S27."
+      "vi": "Chúng tôi đã phát hiện cả hai công cụ này trong mã One UI 9.5 vào tháng trước và chúng có vẻ vẫn gắn liền với Galaxy S27."
     },
     "categories": [
       "android",
@@ -5060,10 +5056,42 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
+      "vi": "machine"
+    }
+  },
+  "9a6ff3a1147542c5": {
+    "id": "9a6ff3a1147542c5",
+    "slug": "new-video-preview-shows-how-one-ui-95s-text-extraction-upgra-9a6ff3",
+    "url": "https://www.androidauthority.com/one-ui-9-5-suggest-framing-multi-select-text-extraction-3750736",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
     },
-    "translate_attempts": {
-      "vi": 1
+    "author": "Karandeep Singh Oberoi",
+    "published_at": "2026-12-29T19:13:02+00:00",
+    "fetched_at": "2026-12-29T21:19:26.712938+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "New video preview shows how One UI 9.5’s text extraction upgrades work",
+      "vi": "Bản xem trước video mới cho thấy cách hoạt động của nâng cấp trích xuất văn bản của One UI 9.5"
+    },
+    "summary": {
+      "en": "Samsung's own Tips app offers an early look at the two unreleased features.",
+      "vi": "Ứng dụng Mẹo riêng của Samsung cung cấp cái nhìn sớm về hai tính năng chưa được phát hành."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
     }
   },
   "77e32da8e58573a6": {
@@ -9847,11 +9875,11 @@
     "original_lang": "en",
     "title": {
       "en": "A guide to Congress’ big plans for Big Tech",
-      "vi": "A guide to Congress’ big plans for Big Tech"
+      "vi": "Hướng dẫn về các kế hoạch lớn của Quốc hội dành cho Big Tech"
     },
     "summary": {
       "en": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears…",
-      "vi": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears…"
+      "vi": "Đảng Dân chủ đã bàn một ván bài lớn trong cuộc bầu cử giữa nhiệm kỳ năm 2026 về quy định Công nghệ lớn và AI. Đến ngày 3 tháng 1, họ sẽ có cơ hội thực hiện những kế hoạch đó. Cuộc bầu cử bị chi phối bởi thông điệp về trách nhiệm giải trình và khả năng chi trả, một số trong đó có liên quan đến nỗi sợ hãi…"
     },
     "categories": [
       "ai"
@@ -9862,10 +9890,81 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
+      "vi": "machine"
+    }
+  },
+  "b699089abf39ca8a": {
+    "id": "b699089abf39ca8a",
+    "slug": "hidden-claude-code-data-collector-used-on-less-than-10-of-us-b69908",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users",
+    "source": {
+      "id": "bleepingcomputer",
+      "name": "BleepingComputer",
+      "site_url": "https://www.bleepingcomputer.com",
+      "kind": "news",
+      "content_type": "article"
     },
-    "translate_attempts": {
-      "vi": 1
+    "author": "Bill Toulas",
+    "published_at": "2026-12-29T14:43:10+00:00",
+    "fetched_at": "2026-12-29T21:19:26.712938+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Hidden Claude Code data collector used on less than 10% of users",
+      "vi": "Trình thu thập dữ liệu Claude Code ẩn được sử dụng trên ít hơn 10% người dùng"
+    },
+    "summary": {
+      "en": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test.",
+      "vi": "Anthropic xác nhận rằng họ đã loại bỏ cơ chế lấy dấu vân tay của thiết bị trong Claude Desktop và đang xóa tất cả dữ liệu được thu thập trong quá trình thử nghiệm."
+    },
+    "categories": [
+      "ai",
+      "dev"
+    ],
+    "tags": [
+      "claude"
+    ],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "2635e1271708ede3": {
+    "id": "2635e1271708ede3",
+    "slug": "how-to-watch-the-new-years-eve-ball-drop-for-free-on-apple-t-2635e1",
+    "url": "https://9to5mac.com/2026/12/29/watch-new-years-eve-ball-drop-free-apple-tv-iphone-ipad",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Zac Hall",
+    "published_at": "2026-12-29T20:00:35+00:00",
+    "fetched_at": "2026-12-29T21:19:26.712938+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "How to watch the New Year’s Eve ball drop for free on Apple TV, iPhone, and iPad",
+      "vi": "Cách xem thả bóng giao thừa miễn phí trên Apple TV, iPhone, iPad"
+    },
+    "summary": {
+      "en": "You can watch the New Year’s Eve ball drop in Times Square for free on Apple TV, iPhone, and iPad. The commercial-free webcast starts at 6 p.m. ET on Thursday, December 31, and runs until 12:15 a.m. ET on January 1.",
+      "vi": "Bạn có thể xem lễ thả bóng giao thừa ở Quảng trường Thời đại miễn phí trên Apple TV, iPhone và iPad. Webcast không có quảng cáo bắt đầu lúc 6 giờ chiều. ET vào Thứ Năm, ngày 31 tháng 12 và kéo dài đến 12:15 sáng theo giờ ET vào ngày 1 tháng 1."
+    },
+    "categories": [
+      "ios",
+      "macos"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
     }
   },
   "009d89703dd91abd": {
@@ -18677,11 +18776,11 @@
     "original_lang": "en",
     "title": {
       "en": "Linux man-pages Future is Uncertain as Maintainer Stops Work Due to Lack of Funding",
-      "vi": "Linux man-pages Future is Uncertain as Maintainer Stops Work Due to Lack of Funding"
+      "vi": "Trang web Linux Tương lai không chắc chắn khi người bảo trì ngừng hoạt động do thiếu kinh phí"
     },
     "summary": {
       "en": "It's a shame on big tech that they can make billions off Linux but won't help out the Linux man-pages community project everyone depends on.",
-      "vi": "It's a shame on big tech that they can make billions off Linux but won't help out the Linux man-pages community project everyone depends on."
+      "vi": "Thật đáng xấu hổ cho các ông lớn công nghệ khi họ có thể kiếm được hàng tỷ đô la từ Linux nhưng lại không giúp ích được gì cho dự án cộng đồng trang web Linux mà mọi người đều phụ thuộc vào."
     },
     "categories": [
       "linux"
@@ -18692,10 +18791,42 @@
     "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
+      "vi": "machine"
+    }
+  },
+  "1feba13b3bf5f8f2": {
+    "id": "1feba13b3bf5f8f2",
+    "slug": "13-best-foss-linux-apps-i-came-across-in-2026-1feba1",
+    "url": "https://feed.itsfoss.com/link/24361/17578361/best-foss-linux-apps-2026",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
     },
-    "translate_attempts": {
-      "vi": 1
+    "author": "Sourav Rudra",
+    "published_at": "2026-12-29T14:09:45+00:00",
+    "fetched_at": "2026-12-29T21:19:26.712938+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "13 Best FOSS Linux Apps I Came Across in 2026",
+      "vi": "13 ứng dụng FOSS Linux tốt nhất mà tôi đã xem qua năm 2026"
+    },
+    "summary": {
+      "en": "From a new email client to new office suite, here are the FOSS apps for Linux desktop we discovered in 2026.",
+      "vi": "Từ ứng dụng email mới đến bộ ứng dụng văn phòng mới, đây là các ứng dụng FOSS dành cho máy tính để bàn Linux mà chúng tôi đã phát hiện vào năm 2026."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
     }
   },
   "340e1aa795d29d5c": {
@@ -19609,11 +19740,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "Cách Discord viết lại app bằng Rust: bài học nằm ở cái công tắc trong Cài đặt",
-      "en": "Cách Discord viết lại app bằng Rust: bài học nằm ở cái công tắc trong Cài đặt"
+      "en": "How Discord rewrote its app in Rust: the lesson is in the switch in Settings"
     },
     "summary": {
       "vi": "Mở Discord trên một máy chơi game tầm trung, để nó chạy nền với vài server và một kênh thoại, Task Manager có thể báo mức tiêu thụ hơn 700MB RAM thậm chí có lúc chạm mức gigabyte. Tuần này, người",
-      "en": "Mở Discord trên một máy chơi game tầm trung, để nó chạy nền với vài server và một kênh thoại, Task Manager có thể báo mức tiêu thụ hơn 700MB RAM thậm chí có lúc chạm mức gigabyte. Tuần này, người"
+      "en": "Opening Discord on a mid-range gaming console, leaving it running in the background with a few servers and a voice channel, Task Manager can report consuming more than 700MB of RAM, sometimes even reaching gigabytes. This week, people"
     },
     "categories": [
       "hardware"
@@ -19624,10 +19755,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": false
-    },
-    "translate_attempts": {
-      "en": 1
+      "en": "machine"
     }
   },
   "d5d383be6d2d90ea": {
@@ -24856,11 +24984,11 @@
     "original_lang": "vi",
     "title": {
       "vi": "Hai thủ phạm khiến ứng dụng Samsung Galaxy liên tục tải lại từ đầu",
-      "en": "Hai thủ phạm khiến ứng dụng Samsung Galaxy liên tục tải lại từ đầu"
+      "en": "Two culprits cause the Samsung Galaxy app to constantly reload from the beginning"
     },
     "summary": {
       "vi": "Việc tắt một tính năng tối ưu bộ nhớ RAM lại giúp hạn chế tải lại ứng dụng trên Samsung Galaxy.",
-      "en": "Việc tắt một tính năng tối ưu bộ nhớ RAM lại giúp hạn chế tải lại ứng dụng trên Samsung Galaxy."
+      "en": "Turning off a RAM memory optimization feature helps limit application reloads on Samsung Galaxy."
     },
     "categories": [
       "android",
@@ -24872,10 +25000,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": false
-    },
-    "translate_attempts": {
-      "en": 1
+      "en": "machine"
     }
   },
   "db85abacb121d037": {
@@ -30352,6 +30477,41 @@
     },
     "categories": [
       "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "f5dac1297e75aff6": {
+    "id": "f5dac1297e75aff6",
+    "slug": "premium-build-atlas-eyrie-building-a-boutique-home-server-wi-f5dac1",
+    "url": "https://www.tomshardware.com/desktops/pc-building/premium-build-atlas-eyrie-building-a-boutique-home-server-with-consumer-components",
+    "source": {
+      "id": "tomshardware",
+      "name": "Tom's Hardware",
+      "site_url": "https://www.tomshardware.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Niels Broekhuijsen",
+    "published_at": "2026-12-29T15:30:19+00:00",
+    "fetched_at": "2026-12-29T21:19:26.712938+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Premium Build: Atlas’ Eyrie – building a boutique home server with consumer components",
+      "vi": "Bản dựng cao cấp: Atlas’ Eyrie – xây dựng một máy chủ gia đình nhỏ với các thành phần dành cho người tiêu dùng"
+    },
+    "summary": {
+      "en": "Somebody once gave me free will, and it was universally agreed that this was a bad idea.",
+      "vi": "Ai đó đã từng cho tôi quyền tự do ý chí và mọi người đều đồng ý rằng đây là một ý tưởng tồi."
+    },
+    "categories": [
+      "hardware"
     ],
     "tags": [],
     "difficulty": "medium",
