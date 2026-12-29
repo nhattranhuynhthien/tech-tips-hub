@@ -1,11 +1,5 @@
 [
   {
-    "id": "ccdc7911c6acd0c2",
-    "title": "Các tổ chức của Pháp đang nỗ lực xây dựng giải pháp thay thế Jira và hợp lưu",
-    "featured_at": "2026-12-14T08:03:39.834777+00:00",
-    "date": "2026-12-14"
-  },
-  {
     "id": "8c3d78a6b6f93782",
     "title": "9 công cụ máy tính để bàn nhỏ sẽ dạy bạn lập trình thực sự 🛠️",
     "featured_at": "2026-12-15T05:22:43.744160+00:00",
@@ -88,5 +82,11 @@
     "title": "YourFlix mang đến cho bộ sưu tập phim địa phương của bạn một giao diện máy chủ đa phương tiện, trừ máy chủ",
     "featured_at": "2026-12-28T02:56:37.971524+00:00",
     "date": "2026-12-28"
+  },
+  {
+    "id": "d0d5a3e6a3e7cf3e",
+    "title": "iximiuz Labs sẽ kết thúc kế hoạch trọn đời vào ngày 31 tháng 12 và bạn vẫn có thể nhận được nó với mức giá thấp hơn 20%",
+    "featured_at": "2026-12-29T04:42:55.605861+00:00",
+    "date": "2026-12-29"
   }
 ]

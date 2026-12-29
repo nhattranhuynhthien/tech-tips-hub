@@ -18172,5 +18172,89 @@
     "translated": {
       "en": "machine"
     }
+  },
+  "423a5ee67e1cc391": {
+    "title": {
+      "zh-CN": "英国前内阁大臣用 AI 开发“末日应用”，指导民众应对突发事件如何做好准备",
+      "vi": "Cựu bộ trưởng nội các Anh dùng AI phát triển “ứng dụng ngày tận thế” hướng dẫn người dân cách chuẩn bị cho tình huống khẩn cấp",
+      "en": "Former British cabinet minister uses AI to develop \"doomsday application\" to guide people on how to prepare for emergencies"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 29 日消息，当地时间 28 日，据英国《卫报》报道，出于对网络攻击日益频繁的担忧，英国前内阁大臣达伦 · 琼斯 开发了一款“末日应用” ，列出民众应对突发事件需要做的各项准备。 曾任英国前首相基尔 · 斯塔默首席秘书的琼斯介绍，自己借助 AI 工具， 只花了几个小时 就开发出这款应用，帮助民众列购物清单、逐项完成准备工作，以应对自然灾害、网络攻击或停电。 琼斯是布里斯托尔西北选区议员，开发应用的灵感来自英国政府发起的“做好准备”（Be…",
+      "vi": "Tin tức IT House ngày 29/12, giờ địa phương ngày 28, theo báo cáo \"Guardian\" của Anh, trước lo ngại về các cuộc tấn công mạng ngày càng thường xuyên, cựu bộ trưởng nội các Anh Darren Jones đã phát triển một \"ứng dụng ngày tận thế\" để liệt kê những bước chuẩn bị mà mọi người cần thực hiện để ứng phó với các trường hợp…",
+      "en": "IT House news on December 29, local time on the 28th, according to the British \"Guardian\" report, out of concern about the increasingly frequent cyber attacks, former British cabinet minister Darren Jones developed a \"doomsday app\" to list the preparations that people need to make in response to emergencies. Jones…"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "eeb17b45907e720f": {
+    "title": {
+      "zh-CN": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
+      "vi": "App+1｜LightLog: Đưa thông tin và nhật ký vào điện thoại di động của bạn, dành cho những ai yêu thích chụp ảnh phim",
+      "en": "App+1｜LightLog: Put information and logs into your mobile phone, for those who love film photography"
+    },
+    "summary": {
+      "zh-CN": "我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。 查看全文",
+      "vi": "Ban đầu tôi chỉ muốn hiểu lại \"nhiếp ảnh\" là gì. Sau rất nhiều lần đắn đo, tôi thực sự đã xây dựng được toàn bộ ứng dụng. Xem toàn văn",
+      "en": "Originally I just wanted to re-understand what \"photography\" is all about. After a lot of fussing, I actually built an entire app. View full text"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "6d30b833ec75d5da": {
+    "title": {
+      "en": "Check if Claude Desktop's hidden device check ran on your computer",
+      "vi": "Kiểm tra xem tính năng kiểm tra thiết bị ẩn của Claude Desktop có chạy trên máy tính của bạn không"
+    },
+    "summary": {
+      "en": "Discussion on Hacker News (786 points, 282 comments).",
+      "vi": "Thảo luận về Hacker News (786 điểm, 282 bình luận)."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "6aa6cb479326da25": {
+    "title": {
+      "en": "Dolphin’s latest update fixes broken graphics and adds hotkey support",
+      "vi": "Bản cập nhật mới nhất của Dolphin sửa lỗi đồ họa và thêm hỗ trợ phím nóng"
+    },
+    "summary": {
+      "en": "Your GameCube and Wii games can finally look right again.",
+      "vi": "Trò chơi GameCube và Wii của bạn cuối cùng cũng có thể trông như cũ."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "038818db1cadb52e": {
+    "title": {
+      "en": "Linux music widget CoverGloobus recreated as a GNOME extension",
+      "vi": "Tiện ích âm nhạc Linux CoverGloobus được tạo lại dưới dạng tiện ích mở rộng Gnome"
+    },
+    "summary": {
+      "en": "If you were using Ubuntu in the early 2010s you might remember CoverGloobus, a themeable widget that put album art, player controls and track info on the desktop. Well, now it’s back – kinda. Platter revives it as a GNOME Shell extension with 82 classic themes bundled inside…",
+      "vi": "Nếu bạn đang sử dụng Ubuntu vào đầu những năm 2010, bạn có thể nhớ CoverGloobus, một tiện ích có chủ đề đặt ảnh bìa album, điều khiển trình phát và thông tin bản nhạc trên màn hình. Chà, bây giờ nó đã trở lại - đại loại thế. Platter hồi sinh nó dưới dạng tiện ích mở rộng Gnome Shell với 82 chủ đề cổ điển được gói bên…"
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "098198d513f94b35": {
+    "title": {
+      "en": "I Evolved Prompts on Google Cloud, and a Single Reflection Did Just as Well",
+      "vi": "Tôi đã phát triển lời nhắc trên Google Cloud và một phản ánh duy nhất cũng hoạt động tốt như vậy"
+    },
+    "summary": {
+      "en": "I spent about $60 testing evolutionary algorithms on Gemini prompts (in both English and Portuguese).",
+      "vi": "Tôi đã chi khoảng 60 đô la để thử nghiệm các thuật toán tiến hóa theo lời nhắc của Song Tử (bằng cả tiếng Anh và tiếng Bồ Đào Nha)."
+    },
+    "translated": {
+      "vi": "machine"
+    }
   }
 }

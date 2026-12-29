@@ -4983,6 +4983,44 @@
     },
     "hidden": false
   },
+  "423a5ee67e1cc391": {
+    "id": "423a5ee67e1cc391",
+    "slug": "cuu-bo-truong-noi-cac-anh-dung-ai-phat-trien-ung-dung-ngay-t-423a5e",
+    "url": "https://www.ithome.com/1/049/006.htm",
+    "source": {
+      "id": "ithome-cn",
+      "name": "IT之家",
+      "site_url": "https://www.ithome.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-29T04:25:17+00:00",
+    "fetched_at": "2026-12-29T04:42:14.731540+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "英国前内阁大臣用 AI 开发“末日应用”，指导民众应对突发事件如何做好准备",
+      "vi": "Cựu bộ trưởng nội các Anh dùng AI phát triển “ứng dụng ngày tận thế” hướng dẫn người dân cách chuẩn bị cho tình huống khẩn cấp",
+      "en": "Former British cabinet minister uses AI to develop \"doomsday application\" to guide people on how to prepare for emergencies"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 29 日消息，当地时间 28 日，据英国《卫报》报道，出于对网络攻击日益频繁的担忧，英国前内阁大臣达伦 · 琼斯 开发了一款“末日应用” ，列出民众应对突发事件需要做的各项准备。 曾任英国前首相基尔 · 斯塔默首席秘书的琼斯介绍，自己借助 AI 工具， 只花了几个小时 就开发出这款应用，帮助民众列购物清单、逐项完成准备工作，以应对自然灾害、网络攻击或停电。 琼斯是布里斯托尔西北选区议员，开发应用的灵感来自英国政府发起的“做好准备”（Be…",
+      "vi": "Tin tức IT House ngày 29/12, giờ địa phương ngày 28, theo báo cáo \"Guardian\" của Anh, trước lo ngại về các cuộc tấn công mạng ngày càng thường xuyên, cựu bộ trưởng nội các Anh Darren Jones đã phát triển một \"ứng dụng ngày tận thế\" để liệt kê những bước chuẩn bị mà mọi người cần thực hiện để ứng phó với các trường hợp…",
+      "en": "IT House news on December 29, local time on the 28th, according to the British \"Guardian\" report, out of concern about the increasingly frequent cyber attacks, former British cabinet minister Darren Jones developed a \"doomsday app\" to list the preparations that people need to make in response to emergencies. Jones…"
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
   "7b79f8be4c63a7e9": {
     "id": "7b79f8be4c63a7e9",
     "slug": "schedule-meetings-with-a-default-5-minute-buffer-in-google-c-7b79f8",
@@ -10337,6 +10375,44 @@
     },
     "categories": [
       "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.3,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "eeb17b45907e720f": {
+    "id": "eeb17b45907e720f",
+    "slug": "app1lightlog-dua-thong-tin-va-nhat-ky-vao-dien-thoai-di-dong-eeb17b",
+    "url": "https://sspai.com/post/120982",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "JasonGO",
+    "published_at": "2026-12-29T02:39:23+00:00",
+    "fetched_at": "2026-12-29T04:42:14.731540+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
+      "vi": "App+1｜LightLog: Đưa thông tin và nhật ký vào điện thoại di động của bạn, dành cho những ai yêu thích chụp ảnh phim",
+      "en": "App+1｜LightLog: Put information and logs into your mobile phone, for those who love film photography"
+    },
+    "summary": {
+      "zh-CN": "我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。 查看全文",
+      "vi": "Ban đầu tôi chỉ muốn hiểu lại \"nhiếp ảnh\" là gì. Sau rất nhiều lần đắn đo, tôi thực sự đã xây dựng được toàn bộ ứng dụng. Xem toàn văn",
+      "en": "Originally I just wanted to re-understand what \"photography\" is all about. After a lot of fussing, I actually built an entire app. View full text"
+    },
+    "categories": [
+      "dev"
     ],
     "tags": [],
     "difficulty": "medium",
@@ -18216,10 +18292,10 @@
       "vi": "machine"
     }
   },
-  "c80c5fcac2e3fe98": {
-    "id": "c80c5fcac2e3fe98",
-    "slug": "euro-office-the-onlyoffice-fork-now-has-a-desktop-app-c80c5f",
-    "url": "https://www.omgubuntu.co.uk/2026/11/euro-office-desktop-apps-nextcloud",
+  "038818db1cadb52e": {
+    "id": "038818db1cadb52e",
+    "slug": "linux-music-widget-covergloobus-recreated-as-a-gnome-extensi-038818",
+    "url": "https://www.omgubuntu.co.uk/2026/12/platter-covergloobus-gnome-extension",
     "source": {
       "id": "omgubuntu",
       "name": "OMG! Ubuntu!",
@@ -18228,24 +18304,25 @@
       "content_type": "article"
     },
     "author": "Joey Sneddon",
-    "published_at": "2026-11-13T20:14:18+00:00",
-    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
+    "published_at": "2026-12-29T01:14:12+00:00",
+    "fetched_at": "2026-12-29T04:42:14.731540+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Euro-Office, the ONLYOFFICE fork, now has a desktop app",
-      "vi": "Euro-Office, nhánh DUY NHẤT, hiện có ứng dụng dành cho máy tính để bàn"
+      "en": "Linux music widget CoverGloobus recreated as a GNOME extension",
+      "vi": "Tiện ích âm nhạc Linux CoverGloobus được tạo lại dưới dạng tiện ích mở rộng Gnome"
     },
     "summary": {
-      "en": "Euro-Office, the Nextcloud-backed fork of ONLYOFFICE, is now available to download and install on desktops as Nextcloud Office Desktop. Announced in March 2026, Euro-Office is a European-based alternative to Microsoft 365 and a fork of ONLYOFFICE. It’s currently something users…",
-      "vi": "Euro-Office, một nhánh của ONLYOFFICE được Nextcloud hỗ trợ, hiện có sẵn để tải xuống và cài đặt trên máy tính để bàn dưới dạng Nextcloud Office Desktop. Được công bố vào tháng 3 năm 2026, Euro-Office là một giải pháp thay thế cho Microsoft 365 có trụ sở tại Châu Âu và là một nhánh của ONLYOFFICE. Hiện tại nó là thứ…"
+      "en": "If you were using Ubuntu in the early 2010s you might remember CoverGloobus, a themeable widget that put album art, player controls and track info on the desktop. Well, now it’s back – kinda. Platter revives it as a GNOME Shell extension with 82 classic themes bundled inside…",
+      "vi": "Nếu bạn đang sử dụng Ubuntu vào đầu những năm 2010, bạn có thể nhớ CoverGloobus, một tiện ích có chủ đề đặt ảnh bìa album, điều khiển trình phát và thông tin bản nhạc trên màn hình. Chà, bây giờ nó đã trở lại - đại loại thế. Platter hồi sinh nó dưới dạng tiện ích mở rộng Gnome Shell với 82 chủ đề cổ điển được gói bên…"
     },
     "categories": [
-      "windows"
+      "linux",
+      "browser"
     ],
     "tags": [],
-    "difficulty": "medium",
-    "score": 1.26,
-    "howto": true,
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
@@ -18321,39 +18398,39 @@
       "vi": "machine"
     }
   },
-  "cbfa72c74089ca49": {
-    "id": "cbfa72c74089ca49",
-    "slug": "cach-khac-phuc-dien-thoai-samsung-chay-cham-sau-khi-len-one-cbfa72",
-    "url": "https://thanhnien.vn/cach-khac-phuc-dien-thoai-samsung-chay-cham-sau-khi-len-one-ui-9-185261208132846283.htm",
+  "c80c5fcac2e3fe98": {
+    "id": "c80c5fcac2e3fe98",
+    "slug": "euro-office-the-onlyoffice-fork-now-has-a-desktop-app-c80c5f",
+    "url": "https://www.omgubuntu.co.uk/2026/11/euro-office-desktop-apps-nextcloud",
     "source": {
-      "id": "thanhnien_tech",
-      "name": "Thanh Niên Công Nghệ",
-      "site_url": "https://thanhnien.vn/cong-nghe",
-      "kind": "news",
+      "id": "omgubuntu",
+      "name": "OMG! Ubuntu!",
+      "site_url": "https://www.omgubuntu.co.uk",
+      "kind": "tips",
       "content_type": "article"
     },
-    "author": null,
-    "published_at": "2026-12-08T07:42:00+00:00",
-    "fetched_at": "2026-12-08T08:18:48.204989+00:00",
-    "original_lang": "vi",
+    "author": "Joey Sneddon",
+    "published_at": "2026-11-13T20:14:18+00:00",
+    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
+    "original_lang": "en",
     "title": {
-      "vi": "Cách khắc phục điện thoại Samsung chạy chậm sau khi lên One UI 9",
-      "en": "How to fix slow Samsung phone after upgrading to One UI 9"
+      "en": "Euro-Office, the ONLYOFFICE fork, now has a desktop app",
+      "vi": "Euro-Office, nhánh DUY NHẤT, hiện có ứng dụng dành cho máy tính để bàn"
     },
     "summary": {
-      "vi": "Bạn cập nhật lên phiên bản One UI 9 thì máy bỗng nhiên chạy chậm hơn? Dưới đây là 5 bước an toàn giúp tăng tốc trở lại cho điện thoại Galaxy.",
-      "en": "When you update to One UI 9, your device suddenly runs slower? Below are 5 safe steps to help speed up your Galaxy phone again."
+      "en": "Euro-Office, the Nextcloud-backed fork of ONLYOFFICE, is now available to download and install on desktops as Nextcloud Office Desktop. Announced in March 2026, Euro-Office is a European-based alternative to Microsoft 365 and a fork of ONLYOFFICE. It’s currently something users…",
+      "vi": "Euro-Office, một nhánh của ONLYOFFICE được Nextcloud hỗ trợ, hiện có sẵn để tải xuống và cài đặt trên máy tính để bàn dưới dạng Nextcloud Office Desktop. Được công bố vào tháng 3 năm 2026, Euro-Office là một giải pháp thay thế cho Microsoft 365 có trụ sở tại Châu Âu và là một nhánh của ONLYOFFICE. Hiện tại nó là thứ…"
     },
     "categories": [
-      "android"
+      "windows"
     ],
     "tags": [],
     "difficulty": "medium",
-    "score": 1.2,
+    "score": 1.26,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": "machine"
+      "vi": "machine"
     }
   },
   "4a0c5ef92b4dd4d6": {
@@ -18427,6 +18504,41 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "cbfa72c74089ca49": {
+    "id": "cbfa72c74089ca49",
+    "slug": "cach-khac-phuc-dien-thoai-samsung-chay-cham-sau-khi-len-one-cbfa72",
+    "url": "https://thanhnien.vn/cach-khac-phuc-dien-thoai-samsung-chay-cham-sau-khi-len-one-ui-9-185261208132846283.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-08T07:42:00+00:00",
+    "fetched_at": "2026-12-08T08:18:48.204989+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Cách khắc phục điện thoại Samsung chạy chậm sau khi lên One UI 9",
+      "en": "How to fix slow Samsung phone after upgrading to One UI 9"
+    },
+    "summary": {
+      "vi": "Bạn cập nhật lên phiên bản One UI 9 thì máy bỗng nhiên chạy chậm hơn? Dưới đây là 5 bước an toàn giúp tăng tốc trở lại cho điện thoại Galaxy.",
+      "en": "When you update to One UI 9, your device suddenly runs slower? Below are 5 safe steps to help speed up your Galaxy phone again."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.2,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
     }
   },
   "340e1aa795d29d5c": {
@@ -20748,40 +20860,44 @@
       "vi": "machine"
     }
   },
-  "8c3d78a6b6f93782": {
-    "id": "8c3d78a6b6f93782",
-    "slug": "9-small-desktop-tools-to-build-that-will-teach-you-real-prog-8c3d78",
-    "url": "https://dev.to/akhourianmolkumar/9-small-desktop-tools-to-build-that-will-teach-you-real-programming-51o3",
+  "6d30b833ec75d5da": {
+    "id": "6d30b833ec75d5da",
+    "slug": "check-if-claude-desktops-hidden-device-check-ran-on-your-com-6d30b8",
+    "url": "https://github.com/LayoutXML/Umber-Finch-check",
     "source": {
-      "id": "devto_tips",
-      "name": "Dev.to Tutorials",
-      "site_url": "https://dev.to",
-      "kind": "tips",
+      "id": "hackernews",
+      "name": "Hacker News",
+      "site_url": "https://news.ycombinator.com",
+      "kind": "news",
       "content_type": "community"
     },
-    "author": "Akhouri Anmol Kumar",
-    "published_at": "2026-12-14T10:58:45+00:00",
-    "fetched_at": "2026-12-15T05:20:43.536223+00:00",
+    "author": "prototo3",
+    "published_at": "2026-12-28T20:36:56+00:00",
+    "fetched_at": "2026-12-29T04:42:14.731540+00:00",
     "original_lang": "en",
     "title": {
-      "en": "9 Small Desktop Tools to Build That Will Teach You Real Programming 🛠️",
-      "vi": "9 công cụ máy tính để bàn nhỏ sẽ dạy bạn lập trình thực sự 🛠️"
+      "en": "Check if Claude Desktop's hidden device check ran on your computer",
+      "vi": "Kiểm tra xem tính năng kiểm tra thiết bị ẩn của Claude Desktop có chạy trên máy tính của bạn không"
     },
     "summary": {
-      "en": "You've finished the tutorial. You've made the to-do list. Now you're staring at an empty folder",
-      "vi": "Bạn đã hoàn thành phần hướng dẫn. Bạn đã lập danh sách việc cần làm. Bây giờ bạn đang nhìn chằm chằm vào một thư mục trống"
+      "en": "Discussion on Hacker News (786 points, 282 comments).",
+      "vi": "Thảo luận về Hacker News (786 điểm, 282 bình luận)."
     },
     "categories": [
-      "dev"
+      "ai",
+      "security"
     ],
-    "tags": [],
+    "tags": [
+      "claude"
+    ],
     "difficulty": "medium",
-    "score": 1.12,
+    "score": 1.13,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    }
+    },
+    "hn_points": 786
   },
   "9a09e042a8a34060": {
     "id": "9a09e042a8a34060",
@@ -20997,6 +21113,41 @@
       "en": "machine"
     }
   },
+  "8c3d78a6b6f93782": {
+    "id": "8c3d78a6b6f93782",
+    "slug": "9-small-desktop-tools-to-build-that-will-teach-you-real-prog-8c3d78",
+    "url": "https://dev.to/akhourianmolkumar/9-small-desktop-tools-to-build-that-will-teach-you-real-programming-51o3",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "Akhouri Anmol Kumar",
+    "published_at": "2026-12-14T10:58:45+00:00",
+    "fetched_at": "2026-12-15T05:20:43.536223+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "9 Small Desktop Tools to Build That Will Teach You Real Programming 🛠️",
+      "vi": "9 công cụ máy tính để bàn nhỏ sẽ dạy bạn lập trình thực sự 🛠️"
+    },
+    "summary": {
+      "en": "You've finished the tutorial. You've made the to-do list. Now you're staring at an empty folder",
+      "vi": "Bạn đã hoàn thành phần hướng dẫn. Bạn đã lập danh sách việc cần làm. Bây giờ bạn đang nhìn chằm chằm vào một thư mục trống"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.12,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "3e19da2714e835c3": {
     "id": "3e19da2714e835c3",
     "slug": "my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-3e19da",
@@ -21026,44 +21177,6 @@
     "tags": [],
     "difficulty": "medium",
     "score": 1.12,
-    "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    }
-  },
-  "66a394c1c22b52bc": {
-    "id": "66a394c1c22b52bc",
-    "slug": "point-claude-code-at-a-local-model-with-ollama-in-its-own-wo-66a394",
-    "url": "https://dev.to/gabrielanhaia/point-claude-code-at-a-local-model-with-ollama-in-its-own-worktree-with-no-api-bill-3nf0",
-    "source": {
-      "id": "devto_tips",
-      "name": "Dev.to Tutorials",
-      "site_url": "https://dev.to",
-      "kind": "tips",
-      "content_type": "community"
-    },
-    "author": "Gabriel Anhaia",
-    "published_at": "2026-11-28T13:08:40+00:00",
-    "fetched_at": "2026-11-29T10:38:10.036066+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Point Claude Code at a Local Model With Ollama, in Its Own Worktree, With No API Bill",
-      "vi": "Hướng mã Claude vào mô hình cục bộ với Ollama, trong cây làm việc riêng của nó, không có hóa đơn API"
-    },
-    "summary": {
-      "en": "Ollama speaks Anthropic's Messages API since v0.14. Pull a coding model, map every model tier, fix the context window, test it in a throwaway worktree.",
-      "vi": "Ollama sử dụng API Tin nhắn của Anthropic kể từ phiên bản 0.14. Kéo một mô hình mã hóa, ánh xạ mọi tầng mô hình, sửa cửa sổ ngữ cảnh, kiểm tra nó trong một cây công việc dùng một lần."
-    },
-    "categories": [
-      "ai",
-      "dev"
-    ],
-    "tags": [
-      "claude"
-    ],
-    "difficulty": "medium",
-    "score": 1.1,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
@@ -21387,6 +21500,41 @@
       "vi": "machine"
     }
   },
+  "6aa6cb479326da25": {
+    "id": "6aa6cb479326da25",
+    "slug": "dolphins-latest-update-fixes-broken-graphics-and-adds-hotkey-6aa6cb",
+    "url": "https://www.androidauthority.com/dolphin-emulator-2612-snapdragon-graphics-fix-hotkeys-3750434",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Akshay Gangwar",
+    "published_at": "2026-12-29T03:23:10+00:00",
+    "fetched_at": "2026-12-29T04:42:14.731540+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Dolphin’s latest update fixes broken graphics and adds hotkey support",
+      "vi": "Bản cập nhật mới nhất của Dolphin sửa lỗi đồ họa và thêm hỗ trợ phím nóng"
+    },
+    "summary": {
+      "en": "Your GameCube and Wii games can finally look right again.",
+      "vi": "Trò chơi GameCube và Wii của bạn cuối cùng cũng có thể trông như cũ."
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.1,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "8d0aed6c596c9780": {
     "id": "8d0aed6c596c9780",
     "slug": "cai-dat-quyen-rieng-tu-giup-ngan-ung-dung-android-tu-y-bat-c-8d0aed",
@@ -21423,6 +21571,44 @@
       "en": "machine"
     }
   },
+  "66a394c1c22b52bc": {
+    "id": "66a394c1c22b52bc",
+    "slug": "point-claude-code-at-a-local-model-with-ollama-in-its-own-wo-66a394",
+    "url": "https://dev.to/gabrielanhaia/point-claude-code-at-a-local-model-with-ollama-in-its-own-worktree-with-no-api-bill-3nf0",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "Gabriel Anhaia",
+    "published_at": "2026-11-28T13:08:40+00:00",
+    "fetched_at": "2026-11-29T10:38:10.036066+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Point Claude Code at a Local Model With Ollama, in Its Own Worktree, With No API Bill",
+      "vi": "Hướng mã Claude vào mô hình cục bộ với Ollama, trong cây làm việc riêng của nó, không có hóa đơn API"
+    },
+    "summary": {
+      "en": "Ollama speaks Anthropic's Messages API since v0.14. Pull a coding model, map every model tier, fix the context window, test it in a throwaway worktree.",
+      "vi": "Ollama sử dụng API Tin nhắn của Anthropic kể từ phiên bản 0.14. Kéo một mô hình mã hóa, ánh xạ mọi tầng mô hình, sửa cửa sổ ngữ cảnh, kiểm tra nó trong một cây công việc dùng một lần."
+    },
+    "categories": [
+      "ai",
+      "dev"
+    ],
+    "tags": [
+      "claude"
+    ],
+    "difficulty": "medium",
+    "score": 1.1,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "44bbba50d547691a": {
     "id": "44bbba50d547691a",
     "slug": "toms-hardwares-ces-2027-awards-how-to-enter-your-product-44bbba",
@@ -21452,41 +21638,6 @@
     "tags": [],
     "difficulty": "medium",
     "score": 1.09,
-    "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    }
-  },
-  "00f3262e545e4404": {
-    "id": "00f3262e545e4404",
-    "slug": "run-any-pytorch-llm-natively-on-google-tpus-a-zero-to-hero-g-00f326",
-    "url": "https://dev.to/gde/run-any-pytorch-llm-natively-on-google-tpus-a-zero-to-hero-guide-to-torchtpu-part-1-3hj7",
-    "source": {
-      "id": "devto_tips",
-      "name": "Dev.to Tutorials",
-      "site_url": "https://dev.to",
-      "kind": "tips",
-      "content_type": "community"
-    },
-    "author": "Ahmed Elnaggar",
-    "published_at": "2026-12-04T13:39:33+00:00",
-    "fetched_at": "2026-12-04T19:14:27.826801+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Run Any PyTorch LLM Natively on Google TPUs: A Zero-to-Hero Guide to TorchTPU (Part 1)",
-      "vi": "Chạy bất kỳ PyTorch LLM nào nguyên bản trên Google TPU: Hướng dẫn Zero-to-Hero về TorchTPU (Phần 1)"
-    },
-    "summary": {
-      "en": "Run standard PyTorch and HuggingFace LLMs directly on Google Cloud TPUs using TorchTPU (torch.device('tpu')) with zero JAX wrappers. Includes execution mode benchmarks, MXU precision parity, bounded dynamism, and 36x faster StaticCache decoding on Colab TPU.",
-      "vi": "Chạy LLM PyTorch và HuggingFace tiêu chuẩn trực tiếp trên Google Cloud TPU bằng cách sử dụng TorchTPU (torch.device('tpu')) không có trình bao bọc JAX. Bao gồm các điểm chuẩn của chế độ thực thi, tính chẵn lẻ của độ chính xác MXU, tính năng động giới hạn và khả năng giải mã StaticCache nhanh hơn 36 lần trên Colab TPU."
-    },
-    "categories": [
-      "ai"
-    ],
-    "tags": [],
-    "difficulty": "medium",
-    "score": 1.1,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
@@ -21676,6 +21827,41 @@
     "reading_time_min": 1,
     "translated": {
       "en": "machine"
+    }
+  },
+  "00f3262e545e4404": {
+    "id": "00f3262e545e4404",
+    "slug": "run-any-pytorch-llm-natively-on-google-tpus-a-zero-to-hero-g-00f326",
+    "url": "https://dev.to/gde/run-any-pytorch-llm-natively-on-google-tpus-a-zero-to-hero-guide-to-torchtpu-part-1-3hj7",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "Ahmed Elnaggar",
+    "published_at": "2026-12-04T13:39:33+00:00",
+    "fetched_at": "2026-12-04T19:14:27.826801+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Run Any PyTorch LLM Natively on Google TPUs: A Zero-to-Hero Guide to TorchTPU (Part 1)",
+      "vi": "Chạy bất kỳ PyTorch LLM nào nguyên bản trên Google TPU: Hướng dẫn Zero-to-Hero về TorchTPU (Phần 1)"
+    },
+    "summary": {
+      "en": "Run standard PyTorch and HuggingFace LLMs directly on Google Cloud TPUs using TorchTPU (torch.device('tpu')) with zero JAX wrappers. Includes execution mode benchmarks, MXU precision parity, bounded dynamism, and 36x faster StaticCache decoding on Colab TPU.",
+      "vi": "Chạy LLM PyTorch và HuggingFace tiêu chuẩn trực tiếp trên Google Cloud TPU bằng cách sử dụng TorchTPU (torch.device('tpu')) không có trình bao bọc JAX. Bao gồm các điểm chuẩn của chế độ thực thi, tính chẵn lẻ của độ chính xác MXU, tính năng động giới hạn và khả năng giải mã StaticCache nhanh hơn 36 lần trên Colab TPU."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.1,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
     }
   },
   "8c89982bb4982b2b": {
@@ -40843,10 +41029,10 @@
     },
     "hidden": false
   },
-  "8b35e12d4490b90e": {
-    "id": "8b35e12d4490b90e",
-    "slug": "give-me-5-minutes-per-test-and-ill-show-you-if-it-can-fail-8b35e1",
-    "url": "https://dev.to/heinrichneb/my-ai-wrote-a-safety-check-it-stayed-green-without-the-feature-1749",
+  "098198d513f94b35": {
+    "id": "098198d513f94b35",
+    "slug": "i-evolved-prompts-on-google-cloud-and-a-single-reflection-di-098198",
+    "url": "https://dev.to/gde/i-evolved-prompts-on-google-cloud-and-a-single-reflection-did-just-as-well-3mb5",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -40854,24 +41040,26 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Heinrich Neb",
-    "published_at": "2026-11-28T07:00:00+00:00",
-    "fetched_at": "2026-11-28T21:01:51.693380+00:00",
+    "author": "Ícaro Marcelino",
+    "published_at": "2026-12-29T02:07:31+00:00",
+    "fetched_at": "2026-12-29T04:42:14.731540+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Give me 5 minutes per test and I'll show you if it can fail",
-      "vi": "Hãy cho tôi 5 phút cho mỗi bài kiểm tra và tôi sẽ cho bạn biết liệu nó có thể thất bại hay không"
+      "en": "I Evolved Prompts on Google Cloud, and a Single Reflection Did Just as Well",
+      "vi": "Tôi đã phát triển lời nhắc trên Google Cloud và một phản ánh duy nhất cũng hoạt động tốt như vậy"
     },
     "summary": {
-      "en": "My AI once wrote a safety check for me. The check was green. It had been green since the day it was",
-      "vi": "AI của tôi đã từng viết một bản kiểm tra an toàn cho tôi. Tấm séc có màu xanh lá cây. Nó đã xanh từ ngày đó"
+      "en": "I spent about $60 testing evolutionary algorithms on Gemini prompts (in both English and Portuguese).",
+      "vi": "Tôi đã chi khoảng 60 đô la để thử nghiệm các thuật toán tiến hóa theo lời nhắc của Song Tử (bằng cả tiếng Anh và tiếng Bồ Đào Nha)."
     },
     "categories": [
       "ai"
     ],
-    "tags": [],
+    "tags": [
+      "gemini"
+    ],
     "difficulty": null,
-    "score": 0.8,
+    "score": 0.81,
     "howto": false,
     "reading_time_min": 1,
     "translated": {
@@ -40952,41 +41140,40 @@
     },
     "hidden": false
   },
-  "04205c205494c548": {
-    "id": "04205c205494c548",
-    "slug": "just-switch-to-bing-whenever-google-stops-you-with-their-cap-04205c",
-    "url": "https://www.reddit.com/r/LifeProTips/comments/1xpvgzc/lpt_just_switch_to_bing_whenever_google_stops_you",
+  "8b35e12d4490b90e": {
+    "id": "8b35e12d4490b90e",
+    "slug": "give-me-5-minutes-per-test-and-ill-show-you-if-it-can-fail-8b35e1",
+    "url": "https://dev.to/heinrichneb/my-ai-wrote-a-safety-check-it-stayed-green-without-the-feature-1749",
     "source": {
-      "id": "reddit-lpt",
-      "name": "Reddit r/LifeProTips",
-      "site_url": "https://www.reddit.com/r/LifeProTips/",
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "/u/huhuhahamwuah",
-    "published_at": "2026-11-07T02:43:33+00:00",
-    "fetched_at": "2026-11-07T10:25:58.721404+00:00",
+    "author": "Heinrich Neb",
+    "published_at": "2026-11-28T07:00:00+00:00",
+    "fetched_at": "2026-11-28T21:01:51.693380+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Just switch to Bing whenever Google stops you with their captcha",
-      "vi": "Chỉ cần chuyển sang Bing bất cứ khi nào Google chặn bạn bằng hình ảnh xác thực của họ"
+      "en": "Give me 5 minutes per test and I'll show you if it can fail",
+      "vi": "Hãy cho tôi 5 phút cho mỗi bài kiểm tra và tôi sẽ cho bạn biết liệu nó có thể thất bại hay không"
     },
     "summary": {
-      "en": "I got annoyed whenever I do simple, basic search on Google then hit back with a roadblock called captcha. What I do? I just switch to their competitors because I cannot fathom to be mistaken for a robot when you correctly do what is asked, especially that multiple choices where…",
-      "vi": "Tôi cảm thấy khó chịu bất cứ khi nào tôi thực hiện tìm kiếm cơ bản, đơn giản trên Google rồi lại gặp phải rào cản gọi là hình ảnh xác thực. Tôi làm gì? Tôi chỉ chuyển sang đối thủ cạnh tranh của họ vì tôi không thể hiểu được việc bị nhầm với robot khi bạn thực hiện chính xác những gì được yêu cầu, đặc biệt là nhiều…"
+      "en": "My AI once wrote a safety check for me. The check was green. It had been green since the day it was",
+      "vi": "AI của tôi đã từng viết một bản kiểm tra an toàn cho tôi. Tấm séc có màu xanh lá cây. Nó đã xanh từ ngày đó"
     },
     "categories": [
-      "windows"
+      "ai"
     ],
     "tags": [],
     "difficulty": null,
-    "score": 0.79,
+    "score": 0.8,
     "howto": false,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    },
-    "hidden": false
+    }
   },
   "84934b4fdd2aba87": {
     "id": "84934b4fdd2aba87",
@@ -41024,41 +41211,41 @@
     },
     "hidden": false
   },
-  "5f16696a8573af30": {
-    "id": "5f16696a8573af30",
-    "slug": "ask-hn-tips-for-transitioning-from-web-development-to-embedd-5f1669",
-    "url": "https://news.ycombinator.com/item?id=50555002",
+  "04205c205494c548": {
+    "id": "04205c205494c548",
+    "slug": "just-switch-to-bing-whenever-google-stops-you-with-their-cap-04205c",
+    "url": "https://www.reddit.com/r/LifeProTips/comments/1xpvgzc/lpt_just_switch_to_bing_whenever_google_stops_you",
     "source": {
-      "id": "hackernews",
-      "name": "Hacker News",
-      "site_url": "https://news.ycombinator.com",
-      "kind": "news",
+      "id": "reddit-lpt",
+      "name": "Reddit r/LifeProTips",
+      "site_url": "https://www.reddit.com/r/LifeProTips/",
+      "kind": "tips",
       "content_type": "community"
     },
-    "author": "llmblockchain",
-    "published_at": "2026-11-19T01:37:45+00:00",
-    "fetched_at": "2026-11-22T22:31:32.604554+00:00",
+    "author": "/u/huhuhahamwuah",
+    "published_at": "2026-11-07T02:43:33+00:00",
+    "fetched_at": "2026-11-07T10:25:58.721404+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Ask HN: Tips for transitioning from web development to embedded/firmware?",
-      "vi": "Hỏi HN: Lời khuyên khi chuyển từ phát triển web sang nhúng/firmware?"
+      "en": "Just switch to Bing whenever Google stops you with their captcha",
+      "vi": "Chỉ cần chuyển sang Bing bất cứ khi nào Google chặn bạn bằng hình ảnh xác thực của họ"
     },
     "summary": {
-      "en": "Discussion on Hacker News (101 points, 66 comments).",
-      "vi": "Thảo luận về Hacker News (101 điểm, 66 bình luận)."
+      "en": "I got annoyed whenever I do simple, basic search on Google then hit back with a roadblock called captcha. What I do? I just switch to their competitors because I cannot fathom to be mistaken for a robot when you correctly do what is asked, especially that multiple choices where…",
+      "vi": "Tôi cảm thấy khó chịu bất cứ khi nào tôi thực hiện tìm kiếm cơ bản, đơn giản trên Google rồi lại gặp phải rào cản gọi là hình ảnh xác thực. Tôi làm gì? Tôi chỉ chuyển sang đối thủ cạnh tranh của họ vì tôi không thể hiểu được việc bị nhầm với robot khi bạn thực hiện chính xác những gì được yêu cầu, đặc biệt là nhiều…"
     },
     "categories": [
-      "security"
+      "windows"
     ],
     "tags": [],
-    "difficulty": "medium",
-    "score": 0.76,
-    "howto": true,
+    "difficulty": null,
+    "score": 0.79,
+    "howto": false,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
     },
-    "hn_points": 101
+    "hidden": false
   },
   "f6ce9f0cc130556c": {
     "id": "f6ce9f0cc130556c",
@@ -41573,31 +41760,31 @@
     "hidden": false,
     "slug": "nguyen-tac-co-ban-ve-tmux-1ef8ba"
   },
-  "a118dab8e30695fe": {
-    "id": "a118dab8e30695fe",
-    "slug": "how-to-design-and-test-ai-phone-support-handoffs-a118da",
-    "url": "https://dev.to/rajni_walia_e6082454c67a9/how-to-design-and-test-ai-phone-support-handoffs-68l",
+  "5f16696a8573af30": {
+    "id": "5f16696a8573af30",
+    "slug": "ask-hn-tips-for-transitioning-from-web-development-to-embedd-5f1669",
+    "url": "https://news.ycombinator.com/item?id=50555002",
     "source": {
-      "id": "devto_tips",
-      "name": "Dev.to Tutorials",
-      "site_url": "https://dev.to",
-      "kind": "tips",
+      "id": "hackernews",
+      "name": "Hacker News",
+      "site_url": "https://news.ycombinator.com",
+      "kind": "news",
       "content_type": "community"
     },
-    "author": "Rajni Walia",
-    "published_at": "2026-11-25T09:38:15+00:00",
-    "fetched_at": "2026-12-08T08:18:48.204989+00:00",
+    "author": "llmblockchain",
+    "published_at": "2026-11-19T01:37:45+00:00",
+    "fetched_at": "2026-11-22T22:31:32.604554+00:00",
     "original_lang": "en",
     "title": {
-      "en": "How to Design and Test AI Phone Support Handoffs",
-      "vi": "Cách thiết kế và kiểm tra các bản chuyển giao hỗ trợ điện thoại AI"
+      "en": "Ask HN: Tips for transitioning from web development to embedded/firmware?",
+      "vi": "Hỏi HN: Lời khuyên khi chuyển từ phát triển web sang nhúng/firmware?"
     },
     "summary": {
-      "en": "“I’ll transfer you to billing,” the AI phone agent says. The line rings, voicemail picks up, and the",
-      "vi": "“Tôi sẽ chuyển bạn sang phần thanh toán,” nhân viên điện thoại AI nói. Đường dây đổ chuông, thư thoại bắt đầu và"
+      "en": "Discussion on Hacker News (101 points, 66 comments).",
+      "vi": "Thảo luận về Hacker News (101 điểm, 66 bình luận)."
     },
     "categories": [
-      "ai"
+      "security"
     ],
     "tags": [],
     "difficulty": "medium",
@@ -41606,7 +41793,8 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    }
+    },
+    "hn_points": 101
   },
   "f92547e7125a4981": {
     "id": "f92547e7125a4981",
@@ -41681,10 +41869,10 @@
     },
     "hidden": false
   },
-  "38ce929f036e3fe6": {
-    "id": "38ce929f036e3fe6",
-    "slug": "how-to-scroll-between-separate-components-in-react-38ce92",
-    "url": "https://dev.to/amelia2802/how-to-scroll-between-separate-components-in-react-gf2",
+  "a118dab8e30695fe": {
+    "id": "a118dab8e30695fe",
+    "slug": "how-to-design-and-test-ai-phone-support-handoffs-a118da",
+    "url": "https://dev.to/rajni_walia_e6082454c67a9/how-to-design-and-test-ai-phone-support-handoffs-68l",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -41692,24 +41880,24 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Amelia Dutta",
-    "published_at": "2026-11-13T11:34:52+00:00",
-    "fetched_at": "2026-11-24T02:20:02.392856+00:00",
+    "author": "Rajni Walia",
+    "published_at": "2026-11-25T09:38:15+00:00",
+    "fetched_at": "2026-12-08T08:18:48.204989+00:00",
     "original_lang": "en",
     "title": {
-      "en": "How to Scroll Between Separate Components in React",
-      "vi": "Cách cuộn giữa các thành phần riêng biệt trong React"
+      "en": "How to Design and Test AI Phone Support Handoffs",
+      "vi": "Cách thiết kế và kiểm tra các bản chuyển giao hỗ trợ điện thoại AI"
     },
     "summary": {
-      "en": "Let's say you're creating a reusable button component in React and want to use it to navigate to a",
-      "vi": "Giả sử bạn đang tạo một thành phần nút có thể tái sử dụng trong React và muốn sử dụng nó để điều hướng đến một"
+      "en": "“I’ll transfer you to billing,” the AI phone agent says. The line rings, voicemail picks up, and the",
+      "vi": "“Tôi sẽ chuyển bạn sang phần thanh toán,” nhân viên điện thoại AI nói. Đường dây đổ chuông, thư thoại bắt đầu và"
     },
     "categories": [
-      "dev"
+      "ai"
     ],
     "tags": [],
     "difficulty": "medium",
-    "score": 0.75,
+    "score": 0.76,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
@@ -41752,9 +41940,10 @@
     "hidden": false,
     "slug": "thong-tin-quan-trong-tren-vneid-tat-ca-nguoi-dan-di-may-bay-474875"
   },
-  "fadd7467dc36644c": {
-    "id": "fadd7467dc36644c",
-    "url": "https://dev.to/bowentse/word-counting-is-harder-than-it-looks-a-devs-guide-1jpb",
+  "38ce929f036e3fe6": {
+    "id": "38ce929f036e3fe6",
+    "slug": "how-to-scroll-between-separate-components-in-react-38ce92",
+    "url": "https://dev.to/amelia2802/how-to-scroll-between-separate-components-in-react-gf2",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -41762,31 +41951,29 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "bowen Tse",
-    "published_at": "2026-10-29T02:58:56+00:00",
-    "fetched_at": "2026-10-29T04:55:47.488469+00:00",
+    "author": "Amelia Dutta",
+    "published_at": "2026-11-13T11:34:52+00:00",
+    "fetched_at": "2026-11-24T02:20:02.392856+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Word Counting Is Harder Than It Looks: A Dev's Guide",
-      "vi": "Đếm từ khó hơn vẻ ngoài của nó: Hướng dẫn dành cho nhà phát triển"
+      "en": "How to Scroll Between Separate Components in React",
+      "vi": "Cách cuộn giữa các thành phần riêng biệt trong React"
     },
     "summary": {
-      "en": "Every developer has written the naive version at least once: const words =",
-      "vi": "Mọi nhà phát triển đều đã viết phiên bản ngây thơ ít nhất một lần: constwords ="
+      "en": "Let's say you're creating a reusable button component in React and want to use it to navigate to a",
+      "vi": "Giả sử bạn đang tạo một thành phần nút có thể tái sử dụng trong React và muốn sử dụng nó để điều hướng đến một"
     },
     "categories": [
-      "office"
+      "dev"
     ],
     "tags": [],
     "difficulty": "medium",
-    "score": 0.74,
+    "score": 0.75,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    },
-    "hidden": false,
-    "slug": "dem-tu-kho-hon-ve-ngoai-cua-no-huong-dan-danh-cho-nha-phat-t-fadd74"
+    }
   },
   "acb868617334bc3b": {
     "id": "acb868617334bc3b",
@@ -42293,9 +42480,9 @@
     "hidden": false,
     "slug": "bang-tinh-excel-cua-ban-khong-can-nhieu-mau-sac-hon-no-can-p-8f2e77"
   },
-  "f4cb4a6778724aeb": {
-    "id": "f4cb4a6778724aeb",
-    "url": "https://dev.to/toolsyhub/how-to-compress-an-image-to-an-exact-kb-limit-in-the-browser-canvas-binary-search-and-when-to-2d7i",
+  "fadd7467dc36644c": {
+    "id": "fadd7467dc36644c",
+    "url": "https://dev.to/bowentse/word-counting-is-harder-than-it-looks-a-devs-guide-1jpb",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -42303,20 +42490,20 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Toolsy Hub",
-    "published_at": "2026-10-29T02:52:26+00:00",
+    "author": "bowen Tse",
+    "published_at": "2026-10-29T02:58:56+00:00",
     "fetched_at": "2026-10-29T04:55:47.488469+00:00",
     "original_lang": "en",
     "title": {
-      "en": "How to compress an image to an exact KB limit in the browser (canvas, binary search, and when to stop lowering quality)",
-      "vi": "Cách nén hình ảnh đến giới hạn KB chính xác trong trình duyệt (canvas, tìm kiếm nhị phân và thời điểm ngừng giảm chất lượng)"
+      "en": "Word Counting Is Harder Than It Looks: A Dev's Guide",
+      "vi": "Đếm từ khó hơn vẻ ngoài của nó: Hướng dẫn dành cho nhà phát triển"
     },
     "summary": {
-      "en": "Upload forms for visas, exams and job portals often say \"photo must be under 100 KB\". A phone photo",
-      "vi": "Tải lên các biểu mẫu xin thị thực, kỳ thi và cổng thông tin việc làm thường ghi \"ảnh phải dưới 100 KB\". Một bức ảnh điện thoại"
+      "en": "Every developer has written the naive version at least once: const words =",
+      "vi": "Mọi nhà phát triển đều đã viết phiên bản ngây thơ ít nhất một lần: constwords ="
     },
     "categories": [
-      "dev"
+      "office"
     ],
     "tags": [],
     "difficulty": "medium",
@@ -42327,7 +42514,7 @@
       "vi": "machine"
     },
     "hidden": false,
-    "slug": "cach-nen-hinh-anh-den-gioi-han-kb-chinh-xac-trong-trinh-duye-f4cb4a"
+    "slug": "dem-tu-kho-hon-ve-ngoai-cua-no-huong-dan-danh-cho-nha-phat-t-fadd74"
   },
   "07a76fde9339273c": {
     "id": "07a76fde9339273c",
@@ -42406,9 +42593,9 @@
     },
     "hidden": false
   },
-  "6508908febf34a09": {
-    "id": "6508908febf34a09",
-    "url": "https://dev.to/tomaszkrystman/building-an-mlops-workflow-from-experiment-to-production-4d3c",
+  "f4cb4a6778724aeb": {
+    "id": "f4cb4a6778724aeb",
+    "url": "https://dev.to/toolsyhub/how-to-compress-an-image-to-an-exact-kb-limit-in-the-browser-canvas-binary-search-and-when-to-2d7i",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -42416,17 +42603,17 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Tomasz Krystman",
-    "published_at": "2026-10-29T03:00:59+00:00",
+    "author": "Toolsy Hub",
+    "published_at": "2026-10-29T02:52:26+00:00",
     "fetched_at": "2026-10-29T04:55:47.488469+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Building an MLOps Workflow: From Experiment to Production",
-      "vi": "Xây dựng quy trình làm việc MLOps: Từ thử nghiệm đến sản xuất"
+      "en": "How to compress an image to an exact KB limit in the browser (canvas, binary search, and when to stop lowering quality)",
+      "vi": "Cách nén hình ảnh đến giới hạn KB chính xác trong trình duyệt (canvas, tìm kiếm nhị phân và thời điểm ngừng giảm chất lượng)"
     },
     "summary": {
-      "en": "A practical guide to MLOps workflows, maturity levels, governance, monitoring, and the relationship between MLOps and DevOps.",
-      "vi": "Hướng dẫn thực tế về quy trình làm việc MLOps, mức độ trưởng thành, quản trị, giám sát và mối quan hệ giữa MLOps và DevOps."
+      "en": "Upload forms for visas, exams and job portals often say \"photo must be under 100 KB\". A phone photo",
+      "vi": "Tải lên các biểu mẫu xin thị thực, kỳ thi và cổng thông tin việc làm thường ghi \"ảnh phải dưới 100 KB\". Một bức ảnh điện thoại"
     },
     "categories": [
       "dev"
@@ -42440,7 +42627,7 @@
       "vi": "machine"
     },
     "hidden": false,
-    "slug": "xay-dung-quy-trinh-lam-viec-mlops-tu-thu-nghiem-den-san-xuat-650890"
+    "slug": "cach-nen-hinh-anh-den-gioi-han-kb-chinh-xac-trong-trinh-duye-f4cb4a"
   },
   "9667e0ac7686bb5b": {
     "id": "9667e0ac7686bb5b",
@@ -42479,9 +42666,9 @@
     },
     "hidden": false
   },
-  "256c27b306f09301": {
-    "id": "256c27b306f09301",
-    "url": "https://dev.to/dinesh_04/how-to-plan-a-game-vertical-slice-in-7-days-with-a-one-page-gdd-e7",
+  "6508908febf34a09": {
+    "id": "6508908febf34a09",
+    "url": "https://dev.to/tomaszkrystman/building-an-mlops-workflow-from-experiment-to-production-4d3c",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -42489,17 +42676,17 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Dinesh",
-    "published_at": "2026-10-29T03:17:16+00:00",
+    "author": "Tomasz Krystman",
+    "published_at": "2026-10-29T03:00:59+00:00",
     "fetched_at": "2026-10-29T04:55:47.488469+00:00",
     "original_lang": "en",
     "title": {
-      "en": "How to Plan a Game Vertical Slice in 7 Days with a One-Page GDD",
-      "vi": "Cách lập kế hoạch phân chia trò chơi theo chiều dọc trong 7 ngày với GDD một trang"
+      "en": "Building an MLOps Workflow: From Experiment to Production",
+      "vi": "Xây dựng quy trình làm việc MLOps: Từ thử nghiệm đến sản xuất"
     },
     "summary": {
-      "en": "Most solo devs skip the game design document because it feels like homework. Then scope creep eats a",
-      "vi": "Hầu hết các nhà phát triển solo đều bỏ qua tài liệu thiết kế trò chơi vì nó giống như bài tập về nhà. Sau đó, phạm vi leo ăn một"
+      "en": "A practical guide to MLOps workflows, maturity levels, governance, monitoring, and the relationship between MLOps and DevOps.",
+      "vi": "Hướng dẫn thực tế về quy trình làm việc MLOps, mức độ trưởng thành, quản trị, giám sát và mối quan hệ giữa MLOps và DevOps."
     },
     "categories": [
       "dev"
@@ -42513,7 +42700,7 @@
       "vi": "machine"
     },
     "hidden": false,
-    "slug": "cach-lap-ke-hoach-phan-chia-tro-choi-theo-chieu-doc-trong-7-256c27"
+    "slug": "xay-dung-quy-trinh-lam-viec-mlops-tu-thu-nghiem-den-san-xuat-650890"
   },
   "f370cc54cb497e18": {
     "id": "f370cc54cb497e18",
@@ -43025,9 +43212,9 @@
     "hidden": false,
     "slug": "lhb-linux-digest-2611-khoa-hoc-mien-phi-moi-ong-duoc-dat-ten-41f219"
   },
-  "b302cd56f6ec631a": {
-    "id": "b302cd56f6ec631a",
-    "url": "https://dev.to/annavi11arrea1/understanding-what-ai-just-created-in-the-500mph-landscape-1m52",
+  "256c27b306f09301": {
+    "id": "256c27b306f09301",
+    "url": "https://dev.to/dinesh_04/how-to-plan-a-game-vertical-slice-in-7-days-with-a-one-page-gdd-e7",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -43035,20 +43222,20 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Anna Villarreal",
-    "published_at": "2026-10-23T15:59:05+00:00",
-    "fetched_at": "2026-10-29T06:11:44.609442+00:00",
+    "author": "Dinesh",
+    "published_at": "2026-10-29T03:17:16+00:00",
+    "fetched_at": "2026-10-29T04:55:47.488469+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Understanding What AI just Created in the 500mph Landscape",
-      "vi": "Hiểu những gì AI vừa tạo ra trong bối cảnh vận tốc 500 dặm/giờ"
+      "en": "How to Plan a Game Vertical Slice in 7 Days with a One-Page GDD",
+      "vi": "Cách lập kế hoạch phân chia trò chơi theo chiều dọc trong 7 ngày với GDD một trang"
     },
     "summary": {
-      "en": "How to understand what AI wrote: For beginners! Avoid lack of dopamine, mental atrophy,",
-      "vi": "Làm thế nào để hiểu những gì AI đã viết: Dành cho người mới bắt đầu! Tránh tình trạng thiếu dopamin, teo tâm thần,"
+      "en": "Most solo devs skip the game design document because it feels like homework. Then scope creep eats a",
+      "vi": "Hầu hết các nhà phát triển solo đều bỏ qua tài liệu thiết kế trò chơi vì nó giống như bài tập về nhà. Sau đó, phạm vi leo ăn một"
     },
     "categories": [
-      "ai"
+      "dev"
     ],
     "tags": [],
     "difficulty": "medium",
@@ -43059,7 +43246,7 @@
       "vi": "machine"
     },
     "hidden": false,
-    "slug": "hieu-nhung-gi-ai-vua-tao-ra-trong-boi-canh-van-toc-500-damgi-b302cd"
+    "slug": "cach-lap-ke-hoach-phan-chia-tro-choi-theo-chieu-doc-trong-7-256c27"
   },
   "1f87f1f4b67002fe": {
     "id": "1f87f1f4b67002fe",
@@ -43136,10 +43323,9 @@
     "hidden": false,
     "slug": "vi-sao-wifi-trong-nha-o-rat-gan-nhung-tin-hieu-lai-yeu-hon-c-7bc142"
   },
-  "5f14c29ca41dcbe8": {
-    "id": "5f14c29ca41dcbe8",
-    "slug": "debloating-an-android-tv-with-claude-code-5f14c2",
-    "url": "https://dev.to/shubham399/debloating-an-android-tv-with-claude-code-3b8",
+  "b302cd56f6ec631a": {
+    "id": "b302cd56f6ec631a",
+    "url": "https://dev.to/annavi11arrea1/understanding-what-ai-just-created-in-the-500mph-landscape-1m52",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -43147,32 +43333,31 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Shubham",
-    "published_at": "2026-11-18T04:38:57+00:00",
-    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
+    "author": "Anna Villarreal",
+    "published_at": "2026-10-23T15:59:05+00:00",
+    "fetched_at": "2026-10-29T06:11:44.609442+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Debloating an Android TV with Claude Code",
-      "vi": "Gỡ lỗi Android TV bằng mã Claude"
+      "en": "Understanding What AI just Created in the 500mph Landscape",
+      "vi": "Hiểu những gì AI vừa tạo ra trong bối cảnh vận tốc 500 dặm/giờ"
     },
     "summary": {
-      "en": "I used Claude Code and CleanYourTV to strip TV bloatware over ADB. The set is faster and easier to use, with a one-line restore path.",
-      "vi": "Tôi đã sử dụng Claude Code và CleanYourTV để loại bỏ bloatware TV trên ADB. Bộ này nhanh hơn và dễ sử dụng hơn với đường dẫn khôi phục một dòng."
+      "en": "How to understand what AI wrote: For beginners! Avoid lack of dopamine, mental atrophy,",
+      "vi": "Làm thế nào để hiểu những gì AI đã viết: Dành cho người mới bắt đầu! Tránh tình trạng thiếu dopamin, teo tâm thần,"
     },
     "categories": [
-      "android",
       "ai"
     ],
-    "tags": [
-      "claude"
-    ],
-    "difficulty": null,
+    "tags": [],
+    "difficulty": "medium",
     "score": 0.74,
-    "howto": false,
+    "howto": true,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    }
+    },
+    "hidden": false,
+    "slug": "hieu-nhung-gi-ai-vua-tao-ra-trong-boi-canh-van-toc-500-damgi-b302cd"
   },
   "da96698ef028a283": {
     "id": "da96698ef028a283",
@@ -43210,10 +43395,10 @@
     "hidden": false,
     "slug": "tinh-nang-tren-zalo-giup-xem-tin-nhan-thoai-mai-nguoi-gui-kh-da9669"
   },
-  "4b544d4f2401d22a": {
-    "id": "4b544d4f2401d22a",
-    "slug": "turn-any-image-into-a-3d-scene-25d-and-gaussian-splats-4b544d",
-    "url": "https://dev.to/hiper2d/turn-any-image-into-a-3d-scene-25d-and-gaussian-splats-37i3",
+  "5f14c29ca41dcbe8": {
+    "id": "5f14c29ca41dcbe8",
+    "slug": "debloating-an-android-tv-with-claude-code-5f14c2",
+    "url": "https://dev.to/shubham399/debloating-an-android-tv-with-claude-code-3b8",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -43221,22 +43406,25 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Aliaksei Zelianouski",
-    "published_at": "2026-11-20T13:25:01+00:00",
-    "fetched_at": "2026-11-21T19:27:35.867239+00:00",
+    "author": "Shubham",
+    "published_at": "2026-11-18T04:38:57+00:00",
+    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Turn Any Image into a 3D Scene: 2.5D and Gaussian Splats",
-      "vi": "Biến bất kỳ hình ảnh nào thành cảnh 3D: Các mảng 2.5D và Gaussian"
+      "en": "Debloating an Android TV with Claude Code",
+      "vi": "Gỡ lỗi Android TV bằng mã Claude"
     },
     "summary": {
-      "en": "One still image, a camera that moves through it, lights that go out, a room that burns into embers.",
-      "vi": "Một hình ảnh tĩnh, một chiếc camera di chuyển qua nó, đèn tắt, một căn phòng cháy thành than hồng."
+      "en": "I used Claude Code and CleanYourTV to strip TV bloatware over ADB. The set is faster and easier to use, with a one-line restore path.",
+      "vi": "Tôi đã sử dụng Claude Code và CleanYourTV để loại bỏ bloatware TV trên ADB. Bộ này nhanh hơn và dễ sử dụng hơn với đường dẫn khôi phục một dòng."
     },
     "categories": [
-      "dev"
+      "android",
+      "ai"
     ],
-    "tags": [],
+    "tags": [
+      "claude"
+    ],
     "difficulty": null,
     "score": 0.74,
     "howto": false,
@@ -43319,10 +43507,10 @@
     "hidden": false,
     "slug": "tinh-nang-tren-dien-thoai-nguoi-dung-ngan-hang-nen-tat-ngay-789154"
   },
-  "f9c031d2f1da6f02": {
-    "id": "f9c031d2f1da6f02",
-    "slug": "shipping-software-from-a-vault-f9c031",
-    "url": "https://dev.to/alfredoperez/shipping-software-from-a-vault-1gg1",
+  "4b544d4f2401d22a": {
+    "id": "4b544d4f2401d22a",
+    "slug": "turn-any-image-into-a-3d-scene-25d-and-gaussian-splats-4b544d",
+    "url": "https://dev.to/hiper2d/turn-any-image-into-a-3d-scene-25d-and-gaussian-splats-37i3",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -43330,17 +43518,17 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Alfredo Perez",
-    "published_at": "2026-12-01T15:00:00+00:00",
-    "fetched_at": "2026-12-02T17:35:07.243448+00:00",
+    "author": "Aliaksei Zelianouski",
+    "published_at": "2026-11-20T13:25:01+00:00",
+    "fetched_at": "2026-11-21T19:27:35.867239+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Shipping Software From a Vault",
-      "vi": "Phần mềm vận chuyển từ kho tiền"
+      "en": "Turn Any Image into a 3D Scene: 2.5D and Gaussian Splats",
+      "vi": "Biến bất kỳ hình ảnh nào thành cảnh 3D: Các mảng 2.5D và Gaussian"
     },
     "summary": {
-      "en": "You can take a feature from a rough idea to a set of GitHub issues without leaving your Obsidian",
-      "vi": "Bạn có thể sử dụng một tính năng từ một ý tưởng sơ bộ thành một tập hợp các sự cố GitHub mà không cần rời khỏi Obsidian của mình"
+      "en": "One still image, a camera that moves through it, lights that go out, a room that burns into embers.",
+      "vi": "Một hình ảnh tĩnh, một chiếc camera di chuyển qua nó, đèn tắt, một căn phòng cháy thành than hồng."
     },
     "categories": [
       "dev"
@@ -43389,6 +43577,41 @@
     },
     "hidden": false,
     "slug": "loi-khuyen-cho-nhung-nguoi-dang-dung-android-677923"
+  },
+  "f9c031d2f1da6f02": {
+    "id": "f9c031d2f1da6f02",
+    "slug": "shipping-software-from-a-vault-f9c031",
+    "url": "https://dev.to/alfredoperez/shipping-software-from-a-vault-1gg1",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "Alfredo Perez",
+    "published_at": "2026-12-01T15:00:00+00:00",
+    "fetched_at": "2026-12-02T17:35:07.243448+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Shipping Software From a Vault",
+      "vi": "Phần mềm vận chuyển từ kho tiền"
+    },
+    "summary": {
+      "en": "You can take a feature from a rough idea to a set of GitHub issues without leaving your Obsidian",
+      "vi": "Bạn có thể sử dụng một tính năng từ một ý tưởng sơ bộ thành một tập hợp các sự cố GitHub mà không cần rời khỏi Obsidian của mình"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 0.74,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
   },
   "3e314b72883b118a": {
     "id": "3e314b72883b118a",
