@@ -4947,41 +4947,47 @@
       "en": "machine"
     }
   },
-  "77e32da8e58573a6": {
-    "id": "77e32da8e58573a6",
-    "slug": "sap-xep-va-truyen-dat-thong-tin-phuc-tap-bang-danh-sach-duoc-77e32d",
-    "url": "http://workspaceupdates.googleblog.com/2026/11/organize-and-communicate-complex-information-with-numbered-and-nested-lists-in-Google-Chat.html",
+  "894d433d31857751": {
+    "id": "894d433d31857751",
+    "slug": "inftylab-894d43",
+    "url": "https://sspai.com/post/121807",
     "source": {
-      "id": "workspace-updates",
-      "name": "Google Workspace Updates",
-      "site_url": "https://workspaceupdates.googleblog.com",
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
       "kind": "news",
-      "content_type": "vendor"
+      "content_type": "article"
     },
-    "author": "Paul Jiménez Vela (noreply@blogger.com)",
-    "published_at": "2026-11-11T21:18:23+00:00",
-    "fetched_at": "2026-11-11T22:47:17.796215+00:00",
-    "original_lang": "en",
+    "author": "少数派编辑部",
+    "published_at": "2026-12-29T06:23:05+00:00",
+    "fetched_at": "2026-12-29T13:41:49.035314+00:00",
+    "original_lang": "zh-CN",
     "title": {
-      "en": "Organize and communicate complex information with numbered and nested lists in Google Chat",
-      "vi": "Sắp xếp và truyền đạt thông tin phức tạp bằng danh sách được đánh số và lồng nhau trong Google Chat"
+      "zh-CN": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
+      "vi": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
+      "en": "对话 INFTYLAB：一个「设计师团队」的产品哲学"
     },
     "summary": {
-      "en": "You can now use numbered lists and nested lists in your Google Chat messages. Numbered lists work well for step-by-step instructions, rankings, and agendas. Nested lists let you break a main point into smaller details, which helps for meeting notes, project plans, and status…",
-      "vi": "Giờ đây, bạn có thể sử dụng danh sách được đánh số và danh sách lồng nhau trong tin nhắn trên Google Chat. Danh sách được đánh số hoạt động tốt cho hướng dẫn từng bước, xếp hạng và chương trình làm việc. Danh sách lồng nhau cho phép bạn chia ý chính thành các chi tiết nhỏ hơn, giúp ghi chú cuộc họp, kế hoạch dự án và…"
+      "zh-CN": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。 查看全文",
+      "vi": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。 查看全文",
+      "en": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。 查看全文"
     },
     "categories": [
-      "office"
+      "dev"
     ],
     "tags": [],
     "difficulty": "medium",
-    "score": 1.49,
+    "score": 1.5,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": "machine"
+      "vi": false,
+      "en": false
     },
-    "hidden": false
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
+    }
   },
   "423a5ee67e1cc391": {
     "id": "423a5ee67e1cc391",
@@ -5020,6 +5026,81 @@
       "vi": "machine",
       "en": "machine"
     }
+  },
+  "e41774d15f182bb7": {
+    "id": "e41774d15f182bb7",
+    "slug": "samsungs-tips-app-shows-off-one-ui-95s-text-copying-and-one-e41774",
+    "url": "https://www.androidauthority.com/samsung-tips-one-ui-9-5-text-copying-one-tap-framing-3750543",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Aamir Siddiqui",
+    "published_at": "2026-12-29T08:38:44+00:00",
+    "fetched_at": "2026-12-29T13:41:49.035314+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Samsung’s Tips app shows off One UI 9.5’s text copying and one-tap framing tools before they work",
+      "vi": "Samsung’s Tips app shows off One UI 9.5’s text copying and one-tap framing tools before they work"
+    },
+    "summary": {
+      "en": "We spotted both tools in One UI 9.5 code last month, and they still look tied to the Galaxy S27.",
+      "vi": "We spotted both tools in One UI 9.5 code last month, and they still look tied to the Galaxy S27."
+    },
+    "categories": [
+      "android",
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "77e32da8e58573a6": {
+    "id": "77e32da8e58573a6",
+    "slug": "sap-xep-va-truyen-dat-thong-tin-phuc-tap-bang-danh-sach-duoc-77e32d",
+    "url": "http://workspaceupdates.googleblog.com/2026/11/organize-and-communicate-complex-information-with-numbered-and-nested-lists-in-Google-Chat.html",
+    "source": {
+      "id": "workspace-updates",
+      "name": "Google Workspace Updates",
+      "site_url": "https://workspaceupdates.googleblog.com",
+      "kind": "news",
+      "content_type": "vendor"
+    },
+    "author": "Paul Jiménez Vela (noreply@blogger.com)",
+    "published_at": "2026-11-11T21:18:23+00:00",
+    "fetched_at": "2026-11-11T22:47:17.796215+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Organize and communicate complex information with numbered and nested lists in Google Chat",
+      "vi": "Sắp xếp và truyền đạt thông tin phức tạp bằng danh sách được đánh số và lồng nhau trong Google Chat"
+    },
+    "summary": {
+      "en": "You can now use numbered lists and nested lists in your Google Chat messages. Numbered lists work well for step-by-step instructions, rankings, and agendas. Nested lists let you break a main point into smaller details, which helps for meeting notes, project plans, and status…",
+      "vi": "Giờ đây, bạn có thể sử dụng danh sách được đánh số và danh sách lồng nhau trong tin nhắn trên Google Chat. Danh sách được đánh số hoạt động tốt cho hướng dẫn từng bước, xếp hạng và chương trình làm việc. Danh sách lồng nhau cho phép bạn chia ý chính thành các chi tiết nhỏ hơn, giúp ghi chú cuộc họp, kế hoạch dự án và…"
+    },
+    "categories": [
+      "office"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.49,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false
   },
   "7b79f8be4c63a7e9": {
     "id": "7b79f8be4c63a7e9",
@@ -9747,6 +9828,44 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "0c742d8bacd1e99a": {
+    "id": "0c742d8bacd1e99a",
+    "slug": "a-guide-to-congress-big-plans-for-big-tech-0c742d",
+    "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+    "source": {
+      "id": "theverge",
+      "name": "The Verge",
+      "site_url": "https://www.theverge.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Lauren Feiner",
+    "published_at": "2026-12-29T13:00:00+00:00",
+    "fetched_at": "2026-12-29T13:41:49.035314+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "A guide to Congress’ big plans for Big Tech",
+      "vi": "A guide to Congress’ big plans for Big Tech"
+    },
+    "summary": {
+      "en": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears…",
+      "vi": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears…"
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "009d89703dd91abd": {
@@ -18541,6 +18660,44 @@
       "en": "machine"
     }
   },
+  "74644719c8e4f99a": {
+    "id": "74644719c8e4f99a",
+    "slug": "linux-man-pages-future-is-uncertain-as-maintainer-stops-work-746447",
+    "url": "https://feed.itsfoss.com/link/24361/17578270/linux-man-pages-maintainer-stops-work",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Abhishek Prakash",
+    "published_at": "2026-12-29T09:40:23+00:00",
+    "fetched_at": "2026-12-29T13:41:49.035314+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Linux man-pages Future is Uncertain as Maintainer Stops Work Due to Lack of Funding",
+      "vi": "Linux man-pages Future is Uncertain as Maintainer Stops Work Due to Lack of Funding"
+    },
+    "summary": {
+      "en": "It's a shame on big tech that they can make billions off Linux but won't help out the Linux man-pages community project everyone depends on.",
+      "vi": "It's a shame on big tech that they can make billions off Linux but won't help out the Linux man-pages community project everyone depends on."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
   "340e1aa795d29d5c": {
     "id": "340e1aa795d29d5c",
     "slug": "your-galaxy-phone-has-a-secret-detective-that-tracks-odd-bac-340e1a",
@@ -19434,6 +19591,44 @@
       "vi": "machine"
     },
     "hidden": false
+  },
+  "c1cf9f92f4954518": {
+    "id": "c1cf9f92f4954518",
+    "slug": "cach-discord-viet-lai-app-bang-rust-bai-hoc-nam-o-cai-cong-t-c1cf9f",
+    "url": "https://tinhte.vn/thread/cach-discord-viet-lai-app-bang-rust-bai-hoc-nam-o-cai-cong-tac-trong-cai-dat.4200389",
+    "source": {
+      "id": "tinhte",
+      "name": "Tinh tế",
+      "site_url": "https://tinhte.vn",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "nhatminhngo",
+    "published_at": "2026-12-29T09:42:15+00:00",
+    "fetched_at": "2026-12-29T13:41:49.035314+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Cách Discord viết lại app bằng Rust: bài học nằm ở cái công tắc trong Cài đặt",
+      "en": "Cách Discord viết lại app bằng Rust: bài học nằm ở cái công tắc trong Cài đặt"
+    },
+    "summary": {
+      "vi": "Mở Discord trên một máy chơi game tầm trung, để nó chạy nền với vài server và một kênh thoại, Task Manager có thể báo mức tiêu thụ hơn 700MB RAM thậm chí có lúc chạm mức gigabyte. Tuần này, người",
+      "en": "Mở Discord trên một máy chơi game tầm trung, để nó chạy nền với vài server và một kênh thoại, Task Manager có thể báo mức tiêu thụ hơn 700MB RAM thậm chí có lúc chạm mức gigabyte. Tuần này, người"
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.19,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": false
+    },
+    "translate_attempts": {
+      "en": 1
+    }
   },
   "d5d383be6d2d90ea": {
     "id": "d5d383be6d2d90ea",
@@ -24642,6 +24837,45 @@
     "reading_time_min": 1,
     "translated": {
       "en": "machine"
+    }
+  },
+  "8fdb48f944aaecdb": {
+    "id": "8fdb48f944aaecdb",
+    "slug": "hai-thu-pham-khien-ung-dung-samsung-galaxy-lien-tuc-tai-lai-8fdb48",
+    "url": "https://thanhnien.vn/hai-thu-pham-khien-ung-dung-samsung-galaxy-lien-tuc-tai-lai-tu-dau-185261229152428553.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-29T10:59:00+00:00",
+    "fetched_at": "2026-12-29T13:41:49.035314+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Hai thủ phạm khiến ứng dụng Samsung Galaxy liên tục tải lại từ đầu",
+      "en": "Hai thủ phạm khiến ứng dụng Samsung Galaxy liên tục tải lại từ đầu"
+    },
+    "summary": {
+      "vi": "Việc tắt một tính năng tối ưu bộ nhớ RAM lại giúp hạn chế tải lại ứng dụng trên Samsung Galaxy.",
+      "en": "Việc tắt một tính năng tối ưu bộ nhớ RAM lại giúp hạn chế tải lại ứng dụng trên Samsung Galaxy."
+    },
+    "categories": [
+      "android",
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": false
+    },
+    "translate_attempts": {
+      "en": 1
     }
   },
   "db85abacb121d037": {
