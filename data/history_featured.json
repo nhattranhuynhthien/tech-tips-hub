@@ -1,17 +1,5 @@
 [
   {
-    "id": "8c3d78a6b6f93782",
-    "title": "9 công cụ máy tính để bàn nhỏ sẽ dạy bạn lập trình thực sự 🛠️",
-    "featured_at": "2026-12-15T05:22:43.744160+00:00",
-    "date": "2026-12-15"
-  },
-  {
-    "id": "1dc205c8220aea37",
-    "title": "Fimi ra mắt máy bay không người lái FIMI X8T V2027: hỗ trợ định vị ở độ cao centimet và bay ổn định, được trang bị chức năng tránh chướng ngại vật điều hướng trực quan VIO",
-    "featured_at": "2026-12-16T01:24:25.450056+00:00",
-    "date": "2026-12-16"
-  },
-  {
     "id": "22f6b043c99a9b36",
     "title": "Linux được mã hóa trên thẻ nhớ USB: Slax lại nhận được bản cập nhật lớn",
     "featured_at": "2026-12-17T02:34:07.107512+00:00",
@@ -88,5 +76,11 @@
     "title": "iximiuz Labs sẽ kết thúc kế hoạch trọn đời vào ngày 31 tháng 12 và bạn vẫn có thể nhận được nó với mức giá thấp hơn 20%",
     "featured_at": "2026-12-29T04:42:55.605861+00:00",
     "date": "2026-12-29"
+  },
+  {
+    "id": "71e1c26a9b477052",
+    "title": "Cách xác định số điện thoại vừa gọi đến là ai, biết ngay spam, tiếp thị hay lừa đảo",
+    "featured_at": "2026-12-30T01:57:21.989334+00:00",
+    "date": "2026-12-30"
   }
 ]

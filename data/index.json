@@ -5094,6 +5094,44 @@
       "vi": "machine"
     }
   },
+  "3bbfcfaf25fb9e90": {
+    "id": "3bbfcfaf25fb9e90",
+    "slug": "chuc-nang-lich-su-tro-chuyen-sao-luu-dam-may-phien-ban-wecha-3bbfcf",
+    "url": "https://www.ithome.com/1/049/473.htm",
+    "source": {
+      "id": "ithome-cn",
+      "name": "IT之家",
+      "site_url": "https://www.ithome.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-30T01:43:04+00:00",
+    "fetched_at": "2026-12-30T01:56:38.206077+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "曝微信 iOS 版灰度测试云端备份聊天记录功能：加密存储、可自动备份",
+      "vi": "Chức năng lịch sử trò chuyện sao lưu đám mây phiên bản WeChat iOS được hiển thị: lưu trữ được mã hóa, sao lưu tự động",
+      "en": "WeChat iOS version grayscale test cloud backup chat history function exposed: encrypted storage, automatic backup"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 30 日消息，据多名用户 / 博主爆料，微信 iOS 版现已开始灰度测试全新的 聊天记录云端备份 功能。 目前公开的信息显示，该功能可将聊天记录 加密存储至云端 ，仅当前账号可以查看已备份的内容，且支持自动备份。同时，用户还可借助该功能优化微信使用的空间。若设备空间不足，聊天中的图片、视频和文件将自动替换为适用于设备的较小版本，原始图片、视频和文件 可随时从云空间恢复 。 据IT之家了解，2025 年 6 月，微信开始测试聊天记录备份功能，支持电脑、U 盘等多种存储设备，可实现自动备份。随后在同年 7…",
+      "vi": "IT House đưa tin vào ngày 30 tháng 12 rằng theo nhiều người dùng/blogger, phiên bản WeChat iOS hiện đã bắt đầu thử nghiệm chức năng sao lưu đám mây lịch sử trò chuyện mới ở thang độ xám. Thông tin công khai hiện nay cho thấy chức năng này có thể mã hóa và lưu trữ các bản ghi trò chuyện trên đám mây. Chỉ tài khoản hiện…",
+      "en": "IT House reported on December 30 that according to multiple users/bloggers, the WeChat iOS version has now begun grayscale testing of the new chat history cloud backup function. Current public information shows that this function can encrypt and store chat records in the cloud. Only the current account can view the…"
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
   "77e32da8e58573a6": {
     "id": "77e32da8e58573a6",
     "slug": "sap-xep-va-truyen-dat-thong-tin-phuc-tap-bang-danh-sach-duoc-77e32d",
@@ -13422,6 +13460,41 @@
     "tags": [
       "chatgpt"
     ],
+    "difficulty": "medium",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "ef50b6b9d43472d8": {
+    "id": "ef50b6b9d43472d8",
+    "slug": "you-can-now-control-your-self-hosted-hermes-agent-from-your-ef50b6",
+    "url": "https://9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Marcus Mendes",
+    "published_at": "2026-12-29T23:05:08+00:00",
+    "fetched_at": "2026-12-30T01:56:38.206077+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "You can now control your self-hosted Hermes Agent from your iPhone",
+      "vi": "Giờ đây, bạn có thể điều khiển Đại lý Hermes tự lưu trữ từ iPhone của mình"
+    },
+    "summary": {
+      "en": "Following a public beta on TestFlight that kicked off in late October, Nous Research has officially launched its Hermes Mobile app on the App Store, letting users control their self-hosted Hermes Agent directly from an iPhone or iPad. Here are the details.",
+      "vi": "Sau phiên bản beta công khai trên TestFlight bắt đầu vào cuối tháng 10, Nous Research đã chính thức ra mắt ứng dụng Hermes Mobile trên App Store, cho phép người dùng điều khiển Đại lý Hermes tự lưu trữ của họ trực tiếp từ iPhone hoặc iPad. Dưới đây là chi tiết."
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
     "difficulty": "medium",
     "score": 1.29,
     "howto": true,
@@ -28279,47 +28352,40 @@
       "vi": "machine"
     }
   },
-  "dfa52e89374f249c": {
-    "id": "dfa52e89374f249c",
-    "slug": "maintainers-dont-need-more-ai-bug-reports-they-need-fixes-dfa52e",
-    "url": "https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes",
+  "ef58375e1063107d": {
+    "id": "ef58375e1063107d",
+    "slug": "youtube-might-doxx-you-when-you-share-links-but-you-can-stop-ef5837",
+    "url": "https://lifehacker.com/tech/youtube-may-doxx-you-when-you-share-links",
     "source": {
-      "id": "githubblog",
-      "name": "GitHub Blog",
-      "site_url": "https://github.blog",
+      "id": "lifehacker",
+      "name": "Lifehacker",
+      "site_url": "https://lifehacker.com",
       "kind": "news",
-      "content_type": "vendor"
+      "content_type": "article"
     },
-    "author": "Gregg Cochran",
-    "published_at": "2026-11-17T18:29:29+00:00",
-    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
+    "author": "Emily Long",
+    "published_at": "2026-12-29T22:00:00+00:00",
+    "fetched_at": "2026-12-30T01:56:38.206077+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Maintainers don’t need more AI bug reports. They need fixes.",
-      "vi": "Người bảo trì không cần thêm báo cáo lỗi AI. Họ cần sửa chữa."
+      "en": "YouTube Might Doxx You When You Share Links, but You Can Stop It",
+      "vi": "YouTube có thể làm bạn khó chịu khi bạn chia sẻ liên kết nhưng bạn có thể ngăn chặn nó"
     },
     "summary": {
-      "en": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half.",
-      "vi": "Trong chương trình thí điểm Codename MDASH, GitHub và Microsoft đã biến hàng nghìn phát hiện AI thô thành 99 báo cáo riêng tư đã được kiểm tra với các bản sửa lỗi được đề xuất cho sáu dự án nguồn mở được sử dụng rộng rãi. Các nhà bảo trì đã sửa được hơn một nửa."
+      "en": "Turn off this setting to keep your profile private.",
+      "vi": "Tắt cài đặt này để giữ hồ sơ của bạn ở chế độ riêng tư."
     },
     "categories": [
-      "ai",
       "windows"
     ],
     "tags": [],
-    "difficulty": "medium",
-    "score": 1.0,
+    "difficulty": "easy",
+    "score": 1.01,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    },
-    "alsoFrom": [
-      {
-        "sourceName": "GitHub Blog",
-        "url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes"
-      }
-    ]
+    }
   },
   "d435c68cb7f1a2a9": {
     "id": "d435c68cb7f1a2a9",
@@ -28396,40 +28462,47 @@
       "vi": "machine"
     }
   },
-  "ffbcd371e948ddd6": {
-    "id": "ffbcd371e948ddd6",
-    "slug": "rocket-report-a-weekend-of-ups-and-downs-stoke-celebrates-en-ffbcd3",
-    "url": "https://arstechnica.com/space/2026/11/rocket-report-a-weekend-of-ups-and-downs-stoke-celebrates-engine-milestone",
+  "dfa52e89374f249c": {
+    "id": "dfa52e89374f249c",
+    "slug": "maintainers-dont-need-more-ai-bug-reports-they-need-fixes-dfa52e",
+    "url": "https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes",
     "source": {
-      "id": "arstechnica",
-      "name": "Ars Technica",
-      "site_url": "https://arstechnica.com",
+      "id": "githubblog",
+      "name": "GitHub Blog",
+      "site_url": "https://github.blog",
       "kind": "news",
-      "content_type": "article"
+      "content_type": "vendor"
     },
-    "author": "Stephen Clark",
-    "published_at": "2026-11-20T13:35:45+00:00",
-    "fetched_at": "2026-11-20T21:16:19.029843+00:00",
+    "author": "Gregg Cochran",
+    "published_at": "2026-11-17T18:29:29+00:00",
+    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Rocket Report: A weekend of ups and downs; Stoke celebrates engine milestone",
-      "vi": "Rocket Report: Một ngày cuối tuần đầy thăng trầm; Stoke kỷ niệm cột mốc động cơ"
+      "en": "Maintainers don’t need more AI bug reports. They need fixes.",
+      "vi": "Người bảo trì không cần thêm báo cáo lỗi AI. Họ cần sửa chữa."
     },
     "summary": {
-      "en": "Russia launched a Soyuz rocket with satellites to help enable drone attacks over Ukraine.",
-      "vi": "Nga đã phóng tên lửa Soyuz mang theo vệ tinh để hỗ trợ các cuộc tấn công bằng máy bay không người lái ở Ukraine."
+      "en": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half.",
+      "vi": "Trong chương trình thí điểm Codename MDASH, GitHub và Microsoft đã biến hàng nghìn phát hiện AI thô thành 99 báo cáo riêng tư đã được kiểm tra với các bản sửa lỗi được đề xuất cho sáu dự án nguồn mở được sử dụng rộng rãi. Các nhà bảo trì đã sửa được hơn một nửa."
     },
     "categories": [
-      "linux"
+      "ai",
+      "windows"
     ],
     "tags": [],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "score": 1.0,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    }
+    },
+    "alsoFrom": [
+      {
+        "sourceName": "GitHub Blog",
+        "url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes"
+      }
+    ]
   },
   "87ffa23d50304dfd": {
     "id": "87ffa23d50304dfd",
@@ -28503,34 +28576,34 @@
       "vi": "machine"
     }
   },
-  "95067d171bc4ab81": {
-    "id": "95067d171bc4ab81",
-    "slug": "trump-wants-to-ban-us-companies-from-building-overseas-data-95067d",
-    "url": "https://www.tomshardware.com/tech-industry/data-centers/trump-wants-to-ban-us-companies-from-building-overseas-data-centers-as-bans-slow-development-also-considers-putting-a-tremendous-tax-in-lieu-of-prohibition",
+  "ffbcd371e948ddd6": {
+    "id": "ffbcd371e948ddd6",
+    "slug": "rocket-report-a-weekend-of-ups-and-downs-stoke-celebrates-en-ffbcd3",
+    "url": "https://arstechnica.com/space/2026/11/rocket-report-a-weekend-of-ups-and-downs-stoke-celebrates-engine-milestone",
     "source": {
-      "id": "tomshardware",
-      "name": "Tom's Hardware",
-      "site_url": "https://www.tomshardware.com",
+      "id": "arstechnica",
+      "name": "Ars Technica",
+      "site_url": "https://arstechnica.com",
       "kind": "news",
       "content_type": "article"
     },
-    "author": "Jowi Morales",
-    "published_at": "2026-11-21T16:29:39+00:00",
-    "fetched_at": "2026-11-21T19:27:35.867239+00:00",
+    "author": "Stephen Clark",
+    "published_at": "2026-11-20T13:35:45+00:00",
+    "fetched_at": "2026-11-20T21:16:19.029843+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Trump wants to ban US companies from building overseas data centers as bans slow development",
-      "vi": "Trump muốn cấm các công ty Mỹ xây dựng trung tâm dữ liệu ở nước ngoài vì lệnh cấm phát triển chậm"
+      "en": "Rocket Report: A weekend of ups and downs; Stoke celebrates engine milestone",
+      "vi": "Rocket Report: Một ngày cuối tuần đầy thăng trầm; Stoke kỷ niệm cột mốc động cơ"
     },
     "summary": {
-      "en": "The president wants U.S. data center companies to stay within U.S. borders or pay a hefty fee if they want to build in foreign countries.",
-      "vi": "Tổng thống muốn các công ty trung tâm dữ liệu của Hoa Kỳ ở lại trong biên giới Hoa Kỳ hoặc phải trả một khoản phí khổng lồ nếu họ muốn xây dựng ở nước ngoài."
+      "en": "Russia launched a Soyuz rocket with satellites to help enable drone attacks over Ukraine.",
+      "vi": "Nga đã phóng tên lửa Soyuz mang theo vệ tinh để hỗ trợ các cuộc tấn công bằng máy bay không người lái ở Ukraine."
     },
     "categories": [
-      "hardware"
+      "linux"
     ],
     "tags": [],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "score": 1.0,
     "howto": true,
     "reading_time_min": 1,
@@ -28604,6 +28677,41 @@
     "tags": [],
     "difficulty": "easy",
     "score": 1.01,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "95067d171bc4ab81": {
+    "id": "95067d171bc4ab81",
+    "slug": "trump-wants-to-ban-us-companies-from-building-overseas-data-95067d",
+    "url": "https://www.tomshardware.com/tech-industry/data-centers/trump-wants-to-ban-us-companies-from-building-overseas-data-centers-as-bans-slow-development-also-considers-putting-a-tremendous-tax-in-lieu-of-prohibition",
+    "source": {
+      "id": "tomshardware",
+      "name": "Tom's Hardware",
+      "site_url": "https://www.tomshardware.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Jowi Morales",
+    "published_at": "2026-11-21T16:29:39+00:00",
+    "fetched_at": "2026-11-21T19:27:35.867239+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Trump wants to ban US companies from building overseas data centers as bans slow development",
+      "vi": "Trump muốn cấm các công ty Mỹ xây dựng trung tâm dữ liệu ở nước ngoài vì lệnh cấm phát triển chậm"
+    },
+    "summary": {
+      "en": "The president wants U.S. data center companies to stay within U.S. borders or pay a hefty fee if they want to build in foreign countries.",
+      "vi": "Tổng thống muốn các công ty trung tâm dữ liệu của Hoa Kỳ ở lại trong biên giới Hoa Kỳ hoặc phải trả một khoản phí khổng lồ nếu họ muốn xây dựng ở nước ngoài."
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.0,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
@@ -30520,6 +30628,42 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "753ab6a4a0ff4ce8": {
+    "id": "753ab6a4a0ff4ce8",
+    "slug": "du-an-ma-nguon-mo-winrust-tai-thiet-lap-giao-dien-windows-ba-753ab6",
+    "url": "https://tinhte.vn/thread/du-an-ma-nguon-mo-winrust-tai-thiet-lap-giao-dien-windows-bang-ngon-ngu-rust.4204900",
+    "source": {
+      "id": "tinhte",
+      "name": "Tinh tế",
+      "site_url": "https://tinhte.vn",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Pnghuy",
+    "published_at": "2026-12-30T01:50:53+00:00",
+    "fetched_at": "2026-12-30T01:56:38.206077+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Dự án mã nguồn mở WinRust tái thiết lập giao diện Windows bằng ngôn ngữ Rust",
+      "en": "The open source project WinRust reimagines the Windows interface using the Rust language"
+    },
+    "summary": {
+      "vi": "Một lập trình viên độc lập vừa phát triển WinRust nhằm giải quyết vấn đề giao diện Windows 11 bị nặng nề. Dự án này",
+      "en": "An independent programmer has just developed WinRust to solve the problem of the heavy Windows 11 interface. This project"
+    },
+    "categories": [
+      "windows",
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
     }
   },
   "d9c39429d489eec5": {

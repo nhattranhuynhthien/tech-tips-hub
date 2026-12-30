@@ -18402,5 +18402,60 @@
     "translated": {
       "en": "machine"
     }
+  },
+  "3bbfcfaf25fb9e90": {
+    "title": {
+      "zh-CN": "曝微信 iOS 版灰度测试云端备份聊天记录功能：加密存储、可自动备份",
+      "vi": "Chức năng lịch sử trò chuyện sao lưu đám mây phiên bản WeChat iOS được hiển thị: lưu trữ được mã hóa, sao lưu tự động",
+      "en": "WeChat iOS version grayscale test cloud backup chat history function exposed: encrypted storage, automatic backup"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 30 日消息，据多名用户 / 博主爆料，微信 iOS 版现已开始灰度测试全新的 聊天记录云端备份 功能。 目前公开的信息显示，该功能可将聊天记录 加密存储至云端 ，仅当前账号可以查看已备份的内容，且支持自动备份。同时，用户还可借助该功能优化微信使用的空间。若设备空间不足，聊天中的图片、视频和文件将自动替换为适用于设备的较小版本，原始图片、视频和文件 可随时从云空间恢复 。 据IT之家了解，2025 年 6 月，微信开始测试聊天记录备份功能，支持电脑、U 盘等多种存储设备，可实现自动备份。随后在同年 7…",
+      "vi": "IT House đưa tin vào ngày 30 tháng 12 rằng theo nhiều người dùng/blogger, phiên bản WeChat iOS hiện đã bắt đầu thử nghiệm chức năng sao lưu đám mây lịch sử trò chuyện mới ở thang độ xám. Thông tin công khai hiện nay cho thấy chức năng này có thể mã hóa và lưu trữ các bản ghi trò chuyện trên đám mây. Chỉ tài khoản hiện…",
+      "en": "IT House reported on December 30 that according to multiple users/bloggers, the WeChat iOS version has now begun grayscale testing of the new chat history cloud backup function. Current public information shows that this function can encrypt and store chat records in the cloud. Only the current account can view the…"
+    },
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "ef50b6b9d43472d8": {
+    "title": {
+      "en": "You can now control your self-hosted Hermes Agent from your iPhone",
+      "vi": "Giờ đây, bạn có thể điều khiển Đại lý Hermes tự lưu trữ từ iPhone của mình"
+    },
+    "summary": {
+      "en": "Following a public beta on TestFlight that kicked off in late October, Nous Research has officially launched its Hermes Mobile app on the App Store, letting users control their self-hosted Hermes Agent directly from an iPhone or iPad. Here are the details.",
+      "vi": "Sau phiên bản beta công khai trên TestFlight bắt đầu vào cuối tháng 10, Nous Research đã chính thức ra mắt ứng dụng Hermes Mobile trên App Store, cho phép người dùng điều khiển Đại lý Hermes tự lưu trữ của họ trực tiếp từ iPhone hoặc iPad. Dưới đây là chi tiết."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "ef58375e1063107d": {
+    "title": {
+      "en": "YouTube Might Doxx You When You Share Links, but You Can Stop It",
+      "vi": "YouTube có thể làm bạn khó chịu khi bạn chia sẻ liên kết nhưng bạn có thể ngăn chặn nó"
+    },
+    "summary": {
+      "en": "Turn off this setting to keep your profile private.",
+      "vi": "Tắt cài đặt này để giữ hồ sơ của bạn ở chế độ riêng tư."
+    },
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "753ab6a4a0ff4ce8": {
+    "title": {
+      "vi": "Dự án mã nguồn mở WinRust tái thiết lập giao diện Windows bằng ngôn ngữ Rust",
+      "en": "The open source project WinRust reimagines the Windows interface using the Rust language"
+    },
+    "summary": {
+      "vi": "Một lập trình viên độc lập vừa phát triển WinRust nhằm giải quyết vấn đề giao diện Windows 11 bị nặng nề. Dự án này",
+      "en": "An independent programmer has just developed WinRust to solve the problem of the heavy Windows 11 interface. This project"
+    },
+    "translated": {
+      "en": "machine"
+    }
   }
 }
