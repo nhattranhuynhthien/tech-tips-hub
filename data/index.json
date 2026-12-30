@@ -5170,6 +5170,44 @@
       "en": "machine"
     }
   },
+  "713ff8728abfe901": {
+    "id": "713ff8728abfe901",
+    "slug": "ios-27-adds-new-messages-app-setting-i-instantly-started-usi-713ff8",
+    "url": "https://9to5mac.com/2026/12/30/ios-27-adds-new-messages-app-setting-i-instantly-started-using",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Ryan Christoffel",
+    "published_at": "2026-12-30T15:45:10+00:00",
+    "fetched_at": "2026-12-30T17:46:23.513683+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "iOS 27 adds new Messages app setting I instantly started using",
+      "vi": "iOS 27 adds new Messages app setting I instantly started using"
+    },
+    "summary": {
+      "en": "iOS 27 brought several new features to the Messages app, including a setting that’s long been a popular request: the ability to customize or turn off the audio button. Here’s how to use it.",
+      "vi": "iOS 27 brought several new features to the Messages app, including a setting that’s long been a popular request: the ability to customize or turn off the audio button. Here’s how to use it."
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
   "77e32da8e58573a6": {
     "id": "77e32da8e58573a6",
     "slug": "sap-xep-va-truyen-dat-thong-tin-phuc-tap-bang-danh-sach-duoc-77e32d",
@@ -10041,6 +10079,162 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "f2b883f286ae9e75": {
+    "id": "f2b883f286ae9e75",
+    "slug": "apple-photos-in-ios-27-has-four-hidden-features-that-are-eas-f2b883",
+    "url": "https://9to5mac.com/2026/12/30/apple-photos-in-ios-27-has-four-hidden-features-that-are-easy-to-miss",
+    "source": {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Ryan Christoffel",
+    "published_at": "2026-12-30T16:51:19+00:00",
+    "fetched_at": "2026-12-30T17:46:23.513683+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Apple Photos in iOS 27 has four hidden features that are easy to miss",
+      "vi": "Apple Photos in iOS 27 has four hidden features that are easy to miss"
+    },
+    "summary": {
+      "en": "Apple Photos introduced many new features in iOS 27, including four that are especially easy to miss. Here’s what’s new.",
+      "vi": "Apple Photos introduced many new features in iOS 27, including four that are especially easy to miss. Here’s what’s new."
+    },
+    "categories": [
+      "ios",
+      "macos"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "214e15a2e1239bbe": {
+    "id": "214e15a2e1239bbe",
+    "slug": "galaxy-watch-users-report-alarming-drops-in-heart-rate-stats-214e15",
+    "url": "https://www.androidauthority.com/galaxy-watch-hrv-drop-3751069",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Chandra Steele",
+    "published_at": "2026-12-30T17:17:03+00:00",
+    "fetched_at": "2026-12-30T17:46:23.513683+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Galaxy Watch users report alarming drops in heart-rate stats after One UI 9 Watch update",
+      "vi": "Galaxy Watch users report alarming drops in heart-rate stats after One UI 9 Watch update"
+    },
+    "summary": {
+      "en": "The problem was noted in the beta release but there's still not a fix.",
+      "vi": "The problem was noted in the beta release but there's still not a fix."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "f5a2d4e2ac5edc0e": {
+    "id": "f5a2d4e2ac5edc0e",
+    "slug": "chatgpts-edit-button-is-disappearing-for-some-users-and-open-f5a2d4",
+    "url": "https://www.androidauthority.com/chatgpt-missing-edit-button-bug-3750893",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Hillary Keverenge",
+    "published_at": "2026-12-30T10:07:05+00:00",
+    "fetched_at": "2026-12-30T17:46:23.513683+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "ChatGPT’s Edit button is disappearing for some users, and OpenAI has no timeline for a fix",
+      "vi": "ChatGPT’s Edit button is disappearing for some users, and OpenAI has no timeline for a fix"
+    },
+    "summary": {
+      "en": "Even correcting a typo has become unnecessarily complicated.",
+      "vi": "Even correcting a typo has become unnecessarily complicated."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [
+      "chatgpt"
+    ],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "3dd3cd139d97bd07": {
+    "id": "3dd3cd139d97bd07",
+    "slug": "how-to-turn-off-apple-intelligence-on-your-iphone-3dd3cd",
+    "url": "https://lifehacker.com/tech/how-to-turn-off-apple-intelligence-on-your-iphone",
+    "source": {
+      "id": "lifehacker",
+      "name": "Lifehacker",
+      "site_url": "https://lifehacker.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Pranay Parab",
+    "published_at": "2026-12-30T14:30:00+00:00",
+    "fetched_at": "2026-12-30T17:46:23.513683+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "How to Turn Off Apple Intelligence on Your iPhone",
+      "vi": "How to Turn Off Apple Intelligence on Your iPhone"
+    },
+    "summary": {
+      "en": "Apple Intelligence can use up over 10GB of storage space on your iPhone. Here's how to free up storage space quickly.",
+      "vi": "Apple Intelligence can use up over 10GB of storage space on your iPhone. Here's how to free up storage space quickly."
+    },
+    "categories": [
+      "ios",
+      "macos"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "009d89703dd91abd": {
@@ -18797,39 +18991,46 @@
       "vi": "machine"
     }
   },
-  "c80c5fcac2e3fe98": {
-    "id": "c80c5fcac2e3fe98",
-    "slug": "euro-office-the-onlyoffice-fork-now-has-a-desktop-app-c80c5f",
-    "url": "https://www.omgubuntu.co.uk/2026/11/euro-office-desktop-apps-nextcloud",
+  "1f0faac186d22b31": {
+    "id": "1f0faac186d22b31",
+    "slug": "tip-1f0faa",
+    "url": "https://sspai.com/post/121517",
     "source": {
-      "id": "omgubuntu",
-      "name": "OMG! Ubuntu!",
-      "site_url": "https://www.omgubuntu.co.uk",
-      "kind": "tips",
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
       "content_type": "article"
     },
-    "author": "Joey Sneddon",
-    "published_at": "2026-11-13T20:14:18+00:00",
-    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
-    "original_lang": "en",
+    "author": "一群小羊说",
+    "published_at": "2026-12-30T09:00:14+00:00",
+    "fetched_at": "2026-12-30T17:46:23.513683+00:00",
+    "original_lang": "zh-CN",
     "title": {
-      "en": "Euro-Office, the ONLYOFFICE fork, now has a desktop app",
-      "vi": "Euro-Office, nhánh DUY NHẤT, hiện có ứng dụng dành cho máy tính để bàn"
+      "zh-CN": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
+      "vi": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
+      "en": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道"
     },
     "summary": {
-      "en": "Euro-Office, the Nextcloud-backed fork of ONLYOFFICE, is now available to download and install on desktops as Nextcloud Office Desktop. Announced in March 2026, Euro-Office is a European-based alternative to Microsoft 365 and a fork of ONLYOFFICE. It’s currently something users…",
-      "vi": "Euro-Office, một nhánh của ONLYOFFICE được Nextcloud hỗ trợ, hiện có sẵn để tải xuống và cài đặt trên máy tính để bàn dưới dạng Nextcloud Office Desktop. Được công bố vào tháng 3 năm 2026, Euro-Office là một giải pháp thay thế cho Microsoft 365 có trụ sở tại Châu Âu và là một nhánh của ONLYOFFICE. Hiện tại nó là thứ…"
+      "zh-CN": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+      "vi": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+      "en": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文"
     },
     "categories": [
-      "windows"
+      "dev"
     ],
     "tags": [],
-    "difficulty": "medium",
-    "score": 1.26,
-    "howto": true,
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": "machine"
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
     }
   },
   "4a0c5ef92b4dd4d6": {
@@ -18905,39 +19106,39 @@
       "vi": "machine"
     }
   },
-  "cbfa72c74089ca49": {
-    "id": "cbfa72c74089ca49",
-    "slug": "cach-khac-phuc-dien-thoai-samsung-chay-cham-sau-khi-len-one-cbfa72",
-    "url": "https://thanhnien.vn/cach-khac-phuc-dien-thoai-samsung-chay-cham-sau-khi-len-one-ui-9-185261208132846283.htm",
+  "c80c5fcac2e3fe98": {
+    "id": "c80c5fcac2e3fe98",
+    "slug": "euro-office-the-onlyoffice-fork-now-has-a-desktop-app-c80c5f",
+    "url": "https://www.omgubuntu.co.uk/2026/11/euro-office-desktop-apps-nextcloud",
     "source": {
-      "id": "thanhnien_tech",
-      "name": "Thanh Niên Công Nghệ",
-      "site_url": "https://thanhnien.vn/cong-nghe",
-      "kind": "news",
+      "id": "omgubuntu",
+      "name": "OMG! Ubuntu!",
+      "site_url": "https://www.omgubuntu.co.uk",
+      "kind": "tips",
       "content_type": "article"
     },
-    "author": null,
-    "published_at": "2026-12-08T07:42:00+00:00",
-    "fetched_at": "2026-12-08T08:18:48.204989+00:00",
-    "original_lang": "vi",
+    "author": "Joey Sneddon",
+    "published_at": "2026-11-13T20:14:18+00:00",
+    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
+    "original_lang": "en",
     "title": {
-      "vi": "Cách khắc phục điện thoại Samsung chạy chậm sau khi lên One UI 9",
-      "en": "How to fix slow Samsung phone after upgrading to One UI 9"
+      "en": "Euro-Office, the ONLYOFFICE fork, now has a desktop app",
+      "vi": "Euro-Office, nhánh DUY NHẤT, hiện có ứng dụng dành cho máy tính để bàn"
     },
     "summary": {
-      "vi": "Bạn cập nhật lên phiên bản One UI 9 thì máy bỗng nhiên chạy chậm hơn? Dưới đây là 5 bước an toàn giúp tăng tốc trở lại cho điện thoại Galaxy.",
-      "en": "When you update to One UI 9, your device suddenly runs slower? Below are 5 safe steps to help speed up your Galaxy phone again."
+      "en": "Euro-Office, the Nextcloud-backed fork of ONLYOFFICE, is now available to download and install on desktops as Nextcloud Office Desktop. Announced in March 2026, Euro-Office is a European-based alternative to Microsoft 365 and a fork of ONLYOFFICE. It’s currently something users…",
+      "vi": "Euro-Office, một nhánh của ONLYOFFICE được Nextcloud hỗ trợ, hiện có sẵn để tải xuống và cài đặt trên máy tính để bàn dưới dạng Nextcloud Office Desktop. Được công bố vào tháng 3 năm 2026, Euro-Office là một giải pháp thay thế cho Microsoft 365 có trụ sở tại Châu Âu và là một nhánh của ONLYOFFICE. Hiện tại nó là thứ…"
     },
     "categories": [
-      "android"
+      "windows"
     ],
     "tags": [],
     "difficulty": "medium",
-    "score": 1.2,
+    "score": 1.26,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": "machine"
+      "vi": "machine"
     }
   },
   "74644719c8e4f99a": {
@@ -19010,28 +19211,28 @@
       "vi": "machine"
     }
   },
-  "340e1aa795d29d5c": {
-    "id": "340e1aa795d29d5c",
-    "slug": "your-galaxy-phone-has-a-secret-detective-that-tracks-odd-bac-340e1a",
-    "url": "https://www.androidauthority.com/how-to-use-samsung-nice-catch-3748078",
+  "cbfa72c74089ca49": {
+    "id": "cbfa72c74089ca49",
+    "slug": "cach-khac-phuc-dien-thoai-samsung-chay-cham-sau-khi-len-one-cbfa72",
+    "url": "https://thanhnien.vn/cach-khac-phuc-dien-thoai-samsung-chay-cham-sau-khi-len-one-ui-9-185261208132846283.htm",
     "source": {
-      "id": "androidauthority",
-      "name": "Android Authority",
-      "site_url": "https://www.androidauthority.com",
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
       "kind": "news",
       "content_type": "article"
     },
-    "author": "Yash Wate",
-    "published_at": "2026-12-26T10:00:35+00:00",
-    "fetched_at": "2026-12-26T14:58:09.179467+00:00",
-    "original_lang": "en",
+    "author": null,
+    "published_at": "2026-12-08T07:42:00+00:00",
+    "fetched_at": "2026-12-08T08:18:48.204989+00:00",
+    "original_lang": "vi",
     "title": {
-      "en": "Your Galaxy phone has a secret detective that tracks odd background behavior. Here’s how to use it",
-      "vi": "Điện thoại Galaxy của bạn có một thám tử bí mật theo dõi hành vi kỳ lạ trong nền. Đây là cách sử dụng nó"
+      "vi": "Cách khắc phục điện thoại Samsung chạy chậm sau khi lên One UI 9",
+      "en": "How to fix slow Samsung phone after upgrading to One UI 9"
     },
     "summary": {
-      "en": "Saves you a lot of the guesswork and time.",
-      "vi": "Giúp bạn tiết kiệm rất nhiều phỏng đoán và thời gian."
+      "vi": "Bạn cập nhật lên phiên bản One UI 9 thì máy bỗng nhiên chạy chậm hơn? Dưới đây là 5 bước an toàn giúp tăng tốc trở lại cho điện thoại Galaxy.",
+      "en": "When you update to One UI 9, your device suddenly runs slower? Below are 5 safe steps to help speed up your Galaxy phone again."
     },
     "categories": [
       "android"
@@ -19042,7 +19243,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": "machine"
+      "en": "machine"
     }
   },
   "3d070f4aa9f17c53": {
@@ -19075,6 +19276,41 @@
     "difficulty": null,
     "score": 1.27,
     "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "340e1aa795d29d5c": {
+    "id": "340e1aa795d29d5c",
+    "slug": "your-galaxy-phone-has-a-secret-detective-that-tracks-odd-bac-340e1a",
+    "url": "https://www.androidauthority.com/how-to-use-samsung-nice-catch-3748078",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Yash Wate",
+    "published_at": "2026-12-26T10:00:35+00:00",
+    "fetched_at": "2026-12-26T14:58:09.179467+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Your Galaxy phone has a secret detective that tracks odd background behavior. Here’s how to use it",
+      "vi": "Điện thoại Galaxy của bạn có một thám tử bí mật theo dõi hành vi kỳ lạ trong nền. Đây là cách sử dụng nó"
+    },
+    "summary": {
+      "en": "Saves you a lot of the guesswork and time.",
+      "vi": "Giúp bạn tiết kiệm rất nhiều phỏng đoán và thời gian."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.2,
+    "howto": true,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
@@ -22109,40 +22345,42 @@
       "vi": "machine"
     }
   },
-  "8d0aed6c596c9780": {
-    "id": "8d0aed6c596c9780",
-    "slug": "cai-dat-quyen-rieng-tu-giup-ngan-ung-dung-android-tu-y-bat-c-8d0aed",
-    "url": "https://thanhnien.vn/cai-dat-quyen-rieng-tu-giup-ngan-ung-dung-android-tu-y-bat-camera-185261122154004193.htm",
+  "6a1f06d714416e29": {
+    "id": "6a1f06d714416e29",
+    "slug": "pixel-quick-settings-bug-keeps-hiding-the-mobile-data-tile-d-6a1f06",
+    "url": "https://www.androidauthority.com/google-pixel-mobile-data-quick-settings-tile-bug-3751066",
     "source": {
-      "id": "thanhnien_tech",
-      "name": "Thanh Niên Công Nghệ",
-      "site_url": "https://thanhnien.vn/cong-nghe",
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
       "kind": "news",
       "content_type": "article"
     },
-    "author": null,
-    "published_at": "2026-11-23T23:19:00+00:00",
-    "fetched_at": "2026-11-24T02:20:02.392856+00:00",
-    "original_lang": "vi",
+    "author": "Karandeep Singh Oberoi",
+    "published_at": "2026-12-30T16:42:44+00:00",
+    "fetched_at": "2026-12-30T17:46:23.513683+00:00",
+    "original_lang": "en",
     "title": {
-      "vi": "Cài đặt quyền riêng tư giúp ngăn ứng dụng Android tự ý bật camera",
-      "en": "Privacy settings help prevent Android apps from turning on the camera arbitrarily"
+      "en": "Pixel Quick Settings bug keeps hiding the mobile data tile despite Google marking it as fixed",
+      "vi": "Pixel Quick Settings bug keeps hiding the mobile data tile despite Google marking it as fixed"
     },
     "summary": {
-      "vi": "Người dùng Android có thể kiểm soát chặt chẽ quyền truy cập camera thông qua cài đặt để ngăn nguy cơ bị theo dõi và tin tặc xâm nhập.",
-      "en": "Android users can strictly control camera access through settings to prevent the risk of surveillance and hackers."
+      "en": "Google marked the issue as fixed back in October.",
+      "vi": "Google marked the issue as fixed back in October."
     },
     "categories": [
-      "android",
-      "security"
+      "android"
     ],
     "tags": [],
     "difficulty": "easy",
-    "score": 1.09,
+    "score": 1.1,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": "machine"
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "66a394c1c22b52bc": {
@@ -22181,6 +22419,42 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "8d0aed6c596c9780": {
+    "id": "8d0aed6c596c9780",
+    "slug": "cai-dat-quyen-rieng-tu-giup-ngan-ung-dung-android-tu-y-bat-c-8d0aed",
+    "url": "https://thanhnien.vn/cai-dat-quyen-rieng-tu-giup-ngan-ung-dung-android-tu-y-bat-camera-185261122154004193.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-11-23T23:19:00+00:00",
+    "fetched_at": "2026-11-24T02:20:02.392856+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Cài đặt quyền riêng tư giúp ngăn ứng dụng Android tự ý bật camera",
+      "en": "Privacy settings help prevent Android apps from turning on the camera arbitrarily"
+    },
+    "summary": {
+      "vi": "Người dùng Android có thể kiểm soát chặt chẽ quyền truy cập camera thông qua cài đặt để ngăn nguy cơ bị theo dõi và tin tặc xâm nhập.",
+      "en": "Android users can strictly control camera access through settings to prevent the risk of surveillance and hackers."
+    },
+    "categories": [
+      "android",
+      "security"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
     }
   },
   "44bbba50d547691a": {
@@ -22368,41 +22642,6 @@
       }
     ]
   },
-  "33bc6f41102f9a25": {
-    "id": "33bc6f41102f9a25",
-    "slug": "bambu-lab-p3c-may-in-3d-7-dau-in-doi-tu-dong-gia-1149-usd-kh-33bc6f",
-    "url": "https://tinhte.vn/thread/bambu-lab-p3c-may-in-3d-7-dau-in-doi-tu-dong-gia-1-149-usd-khoang-29-9-trieu-dong.4195602",
-    "source": {
-      "id": "tinhte",
-      "name": "Tinh tế",
-      "site_url": "https://tinhte.vn",
-      "kind": "news",
-      "content_type": "article"
-    },
-    "author": "Quocxi",
-    "published_at": "2026-11-26T07:09:47+00:00",
-    "fetched_at": "2026-11-26T11:03:17.143573+00:00",
-    "original_lang": "vi",
-    "title": {
-      "vi": "Bambu Lab P3C: máy in 3D 7 đầu in đổi tự động, giá 1.149 USD (khoảng 29,9 triệu đồng)",
-      "en": "Bambu Lab P3C: 3D printer with 7 automatically changing print heads, priced at 1,149 USD (about 29.9 million VND)"
-    },
-    "summary": {
-      "vi": "In 3D nhiều màu trước giờ có hai cách quen thuộc: một đầu in đổi nhựa liên tục, vừa chậm vừa xả nhựa thừa, hoặc máy hai đầu in giá cao hơn. Bambu Lab vừa đưa ra P3C, máy in thế hệ thứ ba của hãng",
-      "en": "There are two familiar ways to 3D print multi-color printing: a print head that continuously changes resin, which is both slow and discharges excess resin, or a higher-priced two-head machine. Bambu Lab has just launched the P3C, its third generation printer"
-    },
-    "categories": [
-      "ios"
-    ],
-    "tags": [],
-    "difficulty": "medium",
-    "score": 1.09,
-    "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "en": "machine"
-    }
-  },
   "00f3262e545e4404": {
     "id": "00f3262e545e4404",
     "slug": "run-any-pytorch-llm-natively-on-google-tpus-a-zero-to-hero-g-00f326",
@@ -22436,6 +22675,41 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "33bc6f41102f9a25": {
+    "id": "33bc6f41102f9a25",
+    "slug": "bambu-lab-p3c-may-in-3d-7-dau-in-doi-tu-dong-gia-1149-usd-kh-33bc6f",
+    "url": "https://tinhte.vn/thread/bambu-lab-p3c-may-in-3d-7-dau-in-doi-tu-dong-gia-1-149-usd-khoang-29-9-trieu-dong.4195602",
+    "source": {
+      "id": "tinhte",
+      "name": "Tinh tế",
+      "site_url": "https://tinhte.vn",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Quocxi",
+    "published_at": "2026-11-26T07:09:47+00:00",
+    "fetched_at": "2026-11-26T11:03:17.143573+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Bambu Lab P3C: máy in 3D 7 đầu in đổi tự động, giá 1.149 USD (khoảng 29,9 triệu đồng)",
+      "en": "Bambu Lab P3C: 3D printer with 7 automatically changing print heads, priced at 1,149 USD (about 29.9 million VND)"
+    },
+    "summary": {
+      "vi": "In 3D nhiều màu trước giờ có hai cách quen thuộc: một đầu in đổi nhựa liên tục, vừa chậm vừa xả nhựa thừa, hoặc máy hai đầu in giá cao hơn. Bambu Lab vừa đưa ra P3C, máy in thế hệ thứ ba của hãng",
+      "en": "There are two familiar ways to 3D print multi-color printing: a print head that continuously changes resin, which is both slow and discharges excess resin, or a higher-priced two-head machine. Bambu Lab has just launched the P3C, its third generation printer"
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
     }
   },
   "8c89982bb4982b2b": {
@@ -25252,6 +25526,44 @@
     "reading_time_min": 1,
     "translated": {
       "en": "machine"
+    }
+  },
+  "66fc8f89251e9484": {
+    "id": "66fc8f89251e9484",
+    "slug": "modder-uses-two-rtx-5090-cards-in-sli-to-nearly-top-the-3dma-66fc8f",
+    "url": "https://www.tomshardware.com/pc-components/gpus/modder-uses-two-rtx-5090-cards-in-sli-to-nearly-top-the-3dmark-fire-strike-extreme-leaderboards-modded-setup-leverages-a-pair-of-gpus-for-a-world-first",
+    "source": {
+      "id": "tomshardware",
+      "name": "Tom's Hardware",
+      "site_url": "https://www.tomshardware.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Bruno Ferreira",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "fetched_at": "2026-12-30T17:46:23.513683+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Modder uses two RTX 5090 cards in 'SLI' to nearly top the 3DMark Fire Strike Extreme leaderboards",
+      "vi": "Modder uses two RTX 5090 cards in 'SLI' to nearly top the 3DMark Fire Strike Extreme leaderboards"
+    },
+    "summary": {
+      "en": "Modder uses two RTX 5090 cards in \"SLI\" to nearly top the 3D Mark Fire Strike Extreme leaderboards — modded setup leverages a pair of GPUs for a world first",
+      "vi": "Modder uses two RTX 5090 cards in \"SLI\" to nearly top the 3D Mark Fire Strike Extreme leaderboards — modded setup leverages a pair of GPUs for a world first"
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.09,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "db85abacb121d037": {
@@ -35319,6 +35631,46 @@
     },
     "hidden": false
   },
+  "0b300c489c091617": {
+    "id": "0b300c489c091617",
+    "slug": "how-llms-work-an-intuitive-and-visual-guide-0b300c",
+    "url": "https://www.jonathanlhuang.com/llms",
+    "source": {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "site_url": "https://news.ycombinator.com",
+      "kind": "news",
+      "content_type": "community"
+    },
+    "author": "jonathanhuang",
+    "published_at": "2026-12-30T16:38:29+00:00",
+    "fetched_at": "2026-12-30T17:46:23.513683+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "How LLMs work, an intuitive and visual guide",
+      "vi": "How LLMs work, an intuitive and visual guide"
+    },
+    "summary": {
+      "en": "Discussion on Hacker News (100 points, 10 comments).",
+      "vi": "Discussion on Hacker News (100 points, 10 comments)."
+    },
+    "categories": [
+      "ai",
+      "security"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 0.87,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "hn_points": 100,
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
   "101569ba483479b0": {
     "id": "101569ba483479b0",
     "slug": "ubuntu-2704-tenacious-t-rex-mo-cua-de-phat-trien-101569",
@@ -44590,6 +44942,44 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "4d20f8977abde30c": {
+    "id": "4d20f8977abde30c",
+    "slug": "the-job-that-vanishes-after-commit-postgres-queues-qstash-an-4d20f8",
+    "url": "https://dev.to/polliog/the-job-that-vanishes-after-commit-postgres-queues-qstash-and-upstash-workflow-hands-on-2g7",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "Polliog",
+    "published_at": "2026-12-29T14:00:00+00:00",
+    "fetched_at": "2026-12-30T17:46:23.513683+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "The Job That Vanishes After COMMIT: Postgres Queues, QStash and Upstash Workflow, Hands-On",
+      "vi": "The Job That Vanishes After COMMIT: Postgres Queues, QStash and Upstash Workflow, Hands-On"
+    },
+    "summary": {
+      "en": "Last January I replaced Redis with a Postgres job queue and wrote about it. Most of the discussion",
+      "vi": "Last January I replaced Redis with a Postgres job queue and wrote about it. Most of the discussion"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 0.74,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "3e314b72883b118a": {
