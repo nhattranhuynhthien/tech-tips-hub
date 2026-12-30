@@ -5187,11 +5187,11 @@
     "original_lang": "en",
     "title": {
       "en": "iOS 27 adds new Messages app setting I instantly started using",
-      "vi": "iOS 27 adds new Messages app setting I instantly started using"
+      "vi": "iOS 27 bổ sung cài đặt ứng dụng Tin nhắn mới mà tôi đã bắt đầu sử dụng ngay lập tức"
     },
     "summary": {
       "en": "iOS 27 brought several new features to the Messages app, including a setting that’s long been a popular request: the ability to customize or turn off the audio button. Here’s how to use it.",
-      "vi": "iOS 27 brought several new features to the Messages app, including a setting that’s long been a popular request: the ability to customize or turn off the audio button. Here’s how to use it."
+      "vi": "iOS 27 mang đến một số tính năng mới cho ứng dụng Tin nhắn, bao gồm một cài đặt từ lâu đã được yêu cầu phổ biến: khả năng tùy chỉnh hoặc tắt nút âm thanh. Đây là cách sử dụng nó."
     },
     "categories": [
       "ios"
@@ -5202,10 +5202,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 1
+      "vi": "machine"
     }
   },
   "77e32da8e58573a6": {
@@ -10098,11 +10095,11 @@
     "original_lang": "en",
     "title": {
       "en": "Apple Photos in iOS 27 has four hidden features that are easy to miss",
-      "vi": "Apple Photos in iOS 27 has four hidden features that are easy to miss"
+      "vi": "Apple Photos trong iOS 27 có 4 tính năng ẩn dễ bỏ sót"
     },
     "summary": {
       "en": "Apple Photos introduced many new features in iOS 27, including four that are especially easy to miss. Here’s what’s new.",
-      "vi": "Apple Photos introduced many new features in iOS 27, including four that are especially easy to miss. Here’s what’s new."
+      "vi": "Apple Photos đã giới thiệu nhiều tính năng mới trong iOS 27, trong đó có 4 tính năng đặc biệt dễ bỏ sót. Đây là những gì mới."
     },
     "categories": [
       "ios",
@@ -10114,10 +10111,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 1
+      "vi": "machine"
     }
   },
   "214e15a2e1239bbe": {
@@ -10137,11 +10131,11 @@
     "original_lang": "en",
     "title": {
       "en": "Galaxy Watch users report alarming drops in heart-rate stats after One UI 9 Watch update",
-      "vi": "Galaxy Watch users report alarming drops in heart-rate stats after One UI 9 Watch update"
+      "vi": "Người dùng Galaxy Watch báo cáo chỉ số nhịp tim giảm đáng báo động sau khi cập nhật One UI 9 Watch"
     },
     "summary": {
       "en": "The problem was noted in the beta release but there's still not a fix.",
-      "vi": "The problem was noted in the beta release but there's still not a fix."
+      "vi": "Sự cố đã được ghi nhận trong bản phát hành beta nhưng vẫn chưa có cách khắc phục."
     },
     "categories": [
       "android"
@@ -10152,10 +10146,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 1
+      "vi": "machine"
     }
   },
   "f5a2d4e2ac5edc0e": {
@@ -10175,11 +10166,11 @@
     "original_lang": "en",
     "title": {
       "en": "ChatGPT’s Edit button is disappearing for some users, and OpenAI has no timeline for a fix",
-      "vi": "ChatGPT’s Edit button is disappearing for some users, and OpenAI has no timeline for a fix"
+      "vi": "Nút Chỉnh sửa của ChatGPT sẽ biến mất đối với một số người dùng và OpenAI không có mốc thời gian để khắc phục"
     },
     "summary": {
       "en": "Even correcting a typo has become unnecessarily complicated.",
-      "vi": "Even correcting a typo has become unnecessarily complicated."
+      "vi": "Ngay cả việc sửa lỗi đánh máy cũng trở nên phức tạp không cần thiết."
     },
     "categories": [
       "ai"
@@ -10192,10 +10183,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 1
+      "vi": "machine"
     }
   },
   "3dd3cd139d97bd07": {
@@ -10215,11 +10203,11 @@
     "original_lang": "en",
     "title": {
       "en": "How to Turn Off Apple Intelligence on Your iPhone",
-      "vi": "How to Turn Off Apple Intelligence on Your iPhone"
+      "vi": "Cách tắt Apple Intelligence trên iPhone của bạn"
     },
     "summary": {
       "en": "Apple Intelligence can use up over 10GB of storage space on your iPhone. Here's how to free up storage space quickly.",
-      "vi": "Apple Intelligence can use up over 10GB of storage space on your iPhone. Here's how to free up storage space quickly."
+      "vi": "Apple Intelligence có thể sử dụng hơn 10GB dung lượng lưu trữ trên iPhone của bạn. Đây là cách giải phóng không gian lưu trữ một cách nhanh chóng."
     },
     "categories": [
       "ios",
@@ -10231,10 +10219,112 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
+      "vi": "machine"
+    }
+  },
+  "9fba48ee33f6d595": {
+    "id": "9fba48ee33f6d595",
+    "slug": "galaxy-watch-reading-incorrect-hrv-for-some-because-of-a-con-9fba48",
+    "url": "https://9to5google.com/2026/12/30/galaxy-watch-reading-incorrect-hrv-for-some-because-of-a-confirmed-bug-fix-coming",
+    "source": {
+      "id": "9to5google",
+      "name": "9to5Google",
+      "site_url": "https://9to5google.com",
+      "kind": "news",
+      "content_type": "article"
     },
-    "translate_attempts": {
-      "vi": 1
+    "author": "Andrew Romero",
+    "published_at": "2026-12-30T18:12:12+00:00",
+    "fetched_at": "2026-12-30T23:45:48.723857+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Galaxy Watch reading incorrect HRV for some because of a confirmed bug, fix coming",
+      "vi": "Galaxy Watch đọc HRV không chính xác đối với một số người do có lỗi đã được xác nhận, sắp có bản sửa lỗi"
+    },
+    "summary": {
+      "en": "Samsung is aware of a bug that effectively breaks HRV readings on Galaxy Watches running One UI 9. For now, consider those readings unreliable.",
+      "vi": "Samsung đã biết về một lỗi có thể phá vỡ hiệu quả các chỉ số HRV trên Đồng hồ Galaxy chạy One UI 9. Hiện tại, hãy coi những chỉ số đó là không đáng tin cậy."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "0fd4bd89dd1ee9f0": {
+    "id": "0fd4bd89dd1ee9f0",
+    "slug": "withings-apologizes-for-update-that-broke-grapheneos-support-0fd4bd",
+    "url": "https://www.androidauthority.com/withings-grapheneos-3751112",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Stephen Schenck",
+    "published_at": "2026-12-30T19:54:42+00:00",
+    "fetched_at": "2026-12-30T23:45:48.723857+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Withings apologizes for update that broke GrapheneOS support, fix coming next week",
+      "vi": "Withings xin lỗi vì bản cập nhật đã phá vỡ sự hỗ trợ của GrapheneOS, bản sửa lỗi sẽ ra mắt vào tuần tới"
+    },
+    "summary": {
+      "en": "The company is reversing its recent Android app security change after custom ROM users lost access.",
+      "vi": "Công ty đang đảo ngược thay đổi bảo mật ứng dụng Android gần đây sau khi người dùng ROM tùy chỉnh mất quyền truy cập."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "bfb3d554a2d77e62": {
+    "id": "bfb3d554a2d77e62",
+    "slug": "the-out-of-touch-adults-guide-to-kid-culture-the-top-memes-o-bfb3d5",
+    "url": "https://lifehacker.com/entertainment/top-memes-of-2026",
+    "source": {
+      "id": "lifehacker",
+      "name": "Lifehacker",
+      "site_url": "https://lifehacker.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Stephen Johnson",
+    "published_at": "2026-12-30T21:52:05+00:00",
+    "fetched_at": "2026-12-30T23:45:48.723857+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "The Out-of-Touch Adults' Guide to Kid Culture: The Top Memes of 2026",
+      "vi": "Hướng dẫn về văn hóa trẻ em dành cho người lớn không tiếp xúc được: Những meme hàng đầu năm 2026"
+    },
+    "summary": {
+      "en": "These are the youth trends, memes, and slang that defined 2026.",
+      "vi": "Đây là những xu hướng, meme và tiếng lóng của giới trẻ đã xác định năm 2026."
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.41,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
     }
   },
   "009d89703dd91abd": {
@@ -13798,6 +13888,76 @@
     ],
     "tags": [],
     "difficulty": "medium",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "17a7c9ffd748323d": {
+    "id": "17a7c9ffd748323d",
+    "slug": "gmail-for-android-gets-big-m3-expressive-settings-redesign-17a7c9",
+    "url": "https://9to5google.com/2026/12/30/gmail-settings-redesign-android",
+    "source": {
+      "id": "9to5google",
+      "name": "9to5Google",
+      "site_url": "https://9to5google.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Abner Li",
+    "published_at": "2026-12-30T22:03:04+00:00",
+    "fetched_at": "2026-12-30T23:45:48.723857+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Gmail for Android gets big M3 Expressive settings redesign",
+      "vi": "Gmail dành cho Android được thiết kế lại cài đặt M3 Expressive lớn"
+    },
+    "summary": {
+      "en": "A quality-of-life update to Gmail for Android redesigns settings with Material 3 Expressive for a more streamlined and user-friendly experience.",
+      "vi": "Bản cập nhật chất lượng cuộc sống cho Gmail dành cho Android thiết kế lại cài đặt với Material 3 Expressive để có trải nghiệm hợp lý hơn và thân thiện với người dùng hơn."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "96841d53f4b5f364": {
+    "id": "96841d53f4b5f364",
+    "slug": "the-epa-wont-pull-the-plug-on-its-online-archive-just-yet-96841d",
+    "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+    "source": {
+      "id": "theverge",
+      "name": "The Verge",
+      "site_url": "https://www.theverge.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Justine Calma",
+    "published_at": "2026-12-30T22:59:07+00:00",
+    "fetched_at": "2026-12-30T23:45:48.723857+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "The EPA won’t pull the plug on its online archive just yet",
+      "vi": "EPA vẫn chưa dừng hoạt động lưu trữ trực tuyến của mình"
+    },
+    "summary": {
+      "en": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups…",
+      "vi": "Sau khi đặt ra thời hạn ban đầu là ngày 31 tháng 12 để đóng kho lưu trữ web có thể tìm kiếm của mình, Cơ quan Bảo vệ Môi trường (EPA) hiện cho biết họ sẽ duy trì kho lưu trữ hàng chục nghìn hồ sơ lịch sử cho đến thời điểm hiện tại. Hàng chục nhóm sức khỏe và môi trường…"
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "easy",
     "score": 1.29,
     "howto": true,
     "reading_time_min": 1,
@@ -18993,7 +19153,7 @@
   },
   "1f0faac186d22b31": {
     "id": "1f0faac186d22b31",
-    "slug": "tip-1f0faa",
+    "slug": "sau-khi-chep-lai-5-loi-khuyen-danh-cho-nhung-nha-vo-dich-ca-1f0faa",
     "url": "https://sspai.com/post/121517",
     "source": {
       "id": "sspai-cn",
@@ -19008,13 +19168,13 @@
     "original_lang": "zh-CN",
     "title": {
       "zh-CN": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
-      "vi": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
-      "en": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道"
+      "vi": "Sau khi chép lại 5 lời khuyên dành cho những nhà vô địch cà phê, tôi thấy rằng giảm chi phí và tăng hiệu quả là cách tốt nhất để người bình thường uống cà phê.",
+      "en": "After copying five tips for coffee champions, I found that reducing costs and increasing efficiency is the best way for ordinary people to drink coffee."
     },
     "summary": {
       "zh-CN": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
-      "vi": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
-      "en": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文"
+      "vi": "Được đề xuất trên trang chủ Matrix Matrix là một cộng đồng viết lách thiểu số. Chúng tôi chủ trương chia sẻ trải nghiệm thực tế về sản phẩm, kinh nghiệm và suy nghĩ thực tế. Thỉnh thoảng, chúng tôi sẽ chọn những bài viết chất lượng cao nhất của Matrix để giới thiệu những trải nghiệm và ý kiến ​​xác thực nhất từ…",
+      "en": "Recommended on Matrix home page Matrix is ​​a minority writing community. We advocate sharing real product experiences, practical experiences and thoughts. We will occasionally select Matrix's highest-quality articles to showcase the most authentic experiences and opinions from users. The article represents the…"
     },
     "categories": [
       "dev"
@@ -19025,12 +19185,8 @@
     "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": false,
-      "en": false
-    },
-    "translate_attempts": {
-      "vi": 1,
-      "en": 1
+      "vi": "machine",
+      "en": "machine"
     }
   },
   "4a0c5ef92b4dd4d6": {
@@ -22362,11 +22518,11 @@
     "original_lang": "en",
     "title": {
       "en": "Pixel Quick Settings bug keeps hiding the mobile data tile despite Google marking it as fixed",
-      "vi": "Pixel Quick Settings bug keeps hiding the mobile data tile despite Google marking it as fixed"
+      "vi": "Lỗi Cài đặt nhanh Pixel tiếp tục ẩn ô dữ liệu di động mặc dù Google đánh dấu nó là đã sửa"
     },
     "summary": {
       "en": "Google marked the issue as fixed back in October.",
-      "vi": "Google marked the issue as fixed back in October."
+      "vi": "Google đã đánh dấu sự cố này là đã được khắc phục vào tháng 10."
     },
     "categories": [
       "android"
@@ -22377,10 +22533,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 1
+      "vi": "machine"
     }
   },
   "66a394c1c22b52bc": {
@@ -22414,6 +22567,43 @@
       "claude"
     ],
     "difficulty": "medium",
+    "score": 1.1,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "85ffe15f1cf8bbb1": {
+    "id": "85ffe15f1cf8bbb1",
+    "slug": "chromes-colorful-settings-redesign-is-ready-for-you-to-try-n-85ffe1",
+    "url": "https://www.androidauthority.com/chrome-android-colorful-settings-redesign-flag-3751088",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Karandeep Singh Oberoi",
+    "published_at": "2026-12-30T18:29:05+00:00",
+    "fetched_at": "2026-12-30T23:45:48.723857+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Chrome’s colorful Settings redesign is ready for you to try, no Canary required",
+      "vi": "Thiết kế lại Cài đặt đầy màu sắc của Chrome đã sẵn sàng để bạn dùng thử, không cần Canary"
+    },
+    "summary": {
+      "en": "The refresh is hidden behind a flag.",
+      "vi": "Việc làm mới được ẩn đằng sau một lá cờ."
+    },
+    "categories": [
+      "browser"
+    ],
+    "tags": [
+      "chrome"
+    ],
+    "difficulty": "easy",
     "score": 1.1,
     "howto": true,
     "reading_time_min": 1,
@@ -22600,6 +22790,41 @@
       "en": "machine"
     }
   },
+  "00f3262e545e4404": {
+    "id": "00f3262e545e4404",
+    "slug": "run-any-pytorch-llm-natively-on-google-tpus-a-zero-to-hero-g-00f326",
+    "url": "https://dev.to/gde/run-any-pytorch-llm-natively-on-google-tpus-a-zero-to-hero-guide-to-torchtpu-part-1-3hj7",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "Ahmed Elnaggar",
+    "published_at": "2026-12-04T13:39:33+00:00",
+    "fetched_at": "2026-12-04T19:14:27.826801+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Run Any PyTorch LLM Natively on Google TPUs: A Zero-to-Hero Guide to TorchTPU (Part 1)",
+      "vi": "Chạy bất kỳ PyTorch LLM nào nguyên bản trên Google TPU: Hướng dẫn Zero-to-Hero về TorchTPU (Phần 1)"
+    },
+    "summary": {
+      "en": "Run standard PyTorch and HuggingFace LLMs directly on Google Cloud TPUs using TorchTPU (torch.device('tpu')) with zero JAX wrappers. Includes execution mode benchmarks, MXU precision parity, bounded dynamism, and 36x faster StaticCache decoding on Colab TPU.",
+      "vi": "Chạy LLM PyTorch và HuggingFace tiêu chuẩn trực tiếp trên Google Cloud TPU bằng cách sử dụng TorchTPU (torch.device('tpu')) không có trình bao bọc JAX. Bao gồm các điểm chuẩn của chế độ thực thi, tính chẵn lẻ của độ chính xác MXU, tính năng động giới hạn và khả năng giải mã StaticCache nhanh hơn 36 lần trên Colab TPU."
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.1,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "b45d58e25dc6779d": {
     "id": "b45d58e25dc6779d",
     "slug": "how-to-choose-the-next-safe-step-in-application-modernizatio-b45d58",
@@ -22641,41 +22866,6 @@
         "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization"
       }
     ]
-  },
-  "00f3262e545e4404": {
-    "id": "00f3262e545e4404",
-    "slug": "run-any-pytorch-llm-natively-on-google-tpus-a-zero-to-hero-g-00f326",
-    "url": "https://dev.to/gde/run-any-pytorch-llm-natively-on-google-tpus-a-zero-to-hero-guide-to-torchtpu-part-1-3hj7",
-    "source": {
-      "id": "devto_tips",
-      "name": "Dev.to Tutorials",
-      "site_url": "https://dev.to",
-      "kind": "tips",
-      "content_type": "community"
-    },
-    "author": "Ahmed Elnaggar",
-    "published_at": "2026-12-04T13:39:33+00:00",
-    "fetched_at": "2026-12-04T19:14:27.826801+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Run Any PyTorch LLM Natively on Google TPUs: A Zero-to-Hero Guide to TorchTPU (Part 1)",
-      "vi": "Chạy bất kỳ PyTorch LLM nào nguyên bản trên Google TPU: Hướng dẫn Zero-to-Hero về TorchTPU (Phần 1)"
-    },
-    "summary": {
-      "en": "Run standard PyTorch and HuggingFace LLMs directly on Google Cloud TPUs using TorchTPU (torch.device('tpu')) with zero JAX wrappers. Includes execution mode benchmarks, MXU precision parity, bounded dynamism, and 36x faster StaticCache decoding on Colab TPU.",
-      "vi": "Chạy LLM PyTorch và HuggingFace tiêu chuẩn trực tiếp trên Google Cloud TPU bằng cách sử dụng TorchTPU (torch.device('tpu')) không có trình bao bọc JAX. Bao gồm các điểm chuẩn của chế độ thực thi, tính chẵn lẻ của độ chính xác MXU, tính năng động giới hạn và khả năng giải mã StaticCache nhanh hơn 36 lần trên Colab TPU."
-    },
-    "categories": [
-      "ai"
-    ],
-    "tags": [],
-    "difficulty": "medium",
-    "score": 1.1,
-    "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    }
   },
   "33bc6f41102f9a25": {
     "id": "33bc6f41102f9a25",
@@ -25545,11 +25735,11 @@
     "original_lang": "en",
     "title": {
       "en": "Modder uses two RTX 5090 cards in 'SLI' to nearly top the 3DMark Fire Strike Extreme leaderboards",
-      "vi": "Modder uses two RTX 5090 cards in 'SLI' to nearly top the 3DMark Fire Strike Extreme leaderboards"
+      "vi": "Modder sử dụng hai card RTX 5090 trong 'SLI' gần đứng đầu bảng xếp hạng 3DMark Fire Strike Extreme"
     },
     "summary": {
       "en": "Modder uses two RTX 5090 cards in \"SLI\" to nearly top the 3D Mark Fire Strike Extreme leaderboards — modded setup leverages a pair of GPUs for a world first",
-      "vi": "Modder uses two RTX 5090 cards in \"SLI\" to nearly top the 3D Mark Fire Strike Extreme leaderboards — modded setup leverages a pair of GPUs for a world first"
+      "vi": "Modder sử dụng hai thẻ RTX 5090 trong \"SLI\" để gần đứng đầu bảng xếp hạng 3D Mark Fire Strike Extreme — thiết lập được sửa đổi tận dụng một cặp GPU lần đầu tiên trên thế giới"
     },
     "categories": [
       "hardware"
@@ -25560,10 +25750,7 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 1
+      "vi": "machine"
     }
   },
   "db85abacb121d037": {
@@ -35648,11 +35835,11 @@
     "original_lang": "en",
     "title": {
       "en": "How LLMs work, an intuitive and visual guide",
-      "vi": "How LLMs work, an intuitive and visual guide"
+      "vi": "Cách LLM hoạt động, hướng dẫn trực quan và trực quan"
     },
     "summary": {
       "en": "Discussion on Hacker News (100 points, 10 comments).",
-      "vi": "Discussion on Hacker News (100 points, 10 comments)."
+      "vi": "Thảo luận về Hacker News (100 điểm, 10 bình luận)."
     },
     "categories": [
       "ai",
@@ -35664,12 +35851,9 @@
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
+      "vi": "machine"
     },
-    "hn_points": 100,
-    "translate_attempts": {
-      "vi": 1
-    }
+    "hn_points": 100
   },
   "101569ba483479b0": {
     "id": "101569ba483479b0",
@@ -44961,11 +45145,11 @@
     "original_lang": "en",
     "title": {
       "en": "The Job That Vanishes After COMMIT: Postgres Queues, QStash and Upstash Workflow, Hands-On",
-      "vi": "The Job That Vanishes After COMMIT: Postgres Queues, QStash and Upstash Workflow, Hands-On"
+      "vi": "Công việc sẽ biến mất sau CAM KẾT: Hàng đợi Postgres, QStash và quy trình làm việc Upstash, thực hành"
     },
     "summary": {
       "en": "Last January I replaced Redis with a Postgres job queue and wrote about it. Most of the discussion",
-      "vi": "Last January I replaced Redis with a Postgres job queue and wrote about it. Most of the discussion"
+      "vi": "Tháng 1 năm ngoái tôi đã thay thế Redis bằng hàng đợi công việc Postgres và viết về nó. Hầu hết các cuộc thảo luận"
     },
     "categories": [
       "dev"
@@ -44976,10 +45160,7 @@
     "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": false
-    },
-    "translate_attempts": {
-      "vi": 1
+      "vi": "machine"
     }
   },
   "3e314b72883b118a": {
