@@ -5132,6 +5132,44 @@
       "en": "machine"
     }
   },
+  "8490f6952a79005a": {
+    "id": "8490f6952a79005a",
+    "slug": "bo-cong-nghiep-va-cong-nghe-thong-tin-cung-voi-co-quan-quan-8490f6",
+    "url": "https://www.ithome.com/1/049/884.htm",
+    "source": {
+      "id": "ithome-cn",
+      "name": "IT之家",
+      "site_url": "https://www.ithome.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-30T09:04:17+00:00",
+    "fetched_at": "2026-12-30T09:32:26.190014+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "工信部会同市场监管总局赴比亚迪、赛力斯、上汽、欣旺达、中创新航等企业调研，督促规范供应商账期",
+      "vi": "Bộ Công nghiệp và Công nghệ thông tin cùng với Cơ quan Quản lý Nhà nước về Điều tiết Thị trường đã đến thăm BYD, Thalys, SAIC, Sunwanda, China Airlines và các công ty khác để tiến…",
+      "en": "The Ministry of Industry and Information Technology, together with the State Administration for Market Regulation, visited BYD, Thalys, SAIC, Sunwanda, China Airlines and other…"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 30 日消息，工业和信息化部、国家市场监督管理总局近日组织开展汽车、动力电池企业优化账期管理专题督导调研，派出第三方机构专家前往比亚迪、赛力斯、上汽集团、欣旺达、中创新航等企业，实地调查货款支付方式、管理机制及实际付款周期，督促企业及时支付供应商账款，规范账期管理。 此次调研旨在贯彻落实党中央、国务院有关决策部署，推进《关于加强中小企业回款难问题治理有关工作的通知》和《关于推动汽车企业规范供应商账款支付优化账期管理的通知》相关要求…",
+      "vi": "IT House báo cáo vào ngày 30 tháng 12 rằng Bộ Công nghiệp và Công nghệ thông tin và Cơ quan Quản lý Nhà nước về Quy định Thị trường gần đây đã tổ chức một cuộc khảo sát giám sát đặc biệt về việc tối ưu hóa quản lý kỳ tài khoản cho các công ty pin ô tô và pin điện, đồng thời cử chuyên gia từ các tổ chức bên thứ ba đến…",
+      "en": "IT House reported on December 30 that the Ministry of Industry and Information Technology and the State Administration for Market Regulation recently organized a special supervision survey on optimizing account period management for automobile and power battery companies, and sent experts from third-party institutions…"
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
   "77e32da8e58573a6": {
     "id": "77e32da8e58573a6",
     "slug": "sap-xep-va-truyen-dat-thong-tin-phuc-tap-bang-danh-sach-duoc-77e32d",
@@ -13503,6 +13541,76 @@
       "vi": "machine"
     }
   },
+  "e50b63582a22c849": {
+    "id": "e50b63582a22c849",
+    "slug": "coinbase-says-christmas-day-hack-didnt-affect-customer-funds-e50b63",
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers",
+    "source": {
+      "id": "bleepingcomputer",
+      "name": "BleepingComputer",
+      "site_url": "https://www.bleepingcomputer.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Sergiu Gatlan",
+    "published_at": "2026-12-30T09:16:32+00:00",
+    "fetched_at": "2026-12-30T09:32:26.190014+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "vi": "Coinbase cho biết vụ hack ngày Giáng sinh không ảnh hưởng đến tiền của khách hàng"
+    },
+    "summary": {
+      "en": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds.",
+      "vi": "Coinbase, một trong những sàn giao dịch tiền điện tử lớn nhất thế giới, nói rằng những kẻ tấn công đằng sau vụ trộm tiền điện tử vào Ngày Giáng sinh đã không đánh cắp bất kỳ khoản tiền nào của khách hàng."
+    },
+    "categories": [
+      "security"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "57d0aea10a796c75": {
+    "id": "57d0aea10a796c75",
+    "slug": "droiddeck-quietly-became-the-easiest-way-to-find-and-install-57d0ae",
+    "url": "https://www.androidauthority.com/droiddeck-recomps-tab-3750861",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Hadlee Simons",
+    "published_at": "2026-12-30T08:57:35+00:00",
+    "fetched_at": "2026-12-30T09:32:26.190014+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "DroidDeck quietly became the easiest way to find and install Android ports of PC games",
+      "vi": "DroidDeck lặng lẽ trở thành cách dễ dàng nhất để tìm và cài đặt các cổng Android của trò chơi PC"
+    },
+    "summary": {
+      "en": "DroidDeck's Recomps functionality has gone under the radar, allowing you to easily install and play fan ports of PC games.",
+      "vi": "Chức năng Recomps của DroidDeck đã được phát triển, cho phép bạn dễ dàng cài đặt và chơi các cổng dành cho người hâm mộ của trò chơi trên PC."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.29,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "73d60418285cd4ad": {
     "id": "73d60418285cd4ad",
     "slug": "firefox-has-a-hidden-snake-game-heres-how-to-play-it-73d604",
@@ -18937,6 +19045,41 @@
       "vi": "machine"
     }
   },
+  "3d070f4aa9f17c53": {
+    "id": "3d070f4aa9f17c53",
+    "slug": "9-linux-distros-that-made-it-big-in-2026-3d070f",
+    "url": "https://feed.itsfoss.com/link/24361/17578671/linux-distros-2026",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Sourav Rudra",
+    "published_at": "2026-12-30T09:14:00+00:00",
+    "fetched_at": "2026-12-30T09:32:26.190014+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "9 Linux Distros That Made It Big in 2026",
+      "vi": "9 bản phân phối Linux đã tạo nên thành công lớn vào năm 2026"
+    },
+    "summary": {
+      "en": "2026 was almost the year of Linux on the desktop. Here are the distros that got the most eyeballs.",
+      "vi": "Năm 2026 gần như là năm của Linux trên máy tính để bàn. Dưới đây là những bản phân phối được nhiều người chú ý nhất."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "52b6008e8ee8cb31": {
     "id": "52b6008e8ee8cb31",
     "slug": "cach-giup-cai-thien-pin-dien-thoai-samsung-galaxy-52b600",
@@ -19759,6 +19902,76 @@
       "en": "machine"
     }
   },
+  "bd808299e707b48a": {
+    "id": "bd808299e707b48a",
+    "slug": "hai-sinh-vien-thuc-hien-cuoc-tan-cong-chua-tung-xay-ra-doi-v-bd8082",
+    "url": "https://thanhnien.vn/hai-sinh-vien-thuc-hien-cuoc-tan-cong-chua-tung-xay-ra-doi-voi-ang-ten-starlink-185261229145723582.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-30T02:42:00+00:00",
+    "fetched_at": "2026-12-30T09:32:26.190014+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Hai sinh viên thực hiện cuộc tấn công chưa từng xảy ra đối với ăng-ten Starlink",
+      "en": "Two students carry out an unprecedented attack on the Starlink antenna"
+    },
+    "summary": {
+      "vi": "Bằng cách vượt qua nhiều lớp bảo vệ, hai sinh viên đã giành quyền kiểm soát ăng-ten Starlink, phát hiện lỗ hổng sau đó được SpaceX khắc phục.",
+      "en": "By bypassing multiple layers of protection, two students gained control of the Starlink antenna, discovering a vulnerability that was later fixed by SpaceX."
+    },
+    "categories": [
+      "security"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.19,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "c1cf9f92f4954518": {
+    "id": "c1cf9f92f4954518",
+    "slug": "cach-discord-viet-lai-app-bang-rust-bai-hoc-nam-o-cai-cong-t-c1cf9f",
+    "url": "https://tinhte.vn/thread/cach-discord-viet-lai-app-bang-rust-bai-hoc-nam-o-cai-cong-tac-trong-cai-dat.4200389",
+    "source": {
+      "id": "tinhte",
+      "name": "Tinh tế",
+      "site_url": "https://tinhte.vn",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "nhatminhngo",
+    "published_at": "2026-12-29T09:42:15+00:00",
+    "fetched_at": "2026-12-29T13:41:49.035314+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Cách Discord viết lại app bằng Rust: bài học nằm ở cái công tắc trong Cài đặt",
+      "en": "How Discord rewrote its app in Rust: the lesson is in the switch in Settings"
+    },
+    "summary": {
+      "vi": "Mở Discord trên một máy chơi game tầm trung, để nó chạy nền với vài server và một kênh thoại, Task Manager có thể báo mức tiêu thụ hơn 700MB RAM thậm chí có lúc chạm mức gigabyte. Tuần này, người",
+      "en": "Opening Discord on a mid-range gaming console, leaving it running in the background with a few servers and a voice channel, Task Manager can report consuming more than 700MB of RAM, sometimes even reaching gigabytes. This week, people"
+    },
+    "categories": [
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "easy",
+    "score": 1.19,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
+    }
+  },
   "8304ef5f4f46473a": {
     "id": "8304ef5f4f46473a",
     "slug": "ubuntu-users-blast-canonical-for-slow-kernel-security-fix-8304ef",
@@ -19795,41 +20008,6 @@
       "vi": "machine"
     },
     "hidden": false
-  },
-  "c1cf9f92f4954518": {
-    "id": "c1cf9f92f4954518",
-    "slug": "cach-discord-viet-lai-app-bang-rust-bai-hoc-nam-o-cai-cong-t-c1cf9f",
-    "url": "https://tinhte.vn/thread/cach-discord-viet-lai-app-bang-rust-bai-hoc-nam-o-cai-cong-tac-trong-cai-dat.4200389",
-    "source": {
-      "id": "tinhte",
-      "name": "Tinh tế",
-      "site_url": "https://tinhte.vn",
-      "kind": "news",
-      "content_type": "article"
-    },
-    "author": "nhatminhngo",
-    "published_at": "2026-12-29T09:42:15+00:00",
-    "fetched_at": "2026-12-29T13:41:49.035314+00:00",
-    "original_lang": "vi",
-    "title": {
-      "vi": "Cách Discord viết lại app bằng Rust: bài học nằm ở cái công tắc trong Cài đặt",
-      "en": "How Discord rewrote its app in Rust: the lesson is in the switch in Settings"
-    },
-    "summary": {
-      "vi": "Mở Discord trên một máy chơi game tầm trung, để nó chạy nền với vài server và một kênh thoại, Task Manager có thể báo mức tiêu thụ hơn 700MB RAM thậm chí có lúc chạm mức gigabyte. Tuần này, người",
-      "en": "Opening Discord on a mid-range gaming console, leaving it running in the background with a few servers and a voice channel, Task Manager can report consuming more than 700MB of RAM, sometimes even reaching gigabytes. This week, people"
-    },
-    "categories": [
-      "hardware"
-    ],
-    "tags": [],
-    "difficulty": "easy",
-    "score": 1.19,
-    "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "en": "machine"
-    }
   },
   "d5d383be6d2d90ea": {
     "id": "d5d383be6d2d90ea",
@@ -27266,6 +27444,44 @@
       "en": "machine"
     }
   },
+  "435da5032a0c864d": {
+    "id": "435da5032a0c864d",
+    "slug": "xem-gidac-biet-trao-giai-thuong-best-2026-cua-ban-435da5",
+    "url": "https://sspai.com/post/121770",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "少数派编辑部",
+    "published_at": "2026-12-30T07:00:00+00:00",
+    "fetched_at": "2026-12-30T09:32:26.190014+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "看什么·特别篇 | 为你的 2026 年度最佳颁个奖",
+      "vi": "Xem gì·Đặc biệt | Trao giải thưởng Best 2026 của bạn",
+      "en": "What to Watch·Special | Give your 2026 Best an Award"
+    },
+    "summary": {
+      "zh-CN": "分享 2026 年让你念念不忘的作品，为你心中的它颁个奖。 查看全文",
+      "vi": "Chia sẻ công việc đã gắn bó với bạn vào năm 2026 và trao giải thưởng cho những gì gần gũi với trái tim bạn. Xem toàn văn",
+      "en": "Share the work that stuck with you in 2026 and give it an award for what’s close to your heart. View full text"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.05,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
   "0700d4902d53c230": {
     "id": "0700d4902d53c230",
     "slug": "bay-gio-ban-co-the-mua-pixel-tag-co-san-hop-dung-tu-bellroy-0700d4",
@@ -27301,6 +27517,82 @@
       "vi": "machine"
     },
     "hidden": false
+  },
+  "2e561462c9300b21": {
+    "id": "2e561462c9300b21",
+    "slug": "tap-dac-biet-cua-tomorrow-parkminority-podcast-hien-dang-tru-2e5614",
+    "url": "https://sspai.com/post/121876",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "少数派播客",
+    "published_at": "2026-12-30T05:51:14+00:00",
+    "fetched_at": "2026-12-30T09:32:26.190014+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "《明日公园·少数派播客》特辑已经上线，欢迎订阅",
+      "vi": "Tập đặc biệt của \"Tomorrow Park·Minority Podcast\" hiện đang trực tuyến, vui lòng đăng ký",
+      "en": "The special episode of \"Tomorrow Park·Minority Podcast\" is now online, welcome to subscribe"
+    },
+    "summary": {
+      "zh-CN": "少数派《明日公园》播客特辑目前已经在各主流平台上线，在播客平台搜索「明日公园」即可订阅收听。 查看全文",
+      "vi": "Tập đặc biệt podcast \"Công viên ngày mai\" của Minority hiện đã có sẵn trên tất cả các nền tảng chính thống. Bạn có thể đăng ký và nghe bằng cách tìm kiếm \"Công viên ngày mai\" trên nền tảng podcast. Xem toàn văn",
+      "en": "Minority's \"Tomorrow's Park\" podcast special episode is now available on all mainstream platforms. You can subscribe and listen by searching \"Tomorrow's Park\" on the podcast platform. View full text"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.05,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
+  "877df17b9de7ee43": {
+    "id": "877df17b9de7ee43",
+    "slug": "ung-dung1-typingve-di-chuyen-con-tro-tren-toan-cau-bang-vim-877df1",
+    "url": "https://sspai.com/post/121562",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "少数派00382289",
+    "published_at": "2026-12-30T02:13:39+00:00",
+    "fetched_at": "2026-12-30T09:32:26.190014+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标",
+      "vi": "Ứng dụng+1 | TypingVE: Di chuyển con trỏ trên toàn cầu bằng Vim hoặc Emacs",
+      "en": "App+1 | TypingVE: Move the cursor globally using Vim or Emacs"
+    },
+    "summary": {
+      "zh-CN": "你可以像 Vim 一样切换模式后操作操作光标，像 Emacs 一样直接使用组合键快速移动。 查看全文",
+      "vi": "Bạn có thể chuyển đổi chế độ và vận hành con trỏ như Vim hoặc sử dụng trực tiếp các tổ hợp phím để di chuyển nhanh như Emacs. Xem toàn văn",
+      "en": "You can switch modes and operate the cursor like Vim, or directly use key combinations to move quickly like Emacs. View full text"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.05,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
   },
   "5f5de3b695d3378e": {
     "id": "5f5de3b695d3378e",
@@ -28712,6 +29004,43 @@
     "tags": [],
     "difficulty": "medium",
     "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
+  "879c440827f9873e": {
+    "id": "879c440827f9873e",
+    "slug": "you-can-now-dual-boot-googlebook-os-and-macos-but-youll-want-879c44",
+    "url": "https://www.androidauthority.com/hackbook-googlebook-os-dual-boot-mac-3750846",
+    "source": {
+      "id": "androidauthority",
+      "name": "Android Authority",
+      "site_url": "https://www.androidauthority.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Akshay Gangwar",
+    "published_at": "2026-12-30T07:08:14+00:00",
+    "fetched_at": "2026-12-30T09:32:26.190014+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "You can now dual boot Googlebook OS and macOS, but you’ll want a backup first",
+      "vi": "Bây giờ bạn có thể khởi động kép Googlebook OS và macOS, nhưng trước tiên bạn cần có bản sao lưu"
+    },
+    "summary": {
+      "en": "How would you like to have an Apple Googlebook?",
+      "vi": "Bạn muốn có một chiếc Googlebook của Apple như thế nào?"
+    },
+    "categories": [
+      "macos"
+    ],
+    "tags": [
+      "backup"
+    ],
+    "difficulty": "medium",
+    "score": 1.01,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
@@ -30658,6 +30987,83 @@
       "dev"
     ],
     "tags": [],
+    "difficulty": "medium",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "153ad4bdcadcc25d": {
+    "id": "153ad4bdcadcc25d",
+    "slug": "gemini-co-game-khung-long-an-choi-khi-mat-mang-nhu-chrome-153ad4",
+    "url": "https://tinhte.vn/thread/gemini-co-game-khung-long-an-choi-khi-mat-mang-nhu-chrome.4204863",
+    "source": {
+      "id": "tinhte",
+      "name": "Tinh tế",
+      "site_url": "https://tinhte.vn",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "osx",
+    "published_at": "2026-12-29T01:41:35+00:00",
+    "fetched_at": "2026-12-30T09:32:26.190014+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Gemini có game khủng long ẩn chơi khi mất mạng như Chrome",
+      "en": "Gemini has a hidden dinosaur game that plays when you lose a life like Chrome"
+    },
+    "summary": {
+      "vi": "Gemini đang giấu một game khủng long chơi lúc mất mạng giống hệt Chrome, chỉ khác con khủng long giờ bóng loáng như kim loại. Nhóm",
+      "en": "Gemini is hiding a dinosaur game that plays when dead just like Chrome, only the dinosaur is now shiny like metal. Group"
+    },
+    "categories": [
+      "browser",
+      "ai"
+    ],
+    "tags": [
+      "chrome",
+      "gemini"
+    ],
+    "difficulty": "medium",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "ac649b07c8e76dd2": {
+    "id": "ac649b07c8e76dd2",
+    "slug": "google-vua-bi-hack-muc-do-nghiem-trong-den-dau-ac649b",
+    "url": "https://thanhnien.vn/google-vua-bi-hack-muc-do-nghiem-trong-den-dau-185261230152911945.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-30T08:45:00+00:00",
+    "fetched_at": "2026-12-30T09:32:26.190014+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Google vừa bị hack, mức độ nghiêm trọng đến đâu?",
+      "en": "Google has just been hacked, how serious is it?"
+    },
+    "summary": {
+      "vi": "Tin tặc dùng chính AI của Google và các công ty khác để khai thác lỗ hổng, đánh cắp hai mã nguồn AI vừa được hãng công bố là Gemini 4 Hydrogen và Gemini 4 Carbon.",
+      "en": "Hackers used AI from Google and other companies to exploit vulnerabilities, stealing two AI source codes just announced by the company, Gemini 4 Hydrogen and Gemini 4 Carbon."
+    },
+    "categories": [
+      "ai",
+      "security"
+    ],
+    "tags": [
+      "gemini"
+    ],
     "difficulty": "medium",
     "score": 1.0,
     "howto": true,
@@ -42907,6 +43313,41 @@
     "hidden": false,
     "slug": "toi-da-dat-wi-fi-cua-minh-o-che-do-do-theo-luong-du-lieu-tro-60d519"
   },
+  "39fd4f6f2963b36f": {
+    "id": "39fd4f6f2963b36f",
+    "slug": "thuong-hieu-tai-nghe-gaming-yeu-thich-sony-39fd4f",
+    "url": "https://tinhte.vn/thread/thuong-hieu-tai-nghe-gaming-yeu-thich-sony.4192485",
+    "source": {
+      "id": "tinhte",
+      "name": "Tinh tế",
+      "site_url": "https://tinhte.vn",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Tinh tế Bình Chọn",
+    "published_at": "2026-11-14T12:03:13+00:00",
+    "fetched_at": "2026-12-30T09:32:26.190014+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Thương hiệu tai nghe gaming yêu thích: Sony",
+      "en": "Favorite gaming headset brand: Sony"
+    },
+    "summary": {
+      "vi": "Sony INZONE là cách Sony mang vào gaming hai di sản: kinh nghiệm PlayStation và kỹ thuật âm thanh của dòng tai nghe 1000X. INZONE H9 II dùng driver 30mm giống WH-1000XM6, chống ồn kỹ thuật số kế",
+      "en": "Sony INZONE is Sony's way of bringing two legacies into gaming: PlayStation experience and the audio engineering of the 1000X headset line. INZONE H9 II uses 30mm driver like WH-1000XM6, digital noise canceling"
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 0.57,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
+    }
+  },
   "25eaafa71e2783ee": {
     "id": "25eaafa71e2783ee",
     "url": "https://www.makeuseof.com/yes-linux-runs-microsofts-own-video-game-better-than-windows",
@@ -42943,42 +43384,6 @@
     },
     "hidden": false,
     "slug": "co-linux-chay-tro-choi-dien-tu-cua-microsoft-tot-hon-windows-25eaaf"
-  },
-  "fa62f87463ae5def": {
-    "id": "fa62f87463ae5def",
-    "url": "https://genk.vn/loi-khuyen-cho-nguoi-vua-chuyen-khoan-cho-lua-dao-lam-ngay-5-viec-sau-trong-30-phut-dau-de-han-che-mat-tien-165261018175612162.chn",
-    "source": {
-      "id": "genk",
-      "name": "GenK Thủ Thuật",
-      "site_url": "https://genk.vn",
-      "kind": "tips",
-      "content_type": "article"
-    },
-    "author": null,
-    "published_at": "2026-10-18T11:25:00+00:00",
-    "fetched_at": "2026-10-29T06:55:21.278157+00:00",
-    "original_lang": "vi",
-    "title": {
-      "vi": "Lời khuyên cho người vừa chuyển khoản cho lừa đảo: Làm ngay 5 việc sau trong 30 phút đầu để hạn chế mất tiền",
-      "en": "Advice for people who have just transferred money to a scammer: Do the following 5 things within the first 30 minutes to limit losing money"
-    },
-    "summary": {
-      "vi": "Khi phát hiện dấu hiệu bị lừa đảo trên không gian mạng, người dân cần lập tức dừng giao dịch, liên hệ ngân hàng đề nghị ngăn chặn giao dịch đáng ngờ, bảo vệ các tài khoản cá nhân và trình báo cơ quan Công an.",
-      "en": "When detecting signs of fraud in cyberspace, people need to immediately stop transactions, contact the bank to request to prevent suspicious transactions, protect personal accounts and report to the police."
-    },
-    "categories": [
-      "windows"
-    ],
-    "tags": [],
-    "difficulty": null,
-    "score": 0.54,
-    "howto": false,
-    "reading_time_min": 1,
-    "translated": {
-      "en": "machine"
-    },
-    "hidden": false,
-    "slug": "loi-khuyen-cho-nguoi-vua-chuyen-khoan-cho-lua-dao-lam-ngay-5-fa62f8"
   },
   "8f2e770fee6ae2bc": {
     "id": "8f2e770fee6ae2bc",
@@ -43312,9 +43717,9 @@
     "hidden": false,
     "slug": "toi-da-xay-dung-thu-vien-nhac-lossless-khong-can-dang-ky-ban-024e8d"
   },
-  "3c45809cc7350ab1": {
-    "id": "3c45809cc7350ab1",
-    "url": "https://genk.vn/5-ung-dung-khien-iphone-het-pin-nhanh-165261016115420936.chn",
+  "fa62f87463ae5def": {
+    "id": "fa62f87463ae5def",
+    "url": "https://genk.vn/loi-khuyen-cho-nguoi-vua-chuyen-khoan-cho-lua-dao-lam-ngay-5-viec-sau-trong-30-phut-dau-de-han-che-mat-tien-165261018175612162.chn",
     "source": {
       "id": "genk",
       "name": "GenK Thủ Thuật",
@@ -43323,20 +43728,19 @@
       "content_type": "article"
     },
     "author": null,
-    "published_at": "2026-10-16T06:53:00+00:00",
+    "published_at": "2026-10-18T11:25:00+00:00",
     "fetched_at": "2026-10-29T06:55:21.278157+00:00",
     "original_lang": "vi",
     "title": {
-      "vi": "5 ứng dụng khiến iPhone hết pin nhanh",
-      "en": "5 applications that cause iPhone battery to drain quickly"
+      "vi": "Lời khuyên cho người vừa chuyển khoản cho lừa đảo: Làm ngay 5 việc sau trong 30 phút đầu để hạn chế mất tiền",
+      "en": "Advice for people who have just transferred money to a scammer: Do the following 5 things within the first 30 minutes to limit losing money"
     },
     "summary": {
-      "vi": "Nhiều ứng dụng quen thuộc là nguyên nhân khiến pin iPhone tụt nhanh hơn người dùng nghĩ.",
-      "en": "Many familiar applications are the cause of iPhone battery draining faster than users think."
+      "vi": "Khi phát hiện dấu hiệu bị lừa đảo trên không gian mạng, người dân cần lập tức dừng giao dịch, liên hệ ngân hàng đề nghị ngăn chặn giao dịch đáng ngờ, bảo vệ các tài khoản cá nhân và trình báo cơ quan Công an.",
+      "en": "When detecting signs of fraud in cyberspace, people need to immediately stop transactions, contact the bank to request to prevent suspicious transactions, protect personal accounts and report to the police."
     },
     "categories": [
-      "ios",
-      "hardware"
+      "windows"
     ],
     "tags": [],
     "difficulty": null,
@@ -43347,7 +43751,7 @@
       "en": "machine"
     },
     "hidden": false,
-    "slug": "5-ung-dung-khien-iphone-het-pin-nhanh-3c4580"
+    "slug": "loi-khuyen-cho-nguoi-vua-chuyen-khoan-cho-lua-dao-lam-ngay-5-fa62f8"
   },
   "10ef57b720dca9c5": {
     "id": "10ef57b720dca9c5",
@@ -43421,9 +43825,9 @@
     "hidden": false,
     "slug": "ikea-co-cach-mua-do-noi-that-tot-hon-la-cuon-trang-san-pham-0f61e1"
   },
-  "a3aec8177249f1ba": {
-    "id": "a3aec8177249f1ba",
-    "url": "https://genk.vn/loi-khuyen-quan-trong-ma-nhung-nguoi-dung-google-maps-ngoai-tuyen-nen-biet-165261005110833462.chn",
+  "3c45809cc7350ab1": {
+    "id": "3c45809cc7350ab1",
+    "url": "https://genk.vn/5-ung-dung-khien-iphone-het-pin-nhanh-165261016115420936.chn",
     "source": {
       "id": "genk",
       "name": "GenK Thủ Thuật",
@@ -43432,19 +43836,20 @@
       "content_type": "article"
     },
     "author": null,
-    "published_at": "2026-10-05T04:18:00+00:00",
+    "published_at": "2026-10-16T06:53:00+00:00",
     "fetched_at": "2026-10-29T06:55:21.278157+00:00",
     "original_lang": "vi",
     "title": {
-      "vi": "Lời khuyên quan trọng mà những người dùng Google Maps ngoại tuyến nên biết",
-      "en": "Important tips that offline Google Maps users should know"
+      "vi": "5 ứng dụng khiến iPhone hết pin nhanh",
+      "en": "5 applications that cause iPhone battery to drain quickly"
     },
     "summary": {
-      "vi": "Google Maps ngoại tuyến không phải là một phiên bản hoàn hảo.",
-      "en": "Offline Google Maps is not a perfect version."
+      "vi": "Nhiều ứng dụng quen thuộc là nguyên nhân khiến pin iPhone tụt nhanh hơn người dùng nghĩ.",
+      "en": "Many familiar applications are the cause of iPhone battery draining faster than users think."
     },
     "categories": [
-      "windows"
+      "ios",
+      "hardware"
     ],
     "tags": [],
     "difficulty": null,
@@ -43455,7 +43860,7 @@
       "en": "machine"
     },
     "hidden": false,
-    "slug": "loi-khuyen-quan-trong-ma-nhung-nguoi-dung-google-maps-ngoai-a3aec8"
+    "slug": "5-ung-dung-khien-iphone-het-pin-nhanh-3c4580"
   },
   "51f8dcdc7f9b270d": {
     "id": "51f8dcdc7f9b270d",
@@ -43530,9 +43935,9 @@
     "hidden": false,
     "slug": "toi-da-biet-duoc-tinh-nang-dat-lai-pc-nay-thuc-su-co-trong-w-8099aa"
   },
-  "de7b7e50d713f055": {
-    "id": "de7b7e50d713f055",
-    "url": "https://genk.vn/vi-sao-khong-nen-su-dung-khuon-mat-van-tay-de-mo-khoa-dien-thoai-1652610011748567.chn",
+  "a3aec8177249f1ba": {
+    "id": "a3aec8177249f1ba",
+    "url": "https://genk.vn/loi-khuyen-quan-trong-ma-nhung-nguoi-dung-google-maps-ngoai-tuyen-nen-biet-165261005110833462.chn",
     "source": {
       "id": "genk",
       "name": "GenK Thủ Thuật",
@@ -43541,16 +43946,16 @@
       "content_type": "article"
     },
     "author": null,
-    "published_at": "2026-10-01T12:36:00+00:00",
+    "published_at": "2026-10-05T04:18:00+00:00",
     "fetched_at": "2026-10-29T06:55:21.278157+00:00",
     "original_lang": "vi",
     "title": {
-      "vi": "Vì sao không nên sử dụng khuôn mặt, vân tay để mở khóa điện thoại?",
-      "en": "Why shouldn't you use your face or fingerprint to unlock your phone?"
+      "vi": "Lời khuyên quan trọng mà những người dùng Google Maps ngoại tuyến nên biết",
+      "en": "Important tips that offline Google Maps users should know"
     },
     "summary": {
-      "vi": "Sử dụng vân tay, khuôn mặt để mở khóa điện thoại tồn tại những rủi ro gì?",
-      "en": "What are the risks of using fingerprints and face to unlock the phone?"
+      "vi": "Google Maps ngoại tuyến không phải là một phiên bản hoàn hảo.",
+      "en": "Offline Google Maps is not a perfect version."
     },
     "categories": [
       "windows"
@@ -43564,7 +43969,7 @@
       "en": "machine"
     },
     "hidden": false,
-    "slug": "vi-sao-khong-nen-su-dung-khuon-mat-van-tay-de-mo-khoa-dien-t-de7b7e"
+    "slug": "loi-khuyen-quan-trong-ma-nhung-nguoi-dung-google-maps-ngoai-a3aec8"
   },
   "e3b74b75e702204f": {
     "id": "e3b74b75e702204f",
@@ -43601,6 +44006,42 @@
     },
     "hidden": false,
     "slug": "bay-gio-toi-thuc-hien-hau-het-moi-cong-viec-pdf-kho-chiu-tre-e3b74b"
+  },
+  "de7b7e50d713f055": {
+    "id": "de7b7e50d713f055",
+    "url": "https://genk.vn/vi-sao-khong-nen-su-dung-khuon-mat-van-tay-de-mo-khoa-dien-thoai-1652610011748567.chn",
+    "source": {
+      "id": "genk",
+      "name": "GenK Thủ Thuật",
+      "site_url": "https://genk.vn",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-10-01T12:36:00+00:00",
+    "fetched_at": "2026-10-29T06:55:21.278157+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Vì sao không nên sử dụng khuôn mặt, vân tay để mở khóa điện thoại?",
+      "en": "Why shouldn't you use your face or fingerprint to unlock your phone?"
+    },
+    "summary": {
+      "vi": "Sử dụng vân tay, khuôn mặt để mở khóa điện thoại tồn tại những rủi ro gì?",
+      "en": "What are the risks of using fingerprints and face to unlock the phone?"
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 0.54,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
+    },
+    "hidden": false,
+    "slug": "vi-sao-khong-nen-su-dung-khuon-mat-van-tay-de-mo-khoa-dien-t-de7b7e"
   },
   "657c1b7c5a36fe10": {
     "id": "657c1b7c5a36fe10",
@@ -43714,42 +44155,6 @@
     "hidden": false,
     "slug": "phat-hien-5-thiet-bi-la-dai-ky-lam-cham-song-wifi-nhieu-nguo-5b2af5"
   },
-  "41f219415183b9c6": {
-    "id": "41f219415183b9c6",
-    "url": "https://linuxhandbook.com/newsletter/26-11",
-    "source": {
-      "id": "linuxhandbook",
-      "name": "Linux Handbook",
-      "site_url": "https://linuxhandbook.com",
-      "kind": "tips",
-      "content_type": "article"
-    },
-    "author": "Abhishek Prakash",
-    "published_at": "2026-09-04T13:30:39+00:00",
-    "fetched_at": "2026-10-29T04:55:47.488469+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "LHB Linux Digest #26.11: New Free Course, Named Pipes, Multi-kernel and More",
-      "vi": "LHB Linux Digest #26.11: Khóa học miễn phí mới, Ống được đặt tên, Đa nhân và hơn thế nữa"
-    },
-    "summary": {
-      "en": "Enjoy the new course",
-      "vi": "Tận hưởng khóa học mới"
-    },
-    "categories": [
-      "linux"
-    ],
-    "tags": [],
-    "difficulty": null,
-    "score": 0.54,
-    "howto": false,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    },
-    "hidden": false,
-    "slug": "lhb-linux-digest-2611-khoa-hoc-mien-phi-moi-ong-duoc-dat-ten-41f219"
-  },
   "256c27b306f09301": {
     "id": "256c27b306f09301",
     "url": "https://dev.to/dinesh_04/how-to-plan-a-game-vertical-slice-in-7-days-with-a-one-page-gdd-e7",
@@ -43785,6 +44190,42 @@
     },
     "hidden": false,
     "slug": "cach-lap-ke-hoach-phan-chia-tro-choi-theo-chieu-doc-trong-7-256c27"
+  },
+  "41f219415183b9c6": {
+    "id": "41f219415183b9c6",
+    "url": "https://linuxhandbook.com/newsletter/26-11",
+    "source": {
+      "id": "linuxhandbook",
+      "name": "Linux Handbook",
+      "site_url": "https://linuxhandbook.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Abhishek Prakash",
+    "published_at": "2026-09-04T13:30:39+00:00",
+    "fetched_at": "2026-10-29T04:55:47.488469+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "LHB Linux Digest #26.11: New Free Course, Named Pipes, Multi-kernel and More",
+      "vi": "LHB Linux Digest #26.11: Khóa học miễn phí mới, Ống được đặt tên, Đa nhân và hơn thế nữa"
+    },
+    "summary": {
+      "en": "Enjoy the new course",
+      "vi": "Tận hưởng khóa học mới"
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 0.54,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false,
+    "slug": "lhb-linux-digest-2611-khoa-hoc-mien-phi-moi-ong-duoc-dat-ten-41f219"
   },
   "1f87f1f4b67002fe": {
     "id": "1f87f1f4b67002fe",
@@ -43822,6 +44263,42 @@
     },
     "hidden": false,
     "slug": "tu-iphone-13-pro-len-doi-z-fold8-hoa-ra-chuyen-du-lieu-tu-ap-1f87f1"
+  },
+  "b302cd56f6ec631a": {
+    "id": "b302cd56f6ec631a",
+    "url": "https://dev.to/annavi11arrea1/understanding-what-ai-just-created-in-the-500mph-landscape-1m52",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "Anna Villarreal",
+    "published_at": "2026-10-23T15:59:05+00:00",
+    "fetched_at": "2026-10-29T06:11:44.609442+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Understanding What AI just Created in the 500mph Landscape",
+      "vi": "Hiểu những gì AI vừa tạo ra trong bối cảnh vận tốc 500 dặm/giờ"
+    },
+    "summary": {
+      "en": "How to understand what AI wrote: For beginners! Avoid lack of dopamine, mental atrophy,",
+      "vi": "Làm thế nào để hiểu những gì AI đã viết: Dành cho người mới bắt đầu! Tránh tình trạng thiếu dopamin, teo tâm thần,"
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 0.74,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false,
+    "slug": "hieu-nhung-gi-ai-vua-tao-ra-trong-boi-canh-van-toc-500-damgi-b302cd"
   },
   "7bc142ac7586d52e": {
     "id": "7bc142ac7586d52e",
@@ -43861,78 +44338,6 @@
     "hidden": false,
     "slug": "vi-sao-wifi-trong-nha-o-rat-gan-nhung-tin-hieu-lai-yeu-hon-c-7bc142"
   },
-  "b302cd56f6ec631a": {
-    "id": "b302cd56f6ec631a",
-    "url": "https://dev.to/annavi11arrea1/understanding-what-ai-just-created-in-the-500mph-landscape-1m52",
-    "source": {
-      "id": "devto_tips",
-      "name": "Dev.to Tutorials",
-      "site_url": "https://dev.to",
-      "kind": "tips",
-      "content_type": "community"
-    },
-    "author": "Anna Villarreal",
-    "published_at": "2026-10-23T15:59:05+00:00",
-    "fetched_at": "2026-10-29T06:11:44.609442+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Understanding What AI just Created in the 500mph Landscape",
-      "vi": "Hiểu những gì AI vừa tạo ra trong bối cảnh vận tốc 500 dặm/giờ"
-    },
-    "summary": {
-      "en": "How to understand what AI wrote: For beginners! Avoid lack of dopamine, mental atrophy,",
-      "vi": "Làm thế nào để hiểu những gì AI đã viết: Dành cho người mới bắt đầu! Tránh tình trạng thiếu dopamin, teo tâm thần,"
-    },
-    "categories": [
-      "ai"
-    ],
-    "tags": [],
-    "difficulty": "medium",
-    "score": 0.74,
-    "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    },
-    "hidden": false,
-    "slug": "hieu-nhung-gi-ai-vua-tao-ra-trong-boi-canh-van-toc-500-damgi-b302cd"
-  },
-  "da96698ef028a283": {
-    "id": "da96698ef028a283",
-    "url": "https://genk.vn/tinh-nang-tren-zalo-giup-xem-tin-nhan-thoai-mai-nguoi-gui-khong-biet-nguoi-nhan-doc-tin-nhan-hay-chua-165260813170550719.chn",
-    "source": {
-      "id": "genk",
-      "name": "GenK Thủ Thuật",
-      "site_url": "https://genk.vn",
-      "kind": "tips",
-      "content_type": "article"
-    },
-    "author": null,
-    "published_at": "2026-08-13T10:05:00+00:00",
-    "fetched_at": "2026-10-29T06:55:21.278157+00:00",
-    "original_lang": "vi",
-    "title": {
-      "vi": "Tính năng trên Zalo giúp xem tin nhắn thoải mái, người gửi không biết người nhận đọc tin nhắn hay chưa",
-      "en": "The feature on Zalo helps to view messages comfortably, the sender does not know whether the recipient has read the message or not"
-    },
-    "summary": {
-      "vi": "Dưới đây là các bước đơn giản giúp người dùng đọc tin nhắn trên Zalo mà không hiển thị trạng thái đã xem cho người gửi.",
-      "en": "Below are simple steps to help users read messages on Zalo without displaying the viewed status to the sender."
-    },
-    "categories": [
-      "windows"
-    ],
-    "tags": [],
-    "difficulty": null,
-    "score": 0.54,
-    "howto": false,
-    "reading_time_min": 1,
-    "translated": {
-      "en": "machine"
-    },
-    "hidden": false,
-    "slug": "tinh-nang-tren-zalo-giup-xem-tin-nhan-thoai-mai-nguoi-gui-kh-da9669"
-  },
   "5f14c29ca41dcbe8": {
     "id": "5f14c29ca41dcbe8",
     "slug": "debloating-an-android-tv-with-claude-code-5f14c2",
@@ -43970,6 +44375,42 @@
     "translated": {
       "vi": "machine"
     }
+  },
+  "da96698ef028a283": {
+    "id": "da96698ef028a283",
+    "url": "https://genk.vn/tinh-nang-tren-zalo-giup-xem-tin-nhan-thoai-mai-nguoi-gui-khong-biet-nguoi-nhan-doc-tin-nhan-hay-chua-165260813170550719.chn",
+    "source": {
+      "id": "genk",
+      "name": "GenK Thủ Thuật",
+      "site_url": "https://genk.vn",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-08-13T10:05:00+00:00",
+    "fetched_at": "2026-10-29T06:55:21.278157+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Tính năng trên Zalo giúp xem tin nhắn thoải mái, người gửi không biết người nhận đọc tin nhắn hay chưa",
+      "en": "The feature on Zalo helps to view messages comfortably, the sender does not know whether the recipient has read the message or not"
+    },
+    "summary": {
+      "vi": "Dưới đây là các bước đơn giản giúp người dùng đọc tin nhắn trên Zalo mà không hiển thị trạng thái đã xem cho người gửi.",
+      "en": "Below are simple steps to help users read messages on Zalo without displaying the viewed status to the sender."
+    },
+    "categories": [
+      "windows"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 0.54,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
+    },
+    "hidden": false,
+    "slug": "tinh-nang-tren-zalo-giup-xem-tin-nhan-thoai-mai-nguoi-gui-kh-da9669"
   },
   "5e6652c40b2a757d": {
     "id": "5e6652c40b2a757d",
@@ -44009,6 +44450,41 @@
     "hidden": false,
     "slug": "dat-wifi-xuong-san-nha-co-lam-sao-khong-hoa-ra-day-la-loi-nh-5e6652"
   },
+  "4b544d4f2401d22a": {
+    "id": "4b544d4f2401d22a",
+    "slug": "turn-any-image-into-a-3d-scene-25d-and-gaussian-splats-4b544d",
+    "url": "https://dev.to/hiper2d/turn-any-image-into-a-3d-scene-25d-and-gaussian-splats-37i3",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "Aliaksei Zelianouski",
+    "published_at": "2026-11-20T13:25:01+00:00",
+    "fetched_at": "2026-11-21T19:27:35.867239+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Turn Any Image into a 3D Scene: 2.5D and Gaussian Splats",
+      "vi": "Biến bất kỳ hình ảnh nào thành cảnh 3D: Các mảng 2.5D và Gaussian"
+    },
+    "summary": {
+      "en": "One still image, a camera that moves through it, lights that go out, a room that burns into embers.",
+      "vi": "Một hình ảnh tĩnh, một chiếc camera di chuyển qua nó, đèn tắt, một căn phòng cháy thành than hồng."
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 0.74,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "789154b52a9575e1": {
     "id": "789154b52a9575e1",
     "url": "https://genk.vn/tinh-nang-tren-dien-thoai-nguoi-dung-ngan-hang-nen-tat-ngay-165260804032037691.chn",
@@ -44044,41 +44520,6 @@
     },
     "hidden": false,
     "slug": "tinh-nang-tren-dien-thoai-nguoi-dung-ngan-hang-nen-tat-ngay-789154"
-  },
-  "4b544d4f2401d22a": {
-    "id": "4b544d4f2401d22a",
-    "slug": "turn-any-image-into-a-3d-scene-25d-and-gaussian-splats-4b544d",
-    "url": "https://dev.to/hiper2d/turn-any-image-into-a-3d-scene-25d-and-gaussian-splats-37i3",
-    "source": {
-      "id": "devto_tips",
-      "name": "Dev.to Tutorials",
-      "site_url": "https://dev.to",
-      "kind": "tips",
-      "content_type": "community"
-    },
-    "author": "Aliaksei Zelianouski",
-    "published_at": "2026-11-20T13:25:01+00:00",
-    "fetched_at": "2026-11-21T19:27:35.867239+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Turn Any Image into a 3D Scene: 2.5D and Gaussian Splats",
-      "vi": "Biến bất kỳ hình ảnh nào thành cảnh 3D: Các mảng 2.5D và Gaussian"
-    },
-    "summary": {
-      "en": "One still image, a camera that moves through it, lights that go out, a room that burns into embers.",
-      "vi": "Một hình ảnh tĩnh, một chiếc camera di chuyển qua nó, đèn tắt, một căn phòng cháy thành than hồng."
-    },
-    "categories": [
-      "dev"
-    ],
-    "tags": [],
-    "difficulty": null,
-    "score": 0.74,
-    "howto": false,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    }
   },
   "67792300585839e1": {
     "id": "67792300585839e1",
