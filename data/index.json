@@ -5356,6 +5356,44 @@
     },
     "hidden": false
   },
+  "cf34bca5c5bffaa8": {
+    "id": "cf34bca5c5bffaa8",
+    "slug": "tang-toc-suy-luan-huawei-ascend-atlas-650e-giai-ma-the-don-d-cf34bc",
+    "url": "https://www.ithome.com/1/050/668.htm",
+    "source": {
+      "id": "ithome-cn",
+      "name": "IT之家",
+      "site_url": "https://www.ithome.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-31T15:33:34+00:00",
+    "fetched_at": "2026-12-31T21:56:55.020278+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%",
+      "vi": "Tăng tốc suy luận Huawei Ascend Atlas 650E: Giải mã thẻ đơn DeepSeek-V4.1-Flash vượt quá 5000 token/s, thông lượng tăng lên tới 81,4%",
+      "en": "Huawei Ascend Atlas 650E inference speed-up: DeepSeek-V4.1-Flash single-card decoding exceeds 5000 tokens/s, throughput increased by up to 81.4%"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 31 日消息，华为计算官微今日发文，宣布 Atlas 650E 深度适配 DeepInfer 算子库，完成 DeepSeek-V4.1-Flash 模型的部署与推理优化，在 128K 上下文实测中，单卡纯解码吞吐突破 5000 tokens/s，平均单字时延低至 8.1 毫秒。 ▲ Atlas 650E × DeepSeek-V4.1-Flash 性能表现 据华为介绍，此次优化基于 vLLM-Ascend v0.35.0rc POC（概念验证）版本，测试模型包含 5520 亿主干参数和 1960 亿 Engram 参数。相比…",
+      "vi": "Theo tin tức của IT House vào ngày 31 tháng 12, tài khoản WeChat chính thức của Huawei Computing hôm nay đã thông báo rằng Atlas 650E đã được điều chỉnh sâu cho thư viện toán tử DeepInfer và hoàn thành quá trình triển khai cũng như tối ưu hóa suy luận của mô hình DeepSeek-V4.1-Flash. Trong phép đo ngữ cảnh 128K, thông…",
+      "en": "According to IT House news on December 31, Huawei Computing’s official WeChat account announced today that Atlas 650E has been deeply adapted to the DeepInfer operator library and completed the deployment and inference optimization of the DeepSeek-V4.1-Flash model. In the 128K context measurement, the pure decoding…"
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine",
+      "en": "machine"
+    }
+  },
   "7b79f8be4c63a7e9": {
     "id": "7b79f8be4c63a7e9",
     "slug": "schedule-meetings-with-a-default-5-minute-buffer-in-google-c-7b79f8",
@@ -20582,6 +20620,43 @@
     "reading_time_min": 1,
     "translated": {
       "en": "machine"
+    }
+  },
+  "ffb344b787be9502": {
+    "id": "ffb344b787be9502",
+    "slug": "claude-users-sue-anthropic-over-hidden-umber-finch-scanning-ffb344",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
+    "source": {
+      "id": "tomshardware",
+      "name": "Tom's Hardware",
+      "site_url": "https://www.tomshardware.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Andrew Heinzman",
+    "published_at": "2026-12-31T17:32:23+00:00",
+    "fetched_at": "2026-12-31T21:56:55.020278+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts…",
+      "vi": "Người dùng Claude kiện Anthropic về phần mềm quét 'Umber Finch' ẩn có chức năng như phần mềm gián điệp - các lớp được đề xuất bao gồm các tài khoản Free, Pro, Max và Ultra…"
+    },
+    "summary": {
+      "en": "Two Claude subscribers filed a proposed class action against Anthropic on December 30 in the Northern District of California, alleging that the company used Claude Desktop updates to secretly install Umber Finch, a hidden component that inspected users' computers without…",
+      "vi": "Hai người đăng ký Claude đã đệ đơn kiện tập thể chống lại Anthropic vào ngày 30 tháng 12 tại Quận Bắc California, cáo buộc rằng công ty này đã sử dụng các bản cập nhật của Claude Desktop để bí mật cài đặt Umber Finch, một thành phần ẩn kiểm tra máy tính của người dùng mà không…"
+    },
+    "categories": [
+      "ai"
+    ],
+    "tags": [
+      "claude"
+    ],
+    "difficulty": "medium",
+    "score": 1.19,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
     }
   },
   "8304ef5f4f46473a": {
