@@ -5205,6 +5205,91 @@
       "vi": "machine"
     }
   },
+  "3a10c02efac1ca48": {
+    "id": "3a10c02efac1ca48",
+    "slug": "tip-3a10c0",
+    "url": "https://sspai.com/post/121822",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Hermanchannn",
+    "published_at": "2026-12-31T03:04:55+00:00",
+    "fetched_at": "2026-12-31T06:49:03.111127+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "城市漫游指南：在神户、在山与海之间散步",
+      "vi": "城市漫游指南：在神户、在山与海之间散步",
+      "en": "城市漫游指南：在神户、在山与海之间散步"
+    },
+    "summary": {
+      "zh-CN": "从大阪到神户离开海游馆，我们折回大阪市区。原本的打算很简单，先把路上缺的东西买齐，再动身去神户。大阪站和梅田连成一片，地上地下层层相接，像一副咬合得很好的齿轮，置办些日用品并不费什么力气。东西拎在手里 ... 查看全文",
+      "vi": "从大阪到神户离开海游馆，我们折回大阪市区。原本的打算很简单，先把路上缺的东西买齐，再动身去神户。大阪站和梅田连成一片，地上地下层层相接，像一副咬合得很好的齿轮，置办些日用品并不费什么力气。东西拎在手里 ... 查看全文",
+      "en": "从大阪到神户离开海游馆，我们折回大阪市区。原本的打算很简单，先把路上缺的东西买齐，再动身去神户。大阪站和梅田连成一片，地上地下层层相接，像一副咬合得很好的齿轮，置办些日用品并不费什么力气。东西拎在手里 ... 查看全文"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
+    }
+  },
+  "c084a51510456827": {
+    "id": "c084a51510456827",
+    "slug": "2027-ai-c084a5",
+    "url": "https://www.ithome.com/1/050/241.htm",
+    "source": {
+      "id": "ithome-cn",
+      "name": "IT之家",
+      "site_url": "https://www.ithome.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-31T06:18:13+00:00",
+    "fetched_at": "2026-12-31T06:49:03.111127+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "花旗 2027 网安七大预测：企业被迫交“AI 税”，小众软件迎商业化爆发",
+      "vi": "花旗 2027 网安七大预测：企业被迫交“AI 税”，小众软件迎商业化爆发",
+      "en": "花旗 2027 网安七大预测：企业被迫交“AI 税”，小众软件迎商业化爆发"
+    },
+    "summary": {
+      "zh-CN": "IT之家 12 月 31 日消息，花旗分析师 Fatima Boolani 团队昨日（12 月 30 日）发布研报，对 2027 年网络安全行业提出 7 项预测，涵盖漏洞修复、AI 智能体治理、后量子迁移、系统韧性、厂商与 AI 实验室的关系、“AI 税”以及行业并购。 该研报最核心的预测认为，2027 年 AI 在降低攻击门槛的同时，也抬高了防御成本，网络安全正在成为企业无法回避的“AI 税”。花旗预计，未来几年企业安全预算将阶梯式增长，头部平台有望获得更大份额。 预测一：漏洞修复成为预算新焦点 前沿 AI…",
+      "vi": "IT之家 12 月 31 日消息，花旗分析师 Fatima Boolani 团队昨日（12 月 30 日）发布研报，对 2027 年网络安全行业提出 7 项预测，涵盖漏洞修复、AI 智能体治理、后量子迁移、系统韧性、厂商与 AI 实验室的关系、“AI 税”以及行业并购。 该研报最核心的预测认为，2027 年 AI 在降低攻击门槛的同时，也抬高了防御成本，网络安全正在成为企业无法回避的“AI 税”。花旗预计，未来几年企业安全预算将阶梯式增长，头部平台有望获得更大份额。 预测一：漏洞修复成为预算新焦点 前沿 AI…",
+      "en": "IT之家 12 月 31 日消息，花旗分析师 Fatima Boolani 团队昨日（12 月 30 日）发布研报，对 2027 年网络安全行业提出 7 项预测，涵盖漏洞修复、AI 智能体治理、后量子迁移、系统韧性、厂商与 AI 实验室的关系、“AI 税”以及行业并购。 该研报最核心的预测认为，2027 年 AI 在降低攻击门槛的同时，也抬高了防御成本，网络安全正在成为企业无法回避的“AI 税”。花旗预计，未来几年企业安全预算将阶梯式增长，头部平台有望获得更大份额。 预测一：漏洞修复成为预算新焦点 前沿 AI…"
+    },
+    "categories": [
+      "ai",
+      "security"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.5,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
+    }
+  },
   "77e32da8e58573a6": {
     "id": "77e32da8e58573a6",
     "slug": "sap-xep-va-truyen-dat-thong-tin-phuc-tap-bang-danh-sach-duoc-77e32d",
@@ -19262,10 +19347,10 @@
       "vi": "machine"
     }
   },
-  "c80c5fcac2e3fe98": {
-    "id": "c80c5fcac2e3fe98",
-    "slug": "euro-office-the-onlyoffice-fork-now-has-a-desktop-app-c80c5f",
-    "url": "https://www.omgubuntu.co.uk/2026/11/euro-office-desktop-apps-nextcloud",
+  "1a7b4b8cac0cee1e": {
+    "id": "1a7b4b8cac0cee1e",
+    "slug": "flathub-delivered-over-1-billion-app-updates-in-2026-1a7b4b",
+    "url": "https://www.omgubuntu.co.uk/2026/12/flathub-1-billion-app-updates-2026",
     "source": {
       "id": "omgubuntu",
       "name": "OMG! Ubuntu!",
@@ -19274,27 +19359,30 @@
       "content_type": "article"
     },
     "author": "Joey Sneddon",
-    "published_at": "2026-11-13T20:14:18+00:00",
-    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
+    "published_at": "2026-12-31T01:52:54+00:00",
+    "fetched_at": "2026-12-31T06:49:03.111127+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Euro-Office, the ONLYOFFICE fork, now has a desktop app",
-      "vi": "Euro-Office, nhánh DUY NHẤT, hiện có ứng dụng dành cho máy tính để bàn"
+      "en": "Flathub delivered over 1 BILLION app updates in 2026",
+      "vi": "Flathub delivered over 1 BILLION app updates in 2026"
     },
     "summary": {
-      "en": "Euro-Office, the Nextcloud-backed fork of ONLYOFFICE, is now available to download and install on desktops as Nextcloud Office Desktop. Announced in March 2026, Euro-Office is a European-based alternative to Microsoft 365 and a fork of ONLYOFFICE. It’s currently something users…",
-      "vi": "Euro-Office, một nhánh của ONLYOFFICE được Nextcloud hỗ trợ, hiện có sẵn để tải xuống và cài đặt trên máy tính để bàn dưới dạng Nextcloud Office Desktop. Được công bố vào tháng 3 năm 2026, Euro-Office là một giải pháp thay thế cho Microsoft 365 có trụ sở tại Châu Âu và là một nhánh của ONLYOFFICE. Hiện tại nó là thứ…"
+      "en": "Flathub broke the 1 billion barrier for app updates in 2026, up from 728 million the year before, according to stats in the software store’s annual year in review. New downloads rose too, passing 520 million, a 19 percent increase on 2025. Updates grew at an even faster rate (45…",
+      "vi": "Flathub broke the 1 billion barrier for app updates in 2026, up from 728 million the year before, according to stats in the software store’s annual year in review. New downloads rose too, passing 520 million, a 19 percent increase on 2025. Updates grew at an even faster rate (45…"
     },
     "categories": [
-      "windows"
+      "linux"
     ],
     "tags": [],
-    "difficulty": "medium",
-    "score": 1.26,
-    "howto": true,
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": "machine"
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "74644719c8e4f99a": {
@@ -19367,39 +19455,39 @@
       "vi": "machine"
     }
   },
-  "cbfa72c74089ca49": {
-    "id": "cbfa72c74089ca49",
-    "slug": "cach-khac-phuc-dien-thoai-samsung-chay-cham-sau-khi-len-one-cbfa72",
-    "url": "https://thanhnien.vn/cach-khac-phuc-dien-thoai-samsung-chay-cham-sau-khi-len-one-ui-9-185261208132846283.htm",
+  "c80c5fcac2e3fe98": {
+    "id": "c80c5fcac2e3fe98",
+    "slug": "euro-office-the-onlyoffice-fork-now-has-a-desktop-app-c80c5f",
+    "url": "https://www.omgubuntu.co.uk/2026/11/euro-office-desktop-apps-nextcloud",
     "source": {
-      "id": "thanhnien_tech",
-      "name": "Thanh Niên Công Nghệ",
-      "site_url": "https://thanhnien.vn/cong-nghe",
-      "kind": "news",
+      "id": "omgubuntu",
+      "name": "OMG! Ubuntu!",
+      "site_url": "https://www.omgubuntu.co.uk",
+      "kind": "tips",
       "content_type": "article"
     },
-    "author": null,
-    "published_at": "2026-12-08T07:42:00+00:00",
-    "fetched_at": "2026-12-08T08:18:48.204989+00:00",
-    "original_lang": "vi",
+    "author": "Joey Sneddon",
+    "published_at": "2026-11-13T20:14:18+00:00",
+    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
+    "original_lang": "en",
     "title": {
-      "vi": "Cách khắc phục điện thoại Samsung chạy chậm sau khi lên One UI 9",
-      "en": "How to fix slow Samsung phone after upgrading to One UI 9"
+      "en": "Euro-Office, the ONLYOFFICE fork, now has a desktop app",
+      "vi": "Euro-Office, nhánh DUY NHẤT, hiện có ứng dụng dành cho máy tính để bàn"
     },
     "summary": {
-      "vi": "Bạn cập nhật lên phiên bản One UI 9 thì máy bỗng nhiên chạy chậm hơn? Dưới đây là 5 bước an toàn giúp tăng tốc trở lại cho điện thoại Galaxy.",
-      "en": "When you update to One UI 9, your device suddenly runs slower? Below are 5 safe steps to help speed up your Galaxy phone again."
+      "en": "Euro-Office, the Nextcloud-backed fork of ONLYOFFICE, is now available to download and install on desktops as Nextcloud Office Desktop. Announced in March 2026, Euro-Office is a European-based alternative to Microsoft 365 and a fork of ONLYOFFICE. It’s currently something users…",
+      "vi": "Euro-Office, một nhánh của ONLYOFFICE được Nextcloud hỗ trợ, hiện có sẵn để tải xuống và cài đặt trên máy tính để bàn dưới dạng Nextcloud Office Desktop. Được công bố vào tháng 3 năm 2026, Euro-Office là một giải pháp thay thế cho Microsoft 365 có trụ sở tại Châu Âu và là một nhánh của ONLYOFFICE. Hiện tại nó là thứ…"
     },
     "categories": [
-      "android"
+      "windows"
     ],
     "tags": [],
     "difficulty": "medium",
-    "score": 1.2,
+    "score": 1.26,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
-      "en": "machine"
+      "vi": "machine"
     }
   },
   "3d070f4aa9f17c53": {
@@ -19435,6 +19523,79 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "7c09957375d3364a": {
+    "id": "7c09957375d3364a",
+    "slug": "this-small-us-shop-has-shipped-5000-linux-laptops-since-2007-7c0995",
+    "url": "https://feed.itsfoss.com/link/24361/17579179/linux-laptop-company-erik",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Abhishek Prakash",
+    "published_at": "2026-12-31T05:44:42+00:00",
+    "fetched_at": "2026-12-31T06:49:03.111127+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "This Small US Shop Has Shipped 5,000 Linux Laptops Since 2007, and It Doesn't Make Any of Them",
+      "vi": "This Small US Shop Has Shipped 5,000 Linux Laptops Since 2007, and It Doesn't Make Any of Them"
+    },
+    "summary": {
+      "en": "Erik Soroka has been selling Linux laptops in the US for the past 20 years and have helped more than 5,000 people use Linux easily and comfortably through his service.",
+      "vi": "Erik Soroka has been selling Linux laptops in the US for the past 20 years and have helped more than 5,000 people use Linux easily and comfortably through his service."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
+  "cbfa72c74089ca49": {
+    "id": "cbfa72c74089ca49",
+    "slug": "cach-khac-phuc-dien-thoai-samsung-chay-cham-sau-khi-len-one-cbfa72",
+    "url": "https://thanhnien.vn/cach-khac-phuc-dien-thoai-samsung-chay-cham-sau-khi-len-one-ui-9-185261208132846283.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-08T07:42:00+00:00",
+    "fetched_at": "2026-12-08T08:18:48.204989+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Cách khắc phục điện thoại Samsung chạy chậm sau khi lên One UI 9",
+      "en": "How to fix slow Samsung phone after upgrading to One UI 9"
+    },
+    "summary": {
+      "vi": "Bạn cập nhật lên phiên bản One UI 9 thì máy bỗng nhiên chạy chậm hơn? Dưới đây là 5 bước an toàn giúp tăng tốc trở lại cho điện thoại Galaxy.",
+      "en": "When you update to One UI 9, your device suddenly runs slower? Below are 5 safe steps to help speed up your Galaxy phone again."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.2,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
     }
   },
   "340e1aa795d29d5c": {
@@ -31569,6 +31730,44 @@
     "reading_time_min": 1,
     "translated": {
       "en": "machine"
+    }
+  },
+  "9fafde7c2f26c9b2": {
+    "id": "9fafde7c2f26c9b2",
+    "slug": "vi-sao-napoleon-anh-huong-den-loai-nguoi-9fafde",
+    "url": "https://tinhte.vn/thread/vi-sao-napoleon-anh-huong-den-loai-nguoi.4205086",
+    "source": {
+      "id": "tinhte",
+      "name": "Tinh tế",
+      "site_url": "https://tinhte.vn",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "cuhiep",
+    "published_at": "2026-12-29T08:23:15+00:00",
+    "fetched_at": "2026-12-31T06:49:03.111127+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Vì sao Napoleon ảnh hưởng đến loài người?",
+      "en": "Vì sao Napoleon ảnh hưởng đến loài người?"
+    },
+    "summary": {
+      "vi": "Không chỉ vì ông thắng nhiều trận đánh. Napoleon đã viết lại cách một quốc gia hiện đại vận hành, rồi mang mô hình đó đi khắp châu Âu và tác động tới",
+      "en": "Không chỉ vì ông thắng nhiều trận đánh. Napoleon đã viết lại cách một quốc gia hiện đại vận hành, rồi mang mô hình đó đi khắp châu Âu và tác động tới"
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": false
+    },
+    "translate_attempts": {
+      "en": 1
     }
   },
   "d9c39429d489eec5": {
