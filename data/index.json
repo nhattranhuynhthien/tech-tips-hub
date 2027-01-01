@@ -20659,6 +20659,44 @@
       "vi": "machine"
     }
   },
+  "76a0e1f853c5c025": {
+    "id": "76a0e1f853c5c025",
+    "slug": "nhung-cach-giup-google-chrome-giam-ngon-ram-tren-windows-11-76a0e1",
+    "url": "https://thanhnien.vn/nhung-cach-giup-google-chrome-giam-ngon-ram-tren-windows-11-185261231224834668.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2027-01-01T01:33:00+00:00",
+    "fetched_at": "2027-01-01T02:51:47.369692+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Những cách giúp Google Chrome giảm ngốn RAM trên Windows 11",
+      "en": "Ways to help Google Chrome reduce RAM consumption on Windows 11"
+    },
+    "summary": {
+      "vi": "Chỉ với vài thao tác trong phần cài đặt, người dùng Windows 11 có thể hạn chế Chrome chiếm RAM khi duyệt web.",
+      "en": "With just a few steps in the settings, Windows 11 users can limit Chrome from taking up RAM when browsing the web."
+    },
+    "categories": [
+      "windows",
+      "browser"
+    ],
+    "tags": [
+      "chrome"
+    ],
+    "difficulty": "easy",
+    "score": 1.19,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
+    }
+  },
   "8304ef5f4f46473a": {
     "id": "8304ef5f4f46473a",
     "slug": "ubuntu-users-blast-canonical-for-slow-kernel-security-fix-8304ef",
@@ -32007,6 +32045,41 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
+    }
+  },
+  "990b24247df18fb1": {
+    "id": "990b24247df18fb1",
+    "slug": "tat-ca-nguoi-choi-free-fire-duoc-nhan-qua-bat-ngo-trong-ngay-990b24",
+    "url": "https://thanhnien.vn/tat-ca-nguoi-choi-free-fire-duoc-nhan-qua-bat-ngo-trong-ngay-11-185261231224818164.htm",
+    "source": {
+      "id": "thanhnien_tech",
+      "name": "Thanh Niên Công Nghệ",
+      "site_url": "https://thanhnien.vn/cong-nghe",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": null,
+    "published_at": "2026-12-31T23:15:00+00:00",
+    "fetched_at": "2027-01-01T02:51:47.369692+00:00",
+    "original_lang": "vi",
+    "title": {
+      "vi": "Tất cả người chơi Free Fire được nhận quà bất ngờ trong ngày 1.1",
+      "en": "All Free Fire players will receive a surprise gift on January 1"
+    },
+    "summary": {
+      "vi": "Ngày 1.1, tất cả người chơi game Free Fire đều có thể nhận súng nâng cấp, mở khóa các hiệu ứng hoạt ảnh, tùy chỉnh diện mạo và trang bị trong kho vũ khí.",
+      "en": "On January 1, all Free Fire players can get upgraded guns, unlock animation effects, customize their appearance and equip their arsenal."
+    },
+    "categories": [
+      "ios"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.0,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "en": "machine"
     }
   },
   "d9c39429d489eec5": {

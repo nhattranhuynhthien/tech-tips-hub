@@ -1,11 +1,5 @@
 [
   {
-    "id": "0e36d264dcbdb780",
-    "title": "Làm cho Ubuntu Scraper Proxy của bạn nhận biết được mà không làm hỏng mọi thứ",
-    "featured_at": "2026-12-18T00:48:24.686879+00:00",
-    "date": "2026-12-18"
-  },
-  {
     "id": "507a19ab9a588904",
     "title": "Nhiệm vụ của máy nhắn tin",
     "featured_at": "2026-12-19T02:19:19.452604+00:00",
@@ -82,5 +76,11 @@
     "title": "Mẹo và thủ thuật yêu thích của tôi dành cho người dùng AirPods mới",
     "featured_at": "2026-12-31T06:49:37.294390+00:00",
     "date": "2026-12-31"
+  },
+  {
+    "id": "894d433d31857751",
+    "title": "Đối thoại với INFTYLAB: Triết lý sản phẩm của “đội ngũ thiết kế”",
+    "featured_at": "2027-01-01T02:52:21.113186+00:00",
+    "date": "2027-01-01"
   }
 ]

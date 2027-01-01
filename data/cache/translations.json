@@ -19020,5 +19020,31 @@
     "translated": {
       "vi": "machine"
     }
+  },
+  "76a0e1f853c5c025": {
+    "title": {
+      "vi": "Những cách giúp Google Chrome giảm ngốn RAM trên Windows 11",
+      "en": "Ways to help Google Chrome reduce RAM consumption on Windows 11"
+    },
+    "summary": {
+      "vi": "Chỉ với vài thao tác trong phần cài đặt, người dùng Windows 11 có thể hạn chế Chrome chiếm RAM khi duyệt web.",
+      "en": "With just a few steps in the settings, Windows 11 users can limit Chrome from taking up RAM when browsing the web."
+    },
+    "translated": {
+      "en": "machine"
+    }
+  },
+  "990b24247df18fb1": {
+    "title": {
+      "vi": "Tất cả người chơi Free Fire được nhận quà bất ngờ trong ngày 1.1",
+      "en": "All Free Fire players will receive a surprise gift on January 1"
+    },
+    "summary": {
+      "vi": "Ngày 1.1, tất cả người chơi game Free Fire đều có thể nhận súng nâng cấp, mở khóa các hiệu ứng hoạt ảnh, tùy chỉnh diện mạo và trang bị trong kho vũ khí.",
+      "en": "On January 1, all Free Fire players can get upgraded guns, unlock animation effects, customize their appearance and equip their arsenal."
+    },
+    "translated": {
+      "en": "machine"
+    }
   }
 }
