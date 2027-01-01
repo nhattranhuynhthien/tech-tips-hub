@@ -19695,6 +19695,41 @@
       "vi": "machine"
     }
   },
+  "93668aeb473cc2c6": {
+    "id": "93668aeb473cc2c6",
+    "slug": "15-rising-linux-distros-to-watch-out-for-in-2027-93668a",
+    "url": "https://feed.itsfoss.com/link/24361/17580132/rising-distros-watch-2027",
+    "source": {
+      "id": "itsfoss",
+      "name": "It's FOSS",
+      "site_url": "https://itsfoss.com",
+      "kind": "tips",
+      "content_type": "article"
+    },
+    "author": "Sourav Rudra",
+    "published_at": "2027-01-01T08:00:18+00:00",
+    "fetched_at": "2027-01-01T11:25:30.449496+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "15 Rising Linux Distros to Watch Out For in 2027",
+      "vi": "15 bản phân phối Linux mới nổi cần chú ý trong năm 2027"
+    },
+    "summary": {
+      "en": "From ambitious newcomers to experimental desktops exploring new directions, these Linux distributions deserve your attention in 2027.",
+      "vi": "Từ những phiên bản mới đầy tham vọng cho đến những máy tính để bàn thử nghiệm đang khám phá những hướng đi mới, những bản phân phối Linux này xứng đáng được bạn chú ý vào năm 2027."
+    },
+    "categories": [
+      "linux"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 1.27,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "340e1aa795d29d5c": {
     "id": "340e1aa795d29d5c",
     "slug": "your-galaxy-phone-has-a-secret-detective-that-tracks-odd-bac-340e1a",
