@@ -11299,6 +11299,48 @@
       "vi": "machine"
     }
   },
+  "e242cff099fa731a": {
+    "id": "e242cff099fa731a",
+    "slug": "app1-mac-e242cf",
+    "url": "https://sspai.com/post/121503",
+    "source": {
+      "id": "sspai-cn",
+      "name": "少数派",
+      "site_url": "https://sspai.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "GoodWin",
+    "published_at": "2027-01-02T03:02:27+00:00",
+    "fetched_at": "2027-01-02T07:50:40.028372+00:00",
+    "original_lang": "zh-CN",
+    "title": {
+      "zh-CN": "App+1 | 光韵：让 Mac 的多屏亮度更好调节",
+      "vi": "App+1 | 光韵：让 Mac 的多屏亮度更好调节",
+      "en": "App+1 | 光韵：让 Mac 的多屏亮度更好调节"
+    },
+    "summary": {
+      "zh-CN": "怎么让两块不同的屏幕在日常调节时，观感始终同步？ 查看全文",
+      "vi": "怎么让两块不同的屏幕在日常调节时，观感始终同步？ 查看全文",
+      "en": "怎么让两块不同的屏幕在日常调节时，观感始终同步？ 查看全文"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.3,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false,
+      "en": false
+    },
+    "translate_attempts": {
+      "vi": 1,
+      "en": 1
+    }
+  },
   "9b100eaa6e092529": {
     "id": "9b100eaa6e092529",
     "slug": "five-warning-signs-of-ransomware-breach-before-encryption-or-9b100e",
@@ -28517,45 +28559,43 @@
       "en": "machine"
     }
   },
-  "2300a891d5e063b3": {
-    "id": "2300a891d5e063b3",
-    "slug": "ios-273-bo-sung-cai-dat-moi-de-bo-qua-cua-so-bat-len-cookie-2300a8",
-    "url": "https://9to5mac.com/2026/11/11/ios-27-3-adds-new-setting-to-bypass-website-cookie-popups-eventually",
+  "6e9577ccd4fd25c6": {
+    "id": "6e9577ccd4fd25c6",
+    "slug": "tat-ca-nguoi-dan-co-bang-lai-xe-chu-y-thong-bao-tu-cong-an-6e9577",
+    "url": "https://genk.vn/tat-ca-nguoi-dan-co-bang-lai-xe-chu-y-thong-bao-tu-cong-an-165270102020820683.chn",
     "source": {
-      "id": "9to5mac",
-      "name": "9to5Mac",
-      "site_url": "https://9to5mac.com",
-      "kind": "news",
+      "id": "genk",
+      "name": "GenK Thủ Thuật",
+      "site_url": "https://genk.vn",
+      "kind": "tips",
       "content_type": "article"
     },
-    "author": "Ryan Christoffel",
-    "published_at": "2026-11-11T15:07:20+00:00",
-    "fetched_at": "2026-11-11T22:47:17.796215+00:00",
-    "original_lang": "en",
+    "author": null,
+    "published_at": "2027-01-02T03:22:00+00:00",
+    "fetched_at": "2027-01-02T07:50:40.028372+00:00",
+    "original_lang": "vi",
     "title": {
-      "en": "iOS 27.3 adds new setting to bypass website cookie popups (eventually)",
-      "vi": "iOS 27.3 bổ sung cài đặt mới để bỏ qua cửa sổ bật lên cookie của trang web (cuối cùng)"
+      "vi": "Tất cả người dân có bằng lái xe chú ý thông báo từ công an",
+      "en": "Tất cả người dân có bằng lái xe chú ý thông báo từ công an"
     },
     "summary": {
-      "en": "iOS 27.3 is currently in beta and packed with new features , including a ‘Global Privacy Control’ setting in Safari that could someday put an end to cookie consent pop-ups.",
-      "vi": "iOS 27.3 hiện đang ở giai đoạn thử nghiệm và được tích hợp nhiều tính năng mới, bao gồm cài đặt 'Kiểm soát quyền riêng tư toàn cầu' trong Safari mà một ngày nào đó có thể chấm dứt cửa sổ bật lên chấp thuận cookie."
+      "vi": "Người dân cần chú ý thông báo sau từ cơ quan Công an. Giấy phép lái xe còn hiển thị trên VNeID không có nghĩa là người dân đang đủ điều kiện cầm lái.",
+      "en": "Người dân cần chú ý thông báo sau từ cơ quan Công an. Giấy phép lái xe còn hiển thị trên VNeID không có nghĩa là người dân đang đủ điều kiện cầm lái."
     },
     "categories": [
-      "ios",
-      "browser"
+      "windows"
     ],
-    "tags": [
-      "safari",
-      "privacy"
-    ],
-    "difficulty": "easy",
-    "score": 1.03,
-    "howto": true,
+    "tags": [],
+    "difficulty": null,
+    "score": 1.04,
+    "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": "machine"
+      "en": false
     },
-    "hidden": false
+    "translate_attempts": {
+      "en": 1
+    }
   },
   "ce0661eb18669588": {
     "id": "ce0661eb18669588",
@@ -28633,34 +28673,38 @@
       "en": "machine"
     }
   },
-  "85d642bc02984b99": {
-    "id": "85d642bc02984b99",
-    "slug": "bay-gio-ban-co-the-choi-tro-choi-moustache-protocol-cua-henr-85d642",
-    "url": "https://9to5google.com/2026/11/11/henry-cavill-mustache-protocol-googlebook",
+  "2300a891d5e063b3": {
+    "id": "2300a891d5e063b3",
+    "slug": "ios-273-bo-sung-cai-dat-moi-de-bo-qua-cua-so-bat-len-cookie-2300a8",
+    "url": "https://9to5mac.com/2026/11/11/ios-27-3-adds-new-setting-to-bypass-website-cookie-popups-eventually",
     "source": {
-      "id": "9to5google",
-      "name": "9to5Google",
-      "site_url": "https://9to5google.com",
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "site_url": "https://9to5mac.com",
       "kind": "news",
       "content_type": "article"
     },
-    "author": "Abner Li",
-    "published_at": "2026-11-11T18:10:00+00:00",
+    "author": "Ryan Christoffel",
+    "published_at": "2026-11-11T15:07:20+00:00",
     "fetched_at": "2026-11-11T22:47:17.796215+00:00",
     "original_lang": "en",
     "title": {
-      "en": "You can now play Henry Cavill’s ‘Mustache Protocol’ game made on Googlebook [U]",
-      "vi": "Bây giờ bạn có thể chơi trò chơi 'Moustache Protocol' của Henry Cavill được thực hiện trên Googlebook [U]"
+      "en": "iOS 27.3 adds new setting to bypass website cookie popups (eventually)",
+      "vi": "iOS 27.3 bổ sung cài đặt mới để bỏ qua cửa sổ bật lên cookie của trang web (cuối cùng)"
     },
     "summary": {
-      "en": "As teased before the launch, Henry Cavill has built a video game on Googlebook, and it’s called Mustache Protocol .",
-      "vi": "Như đã giới thiệu trước khi ra mắt, Henry Cavill đã xây dựng một trò chơi điện tử trên Googlebook và trò chơi này có tên là Mustache Protocol."
+      "en": "iOS 27.3 is currently in beta and packed with new features , including a ‘Global Privacy Control’ setting in Safari that could someday put an end to cookie consent pop-ups.",
+      "vi": "iOS 27.3 hiện đang ở giai đoạn thử nghiệm và được tích hợp nhiều tính năng mới, bao gồm cài đặt 'Kiểm soát quyền riêng tư toàn cầu' trong Safari mà một ngày nào đó có thể chấm dứt cửa sổ bật lên chấp thuận cookie."
     },
     "categories": [
+      "ios",
       "browser"
     ],
-    "tags": [],
-    "difficulty": "medium",
+    "tags": [
+      "safari",
+      "privacy"
+    ],
+    "difficulty": "easy",
     "score": 1.03,
     "howto": true,
     "reading_time_min": 1,
@@ -28745,10 +28789,10 @@
       "en": "machine"
     }
   },
-  "0700d4902d53c230": {
-    "id": "0700d4902d53c230",
-    "slug": "bay-gio-ban-co-the-mua-pixel-tag-co-san-hop-dung-tu-bellroy-0700d4",
-    "url": "https://9to5google.com/2026/11/11/buy-pixel-tag",
+  "85d642bc02984b99": {
+    "id": "85d642bc02984b99",
+    "slug": "bay-gio-ban-co-the-choi-tro-choi-moustache-protocol-cua-henr-85d642",
+    "url": "https://9to5google.com/2026/11/11/henry-cavill-mustache-protocol-googlebook",
     "source": {
       "id": "9to5google",
       "name": "9to5Google",
@@ -28757,19 +28801,19 @@
       "content_type": "article"
     },
     "author": "Abner Li",
-    "published_at": "2026-11-11T15:28:54+00:00",
+    "published_at": "2026-11-11T18:10:00+00:00",
     "fetched_at": "2026-11-11T22:47:17.796215+00:00",
     "original_lang": "en",
     "title": {
-      "en": "You can now buy the Pixel Tag, cases from Bellroy & Spigen available",
-      "vi": "Bây giờ bạn có thể mua Pixel Tag, có sẵn hộp đựng từ Bellroy & Spigen"
+      "en": "You can now play Henry Cavill’s ‘Mustache Protocol’ game made on Googlebook [U]",
+      "vi": "Bây giờ bạn có thể chơi trò chơi 'Moustache Protocol' của Henry Cavill được thực hiện trên Googlebook [U]"
     },
     "summary": {
-      "en": "The Pixel Tag is now available for purchase at the Google Store and Amazon.",
-      "vi": "Thẻ Pixel hiện có sẵn để mua tại Google Store và Amazon."
+      "en": "As teased before the launch, Henry Cavill has built a video game on Googlebook, and it’s called Mustache Protocol .",
+      "vi": "Như đã giới thiệu trước khi ra mắt, Henry Cavill đã xây dựng một trò chơi điện tử trên Googlebook và trò chơi này có tên là Mustache Protocol."
     },
     "categories": [
-      "android"
+      "browser"
     ],
     "tags": [],
     "difficulty": "medium",
@@ -28818,6 +28862,42 @@
       "vi": "machine",
       "en": "machine"
     }
+  },
+  "0700d4902d53c230": {
+    "id": "0700d4902d53c230",
+    "slug": "bay-gio-ban-co-the-mua-pixel-tag-co-san-hop-dung-tu-bellroy-0700d4",
+    "url": "https://9to5google.com/2026/11/11/buy-pixel-tag",
+    "source": {
+      "id": "9to5google",
+      "name": "9to5Google",
+      "site_url": "https://9to5google.com",
+      "kind": "news",
+      "content_type": "article"
+    },
+    "author": "Abner Li",
+    "published_at": "2026-11-11T15:28:54+00:00",
+    "fetched_at": "2026-11-11T22:47:17.796215+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "You can now buy the Pixel Tag, cases from Bellroy & Spigen available",
+      "vi": "Bây giờ bạn có thể mua Pixel Tag, có sẵn hộp đựng từ Bellroy & Spigen"
+    },
+    "summary": {
+      "en": "The Pixel Tag is now available for purchase at the Google Store and Amazon.",
+      "vi": "Thẻ Pixel hiện có sẵn để mua tại Google Store và Amazon."
+    },
+    "categories": [
+      "android"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 1.03,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hidden": false
   },
   "5f5de3b695d3378e": {
     "id": "5f5de3b695d3378e",
@@ -35142,6 +35222,45 @@
     },
     "hidden": false
   },
+  "ea10602b0163f00a": {
+    "id": "ea10602b0163f00a",
+    "slug": "ask-hn-what-hidden-gems-did-you-ship-in-2026-ea1060",
+    "url": "https://news.ycombinator.com/item?id=51144935",
+    "source": {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "site_url": "https://news.ycombinator.com",
+      "kind": "news",
+      "content_type": "community"
+    },
+    "author": "philbo",
+    "published_at": "2027-01-01T10:08:26+00:00",
+    "fetched_at": "2027-01-02T07:50:40.028372+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Ask HN: What hidden gems did you ship in 2026?",
+      "vi": "Ask HN: What hidden gems did you ship in 2026?"
+    },
+    "summary": {
+      "en": "Discussion on Hacker News (157 points, 341 comments).",
+      "vi": "Discussion on Hacker News (157 points, 341 comments)."
+    },
+    "categories": [
+      "security"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 0.92,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": false
+    },
+    "hn_points": 157,
+    "translate_attempts": {
+      "vi": 1
+    }
+  },
   "abd38badb6142f56": {
     "id": "abd38badb6142f56",
     "slug": "coinbase-hack-80m-stolen-abd38b",
@@ -35177,41 +35296,6 @@
       "vi": "machine"
     },
     "hn_points": 230
-  },
-  "57cd19cd87c275b3": {
-    "id": "57cd19cd87c275b3",
-    "slug": "how-to-run-a-postgres-job-queue-alongside-an-axum-api-57cd19",
-    "url": "https://dev.to/encore/how-to-run-a-postgres-job-queue-alongside-an-axum-api-8pf",
-    "source": {
-      "id": "devto_tips",
-      "name": "Dev.to Tutorials",
-      "site_url": "https://dev.to",
-      "kind": "tips",
-      "content_type": "community"
-    },
-    "author": "Marcus Kohlberg",
-    "published_at": "2026-12-21T16:44:05+00:00",
-    "fetched_at": "2026-12-28T11:51:45.197247+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "How to Run a Postgres Job Queue Alongside an Axum API",
-      "vi": "Cách chạy hàng đợi công việc Postgres cùng với API Axum"
-    },
-    "summary": {
-      "en": "When an Axum handler needs to save a transcript and schedule indexing, insert the transcript and its",
-      "vi": "Khi trình xử lý Axum cần lưu bản ghi và lập lịch lập chỉ mục, hãy chèn bản ghi và"
-    },
-    "categories": [
-      "dev"
-    ],
-    "tags": [],
-    "difficulty": "medium",
-    "score": 0.89,
-    "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    }
   },
   "8879475e62b3793a": {
     "id": "8879475e62b3793a",
@@ -35249,10 +35333,10 @@
     },
     "hidden": false
   },
-  "9eb0aa78e026b065": {
-    "id": "9eb0aa78e026b065",
-    "slug": "how-to-add-a-background-worker-to-an-existing-go-nethttp-api-9eb0aa",
-    "url": "https://dev.to/encore/how-to-add-a-background-worker-to-an-existing-go-nethttp-api-1b9b",
+  "57cd19cd87c275b3": {
+    "id": "57cd19cd87c275b3",
+    "slug": "how-to-run-a-postgres-job-queue-alongside-an-axum-api-57cd19",
+    "url": "https://dev.to/encore/how-to-run-a-postgres-job-queue-alongside-an-axum-api-8pf",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -35261,20 +35345,19 @@
       "content_type": "community"
     },
     "author": "Marcus Kohlberg",
-    "published_at": "2026-12-21T16:41:52+00:00",
+    "published_at": "2026-12-21T16:44:05+00:00",
     "fetched_at": "2026-12-28T11:51:45.197247+00:00",
     "original_lang": "en",
     "title": {
-      "en": "How to Add a Background Worker to an Existing Go net/http API",
-      "vi": "Cách thêm Background Worker vào API Go net/http hiện có"
+      "en": "How to Run a Postgres Job Queue Alongside an Axum API",
+      "vi": "Cách chạy hàng đợi công việc Postgres cùng với API Axum"
     },
     "summary": {
-      "en": "Keep your Go router and move the PNG rendering into a second process. The HTTP handler validates the",
-      "vi": "Giữ bộ định tuyến Go của bạn và chuyển kết xuất PNG sang quy trình thứ hai. Trình xử lý HTTP xác thực"
+      "en": "When an Axum handler needs to save a transcript and schedule indexing, insert the transcript and its",
+      "vi": "Khi trình xử lý Axum cần lưu bản ghi và lập lịch lập chỉ mục, hãy chèn bản ghi và"
     },
     "categories": [
-      "dev",
-      "hardware"
+      "dev"
     ],
     "tags": [],
     "difficulty": "medium",
@@ -35869,6 +35952,42 @@
     },
     "hidden": false
   },
+  "9eb0aa78e026b065": {
+    "id": "9eb0aa78e026b065",
+    "slug": "how-to-add-a-background-worker-to-an-existing-go-nethttp-api-9eb0aa",
+    "url": "https://dev.to/encore/how-to-add-a-background-worker-to-an-existing-go-nethttp-api-1b9b",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "Marcus Kohlberg",
+    "published_at": "2026-12-21T16:41:52+00:00",
+    "fetched_at": "2026-12-28T11:51:45.197247+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "How to Add a Background Worker to an Existing Go net/http API",
+      "vi": "Cách thêm Background Worker vào API Go net/http hiện có"
+    },
+    "summary": {
+      "en": "Keep your Go router and move the PNG rendering into a second process. The HTTP handler validates the",
+      "vi": "Giữ bộ định tuyến Go của bạn và chuyển kết xuất PNG sang quy trình thứ hai. Trình xử lý HTTP xác thực"
+    },
+    "categories": [
+      "dev",
+      "hardware"
+    ],
+    "tags": [],
+    "difficulty": "medium",
+    "score": 0.89,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
+  },
   "588bfac0a6020513": {
     "id": "588bfac0a6020513",
     "slug": "nguoi-dan-ong-bi-mat-su-dung-testosterone-tong-hop-cho-bo-ga-588bfa",
@@ -35979,45 +36098,6 @@
       "vi": "machine"
     },
     "hn_points": 104
-  },
-  "4f2ac1f041582053": {
-    "id": "4f2ac1f041582053",
-    "slug": "ask-hn-does-anthropic-use-opted-out-claude-traces-to-build-r-4f2ac1",
-    "url": "https://news.ycombinator.com/item?id=51050528",
-    "source": {
-      "id": "hackernews",
-      "name": "Hacker News",
-      "site_url": "https://news.ycombinator.com",
-      "kind": "news",
-      "content_type": "community"
-    },
-    "author": "dmitriisn",
-    "published_at": "2026-12-25T15:34:21+00:00",
-    "fetched_at": "2026-12-25T20:38:46.800153+00:00",
-    "original_lang": "en",
-    "title": {
-      "en": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "vi": "Hỏi HN: Anthropic có sử dụng dấu vết Claude đã chọn không tham gia để xây dựng môi trường RL không?"
-    },
-    "summary": {
-      "en": "Discussion on Hacker News (192 points, 133 comments).",
-      "vi": "Thảo luận về Hacker News (192 điểm, 133 bình luận)."
-    },
-    "categories": [
-      "ai",
-      "security"
-    ],
-    "tags": [
-      "claude"
-    ],
-    "difficulty": "medium",
-    "score": 0.87,
-    "howto": true,
-    "reading_time_min": 1,
-    "translated": {
-      "vi": "machine"
-    },
-    "hn_points": 192
   },
   "9af257b1b79dfc6b": {
     "id": "9af257b1b79dfc6b",
@@ -36612,6 +36692,45 @@
     },
     "hidden": false,
     "slug": "tinh-bat-bien-cua-ubuntu-eyeing-co-phai-khong-canonical-khoi-f8c22d"
+  },
+  "4f2ac1f041582053": {
+    "id": "4f2ac1f041582053",
+    "slug": "ask-hn-does-anthropic-use-opted-out-claude-traces-to-build-r-4f2ac1",
+    "url": "https://news.ycombinator.com/item?id=51050528",
+    "source": {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "site_url": "https://news.ycombinator.com",
+      "kind": "news",
+      "content_type": "community"
+    },
+    "author": "dmitriisn",
+    "published_at": "2026-12-25T15:34:21+00:00",
+    "fetched_at": "2026-12-25T20:38:46.800153+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "vi": "Hỏi HN: Anthropic có sử dụng dấu vết Claude đã chọn không tham gia để xây dựng môi trường RL không?"
+    },
+    "summary": {
+      "en": "Discussion on Hacker News (192 points, 133 comments).",
+      "vi": "Thảo luận về Hacker News (192 điểm, 133 bình luận)."
+    },
+    "categories": [
+      "ai",
+      "security"
+    ],
+    "tags": [
+      "claude"
+    ],
+    "difficulty": "medium",
+    "score": 0.87,
+    "howto": true,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    },
+    "hn_points": 192
   },
   "1c8f2197065ac11e": {
     "id": "1c8f2197065ac11e",
@@ -43485,10 +43604,10 @@
     },
     "hidden": false
   },
-  "8b35e12d4490b90e": {
-    "id": "8b35e12d4490b90e",
-    "slug": "give-me-5-minutes-per-test-and-ill-show-you-if-it-can-fail-8b35e1",
-    "url": "https://dev.to/heinrichneb/my-ai-wrote-a-safety-check-it-stayed-green-without-the-feature-1749",
+  "e4f610be246d0781": {
+    "id": "e4f610be246d0781",
+    "slug": "code-or-timeline-two-ways-to-time-a-title-card-e4f610",
+    "url": "https://dev.to/amananandrai/code-or-timeline-two-ways-to-time-a-title-card-51h0",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -43496,28 +43615,31 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Heinrich Neb",
-    "published_at": "2026-11-28T07:00:00+00:00",
-    "fetched_at": "2026-11-28T21:01:51.693380+00:00",
+    "author": "amananandrai",
+    "published_at": "2027-01-02T05:03:15+00:00",
+    "fetched_at": "2027-01-02T07:50:40.028372+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Give me 5 minutes per test and I'll show you if it can fail",
-      "vi": "Hãy cho tôi 5 phút cho mỗi bài kiểm tra và tôi sẽ cho bạn biết liệu nó có thể thất bại hay không"
+      "en": "Code or timeline? Two ways to time a title card",
+      "vi": "Code or timeline? Two ways to time a title card"
     },
     "summary": {
-      "en": "My AI once wrote a safety check for me. The check was green. It had been green since the day it was",
-      "vi": "AI của tôi đã từng viết một bản kiểm tra an toàn cho tôi. Tấm séc có màu xanh lá cây. Nó đã xanh từ ngày đó"
+      "en": "When I wrote about building The Eighteen Days, I said this about lining up pictures with narration:",
+      "vi": "When I wrote about building The Eighteen Days, I said this about lining up pictures with narration:"
     },
     "categories": [
-      "ai"
+      "dev"
     ],
     "tags": [],
     "difficulty": null,
-    "score": 0.8,
+    "score": 0.81,
     "howto": false,
     "reading_time_min": 1,
     "translated": {
-      "vi": "machine"
+      "vi": false
+    },
+    "translate_attempts": {
+      "vi": 1
     }
   },
   "797472f5891e711e": {
@@ -43557,41 +43679,40 @@
     },
     "hidden": false
   },
-  "04205c205494c548": {
-    "id": "04205c205494c548",
-    "slug": "just-switch-to-bing-whenever-google-stops-you-with-their-cap-04205c",
-    "url": "https://www.reddit.com/r/LifeProTips/comments/1xpvgzc/lpt_just_switch_to_bing_whenever_google_stops_you",
+  "8b35e12d4490b90e": {
+    "id": "8b35e12d4490b90e",
+    "slug": "give-me-5-minutes-per-test-and-ill-show-you-if-it-can-fail-8b35e1",
+    "url": "https://dev.to/heinrichneb/my-ai-wrote-a-safety-check-it-stayed-green-without-the-feature-1749",
     "source": {
-      "id": "reddit-lpt",
-      "name": "Reddit r/LifeProTips",
-      "site_url": "https://www.reddit.com/r/LifeProTips/",
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "/u/huhuhahamwuah",
-    "published_at": "2026-11-07T02:43:33+00:00",
-    "fetched_at": "2026-11-07T10:25:58.721404+00:00",
+    "author": "Heinrich Neb",
+    "published_at": "2026-11-28T07:00:00+00:00",
+    "fetched_at": "2026-11-28T21:01:51.693380+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Just switch to Bing whenever Google stops you with their captcha",
-      "vi": "Chỉ cần chuyển sang Bing bất cứ khi nào Google chặn bạn bằng hình ảnh xác thực của họ"
+      "en": "Give me 5 minutes per test and I'll show you if it can fail",
+      "vi": "Hãy cho tôi 5 phút cho mỗi bài kiểm tra và tôi sẽ cho bạn biết liệu nó có thể thất bại hay không"
     },
     "summary": {
-      "en": "I got annoyed whenever I do simple, basic search on Google then hit back with a roadblock called captcha. What I do? I just switch to their competitors because I cannot fathom to be mistaken for a robot when you correctly do what is asked, especially that multiple choices where…",
-      "vi": "Tôi cảm thấy khó chịu bất cứ khi nào tôi thực hiện tìm kiếm cơ bản, đơn giản trên Google rồi lại gặp phải rào cản gọi là hình ảnh xác thực. Tôi làm gì? Tôi chỉ chuyển sang đối thủ cạnh tranh của họ vì tôi không thể hiểu được việc bị nhầm với robot khi bạn thực hiện chính xác những gì được yêu cầu, đặc biệt là nhiều…"
+      "en": "My AI once wrote a safety check for me. The check was green. It had been green since the day it was",
+      "vi": "AI của tôi đã từng viết một bản kiểm tra an toàn cho tôi. Tấm séc có màu xanh lá cây. Nó đã xanh từ ngày đó"
     },
     "categories": [
-      "windows"
+      "ai"
     ],
     "tags": [],
     "difficulty": null,
-    "score": 0.79,
+    "score": 0.8,
     "howto": false,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    },
-    "hidden": false
+    }
   },
   "84934b4fdd2aba87": {
     "id": "84934b4fdd2aba87",
@@ -44103,41 +44224,41 @@
     },
     "hidden": false
   },
-  "5f16696a8573af30": {
-    "id": "5f16696a8573af30",
-    "slug": "ask-hn-tips-for-transitioning-from-web-development-to-embedd-5f1669",
-    "url": "https://news.ycombinator.com/item?id=50555002",
+  "04205c205494c548": {
+    "id": "04205c205494c548",
+    "slug": "just-switch-to-bing-whenever-google-stops-you-with-their-cap-04205c",
+    "url": "https://www.reddit.com/r/LifeProTips/comments/1xpvgzc/lpt_just_switch_to_bing_whenever_google_stops_you",
     "source": {
-      "id": "hackernews",
-      "name": "Hacker News",
-      "site_url": "https://news.ycombinator.com",
-      "kind": "news",
+      "id": "reddit-lpt",
+      "name": "Reddit r/LifeProTips",
+      "site_url": "https://www.reddit.com/r/LifeProTips/",
+      "kind": "tips",
       "content_type": "community"
     },
-    "author": "llmblockchain",
-    "published_at": "2026-11-19T01:37:45+00:00",
-    "fetched_at": "2026-11-22T22:31:32.604554+00:00",
+    "author": "/u/huhuhahamwuah",
+    "published_at": "2026-11-07T02:43:33+00:00",
+    "fetched_at": "2026-11-07T10:25:58.721404+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Ask HN: Tips for transitioning from web development to embedded/firmware?",
-      "vi": "Hỏi HN: Lời khuyên khi chuyển từ phát triển web sang nhúng/firmware?"
+      "en": "Just switch to Bing whenever Google stops you with their captcha",
+      "vi": "Chỉ cần chuyển sang Bing bất cứ khi nào Google chặn bạn bằng hình ảnh xác thực của họ"
     },
     "summary": {
-      "en": "Discussion on Hacker News (101 points, 66 comments).",
-      "vi": "Thảo luận về Hacker News (101 điểm, 66 bình luận)."
+      "en": "I got annoyed whenever I do simple, basic search on Google then hit back with a roadblock called captcha. What I do? I just switch to their competitors because I cannot fathom to be mistaken for a robot when you correctly do what is asked, especially that multiple choices where…",
+      "vi": "Tôi cảm thấy khó chịu bất cứ khi nào tôi thực hiện tìm kiếm cơ bản, đơn giản trên Google rồi lại gặp phải rào cản gọi là hình ảnh xác thực. Tôi làm gì? Tôi chỉ chuyển sang đối thủ cạnh tranh của họ vì tôi không thể hiểu được việc bị nhầm với robot khi bạn thực hiện chính xác những gì được yêu cầu, đặc biệt là nhiều…"
     },
     "categories": [
-      "security"
+      "windows"
     ],
     "tags": [],
-    "difficulty": "medium",
-    "score": 0.76,
-    "howto": true,
+    "difficulty": null,
+    "score": 0.79,
+    "howto": false,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
     },
-    "hn_points": 101
+    "hidden": false
   },
   "1ef8ba8857793b35": {
     "id": "1ef8ba8857793b35",
@@ -44215,31 +44336,31 @@
     "hidden": false,
     "slug": "loi-khuyen-cho-tat-ca-nguoi-dung-android-pin-dien-thoai-co-t-f92547"
   },
-  "a118dab8e30695fe": {
-    "id": "a118dab8e30695fe",
-    "slug": "how-to-design-and-test-ai-phone-support-handoffs-a118da",
-    "url": "https://dev.to/rajni_walia_e6082454c67a9/how-to-design-and-test-ai-phone-support-handoffs-68l",
+  "5f16696a8573af30": {
+    "id": "5f16696a8573af30",
+    "slug": "ask-hn-tips-for-transitioning-from-web-development-to-embedd-5f1669",
+    "url": "https://news.ycombinator.com/item?id=50555002",
     "source": {
-      "id": "devto_tips",
-      "name": "Dev.to Tutorials",
-      "site_url": "https://dev.to",
-      "kind": "tips",
+      "id": "hackernews",
+      "name": "Hacker News",
+      "site_url": "https://news.ycombinator.com",
+      "kind": "news",
       "content_type": "community"
     },
-    "author": "Rajni Walia",
-    "published_at": "2026-11-25T09:38:15+00:00",
-    "fetched_at": "2026-12-08T08:18:48.204989+00:00",
+    "author": "llmblockchain",
+    "published_at": "2026-11-19T01:37:45+00:00",
+    "fetched_at": "2026-11-22T22:31:32.604554+00:00",
     "original_lang": "en",
     "title": {
-      "en": "How to Design and Test AI Phone Support Handoffs",
-      "vi": "Cách thiết kế và kiểm tra các bản chuyển giao hỗ trợ điện thoại AI"
+      "en": "Ask HN: Tips for transitioning from web development to embedded/firmware?",
+      "vi": "Hỏi HN: Lời khuyên khi chuyển từ phát triển web sang nhúng/firmware?"
     },
     "summary": {
-      "en": "“I’ll transfer you to billing,” the AI phone agent says. The line rings, voicemail picks up, and the",
-      "vi": "“Tôi sẽ chuyển bạn sang phần thanh toán,” nhân viên điện thoại AI nói. Đường dây đổ chuông, thư thoại bắt đầu và"
+      "en": "Discussion on Hacker News (101 points, 66 comments).",
+      "vi": "Thảo luận về Hacker News (101 điểm, 66 bình luận)."
     },
     "categories": [
-      "ai"
+      "security"
     ],
     "tags": [],
     "difficulty": "medium",
@@ -44248,7 +44369,8 @@
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    }
+    },
+    "hn_points": 101
   },
   "8e4bd3d9e1e92b58": {
     "id": "8e4bd3d9e1e92b58",
@@ -44286,10 +44408,10 @@
     },
     "hidden": false
   },
-  "38ce929f036e3fe6": {
-    "id": "38ce929f036e3fe6",
-    "slug": "how-to-scroll-between-separate-components-in-react-38ce92",
-    "url": "https://dev.to/amelia2802/how-to-scroll-between-separate-components-in-react-gf2",
+  "a118dab8e30695fe": {
+    "id": "a118dab8e30695fe",
+    "slug": "how-to-design-and-test-ai-phone-support-handoffs-a118da",
+    "url": "https://dev.to/rajni_walia_e6082454c67a9/how-to-design-and-test-ai-phone-support-handoffs-68l",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -44297,24 +44419,24 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Amelia Dutta",
-    "published_at": "2026-11-13T11:34:52+00:00",
-    "fetched_at": "2026-11-24T02:20:02.392856+00:00",
+    "author": "Rajni Walia",
+    "published_at": "2026-11-25T09:38:15+00:00",
+    "fetched_at": "2026-12-08T08:18:48.204989+00:00",
     "original_lang": "en",
     "title": {
-      "en": "How to Scroll Between Separate Components in React",
-      "vi": "Cách cuộn giữa các thành phần riêng biệt trong React"
+      "en": "How to Design and Test AI Phone Support Handoffs",
+      "vi": "Cách thiết kế và kiểm tra các bản chuyển giao hỗ trợ điện thoại AI"
     },
     "summary": {
-      "en": "Let's say you're creating a reusable button component in React and want to use it to navigate to a",
-      "vi": "Giả sử bạn đang tạo một thành phần nút có thể tái sử dụng trong React và muốn sử dụng nó để điều hướng đến một"
+      "en": "“I’ll transfer you to billing,” the AI phone agent says. The line rings, voicemail picks up, and the",
+      "vi": "“Tôi sẽ chuyển bạn sang phần thanh toán,” nhân viên điện thoại AI nói. Đường dây đổ chuông, thư thoại bắt đầu và"
     },
     "categories": [
-      "dev"
+      "ai"
     ],
     "tags": [],
     "difficulty": "medium",
-    "score": 0.75,
+    "score": 0.76,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
@@ -44823,9 +44945,10 @@
     "hidden": false,
     "slug": "co-linux-chay-tro-choi-dien-tu-cua-microsoft-tot-hon-windows-25eaaf"
   },
-  "fadd7467dc36644c": {
-    "id": "fadd7467dc36644c",
-    "url": "https://dev.to/bowentse/word-counting-is-harder-than-it-looks-a-devs-guide-1jpb",
+  "38ce929f036e3fe6": {
+    "id": "38ce929f036e3fe6",
+    "slug": "how-to-scroll-between-separate-components-in-react-38ce92",
+    "url": "https://dev.to/amelia2802/how-to-scroll-between-separate-components-in-react-gf2",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -44833,31 +44956,29 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "bowen Tse",
-    "published_at": "2026-10-29T02:58:56+00:00",
-    "fetched_at": "2026-10-29T04:55:47.488469+00:00",
+    "author": "Amelia Dutta",
+    "published_at": "2026-11-13T11:34:52+00:00",
+    "fetched_at": "2026-11-24T02:20:02.392856+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Word Counting Is Harder Than It Looks: A Dev's Guide",
-      "vi": "Đếm từ khó hơn vẻ ngoài của nó: Hướng dẫn dành cho nhà phát triển"
+      "en": "How to Scroll Between Separate Components in React",
+      "vi": "Cách cuộn giữa các thành phần riêng biệt trong React"
     },
     "summary": {
-      "en": "Every developer has written the naive version at least once: const words =",
-      "vi": "Mọi nhà phát triển đều đã viết phiên bản ngây thơ ít nhất một lần: constwords ="
+      "en": "Let's say you're creating a reusable button component in React and want to use it to navigate to a",
+      "vi": "Giả sử bạn đang tạo một thành phần nút có thể tái sử dụng trong React và muốn sử dụng nó để điều hướng đến một"
     },
     "categories": [
-      "office"
+      "dev"
     ],
     "tags": [],
     "difficulty": "medium",
-    "score": 0.74,
+    "score": 0.75,
     "howto": true,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    },
-    "hidden": false,
-    "slug": "dem-tu-kho-hon-ve-ngoai-cua-no-huong-dan-danh-cho-nha-phat-t-fadd74"
+    }
   },
   "8f2e770fee6ae2bc": {
     "id": "8f2e770fee6ae2bc",
@@ -44937,9 +45058,9 @@
     },
     "hidden": false
   },
-  "f4cb4a6778724aeb": {
-    "id": "f4cb4a6778724aeb",
-    "url": "https://dev.to/toolsyhub/how-to-compress-an-image-to-an-exact-kb-limit-in-the-browser-canvas-binary-search-and-when-to-2d7i",
+  "fadd7467dc36644c": {
+    "id": "fadd7467dc36644c",
+    "url": "https://dev.to/bowentse/word-counting-is-harder-than-it-looks-a-devs-guide-1jpb",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -44947,20 +45068,20 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Toolsy Hub",
-    "published_at": "2026-10-29T02:52:26+00:00",
+    "author": "bowen Tse",
+    "published_at": "2026-10-29T02:58:56+00:00",
     "fetched_at": "2026-10-29T04:55:47.488469+00:00",
     "original_lang": "en",
     "title": {
-      "en": "How to compress an image to an exact KB limit in the browser (canvas, binary search, and when to stop lowering quality)",
-      "vi": "Cách nén hình ảnh đến giới hạn KB chính xác trong trình duyệt (canvas, tìm kiếm nhị phân và thời điểm ngừng giảm chất lượng)"
+      "en": "Word Counting Is Harder Than It Looks: A Dev's Guide",
+      "vi": "Đếm từ khó hơn vẻ ngoài của nó: Hướng dẫn dành cho nhà phát triển"
     },
     "summary": {
-      "en": "Upload forms for visas, exams and job portals often say \"photo must be under 100 KB\". A phone photo",
-      "vi": "Tải lên các biểu mẫu xin thị thực, kỳ thi và cổng thông tin việc làm thường ghi \"ảnh phải dưới 100 KB\". Một bức ảnh điện thoại"
+      "en": "Every developer has written the naive version at least once: const words =",
+      "vi": "Mọi nhà phát triển đều đã viết phiên bản ngây thơ ít nhất một lần: constwords ="
     },
     "categories": [
-      "dev"
+      "office"
     ],
     "tags": [],
     "difficulty": "medium",
@@ -44971,7 +45092,7 @@
       "vi": "machine"
     },
     "hidden": false,
-    "slug": "cach-nen-hinh-anh-den-gioi-han-kb-chinh-xac-trong-trinh-duye-f4cb4a"
+    "slug": "dem-tu-kho-hon-ve-ngoai-cua-no-huong-dan-danh-cho-nha-phat-t-fadd74"
   },
   "61edf3cbed8ccf17": {
     "id": "61edf3cbed8ccf17",
@@ -45010,9 +45131,9 @@
     },
     "hidden": false
   },
-  "6508908febf34a09": {
-    "id": "6508908febf34a09",
-    "url": "https://dev.to/tomaszkrystman/building-an-mlops-workflow-from-experiment-to-production-4d3c",
+  "f4cb4a6778724aeb": {
+    "id": "f4cb4a6778724aeb",
+    "url": "https://dev.to/toolsyhub/how-to-compress-an-image-to-an-exact-kb-limit-in-the-browser-canvas-binary-search-and-when-to-2d7i",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -45020,17 +45141,17 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Tomasz Krystman",
-    "published_at": "2026-10-29T03:00:59+00:00",
+    "author": "Toolsy Hub",
+    "published_at": "2026-10-29T02:52:26+00:00",
     "fetched_at": "2026-10-29T04:55:47.488469+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Building an MLOps Workflow: From Experiment to Production",
-      "vi": "Xây dựng quy trình làm việc MLOps: Từ thử nghiệm đến sản xuất"
+      "en": "How to compress an image to an exact KB limit in the browser (canvas, binary search, and when to stop lowering quality)",
+      "vi": "Cách nén hình ảnh đến giới hạn KB chính xác trong trình duyệt (canvas, tìm kiếm nhị phân và thời điểm ngừng giảm chất lượng)"
     },
     "summary": {
-      "en": "A practical guide to MLOps workflows, maturity levels, governance, monitoring, and the relationship between MLOps and DevOps.",
-      "vi": "Hướng dẫn thực tế về quy trình làm việc MLOps, mức độ trưởng thành, quản trị, giám sát và mối quan hệ giữa MLOps và DevOps."
+      "en": "Upload forms for visas, exams and job portals often say \"photo must be under 100 KB\". A phone photo",
+      "vi": "Tải lên các biểu mẫu xin thị thực, kỳ thi và cổng thông tin việc làm thường ghi \"ảnh phải dưới 100 KB\". Một bức ảnh điện thoại"
     },
     "categories": [
       "dev"
@@ -45044,7 +45165,7 @@
       "vi": "machine"
     },
     "hidden": false,
-    "slug": "xay-dung-quy-trinh-lam-viec-mlops-tu-thu-nghiem-den-san-xuat-650890"
+    "slug": "cach-nen-hinh-anh-den-gioi-han-kb-chinh-xac-trong-trinh-duye-f4cb4a"
   },
   "9667e0ac7686bb5b": {
     "id": "9667e0ac7686bb5b",
@@ -45555,9 +45676,9 @@
     "hidden": false,
     "slug": "tai-khoan-zalo-dang-bi-theo-doi-bat-ngay-3-tinh-nang-nay-de-7c214f"
   },
-  "256c27b306f09301": {
-    "id": "256c27b306f09301",
-    "url": "https://dev.to/dinesh_04/how-to-plan-a-game-vertical-slice-in-7-days-with-a-one-page-gdd-e7",
+  "6508908febf34a09": {
+    "id": "6508908febf34a09",
+    "url": "https://dev.to/tomaszkrystman/building-an-mlops-workflow-from-experiment-to-production-4d3c",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -45565,17 +45686,17 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Dinesh",
-    "published_at": "2026-10-29T03:17:16+00:00",
+    "author": "Tomasz Krystman",
+    "published_at": "2026-10-29T03:00:59+00:00",
     "fetched_at": "2026-10-29T04:55:47.488469+00:00",
     "original_lang": "en",
     "title": {
-      "en": "How to Plan a Game Vertical Slice in 7 Days with a One-Page GDD",
-      "vi": "Cách lập kế hoạch phân chia trò chơi theo chiều dọc trong 7 ngày với GDD một trang"
+      "en": "Building an MLOps Workflow: From Experiment to Production",
+      "vi": "Xây dựng quy trình làm việc MLOps: Từ thử nghiệm đến sản xuất"
     },
     "summary": {
-      "en": "Most solo devs skip the game design document because it feels like homework. Then scope creep eats a",
-      "vi": "Hầu hết các nhà phát triển solo đều bỏ qua tài liệu thiết kế trò chơi vì nó giống như bài tập về nhà. Sau đó, phạm vi leo ăn một"
+      "en": "A practical guide to MLOps workflows, maturity levels, governance, monitoring, and the relationship between MLOps and DevOps.",
+      "vi": "Hướng dẫn thực tế về quy trình làm việc MLOps, mức độ trưởng thành, quản trị, giám sát và mối quan hệ giữa MLOps và DevOps."
     },
     "categories": [
       "dev"
@@ -45589,7 +45710,7 @@
       "vi": "machine"
     },
     "hidden": false,
-    "slug": "cach-lap-ke-hoach-phan-chia-tro-choi-theo-chieu-doc-trong-7-256c27"
+    "slug": "xay-dung-quy-trinh-lam-viec-mlops-tu-thu-nghiem-den-san-xuat-650890"
   },
   "5b2af56ec8a3a001": {
     "id": "5b2af56ec8a3a001",
@@ -45665,9 +45786,9 @@
     "hidden": false,
     "slug": "lhb-linux-digest-2611-khoa-hoc-mien-phi-moi-ong-duoc-dat-ten-41f219"
   },
-  "b302cd56f6ec631a": {
-    "id": "b302cd56f6ec631a",
-    "url": "https://dev.to/annavi11arrea1/understanding-what-ai-just-created-in-the-500mph-landscape-1m52",
+  "256c27b306f09301": {
+    "id": "256c27b306f09301",
+    "url": "https://dev.to/dinesh_04/how-to-plan-a-game-vertical-slice-in-7-days-with-a-one-page-gdd-e7",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -45675,20 +45796,20 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Anna Villarreal",
-    "published_at": "2026-10-23T15:59:05+00:00",
-    "fetched_at": "2026-10-29T06:11:44.609442+00:00",
+    "author": "Dinesh",
+    "published_at": "2026-10-29T03:17:16+00:00",
+    "fetched_at": "2026-10-29T04:55:47.488469+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Understanding What AI just Created in the 500mph Landscape",
-      "vi": "Hiểu những gì AI vừa tạo ra trong bối cảnh vận tốc 500 dặm/giờ"
+      "en": "How to Plan a Game Vertical Slice in 7 Days with a One-Page GDD",
+      "vi": "Cách lập kế hoạch phân chia trò chơi theo chiều dọc trong 7 ngày với GDD một trang"
     },
     "summary": {
-      "en": "How to understand what AI wrote: For beginners! Avoid lack of dopamine, mental atrophy,",
-      "vi": "Làm thế nào để hiểu những gì AI đã viết: Dành cho người mới bắt đầu! Tránh tình trạng thiếu dopamin, teo tâm thần,"
+      "en": "Most solo devs skip the game design document because it feels like homework. Then scope creep eats a",
+      "vi": "Hầu hết các nhà phát triển solo đều bỏ qua tài liệu thiết kế trò chơi vì nó giống như bài tập về nhà. Sau đó, phạm vi leo ăn một"
     },
     "categories": [
-      "ai"
+      "dev"
     ],
     "tags": [],
     "difficulty": "medium",
@@ -45699,7 +45820,7 @@
       "vi": "machine"
     },
     "hidden": false,
-    "slug": "hieu-nhung-gi-ai-vua-tao-ra-trong-boi-canh-van-toc-500-damgi-b302cd"
+    "slug": "cach-lap-ke-hoach-phan-chia-tro-choi-theo-chieu-doc-trong-7-256c27"
   },
   "1f87f1f4b67002fe": {
     "id": "1f87f1f4b67002fe",
@@ -45738,10 +45859,9 @@
     "hidden": false,
     "slug": "tu-iphone-13-pro-len-doi-z-fold8-hoa-ra-chuyen-du-lieu-tu-ap-1f87f1"
   },
-  "5f14c29ca41dcbe8": {
-    "id": "5f14c29ca41dcbe8",
-    "slug": "debloating-an-android-tv-with-claude-code-5f14c2",
-    "url": "https://dev.to/shubham399/debloating-an-android-tv-with-claude-code-3b8",
+  "b302cd56f6ec631a": {
+    "id": "b302cd56f6ec631a",
+    "url": "https://dev.to/annavi11arrea1/understanding-what-ai-just-created-in-the-500mph-landscape-1m52",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -45749,32 +45869,31 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Shubham",
-    "published_at": "2026-11-18T04:38:57+00:00",
-    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
+    "author": "Anna Villarreal",
+    "published_at": "2026-10-23T15:59:05+00:00",
+    "fetched_at": "2026-10-29T06:11:44.609442+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Debloating an Android TV with Claude Code",
-      "vi": "Gỡ lỗi Android TV bằng mã Claude"
+      "en": "Understanding What AI just Created in the 500mph Landscape",
+      "vi": "Hiểu những gì AI vừa tạo ra trong bối cảnh vận tốc 500 dặm/giờ"
     },
     "summary": {
-      "en": "I used Claude Code and CleanYourTV to strip TV bloatware over ADB. The set is faster and easier to use, with a one-line restore path.",
-      "vi": "Tôi đã sử dụng Claude Code và CleanYourTV để loại bỏ bloatware TV trên ADB. Bộ này nhanh hơn và dễ sử dụng hơn với đường dẫn khôi phục một dòng."
+      "en": "How to understand what AI wrote: For beginners! Avoid lack of dopamine, mental atrophy,",
+      "vi": "Làm thế nào để hiểu những gì AI đã viết: Dành cho người mới bắt đầu! Tránh tình trạng thiếu dopamin, teo tâm thần,"
     },
     "categories": [
-      "android",
       "ai"
     ],
-    "tags": [
-      "claude"
-    ],
-    "difficulty": null,
+    "tags": [],
+    "difficulty": "medium",
     "score": 0.74,
-    "howto": false,
+    "howto": true,
     "reading_time_min": 1,
     "translated": {
       "vi": "machine"
-    }
+    },
+    "hidden": false,
+    "slug": "hieu-nhung-gi-ai-vua-tao-ra-trong-boi-canh-van-toc-500-damgi-b302cd"
   },
   "7bc142ac7586d52e": {
     "id": "7bc142ac7586d52e",
@@ -45850,10 +45969,10 @@
     "hidden": false,
     "slug": "tinh-nang-tren-zalo-giup-xem-tin-nhan-thoai-mai-nguoi-gui-kh-da9669"
   },
-  "4b544d4f2401d22a": {
-    "id": "4b544d4f2401d22a",
-    "slug": "turn-any-image-into-a-3d-scene-25d-and-gaussian-splats-4b544d",
-    "url": "https://dev.to/hiper2d/turn-any-image-into-a-3d-scene-25d-and-gaussian-splats-37i3",
+  "5f14c29ca41dcbe8": {
+    "id": "5f14c29ca41dcbe8",
+    "slug": "debloating-an-android-tv-with-claude-code-5f14c2",
+    "url": "https://dev.to/shubham399/debloating-an-android-tv-with-claude-code-3b8",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -45861,22 +45980,25 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Aliaksei Zelianouski",
-    "published_at": "2026-11-20T13:25:01+00:00",
-    "fetched_at": "2026-11-21T19:27:35.867239+00:00",
+    "author": "Shubham",
+    "published_at": "2026-11-18T04:38:57+00:00",
+    "fetched_at": "2026-11-20T13:09:24.007904+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Turn Any Image into a 3D Scene: 2.5D and Gaussian Splats",
-      "vi": "Biến bất kỳ hình ảnh nào thành cảnh 3D: Các mảng 2.5D và Gaussian"
+      "en": "Debloating an Android TV with Claude Code",
+      "vi": "Gỡ lỗi Android TV bằng mã Claude"
     },
     "summary": {
-      "en": "One still image, a camera that moves through it, lights that go out, a room that burns into embers.",
-      "vi": "Một hình ảnh tĩnh, một chiếc camera di chuyển qua nó, đèn tắt, một căn phòng cháy thành than hồng."
+      "en": "I used Claude Code and CleanYourTV to strip TV bloatware over ADB. The set is faster and easier to use, with a one-line restore path.",
+      "vi": "Tôi đã sử dụng Claude Code và CleanYourTV để loại bỏ bloatware TV trên ADB. Bộ này nhanh hơn và dễ sử dụng hơn với đường dẫn khôi phục một dòng."
     },
     "categories": [
-      "dev"
+      "android",
+      "ai"
     ],
-    "tags": [],
+    "tags": [
+      "claude"
+    ],
     "difficulty": null,
     "score": 0.74,
     "howto": false,
@@ -45959,10 +46081,10 @@
     "hidden": false,
     "slug": "tinh-nang-tren-dien-thoai-nguoi-dung-ngan-hang-nen-tat-ngay-789154"
   },
-  "f9c031d2f1da6f02": {
-    "id": "f9c031d2f1da6f02",
-    "slug": "shipping-software-from-a-vault-f9c031",
-    "url": "https://dev.to/alfredoperez/shipping-software-from-a-vault-1gg1",
+  "4b544d4f2401d22a": {
+    "id": "4b544d4f2401d22a",
+    "slug": "turn-any-image-into-a-3d-scene-25d-and-gaussian-splats-4b544d",
+    "url": "https://dev.to/hiper2d/turn-any-image-into-a-3d-scene-25d-and-gaussian-splats-37i3",
     "source": {
       "id": "devto_tips",
       "name": "Dev.to Tutorials",
@@ -45970,17 +46092,17 @@
       "kind": "tips",
       "content_type": "community"
     },
-    "author": "Alfredo Perez",
-    "published_at": "2026-12-01T15:00:00+00:00",
-    "fetched_at": "2026-12-02T17:35:07.243448+00:00",
+    "author": "Aliaksei Zelianouski",
+    "published_at": "2026-11-20T13:25:01+00:00",
+    "fetched_at": "2026-11-21T19:27:35.867239+00:00",
     "original_lang": "en",
     "title": {
-      "en": "Shipping Software From a Vault",
-      "vi": "Phần mềm vận chuyển từ kho tiền"
+      "en": "Turn Any Image into a 3D Scene: 2.5D and Gaussian Splats",
+      "vi": "Biến bất kỳ hình ảnh nào thành cảnh 3D: Các mảng 2.5D và Gaussian"
     },
     "summary": {
-      "en": "You can take a feature from a rough idea to a set of GitHub issues without leaving your Obsidian",
-      "vi": "Bạn có thể sử dụng một tính năng từ một ý tưởng sơ bộ thành một tập hợp các sự cố GitHub mà không cần rời khỏi Obsidian của mình"
+      "en": "One still image, a camera that moves through it, lights that go out, a room that burns into embers.",
+      "vi": "Một hình ảnh tĩnh, một chiếc camera di chuyển qua nó, đèn tắt, một căn phòng cháy thành than hồng."
     },
     "categories": [
       "dev"
@@ -46029,6 +46151,41 @@
     },
     "hidden": false,
     "slug": "loi-khuyen-cho-nhung-nguoi-dang-dung-android-677923"
+  },
+  "f9c031d2f1da6f02": {
+    "id": "f9c031d2f1da6f02",
+    "slug": "shipping-software-from-a-vault-f9c031",
+    "url": "https://dev.to/alfredoperez/shipping-software-from-a-vault-1gg1",
+    "source": {
+      "id": "devto_tips",
+      "name": "Dev.to Tutorials",
+      "site_url": "https://dev.to",
+      "kind": "tips",
+      "content_type": "community"
+    },
+    "author": "Alfredo Perez",
+    "published_at": "2026-12-01T15:00:00+00:00",
+    "fetched_at": "2026-12-02T17:35:07.243448+00:00",
+    "original_lang": "en",
+    "title": {
+      "en": "Shipping Software From a Vault",
+      "vi": "Phần mềm vận chuyển từ kho tiền"
+    },
+    "summary": {
+      "en": "You can take a feature from a rough idea to a set of GitHub issues without leaving your Obsidian",
+      "vi": "Bạn có thể sử dụng một tính năng từ một ý tưởng sơ bộ thành một tập hợp các sự cố GitHub mà không cần rời khỏi Obsidian của mình"
+    },
+    "categories": [
+      "dev"
+    ],
+    "tags": [],
+    "difficulty": null,
+    "score": 0.74,
+    "howto": false,
+    "reading_time_min": 1,
+    "translated": {
+      "vi": "machine"
+    }
   },
   "4d20f8977abde30c": {
     "id": "4d20f8977abde30c",
